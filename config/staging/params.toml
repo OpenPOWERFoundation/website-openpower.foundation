@@ -1,0 +1,10 @@
+# Settings for preview and CI builds ("hugo --environment staging"). They would
+# otherwise inherit production's formsender endpoint and token, so a form
+# submitted on a preview would open a real ticket in RT. Point the forms at an
+# address that never resolves, and use Cloudflare's always-passing Turnstile
+# test key.
+[forms]
+	endpoint = "https://formsender.invalid"
+	token = "preview"
+	turnstile_sitekey = "1x00000000000000000000AA"
+	redirect = "/form-submitted/"
