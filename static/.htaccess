@@ -3,3 +3,8 @@
 <IfModule mod_headers.c>
 	Header set Cache-Control "no-cache" "expr=%{CONTENT_TYPE} =~ m#^text/html#"
 </IfModule>
+
+# The OpenPOWER Ready catalog is unpublished but its product pages stay online,
+# so /ready/ has no index and Apache would answer 403. Send visitors to the
+# Technical page, where the catalog used to be linked.
+RedirectMatch 301 ^/ready/?$ /technical/
