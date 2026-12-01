@@ -1,0 +1,6 @@
+dn: cn=codee,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: codee
+description: Codee
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

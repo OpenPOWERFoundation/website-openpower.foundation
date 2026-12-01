@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ready on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-91/tags/ready/</link><description>Recent content in Ready on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 18 Jan 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/tags/ready/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Ready Definition and Criteria</title><link>/website-openpower.foundation/pr-preview/pr-91/compliance/ready/</link><pubDate>Thu, 18 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/compliance/ready/</guid><description>&lt;p&gt;The OpenPOWER Foundation set up the OpenPOWER Ready™ program in 2016.
+Within the program, developers identify products for use by members of the OpenPOWER ecosystem.
+The OpenPOWER Ready mark indicates that a product should work with other OpenPOWER Ready products.
+Because of this the OpenPOWER Foundation is suggesting that entities providing such products join the foundation.&lt;/p&gt;
+&lt;p&gt;Companies and other entities can make a strong statement about their support of the OpenPOWER technology
+as an alternative to other computing solutions by becoming a member of the OpenPOWER Foundation membership.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Ready Definition and Criteria document describes the details of the program.
+Since there are several types of products categorized in the document they are listed below.
+Because of the differences between the categories of products the criteria varies between them.
+Developers will find the categories and criteria described in the document.&lt;/p&gt;
+&lt;p&gt;OpenPOWER Ready Product Categories :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Systems&lt;/li&gt;
+&lt;li&gt;System Support Components&lt;/li&gt;
+&lt;li&gt;IO Adapters
+&lt;ul&gt;
+&lt;li&gt;Storage controllers&lt;/li&gt;
+&lt;li&gt;Network controllers&lt;/li&gt;
+&lt;li&gt;Graphics controllers&lt;/li&gt;
+&lt;li&gt;&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;CAPI Accelerators : Heterogeneous accelerator attached via a CAPI enabled PCIe Adapter&lt;/li&gt;
+&lt;li&gt;OpenCAPI™ 3.0 Adapters&lt;/li&gt;
+&lt;li&gt;Software&lt;/li&gt;
+&lt;li&gt;Operating Systems&lt;/li&gt;
+&lt;li&gt;Applications&lt;/li&gt;
+&lt;li&gt;Tool Chains&lt;/li&gt;
+&lt;li&gt;&amp;hellip;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by
+the OpenPOWER Ready Workgroup and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document.&lt;/p&gt;</description></item></channel></rss>

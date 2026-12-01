@@ -1,0 +1,6 @@
+dn: cn=nationalinstituteoftechnologywarangal,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nationalinstituteoftechnologywarangal
+description: National Institute of Technology Warangal
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

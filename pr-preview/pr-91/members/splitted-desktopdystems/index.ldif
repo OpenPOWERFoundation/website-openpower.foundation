@@ -1,0 +1,6 @@
+dn: cn=splitted-desktopdystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: splitted-desktopdystems
+description: Splitted-Desktop Systems
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

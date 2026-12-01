@@ -1,0 +1,6 @@
+dn: cn=universidaddecastilla-lamancha,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universidaddecastilla-lamancha
+description: Universidad de Castilla - La Mancha
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

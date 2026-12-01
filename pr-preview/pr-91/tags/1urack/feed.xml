@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>1urack on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-91/tags/1urack/</link><description>Recent content in 1urack on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 27 Aug 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/tags/1urack/feed.xml" rel="self" type="application/rss+xml"/><item><title>Inspur Power Systems FP5180G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5180g2/</link><pubDate>Tue, 27 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5180g2/</guid><description>&lt;p&gt;The Inpur FP5280G2 is a 1U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ultra high performance and density
+&lt;ul&gt;
+&lt;li&gt;Supports 2 POWER9 Sforza processors in 1U space, providing up to 44 cores and 176 threads&lt;/li&gt;
+&lt;li&gt;Supports 16 DDR4 2666MHz memories per unit , up to 2TB memory capacity&lt;/li&gt;
+&lt;li&gt;Supports NVMe SSD, providing 10 times IOPS of SATA SSD&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Strong expansion capability
+&lt;ul&gt;
+&lt;li&gt;4 3.5″ HDD per unit, providing up to 48TB of storage capacity&lt;/li&gt;
+&lt;li&gt;Up to 2 PCIe4.0 slots, supporting CAPI 2.0 acceleration interface&lt;/li&gt;
+&lt;li&gt;Supports OCP device, realizing flexible network architecture&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Intelligent management
+&lt;ul&gt;
+&lt;li&gt;Supports intelligent air-cooled technology and perform accurate and real-time monitoring and control of system power consumption&lt;/li&gt;
+&lt;li&gt;Supports web management interface and rapid diagnosis method, monitoring system parameters through BMC, ensuring system stable and reliable&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM Power System LC921</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc921/</link><pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc921/</guid><description>&lt;p&gt;The IBM LC921 is a 1U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;p&gt;The cognitive era is driving Linux® workloads that require superior data throughput and storage capacity needed to meet the challenges of the AI era.
+IBM® Power Systems™ LC922 is purpose built to meet those requirements with a storage-rich server design
+that delivers industry-leading compute to analyze and explore data with the vast storage capacity to contain it.
+LC922 enables faster access to data and scaling efficiency with POWER9™ advanced IO architecture,
+including PCI Express (PCIe) 4.0 to help companies gain new business insights and competitive advantages.
+With the ability to meet diverse needs, the server is built on open standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 1U POWER9 system was developed from OpenPOWER system reference designs,
+uses OpenPOWER firmware from git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>IBM Power System S821LC</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibms821lc/</link><pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibms821lc/</guid><description>&lt;p&gt;The IBM S821LC is a 1U Dual-socket POWER8 Rack Server.&lt;/p&gt;
+&lt;p&gt;IBM Power Systems S821LC brings open innovation and high-density computing to the Linux server market.
+It offers superior virtualization and incorporates POWER8 processors, accelerators,
+and faster I/O using Coherent Accelerator Processor Interface (CAPI) technology.
+The server optimizes processing power, offers increased workload throughput and reduces datacenter floor space requirements.
+With the ability to meet diverse needs, the server is built on open standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 1U POWER8 system was developed from OpenPOWER system reference designs,
+uses OpenPOWER firmware from git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>Ingrasys Barreleye</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ingrasysbarreleye/</link><pubDate>Tue, 23 Aug 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ingrasysbarreleye/</guid><description>&lt;p&gt;The Ingrasys Barreleye is a 1U Dual-socket POWER8 OCP Rack Server.&lt;/p&gt;
+&lt;p&gt;This Power8 2-socket server system Open Compute, Open Rack form factor, is based upon OCP Barreleye G1 specification.&lt;/p&gt;</description></item><item><title>Tyan GT75-BP012</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/tyangt75bp012/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/tyangt75bp012/</guid><description>&lt;p&gt;This is a 1U single-socket OpenPOWER platform POWER8 Rack Server that supports up to 1,024GB memory.&lt;/p&gt;</description></item></channel></rss>

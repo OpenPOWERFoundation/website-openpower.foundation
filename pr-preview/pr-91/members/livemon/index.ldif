@@ -1,0 +1,6 @@
+dn: cn=livemon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: livemon
+description: LiveMon
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

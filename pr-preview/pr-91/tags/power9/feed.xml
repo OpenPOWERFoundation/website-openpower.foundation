@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power9 on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-91/tags/power9/</link><description>Recent content in Power9 on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 08 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/tags/power9/feed.xml" rel="self" type="application/rss+xml"/><item><title>coreboot and Heads as an alternative firmware for OpenPOWER Talos II</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/coreboot-on-talos2/</link><pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/coreboot-on-talos2/</guid><description>&lt;p&gt;This blog post presents coreboot (&lt;a href="https://doc.coreboot.org/#spelling-of-coreboot"&gt;spelled in lower case characters&lt;/a&gt;,
+even when it is the first word in a sentence) and Heads as an alternative to
+Hostboot and Skiroot/Petitboot, respectively. The project was extensive, a list
+of changes (incomplete!) can be found in &lt;a href="https://github.com/linuxboot/heads/issues/1729"&gt;this issue&lt;/a&gt;.
+The work was paid through &lt;a href="https://opencollective.com/3mdeb_com"&gt;Open Collective funds&lt;/a&gt;
+and Insurgo personal investments, as well as 3mdeb investment and &lt;a href="https://nlnet.nl/project/AccessibleSecurity/"&gt;NGI0 PET fund&lt;/a&gt;.
+It took 3 years so far, with results available as part of &lt;a href="https://www.dasharo.com/"&gt;Dasharo firmware distribution&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As described on the &lt;a href="https://coreboot.org"&gt;project&amp;rsquo;s page&lt;/a&gt;,&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;coreboot is an extended firmware platform that delivers a lightning fast and
+secure boot experience on modern computers and embedded systems.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/blog/coreboot_hu_a630188e76e1d70d.webp" alt="The coreboot logo"&gt;
+&lt;p&gt;It aims to do the bare minimum required to make the hardware usable and pass
+the control to next program, called the payload. In case of Talos II, that
+payload is Skiboot, with &lt;a href="https://github.com/Dasharo/skiboot/tree/raptor-cs_talos-2"&gt;few changes on top&lt;/a&gt;
+to make it play along with Heads.&lt;/p&gt;
+&lt;p&gt;Speaking of &lt;a href="https://github.com/linuxboot/heads"&gt;Heads&lt;/a&gt;, it is:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;a minimal Linux that (&amp;hellip;) provides a secure, flexible boot environment for
+laptops, workstations and servers.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Heads provides a bootloader menu that starts final operating system through
+kexec call. This is very similar to what Petitboot does, but Heads puts
+security above everything else.&lt;/p&gt;
+&lt;p&gt;It is possible to use coreboot without Heads, but not the other way around.
+Heads depends on structures created by coreboot, which just aren&amp;rsquo;t present when
+booting with Hostboot.&lt;/p&gt;
+&lt;h2 id="building-and-flashing-coreboot"&gt;Building and flashing coreboot&lt;/h2&gt;
+&lt;p&gt;To build coreboot image, follow the steps below:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Clone the coreboot repository:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/coreboot.git \
+--depth=1 -b raptor-cs_talos-2/rel_v0.7.0
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start docker container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;cd coreboot
+docker run --rm -it \
+-v $PWD:/home/coreboot/coreboot \
+-w /home/coreboot/coreboot \
+-u &amp;#34;$(id -u):$(id -g)&amp;#34; \
+coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Configure and start the build process inside of the container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) cp configs/config.raptor-cs-talos-2 .config
+(docker) make olddefconfig
+(docker) make
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;After image is built you can exit the container, either with &lt;code&gt;exit&lt;/code&gt; or Ctrl+D.
+To flash it to your platform:&lt;/p&gt;
+&lt;ol start="0"&gt;
+&lt;li&gt;
+&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;here&lt;/a&gt; and
+&lt;a href="https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware"&gt;update/downgrade&lt;/a&gt;.
+Start the platform once so SEEPROM is also updated, then power off.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Copy images to BMC:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
+scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Log in to BMC through SSH:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Flash both partitions:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Boot the platform as usual and enjoy coreboot running on Talos II:&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;[&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5&lt;/p&gt;
+&lt;h2 id="building-and-flashing-heads"&gt;Building and flashing Heads&lt;/h2&gt;
+&lt;p&gt;Reminder: Heads requires coreboot. Instructions above &lt;strong&gt;must&lt;/strong&gt; be performed
+before flashing Heads. It also requires a &lt;a href="https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard"&gt;compatible USB security dongle&lt;/a&gt;
+and TPM (more about it later).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Technically, TPM isn&amp;rsquo;t a hard requirement of Heads, however its usefulness
+without it is very limited, up to a point where it doesn&amp;rsquo;t have any advantages
+over Petitboot.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Just as earlier, start with cloning the repository:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/heads.git \
+--depth=1 -b raptor-cs_talos-2/release
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start docker container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;cd heads
+docker run --rm -it \
+-v $PWD:/home/heads/heads \
+-w /home/heads/heads \
+-u &amp;#34;$(id -u):$(id -g)&amp;#34; \
+3mdeb/heads-docker:2.4.0 /bin/bash
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Build:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) make BOARD=talos-2
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This will take a while, wait for it to finish and then exit the container. In
+the process, a coreboot image will also be built, but with slightly different
+configuration. For security and reproducible images, &lt;code&gt;BUILD_TIMELESS&lt;/code&gt; is always
+enabled. While it actually strips file paths, it also removes file names and
+line numbers from asserts in the code. It makes reporting and debugging
+potential issues harder, so we suggest using coreboot built manually, at least
+for the time being.&lt;/p&gt;
+&lt;p&gt;Steps for flashing Heads are similar to those done for coreboot.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Copy the Heads binary to the BMC (assuming in the Heads root directory):&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Log in to the BMC:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Flash the BOOTKERNEL partition with Heads:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Answer yes to the prompt and wait for the process to finish. After that, start
+the platform and begin &lt;a href="https://osresearch.net/Configuring-Keys/"&gt;configuring Heads&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="pnor-emulation"&gt;PNOR emulation&lt;/h2&gt;
+&lt;p&gt;Flash device can be emulated by BMC, which is something we were often using for
+development and testing. This saves a lot of time which would be spent flashing,
+as well as reduces the wear of flash device.&lt;/p&gt;
+&lt;p&gt;However, this still requires System Package v2.00, and if this is different than
+what real flash holds, SEEPROM will have to be updated when switching between
+physical and emulated image. Also, this approach doesn&amp;rsquo;t survive BMC reboots and
+power losses. BMC doesn&amp;rsquo;t have enough space to keep full PNOR image in
+non-volatile memory, so &lt;code&gt;tmpfs&lt;/code&gt; must be used for emulation. Don&amp;rsquo;t try to put
+more than one image in &lt;code&gt;tmpfs&lt;/code&gt; or BMC &lt;strong&gt;will&lt;/strong&gt; run out of RAM, which most likely
+will require manual power cycle.&lt;/p&gt;
+&lt;p&gt;To start, obtain full flash image, either by downloading it from
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;RaptorCS release page&lt;/a&gt; or
+reading from existing image on BMC with:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -r /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding
+additional parameters to use the file instead of physical flash:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to
+&lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;, &lt;code&gt;/tmp/coreboot.rom.signed.ecc&lt;/code&gt; or
+&lt;code&gt;/tmp/zImage.bundled&lt;/code&gt;, respectively.&lt;/p&gt;
+&lt;p&gt;To tell BMC to present the contents of this file as flash, run:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend file:/tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it
+succeeds.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We&amp;rsquo;ve noticed that sometimes, despite no error message printed, physical flash
+was used anyway. It is easy to spot when one copy has Hostboot and the other
+has coreboot, but it can be missed when both images have different versions of
+coreboot. It caused us few hours of unnecessary debugging of issues that were
+already fixed&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;With the file now mounted, platform can be started. Host firmware and OS
+shouldn&amp;rsquo;t be able to tell the difference, except for different reported erase
+block size and maybe different access times.&lt;/p&gt;
+&lt;p&gt;To get back to original flash, run:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend vpnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but
+will revert to physical device nonetheless. This can be confirmed by checking
+the output of &lt;code&gt;mboxctl --lpc-state&lt;/code&gt;:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;root@talos:~# mboxctl --lpc-state
+LPC Bus Maps: Flash Device
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it
+can be simply written to flash, should you choose to accept it:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -E -p /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
+&lt;p&gt;For those wondering why we even started this project, here are some of the
+differences between Hostboot and coreboot.&lt;/p&gt;
+&lt;p&gt;First of all, coreboot uses C, while Hostboot was written in C++. The latter can
+be viewed as a complete operating system - it can use multiple threads
+simultaneously, manages virtual memory and uses memory swapping (even before RAM
+is trained). Each major &lt;a href="https://wiki.raptorcs.com/w/images/b/bd/IPL-Flow-POWER9.pdf"&gt;istep&lt;/a&gt;
+(IPL Step, which in turn stands for Initial Program Load) is a separate
+application, with some common dynamically loaded libraries. coreboot, on the
+other hand, runs all of the code in just 3 separate stages - bootblock, romstage
+and ramstage. This allows for tighter linking process, which reduces the final
+size of the code.&lt;/p&gt;
+&lt;p&gt;Another significant difference is reduced amount of RAS (Reliability,
+Availability, Serviceability) features enabled in coreboot. Talos II is often
+used as a workstation, and while RAS has its uses in servers (it is preferred
+to start with partially working hardware than not starting at all), for home
+users booting fast is usually more important. Because of that coreboot doesn&amp;rsquo;t
+support bad DQ masking for DRAM, it can also optionally skip initial RAM
+scrubbing. Because of these reasons, as well as smaller size of code in general,
+booting coreboot is significantly faster than Hostboot - some preliminary
+results can be found &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Another technical difference is the way data is passed to Skiboot. Hostboot uses
+HDAT - a format specific to this particular firmware. For coreboot, a device
+tree conforming to a well-defined specification is used. In fact, Skiboot
+internally converts HDAT to device tree anyway. At the moment, some information
+is not presented by coreboot (&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;,
+&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but those seem to be
+rather cosmetic than anything else - if you know about something that requires
+those pieces of information to be present, let us know.&lt;/p&gt;
+&lt;h2 id="tpm"&gt;TPM&lt;/h2&gt;
+&lt;p&gt;TPM is an integral part of security mechanisms added by Heads. As existing I2C
+TPMs were &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md"&gt;hard to obtain&lt;/a&gt;
+at the time we were working on this part of the project, and LPC TPMs couldn&amp;rsquo;t
+be used &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_lpc.md#tpm-over-lpc-interface"&gt;due to the way POWER9 processor exposed access to LPC bus&lt;/a&gt;,
+we had to &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm.md"&gt;consider other options&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The solution we ended up with was to create our own &lt;a href="https://docs.dasharo.com/variants/talos_2/tpm-support/"&gt;I2C TPM 1.2 module&lt;/a&gt;,
+based on Infineon SLB9645TT1.2 chip. This chip isn&amp;rsquo;t supported by drivers in
+Hostboot and upstream Skiboot, to make use of it you have to use coreboot and
+Dasharo&amp;rsquo;s fork of Skiboot.&lt;/p&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/blog/TPM-1.2-Talos-II_hu_184d16c7f41bbea0.webp" alt="A TPM 1.2 module installed in the TPM header of a Talos II motherboard"&gt;
+&lt;h2 id="links-and-references"&gt;Links and references&lt;/h2&gt;
+&lt;p&gt;Here are some links to documentation related to this project:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://docs.dasharo.com/variants/talos_2/overview/"&gt;main user documentation page&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://docs.dasharo.com/variants/talos_2/releases/"&gt;release notes and binaries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Dasharo/dasharo-issues/labels/raptor-cs_talos-2"&gt;list of known issues&lt;/a&gt;,
+if you want to create new issue remember to add proper tag&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/tree/main/devnotes/scripts"&gt;scripts for dumping debug data and logs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/tree/main/logs/scom_dumps"&gt;dump of SCOM accesses and other debug output divided by isteps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes"&gt;other uncategorized developer notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://osfw.slack.com/archives/C01BHE47JSW"&gt;Open Source Firmware Slack channel dedicated to coreboot on OpenPOWER&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We invite you to test for yourselves and share the results, both good and bad,
+either on channels listed above or in issue.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Talos II running coreboot and heads was presented on Open Source
+Firmware Conference 2024 in Bochum, Germany. Video from the presentaion is
+availabel at &lt;a href="https://vimeo.com/1007701325"&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IBM POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9functionalsimulator/</link><pubDate>Thu, 22 Sep 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER9 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER9 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a little endian Linux environment.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER9 architecture.
+While the IBM POWER9 Functional Simulator serves as a full instruction set simulator for the POWER9 processor,
+it may not model all aspects of the IBM Power Systems POWER9 hardware and thus may not exactly reflect the behavior of the POWER9 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER9 LaGrange</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9lagrange/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9lagrange/</guid><description>&lt;p&gt;The IBM POWER9 LaGrange is based on IBM® Power Architecture®, IBM POWER9 systems target technical computing segments
+by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 LaGrange module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 42 PCIe Lanes and 2 XBus 4B&lt;/p&gt;</description></item><item><title>IBM POWER9 Sforza</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9sforza/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9sforza/</guid><description>&lt;p&gt;The IBM POWER9 Sforza is based on IBM® Power Architecture®,
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Sforza module has the following key characteristics: 50 mm x 50 mm, FC-PLGA, 4 DDR4, 48 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-91/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER processors.&lt;br /&gt;
+It defines the instructions the processor executes.&lt;/p&gt;
+&lt;p&gt;It is comprised of three books and a set of appendices.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Book I
+&lt;ul&gt;
+&lt;li&gt;Power ISA User Instruction Set Architecture, covers the base instruction set and related facilities available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book II
+&lt;ul&gt;
+&lt;li&gt;Power ISA Virtual Environment Architecture, defines the storage model and related instructions and facilities available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book III
+&lt;ul&gt;
+&lt;li&gt;Power ISA Operating Environment Architecture, defines the supervisor instructions and related facilities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM POWER9 Monza</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9monza/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9monza/</guid><description>&lt;p&gt;The IBM POWER9 Monza is based on IBM® Power Architecture®,
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Monza module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 34 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>I/O Design Architecture Compliance Test Harness and Test Suite</title><link>/website-openpower.foundation/pr-preview/pr-91/compliance/ioda/</link><pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/compliance/ioda/</guid><description>&lt;p&gt;This is the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification.&lt;/p&gt;
+&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification is
+to provide the test suite requirements to be able to demonstrate OpenPOWER I/O Design Architecture, compliance for POWER(TM) systems.
+It describes the tests required in the test suite and a test harness needed to execute the test suite.
+It also describes the successful execution of the test suite, including what it means for an optional feature to fail.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the OpenPOWER I/O Design Architecture (IODA) Specification
+which describes the chip architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER systems.&lt;/p&gt;
+&lt;p&gt;This specification defines the PHB hardware and firmware requirements for these functions:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;MMIO Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;DMA and MSI Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State and Enhanced Error Handling,&lt;/li&gt;
+&lt;li&gt;Error-Injection,&lt;/li&gt;
+&lt;li&gt;DMA with No Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Multilevel TCE Tables,&lt;/li&gt;
+&lt;li&gt;DMA Read Sync Register,&lt;/li&gt;
+&lt;li&gt;Message-Signalled Interrupt,&lt;/li&gt;
+&lt;li&gt;PCIe Configura- tion Space, and&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State Table.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This document is proposed as a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Now Available: OpenPOWER I/O Design Architecture Version 3 Compliance Test Harness and Test Suite Specification</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/now-available-openpower-i-o-design-architecture-version-3-compliance-test-harness-and-test-suite-specification/</link><pubDate>Mon, 11 May 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/now-available-openpower-i-o-design-architecture-version-3-compliance-test-harness-and-test-suite-specification/</guid><description>&lt;p&gt;&lt;em&gt;By Sandy Woodward, OpenPOWER Foundation Compliance Work Group Chair, IBM Academy of Technology Member&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The Compliance Work Group recently completed the &lt;a href="https://openpowerfoundation.org/?resource_lib=i-o-design-architecture-ioda3-compliance-test-harness-and-test-suite-th-ts-review-draft"&gt;OpenPOWER I/O Design Architecture, version 3 (IODA3) Compliance Test Harness and Test Suite (TH/TS) Specification&lt;/a&gt;. The input to the compliance specification is the &lt;a href="https://openpowerfoundation.org/?resource_lib=openpower-io-design-architecture-ioda-specification-review-draft"&gt;OpenPOWER I/O Design Architecture, version 3 (IODA3) Specification&lt;/a&gt; which describes the chip architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER9™ systems. This specification defines the PHB hardware and firmware requirements for the functions shown in the following diagram.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/OpenPOWER-IO-Design-Architecture-v3-Specification.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;The purpose of the OpenPOWER IODA3 Compliance TH/TS Specification is to provide the test suite requirements to be able to demonstrate OpenPOWER IODA3 compliance for POWER9™ systems. It describes the required and optional tests needed in the test suite to ensure compliance and compatibility for each of the functions in the previous diagram.&lt;/p&gt;
+&lt;p&gt;Both documents are available on the OpenPOWER Foundation Technical Resources web page. Comments and questions on the IODA3 specification can be submitted to the public mailing list at &lt;a href="mailto:hwarch-ioda@mailinglist.openpowerfoundation.org"&gt;hwarch-ioda@mailinglist.openpowerfoundation.org&lt;/a&gt;. If you have comments you would like to make on the OpenPOWER IODA3 Compliance TH/TS Specification, you can submit them to the Compliance Work Group public mailing list at &lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Instruction Set Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-91/compliance/isa/</link><pubDate>Thu, 07 May 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/compliance/isa/</guid><description>&lt;p&gt;The OpenPOWER ISA Compliance Definition defines the test suite requirements to demonstrate OpenPOWER ISA Profile compliance for POWER systems.
+The purpose of the OpenPOWER ISA Profile Compliance Test Harness and Test Suite (TH/TS) Specification,
+is to provide the test suite requirements to be able to demonstrate OpenPOWER ISA Profile compliance for POWER based systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the IBM POWER ISA, implementation of all of the ISA is required, there are no optional sections.&lt;/p&gt;
+&lt;p&gt;The testing of a processor implementation’s compliance against the Power ISA – OpenPOWER Profile ensures
+that software shown to execute properly on one compliant processor implementation will execute properly on
+a different also compliant processor implementation.
+The testing is not intended to show that the processor implementation under test is robust
+under all possible operating conditions, inputs, or event time interactions.
+It is intend to show that the processor implementation under test implemented the ISA
+as specified and the ISA specification was interpreted by the processor developers as intended by the ISA specification author.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:openpower-isa-thts@mailinglist.openpowerfoundation.org"&gt;openpower-isa-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IBM Power System IC922</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibmic922/</link><pubDate>Fri, 14 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibmic922/</guid><description>&lt;p&gt;The IC922 is engineered for AI inference, and provides the compute-intensive and low-latency infrastructure
+you need to unlock business insights from trained AI models.
+The POWER9-based Power IC922 provides advanced interconnects (PCIe Gen4, OpenCAPI) to support faster data throughput and decreased latency.
+Accelerated, the Power IC922 supports up to six NVIDIA® T4 Tensor Core GPU accelerators.&lt;/p&gt;</description></item><item><title>Using POWER Technology to Detect Deepfakes</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/using-power-technology-to-detect-deepfakes/</link><pubDate>Tue, 21 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/using-power-technology-to-detect-deepfakes/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, OpenPOWER Leader in Education and Research, IBM Systems&lt;/p&gt;
+&lt;p&gt;Our society is struggling with deepfake images and videos and the harmful impact that they can have by spreading misinformation. Detecting these malicious efforts will become even more difficult as the technology becomes more advanced. As deep-fake videos continue to influence public opinion, it’s becoming increasingly important to develop technology that can detect and reveal deepfakes as the false information they are.&lt;/p&gt;
+&lt;p&gt;This is what makes the work of Pranjal Ranjan, Sarvesh Patil, Badhrinarayan Malolan, Ankit Parekh &amp;amp; Saksham Singh at Veermata Jijabai Technological Institute (VJTI) Mumbai so significant and exciting. The students presented their work on deepfake detection at the 26th &lt;a href="https://hipc.org/"&gt;IEEE International Conference on High Performance Computing, Data, And Analytics&lt;/a&gt; held in Hyderabad, India last month. The Conference serves as a platform for showcasing current work by researchers in the field of high power computing.&lt;/p&gt;
+&lt;p&gt;To build a deepfake detection program, the students used a number of videos involving facial reenactments, where the facial movements and words from one person are swapped with those of another, creating a video where a person appears to be saying something that they did not, in fact, say.&lt;/p&gt;
+&lt;p&gt;The students’ video, at the bottom of this article, for example, demonstrates how deepfake technology can be used to edit a video of former US President Barack Obama as a public address, so that the President appears to be saying something originally said by actor and director Jordan Peele.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/HiPC.png" alt="Detecting deepfakes with AI trained on POWER9."&gt;&lt;/p&gt;
+&lt;p&gt;By examining the technology behind facial reenactment, the students were able to detect the exact location of the facial manipulation in a fake image or video, and therefore reveal the deepfake.&lt;/p&gt;
+&lt;p&gt;The students partnered with the University of Oregon to receive access to their Power9 systems to train their models. By using the computational power of the IBM AC922 server, containing 4 NVIDIA Tesla V1000 GPUs, the students found a 30% performance boost over other similar setups. This allowed them to train their model more efficiently and quickly.&lt;/p&gt;
+&lt;p&gt;Learn more about the students’ work and demonstration here:&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/vl-57zMG014" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>Inspur Power Systems FP5468G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5468g2/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5468g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Superior system computing power
+&lt;ul&gt;
+&lt;li&gt;Support 8 V100 or 20 T4 GPUs to provide full-field superior heterogeneous computing power&lt;/li&gt;
+&lt;li&gt;Support 2 POWER9 Sforza processors with up to 44 cores and 176 threads, providing superior scheduling capability&lt;/li&gt;
+&lt;li&gt;Tuning for specific deep learning models, performance up to 20% compared to equivalent X86 platforms&lt;/li&gt;
+&lt;li&gt;Fully compatible with FPGA/AISC, providing application-specific acceleration&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Ultra-high computing density for significant TCO savings
+&lt;ul&gt;
+&lt;li&gt;Compared to regular 2U 4GPU servers, double computing density&lt;/li&gt;
+&lt;li&gt;Supporting the same number of GPUs and comparing to lower-density GPU server cluster , FP5468G2 space saved by 50%, power saved by 23%, measured computing power increased by 8%, price reduced by 34%, for 500 server clusters can save TCO over 10 million dollars&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Flexible heterogeneous topology
+&lt;ul&gt;
+&lt;li&gt;Support three topologies – balance, common and cascade&lt;/li&gt;
+&lt;li&gt;Flexible topology switching based on application scenarios/training models&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Efficient , high-volume local storage and high-speed IO expansion
+&lt;ul&gt;
+&lt;li&gt;Support up to 24 3.5”hard drives, 6 of which support U.2 NVMe SSD providing high read and write speed&lt;/li&gt;
+&lt;li&gt;Support 4 standard PCIe x16 slots, providing 100Gb RDMA high speed network&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI is the most buzz-worthy technology today, with &lt;a href="https://www.techworld.com/picture-gallery/tech-innovation/weirdest-uses-of-ai-strange-uses-of-ai-3677707/"&gt;applications ranging&lt;/a&gt; from creating TV news anchors to creating new perfumes. At IBM, we have been focused on this topic for a long time. In 1959, we &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/ibm700series/impacts/"&gt;demonstrated a computer winning at checkers&lt;/a&gt;, which was a milestone in AI. The company then built &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/deepblue/"&gt;Deep Blue&lt;/a&gt; in 1997, a machine that beat the world chess champion. More recently, IBM released &lt;a href="https://www.ibm.com/watson"&gt;Watson&lt;/a&gt; - you may have heard of it playing &lt;a href="https://www.youtube.com/watch?v=P18EdAKuC1U"&gt;Jeopardy&lt;/a&gt; or &lt;a href="https://www.ibm.com/watson-advertising/news/introducing-the-new-weather-channel-app"&gt;powering The Weather App&lt;/a&gt;. IBM continues to push the boundaries of AI with &lt;a href="https://www.research.ibm.com/artificial-intelligence/project-debater/"&gt;Project Debater&lt;/a&gt;, which is the first AI system that can debate with humans on complex topics.&lt;/p&gt;
+&lt;p&gt;In fact, after seeing the Watson Grand Challenge in 2011, Google expressed interest in using POWER for their own projects, and &lt;a href="https://www-03.ibm.com/press/us/en/pressrelease/41684.wss"&gt;the OpenPOWER Foundation was born&lt;/a&gt;. &lt;a href="https://openpowerfoundation.org/"&gt;The Foundation&lt;/a&gt; is built around principles of partnership and collaboration, and enables individuals and companies alike to leverage POWER technology for their applications.&lt;/p&gt;
+&lt;p&gt;One of our key goals at IBM is to lower the bar of entry to deploying AI. And as the CTO of IBM Power Systems for the UK and Ireland, I’ve witnessed the impact that POWER can have on ecosystems. A few years ago, I decided to try to deploy an AI application on POWER myself. I took inspiration from an OpenPOWER Foundation blog post, &lt;a href="https://openpowerfoundation.org/deep-learning-goes-to-the-dogs/"&gt;Deep Learning Goes to the Dogs&lt;/a&gt;, and decided to recreate their model to classify different dog breeds on my own IBM Power Systems server.&lt;/p&gt;
+&lt;p&gt;I began by using the Stanford Dogs data set, which contains images of 120 breeds of dogs from around the world, and IBM Watson Machine Learning Community Edition (IBM WML CE, formerly known as PowerAI). IBM WML CE was created to simplify the aggregation of hundreds of open source packages necessary to build a single deep learning framework. I used it to make my dog classification work.&lt;/p&gt;
+&lt;p&gt;The only problem was that it didn’t work in &lt;strong&gt;all cases&lt;/strong&gt;. While my model was good enough to identify dogs in photos that I took of my children at Crufts, it kept tripping up on classifying dachshunds, a favourite of my daughter :&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQGzuDG7BBC4bA/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=V6S5ToENlBXAG9ptru4masv27EHdOIKPslIFd_x3HXU" alt="The model didn’t know how to classify dachshunds, before Elizabeth fixed it!"&gt;&lt;/p&gt;
+&lt;p&gt;The problem here is that the dachshund was not included in the original 120-breed data set. My model didn’t know what a dachshund was. In order for it to recognise a dachshund, I needed to upload and label dozens of photos of dachshunds, usually in a specific format, which is a lot of work.&lt;/p&gt;
+&lt;p&gt;Enter my daughter Elizabeth.&lt;/p&gt;
+&lt;p&gt;Elizabeth is a big fan of dogs, and was happy to lend her expertise for the benefit of my project.&lt;/p&gt;
+&lt;p&gt;PowerAI Vision makes it easy for someone like my daughter, a subject matter expert, to come in and do this work, instead of requiring it be done by a data scientist. It’s the key to democratising artificial intelligence.&lt;/p&gt;
+&lt;p&gt;My daughter channelled her passion for and knowledge of dogs and whipped my model into shape in no time.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQHncaW380qn5g/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=j96X3kOiprgqaKhWFPia7IIgQYJ3vunxHa251roE7W8" alt="After my daughter trained the model to recognize dachshunds, using PowerAI Vision."&gt;&lt;/p&gt;
+&lt;p&gt;“Okay, David,” you might be thinking. “Dogs are a fun topic, but let’s get serious. Why is classifying dachshunds so important to you?”&lt;/p&gt;
+&lt;p&gt;Well, the truth is that through the OpenPOWER Foundation and tools like PowerAI, artificial intelligence models can be built for any number of applications.&lt;/p&gt;
+&lt;p&gt;In fact, this &lt;strong&gt;exact same&lt;/strong&gt; technology is being used in the UK to detect cancers. Predicting which patients with stage II colorectal cancer will suffer a recurrence after surgery is difficult. However, many are routinely prescribed chemotherapy, even though it may cause severe side effects. In some patients these can be fatal. &lt;a href="https://oxfordbio.com/"&gt;Oxford Cancer Biomarkers&lt;/a&gt; (OCB) was established in 2012 to discover and develop biomarkers (a quantifiable biological parameter that provides insight into a patient’s clinical state) to advance personalized medicine within oncology, focusing on colorectal cancer and its treatments. On a personal note, my father was successfully treated for this cancer. OCB &lt;a href="https://meridianit.co.uk/ocb-case-study/"&gt;partnered&lt;/a&gt; with IBM and the IBM Business Partner Meridian to apply PowerAI Vision (using Power Systems AC922 servers, which pair POWER9 CPUs and NVIDIA Tesla V100 with NVLink GPUs) to identify novel diagnostic biomarkers in tumor microenvironments, with the potential to enhance early diagnosis and treatment decisions.&lt;/p&gt;
+&lt;p&gt;My daughter can use her expertise to help classify dog breeds - and now there’s no limit to how you can use your own expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>Inspur Power Systems FP5180G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5180g2/</link><pubDate>Tue, 27 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5180g2/</guid><description>&lt;p&gt;The Inpur FP5280G2 is a 1U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ultra high performance and density
+&lt;ul&gt;
+&lt;li&gt;Supports 2 POWER9 Sforza processors in 1U space, providing up to 44 cores and 176 threads&lt;/li&gt;
+&lt;li&gt;Supports 16 DDR4 2666MHz memories per unit , up to 2TB memory capacity&lt;/li&gt;
+&lt;li&gt;Supports NVMe SSD, providing 10 times IOPS of SATA SSD&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Strong expansion capability
+&lt;ul&gt;
+&lt;li&gt;4 3.5″ HDD per unit, providing up to 48TB of storage capacity&lt;/li&gt;
+&lt;li&gt;Up to 2 PCIe4.0 slots, supporting CAPI 2.0 acceleration interface&lt;/li&gt;
+&lt;li&gt;Supports OCP device, realizing flexible network architecture&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Intelligent management
+&lt;ul&gt;
+&lt;li&gt;Supports intelligent air-cooled technology and perform accurate and real-time monitoring and control of system power consumption&lt;/li&gt;
+&lt;li&gt;Supports web management interface and rapid diagnosis method, monitoring system parameters through BMC, ensuring system stable and reliable&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>OpenPOWER Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-91/compliance/architecture/</link><pubDate>Tue, 23 Jul 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/compliance/architecture/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Architecture Compliance Definition document is to give a consistent approach
+to compliance under the guidance of the Compliance Work Group.&lt;/p&gt;
+&lt;p&gt;It contains the following :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Document the OpenPOWER specifications that contain the interfaces that are required to be OpenPOWER compliant&lt;/li&gt;
+&lt;li&gt;Document an overview of the Compliance Test Harness and Test Suite Specifications that have been developed in the Compliance Work Group,
+and an outline of the contents expected in each specification&lt;/li&gt;
+&lt;li&gt;Document procedures on how to measure and document compliance and where to submit the report for compliance&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Version 1.1.0 of the document is based on the POWER8™ systems and the POWER9™ systems and
+reflects work by the Compliance Work Group to improve the document.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Architecture Compliance Definition document is a Standards Track, Work Group Specification owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments about this document may be submitted to the Compliance Workgroup by emailing to &lt;a href="mailto:openpower-arch-comp-def@mailinglist.openpowerfoundation.org"&gt;openpower-arch-comp-def@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Exploring the Fundamentals of OpenPOWER, POWER9 and PowerAI at the University of Reims</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/exploring-the-fundamentals-of-openpower-power9-and-powerai-at-the-university-of-reims/</link><pubDate>Tue, 25 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/exploring-the-fundamentals-of-openpower-power9-and-powerai-at-the-university-of-reims/</guid><description>&lt;p&gt;By Professor Michaël Krajecki, Université de Reims Champagne-Ardenne&lt;/p&gt;
+&lt;p&gt;Last month, the University of Reims hosted a workshop introducing the fundamentals of the OpenPOWER Foundation, POWER9 and PowerAI. Students and faculty from the University were joined by experts from &lt;a href="https://www.ibm.com/it-infrastructure/power"&gt;IBM POWER Systems&lt;/a&gt;, &lt;a href="https://www.avnet.com/wps/portal/ebv/"&gt;EBV Elektronik&lt;/a&gt; and the &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt; for a great session!&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Reims.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Multiple topics relating to POWER9, deep learning and PowerAI were discussed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/thibaud-besson-3476b42b"&gt;Thibaud Besson&lt;/a&gt;, IBM Power Systems: &lt;strong&gt;Fundamentals of OpenPOWER Foundation, POWER9 and PowerAI&lt;/strong&gt;: Besson discussed why POWER9 is the most state-of-the-art computing architecture developed with AI workloads in mind. He also showcased PowerAI, the software side of the solution, explaining its ease of use and straightforward installation that reduces time to market for implementors.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/franck-maul-76bba74"&gt;Franck Maul&lt;/a&gt;, EBV Elektronik: &lt;strong&gt;On Xilinx Offerings&lt;/strong&gt;: Maul presented Xilinx products that are going to revolutionize the AI market in the near future, explaining why Xilinx’s offering is the best fit for customers in the current market. He also showed off Xilinx FPGAs, emphasizing their perfect fit with IBM AC922 servers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.linkedin.com/in/guillaume-houzeaux-0079b02/?originalSubdomain=es"&gt;Dr. Guillaume Houzeauk&lt;/a&gt;, The Barcelona Supercomputing Center: &lt;strong&gt;How Fluid Dynamics Can Be Implemented on POWER9 and AC922 Servers&lt;/strong&gt;: In one of the day’s more technical sessions, BSC examined how a major Spanish car manufacturer has implemented Fluid Dynamics in a cluster of AC922 servers to improve automotive design and to reduce product cost and cycle time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;Ander Ochoa Gilo, IBM: &lt;strong&gt;Distributed Deep Learning and Large Model Support&lt;/strong&gt;: Ochoa Gilo dove into the benefits of deep learning, showing not only how we can overcommit the memory of the GPUs both in Caffe and Tensorflow, but also how to implement it. Using live examples, Ochoa Gilo explained how deep learning is accelerated through AC922 servers, allowing users to select images with up to 10x more resolution vs x86 alternatives.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;He also demonstrated another useful feature of PowerAI, distributed deep learning, which allows a model to be trained on two servers using RDMA connectivity between the memory of the AC922 servers, reducing training time. Finally, Ochoa Gilo showcased the SnapML framework, which allows non-deep learning models to be accelerated by the GPUs, reducing the training time by 4X. He ran live examples that demonstrated its effectiveness right out of the box – some researchers in the room were so impressed by the framework that they implemented it in their clusters before the demonstration ended!&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/thibaud-besson-3476b42b"&gt;Thibaud Besson&lt;/a&gt;, IBM POWER Systems: &lt;strong&gt;PowerAI Vision, CAPI and OpenCAPI Interface to FPGA on POWER&lt;/strong&gt;: Thibaud Besson returned to explain why PowerAI Vision is a fundamental solution for companies that cannot afford to hire the world’s best data scientists. In a live example, he created a dataset from scratch, ran a training and then put it into production. The dataset was able to be monetized in minutes, offering the usefulness of the model to any software that can make an API REST call.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;To wrap up, Besson explained the usefulness of being an open architecture, diving into CAPI and OpenCAPI and the benefits of using it in I/O intensive workloads.&lt;/p&gt;
+&lt;p&gt;AI is a key topic of interest for the University of Reims and its partners as further projects out of the University explore AI in agriculture and viticulture. As such, participants learned more about OpenPOWER and AI, and speakers in return were able to better understand the needs of our local researchers. All in all, the workshop was well-received and highly engaging. Thank you to everyone who participated!&lt;/p&gt;</description></item><item><title>Inspur Power Systems FP5466G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5466g2/</link><pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5466g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ultra-high density
+&lt;ul&gt;
+&lt;li&gt;4U storage server supporting 40x 3.5″ HDDs and 480T storage capacity&lt;/li&gt;
+&lt;li&gt;M.2 SSDs, install OS system here to enhance booting speed astonishingly.&lt;/li&gt;
+&lt;li&gt;SSDs , caching or meeting additional storage needs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Excellent computing performance
+&lt;ul&gt;
+&lt;li&gt;Supports 2 POWER9 Sforza processors, up to 44 cores and 176 threads per unit&lt;/li&gt;
+&lt;li&gt;Supports 16 DDR4 2666MHz memories per unit , up to 1TB memory capacity&lt;/li&gt;
+&lt;li&gt;Up to 8 PCIe4.0 slots, supporting CAPI 2.0 acceleration interface&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Scale with software-defined storage
+&lt;ul&gt;
+&lt;li&gt;Distributed storage system support Ceph,inspur AS13000, IBM GPFS , offering economic solutions and management of capacity expansion&lt;/li&gt;
+&lt;li&gt;Built for the evolution and growth of unstructured data, file and object storage solutions address requirements with data protection, future-proof flexibility&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM Power System AC922</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibmac922/</link><pubDate>Thu, 06 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibmac922/</guid><description>&lt;p&gt;The IBM AC922, Witherspoon, is a 2U Dual-socket POWER9 Rack Server with 4 to 6 GPUs attached via a high speed, high bandwidth low latency CPU link.&lt;/p&gt;</description></item><item><title>Inspur Power Systems FP5290G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5290g2/</link><pubDate>Thu, 04 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5290g2/</guid><description>&lt;p&gt;The Inpur FP5290G2 is a 2U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Superior Performance
+&lt;ul&gt;
+&lt;li&gt;OpenPOWER9 LaGrange CPU, 2 Sockets up to 44 cores(2.9Ghz) and 176 threads&lt;/li&gt;
+&lt;li&gt;Ultra high CPU interconnect bandwidth&lt;/li&gt;
+&lt;li&gt;Next Gen PCIe – PCIe Gen4 2x faster vs PCIe Gen3&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Optimized for Heterogeneous computing
+&lt;ul&gt;
+&lt;li&gt;NVLink2.0 – higher bandwidth and lower latency for GPU to CPU&lt;/li&gt;
+&lt;li&gt;OpenCAPI – higher bandwidth and lower latency for FPGA/ASIC to CPU&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Optimized for memory computing
+&lt;ul&gt;
+&lt;li&gt;Up to 16 memory channels offering higher bandwidth&lt;/li&gt;
+&lt;li&gt;Up to 32 DDR4-2666 DIMM Slots offering max 4TB capacity&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;High cost performance
+&lt;ul&gt;
+&lt;li&gt;Low TCO through system optimization of cooling and power supply, industry standardization and more flexible service and support&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Inspur Power Systems FP5280G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5280g2/</link><pubDate>Tue, 02 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5280g2/</guid><description>&lt;p&gt;The Inpur FP5280G2 is a 2U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;p&gt;With a modular design optimized for scale-out deployments, hybrid cloud, big data and enterprise AI acceleration built on open standards-based system.&lt;/p&gt;
+&lt;p&gt;Here are the key features:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Gain the performance and capabilities of IBM® POWER9™ “Sforza” CPU combined with the cost advantages of industry standardization, 2 sockets for up to 44 cores (2.75Ghz).&lt;/li&gt;
+&lt;li&gt;Higher memory capacity and bandwidth, up to 1TB of memory with 16 DDR4-2666 DIMM slots.&lt;/li&gt;
+&lt;li&gt;Next Gen PCIe – PCIe Gen4 2x faster vs PCIe Gen3.&lt;/li&gt;
+&lt;li&gt;Modular design optimized to scale from single racks to hundreds of racks for large-scale clusters and scale-out deployments.&lt;/li&gt;
+&lt;li&gt;Acceleration of big data workloads with support for 12 large form factor drives or 24 small form factor drives.&lt;/li&gt;
+&lt;li&gt;Designed to fully exploit the capabilities of GPU accelerators, up to 4 NVIDIA® V100 PCIe-based GPU in 2U chassis.&lt;/li&gt;
+&lt;li&gt;8x PCIe Gen4 slots，maximize application performance and eliminate I/O bottlenecks.&lt;/li&gt;
+&lt;li&gt;Support OCP NIC, providing 25G, 10G, 1G and more flexible network options.&lt;/li&gt;
+&lt;li&gt;Realize low cost of acquisition and the ability to achieve superior economics.&lt;/li&gt;
+&lt;li&gt;Low acquisition cost through system optimization OpenPOWER innovation, industry standardization, more flexible service and support.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Inspur Power Systems FP5295G2</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5295g2/</link><pubDate>Tue, 02 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/inspurfp5295g2/</guid><description>&lt;p&gt;The Inpur FP5295G2 is a 2U Dual-socket POWER9 Rack Server.
+It has a new architecture, pairing POWER9 CPUs and NVIDIA Tesla V100 NVLink GPUs, and delivering up to 5.6x times the performance for each pairing.
+The NVLink can share Memory for CPU-GPU which provides simplified deep-learning deployment and performance,
+and supports PCIe Gen4、CAPI 2.0 and OpenCAPI.&lt;/p&gt;</description></item><item><title>IBM Power System LC921</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc921/</link><pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc921/</guid><description>&lt;p&gt;The IBM LC921 is a 1U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;p&gt;The cognitive era is driving Linux® workloads that require superior data throughput and storage capacity needed to meet the challenges of the AI era.
+IBM® Power Systems™ LC922 is purpose built to meet those requirements with a storage-rich server design
+that delivers industry-leading compute to analyze and explore data with the vast storage capacity to contain it.
+LC922 enables faster access to data and scaling efficiency with POWER9™ advanced IO architecture,
+including PCI Express (PCIe) 4.0 to help companies gain new business insights and competitive advantages.
+With the ability to meet diverse needs, the server is built on open standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 1U POWER9 system was developed from OpenPOWER system reference designs,
+uses OpenPOWER firmware from git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>IBM Power System LC922</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc922/</link><pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/ibmlc922/</guid><description>&lt;p&gt;The IBM LC922 is a 2U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;p&gt;The cognitive era is driving Linux® workloads that require superior data throughput and storage capacity needed to meet the challenges of the AI era.
+IBM® Power Systems™ LC922 is purpose built to meet those requirements with a storage-rich server design
+that delivers industry-leading compute to analyze and explore data with the vast storage capacity to contain it.
+LC922 enables faster access to data and scaling efficiency with POWER9™ advanced IO architecture,
+including PCI Express (PCIe) 4.0 to help companies gain new business insights and competitive advantages.
+With the ability to meet diverse needs, the server is built on open standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 2U POWER9 system was developed from OpenPOWER system reference designs,
+uses OpenPOWER firmware from git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>Raptor T2P9D01</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/raptort2p9d01/</link><pubDate>Mon, 17 Sep 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/raptort2p9d01/</guid><description>&lt;p&gt;This is the Raptor Talos II mainboard. Dual POWER9 Sforza with 16 DDR4 DIMM slots and 5 PCIe Gen 4 slots.&lt;/p&gt;</description></item><item><title>Wistron P93D2-2P MiHawk</title><link>/website-openpower.foundation/pr-preview/pr-91/ready/wistronp93d22p/</link><pubDate>Thu, 21 Jun 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/ready/wistronp93d22p/</guid><description>&lt;p&gt;The Wistron P93D2-2P (MiHawk) is a 2U dual-socket Power9 LaGrange Server made by Wistron Corporation.
+With 2 LaGrange POWER9 processors inside, the MiHawk has up to 10 PCIe slots, including 4 of PCIe Gen4 and 6 of PCIe Gen3,
+and 4 OpenCAPI connectors for I/O throughput.
+On storage, we provide both LFF/SFF two type drive bays and multiple combination of SAS/SATA/U.2 NVMe for customers to choose.
+By the high-speed I/O and flexibility features, MiHawk has confidence to fulfill any kind of purpose such as AI, Big Data, and HPC.
+More information can be found in MiHawk product brief.&lt;/p&gt;</description></item><item><title>IBM POWER9 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9usermanual/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmpower9usermanual/</guid><description>&lt;p&gt;The IBM® POWER9™ processor is a superscalar symmetric multiprocessor designed for use in servers and large-cluster systems.
+It uses 14 nm technology with 17 metal layers.
+The POWER9 processor supports direct-attach memory.
+It supports a maximum symmetric multiprocessing (SMP) size of two sockets and is targeted for scale-out workloads.
+This user’s manual describes the POWER9 processor and provides information about the registers, facilities, initialization,
+and use of the POWER9 processor.
+This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/xl-compilers-power9/</guid><description>&lt;p&gt;&lt;em&gt;This blog post was originally &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en"&gt;published by IBM here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The March 2018 OpenPOWER Summit in Las Vegas featured &amp;ldquo;&lt;a href="https://openpowerfoundation.org/summit-2018-03-us-agenda/"&gt;15 porting and tuning tools in 30 minutes&lt;/a&gt;&amp;rdquo;, where IBM&amp;rsquo;s POWER9-supporting compilers were discussed. IBM&amp;rsquo;s C, C++, and Fortran compilers support the latest POWER9 hardware &lt;a href="https://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS117-111/index.html&amp;amp;lang=en&amp;amp;request_locale=en"&gt;AC922&lt;/a&gt; and &lt;a href="https://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS118-021/index.html&amp;amp;request_locale=en"&gt;S922&lt;/a&gt; - &lt;a href="https://www.ibm.com/us-en/marketplace/xl-cpp-linux-compiler-power"&gt;download our no-charge full-function unlimited-production-use Community Edition today.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Last December, there was another OpenPOWER summit in Beijing, a one-day event where OpenPOWER members exhibited and presented the latest technology solutions. The summit aimed to drive the development of the OpenPOWER ecosystem in China, speed up corresponding OpenPOWER roadmaps, demonstrate the cooperative innovation in the China market, and announce the first POWER9 server &lt;a href="https://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS117-111/index.html&amp;amp;lang=en&amp;amp;request_locale=en"&gt;AC922&lt;/a&gt; to Chinese customers. More than 400 customers, foundation members, developers, and ecosystem partners participated in the forum.&lt;/p&gt;
+&lt;p&gt;There were three sub-forums: &amp;ldquo;OpenPOWER AI and Industry Solutions&amp;rdquo;, &amp;ldquo;OpenPOWER Platform Software&amp;rdquo; and &amp;ldquo;OpenPOWER Hardware, Acceleration in Systems&amp;rdquo;. In the &amp;ldquo;OpenPOWER Platform Software&amp;rdquo; sub-forum, &lt;strong&gt;we discussed the new IBM XL compilers on POWER9&lt;/strong&gt;. Around 30 participants attended the session, some of whom were speakers from different software vendors. We introduced that &lt;strong&gt;XL compilers fully exploit powerful hardware features of the POWER9 architecture and greatly support heterogeneous parallel programming with CUDA and OpenMP&lt;/strong&gt;; we also emphasized that &lt;strong&gt;you can compile your open source software with XL since it &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/What_XL_s_adoption_of_Clang_means_to_you?lang=en"&gt;integrates Clang as the front end of the compiler&lt;/a&gt;&lt;/strong&gt;. At the other side of the conference hall, we had one booth in the exhibition area where we demonstrated the capability of the new POWER compilers with videos and flyers.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5430&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/Migrating-to-POWER9-1024x546.png" alt=""&gt;&lt;/a&gt; Figure 1. Suggestion on how to migrate your application to POWER9[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5431&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/POWER9-technology-exploitation-1024x614.png" alt=""&gt;&lt;/a&gt; Figure 2. Exploit POWER9 technology using XL&amp;rsquo;s POWER9 exploited scalar &amp;amp; vector built-in functions (BIFs)[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5432&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/POWER9-technology-exploitation-2-1024x536.png" alt=""&gt;&lt;/a&gt; Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math library tuned for POWER9 (MASS)[/caption]&lt;/p&gt;
+&lt;p&gt;Read more about our POWER9 exploitation here:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;C/C++:
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/SSXVZZ_13.1.6/com.ibm.xlcpp1316.lelinux.doc/proguide/p9_tech.html"&gt;POWER9 technology exploitation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/SSXVZZ_13.1.6/com.ibm.xlcpp1316.lelinux.doc/proguide/p9_opt.html"&gt;POWER9 compiler options&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/SSXVZZ_13.1.6/com.ibm.xlcpp1316.lelinux.doc/proguide/p9_bif.html"&gt;POWER9 built-in functions&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/SSXVZZ_13.1.6/com.ibm.xlcpp1316.lelinux.doc/proguide/p9_lib.html"&gt;POWER9 MASS (An accelerated math library)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Fortran:
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/en/SSAT4T_15.1.6/com.ibm.xlf1516.lelinux.doc/proguide/p9_tech.html"&gt;POWER9 technology exploitation&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/en/SSAT4T_15.1.6/com.ibm.xlf1516.lelinux.doc/proguide/p9_opt.html"&gt;POWER9 compiler options&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/en/SSAT4T_15.1.6/com.ibm.xlf1516.lelinux.doc/proguide/p9_bif.html"&gt;POWER9 intrinsic procedures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.ibm.com/support/knowledgecenter/en/SSAT4T_15.1.6/com.ibm.xlf1516.lelinux.doc/proguide/p9_lib.html"&gt;POWER9 MASS (An accelerated math library)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5433&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/Compilers-1024x576.png" alt=""&gt;&lt;/a&gt; Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7[/caption]&lt;/p&gt;
+&lt;p&gt;During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from GCG, OpenPOWER Foundation, customers, and partners:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Chen Liming, Chairman of IBM Greater China, pointed out that &lt;strong&gt;AI is becoming key to the future business success in the &amp;ldquo;big data explosion&amp;rdquo; era&lt;/strong&gt;. Through OpenPOWER, IBM has established a platform for technology exchange and cooperation in China for the joint development of OpenPOWER with Chinese enterprises.&lt;/li&gt;
+&lt;li&gt;OpenPOWER customer Tencent emphasized that they acquired a number of OpenPOWER systems for their growing enterprise data center. &lt;strong&gt;Last year, with the support of OpenPOWER technology, Tencent Cloud set four world records in the Sort Benchmark competition&lt;/strong&gt; and showed world-class performance in the field of big data analysis and application management.&lt;/li&gt;
+&lt;li&gt;VP of Inspur Group mentioned that the &lt;strong&gt;OpenPOWER system provides more efficient intelligent computing capabilities to meet the rapid development of Chinese enterprises&lt;/strong&gt;. Inspur will build on OpenPOWER&amp;rsquo;s ecosystem to create a diversified infrastructure and will offer a range of OpenPOWER platforms around the areas of cloud computing, artificial intelligence, and big data. In September, Inspur and IBM announced that they would set up a joint venture to develop open Power server products that fit into the Chinese market.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Inspur showed an upcoming dual OpenPOWER9 server prototype machine&lt;/strong&gt;. This product can support all NVMe SSD and has four P100 GPU cards to meet the requirements of smart computing. Inspur also announced that they would fully support PowerAI and showcased a PowerAI-based multi-target real-time tracking solution. Multi-target tracking is a type of video analysis technology widely used in security, smart city, transportation, and many other fields. It is also one of the hottest AI applications. The program is based on the Inspur P820 server. The Inspur P820 supports two OpenPOWER processors clocked at 3.4G, 64 memory slots and 12 PCI-E slots, and is a mature product already in the market.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zilliz&lt;/strong&gt; &lt;strong&gt;announced China&amp;rsquo;s First GPU Hardware Acceleration OLAP Database Solution and GPU Database Appliance&lt;/strong&gt; &lt;strong&gt;MEGAWISE&lt;/strong&gt; &lt;strong&gt;based on the IBM POWER&lt;/strong&gt; &lt;strong&gt;High Performance&lt;/strong&gt; &lt;strong&gt;Server&lt;/strong&gt;. The system uses a Nvidia Tesla P100 processor for large-scale parallel data processing, and uses NVlink technology to achieve high-speed interconnection between the GPU and the CPU with 10x data query performance improvements, 10x lower hardware costs, and 20x lower operating costs. The technology can be widely used in banking, finance, telecommunications, energy, Internet of Things, medical and e-commerce and other fields.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI related&lt;/strong&gt;: Big data and AI application vendor Cumulative Data showed its intelligent control fees cloud with chronic disease management in the whole cycle; Shanghai Flutter showed Industrial Appearance Defect Detection Solutions based on OpenPOWER depth learning; Tsinghua University doctoral students conducted facial expression detection pilot study on the Red Cloud CRH AI big data platform which is based on the Neu Cloud Oriental NL2822G-2 server + P100GPU.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;POWER9-specific&lt;/strong&gt;: Gigabyte showed its OpenPOWER server based on P9 Sforza; Wistron demonstrated water cooling solutions with NVLink technology and two P9 full-size OpenCAPI / OCP designs; NEC from Japan demonstrated P9 HA and extended Ethernet solutions, etc.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="for-more-information-about-the-new-power9-hardware-and-how-to-purchase-it-please-see-the-following-announcements"&gt;&lt;strong&gt;For more information about the new POWER9 hardware and how to purchase it, please see the following announcements:&lt;/strong&gt;&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS117-111/index.html&amp;amp;lang=en&amp;amp;request_locale=en"&gt;AC922&lt;/a&gt;, which includes GPUs, available Dec 22, 2017&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/1/897/ENUS118-021/index.html&amp;amp;request_locale=en"&gt;S922&lt;/a&gt;, which does not include GPU, available Mar 20, 2018&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;&lt;a href="https://www.ibm.com/us-en/marketplace/xl-cpp-linux-compiler-power"&gt;Try IBM XL C/C++&lt;/a&gt; and &lt;a href="https://www.ibm.com/us-en/marketplace/xl-fortran-linux-compiler-power"&gt;Fortran compilers&lt;/a&gt; for POWER9 free-of-charge&lt;/strong&gt;: our Community Edition is full-function and allows for unlimited production use.&lt;/p&gt;</description></item><item><title>How OpenPOWER Members Created the World’s First Production-ready PCIe Gen4 NVM Express System</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/openpower-pcie/</link><pubDate>Wed, 21 Mar 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/openpower-pcie/</guid><description>&lt;h2 id="what-is-nvm-express-nvme"&gt;What is NVM Express (NVMe)?&lt;/h2&gt;
+&lt;p&gt;NVMe is a new and increasingly popular protocol for interfacing with Solid State Drives (SSDs) in enterprise, data-center and HPC markets. NVMe has a broad eco-system that is capable of running on OpenPOWER systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works:&lt;/strong&gt; NVMe uses PCIe to connect the CPU to the SSDs. Eideticom deployed its NVMe-based accelerator, NoLoad™ product on top of Xilinx’s FPGA technology on a production ready FPGA acceleration card. The acceleration card ran inside a production ready OpenPOWER server from Rackspace, thus creating the world’s first PCIe Gen4 NVM Express production ready system.&lt;/p&gt;
+&lt;p&gt;IBM’s POWER9 is the first production CPU with PCIe Gen4 IO. Because of this, the data bandwidth is nearly doubled compared to the PCIe Gen3.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;“We are excited to incorporate Eideticom’s storage acceleration and PCIe Gen4 technology in our Barreleye G2 server,” said Adi Gangidi, system design engineer at Rackspace. “Accelerator IP enablers like Eideticom are helping drive the widespread data center adoption of a new and unmatched class of IO.”&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="what-openpower-members-collaborated-on-this-project"&gt;What OpenPOWER members collaborated on this project?&lt;/h2&gt;
+&lt;p&gt;Eideticom, IBM, Rackspace and Xilinx worked together to create the world’s first PCI Gen4 NVM Express production ready system. This collaboration enabled a new generation of storage performance for the OpenPOWER eco-system based on open standards at PCIe Gen4 speeds.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;“The OpenPOWER Foundation has been aggressively adopting PCIe Gen4 because we see the need for faster storage, network and compute” said Bryan Talik, President of the OpenPOWER Foundation “OpenPOWER has already demonstrated PCIe Gen4 support with IBM, Mellanox, and Xilinx and we are delighted that Eideticom can now offer fast storage and compute via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Click here for more information on the &lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-91/images/Eideticom-1024x479.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>User Feedback on the IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/user-feedback-ibm-power9-functional-simulator/</link><pubDate>Wed, 14 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/user-feedback-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
+&lt;p&gt;Earlier this week, we introduced the availability of the POWER9 Functional Simulator. Our team is proud to offer the simulation environment, which can be &lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;downloaded from our website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The POWER9 Functional Simulator has already been put to the test for a variety of use cases. Two early users shared their feedback with us on how the tool helped solve a problem they were facing.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;User Testimony 1:&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Problem: LZ4 compression in the pipeline driven by the improper instruction sequence neg-and-cntlzd-subfic on POWER8. Dependency on the previous instruction in the sequence resulted in many ISU rejections due to sources not readily available resulted in reduced performance.&lt;/p&gt;
+&lt;p&gt;Instruction traces generated on the POWER8 Functional Simulator, then post processed and analyzed by “sim_ppc” tools revealed an FXU dependency chain delaying instruction completion for the mentioned sequence of instructions.&lt;/p&gt;
+&lt;p&gt;Solution: For POWER9, the new instruction cnttzd (Count Trailing Zeros Dword) was utilized as a single instruction replacement. A comparison between the LZ4 compression simulations on the POWER8 and the POWER9 Functional Simulator and their post processing “sim_ppc” companion tools revealed a significant performance gain by implementing the new instruction on POWER9.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;User Testimony 2:&lt;/strong&gt;&lt;/p&gt;
+&lt;h3 id="compiler-comparison-of-llvm-vs-gcc-eigen-quatmul-workload-compilation"&gt;&lt;strong&gt;Compiler Comparison of LLVM vs GCC (Eigen-Quatmul workload compilation)&lt;/strong&gt;&lt;/h3&gt;
+&lt;p&gt;Problem: GCC compiled version is 36% slower than LLVM compiled version.&lt;/p&gt;
+&lt;p&gt;GCC Compiled version of the Quatmul workload was executed on the POWER9 Functional Simulator and instruction traces were generated. Instruction traces post processed and analyzed on “sim_ppc” tools revealed vector load issues before all four scalar stores, this resulted in multiple store-hit-load flushes until eventually all the stores executed ahead of the load.&lt;/p&gt;
+&lt;p&gt;Solution: Inserting an isync instruction between the scalar stores and the vector load, similar to LLVM, prevents store hit load flushes. The load keeps rejecting until the data is fully contained and then executes. Observed performance improvement of ~30%.&lt;/p&gt;
+&lt;p&gt;In bringing the POWER9 Functional Simulator and its companion tools to the public, we are excited to provide an ideal platform for engineers and developers to explore and continue to build out the POWER9 platform. If you have any technical inquiries or suggestions, please reach out to our Cognitive Systems Simulation team through the &lt;a href="https://www.ibm.com/technologyconnect/issuemgmt/home.xhtml"&gt;Customer Connect Support Channel&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Introducing IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-91/blog/introducing-ibm-power9-functional-simulator/</link><pubDate>Fri, 09 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/blog/introducing-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
+&lt;p&gt;As we launch POWER9, our IBM Cognitive Systems Simulation team is proud to introduce the POWER9 Functional Simulator as a new publicly available simulation environment. &lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Click here&lt;/a&gt; to download the POWER9 Functional Simulator from our website.&lt;/p&gt;
+&lt;p&gt;By implementing the functional behavior of all core units, as well as the generalized simulation of the memory, disk, network, and system console, our simulator enables execution of the entire software stack including loading, booting and running a little-endian Linux environment on a local x86 host. Using the TCL command-line interface then allows users to customize system initialization and processor state control.&lt;/p&gt;
+&lt;p&gt;Simulating the full Power ISA instruction set as implemented in POWER9, this tool serves as a vehicle for education, new application development, and porting of existing Linux applications to the POWER9 architecture.&lt;/p&gt;
+&lt;p&gt;Features/support available in the simulator include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;POWER9 hardware reference model&lt;/li&gt;
+&lt;li&gt;Full instruction set simulator for Power ISA as implemented in POWER9&lt;/li&gt;
+&lt;li&gt;Models complex SMP effects&lt;/li&gt;
+&lt;li&gt;Architectural modeled areas:
+&lt;ul&gt;
+&lt;li&gt;Functional behavior of all units (Load/Store, FXU, FPU, VMX, VSX, etc.)&lt;/li&gt;
+&lt;li&gt;Exceptions and Interrupt handling&lt;/li&gt;
+&lt;li&gt;Address translation, both Paravirtualized HPT and two-level Radix Tree&lt;/li&gt;
+&lt;li&gt;Memory and basic translation cache modeling (SLBs, TLBs, ERATs)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux and Hypervisor development and debug platform&lt;/li&gt;
+&lt;li&gt;TCL command-line interface provides:
+&lt;ul&gt;
+&lt;li&gt;Custom user initialization scripts&lt;/li&gt;
+&lt;li&gt;Processor state control for debug: Step, Run, Cycle run-to, Stop, etc.&lt;/li&gt;
+&lt;li&gt;Register and Memory R/W interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We have already seen how this capability, in addition to support for the Software Development Kit (SDK) for Linux on Power, has provided OpenPOWER partners with a powerful set of features for development projects such as:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Optimization of compilers&lt;/li&gt;
+&lt;li&gt;Testing of open-source firmware and upstream Linux kernels&lt;/li&gt;
+&lt;li&gt;Development of execution-driven performance models&lt;/li&gt;
+&lt;li&gt;Creation of early software prototyping environments&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The POWER9 Functional Simulator’s instruction tracing feature and its companion tools allow users to optimize their code by analyzing the behavior on a microarchitectural level. User-controlled instruction traces, driven by workloads executed on the POWER9 Functional Simulator, can be digested by post-processing tools that generate a cycle accurate representation of the POWER9’s pipeline stages. Each instruction can be analyzed throughout the pipeline using graphical and statistical tools. This provides users with all the details necessary to optimize their code and maximize performance.&lt;/p&gt;
+&lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our Cognitive Systems Simulation team through the &lt;a href="https://www.ibm.com/technologyconnect/issuemgmt/home.xhtml"&gt;Customer Connect Support Channel&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Advanced Accelerator Adapter Electro-Mechanical Specification</title><link>/website-openpower.foundation/pr-preview/pr-91/specifications/advancedacceleratoradapter/</link><pubDate>Wed, 17 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/specifications/advancedacceleratoradapter/</guid><description>&lt;p&gt;The Advanced Accelerator Adapter Electro-Mechanical Specification defines an electro-mechanical specification for
+advanced accelerator adapters within the OpenPOWER eco-system supported by IBM® POWER9™.
+POWER9 modules present a 25Gbps interface organized into groups of 8 bit-lanes.
+Innovation within the community is encouraged for systems that support accelerated computing and
+the accelerator adapters needed to make heterogeneous / accelerated computing solutions available to the market.&lt;/p&gt;
+&lt;p&gt;This specification defines two accelerator approaches.
+The first approach is a mezzanine card attached to the system planar via two connectors.
+This approach is defined in Part I: Mezzanine Adapter Card.&lt;/p&gt;
+&lt;p&gt;The second approach is via cable and is defined in Cabled Interface Extension.
+While the accelerator card form factor is not defined in this specification Part II : Cabled Interface Extension assumes a PCIe® card for illustration.&lt;/p&gt;
+&lt;p&gt;The electrical characteristics of the 25Gbps channel are defined in Part III: 25 Gbit/sec Electrical Channel.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Workgroup Specification work product owned by the 25G IO Interoperability Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Document Development Guide version 1.1.0.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org"&gt;25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-91/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Users’ Manuals&lt;/li&gt;
+&lt;li&gt;Datasheets&lt;/li&gt;
+&lt;li&gt;Reference Design documentation&lt;/li&gt;
+&lt;li&gt;Firmware Training&lt;/li&gt;
+&lt;li&gt;Mechanical documentation&lt;/li&gt;
+&lt;li&gt;System Tools&lt;/li&gt;
+&lt;li&gt;much more &amp;hellip; , to foster innovation in developing around POWER.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This new portal replaces IBM Customer Connect’s OpenPOWER Connect space that OpenPOWER Members and
+other OpenPOWER interested parties may have used in the past.&lt;/p&gt;</description></item><item><title>Coherent Accelerator Interface Architecture</title><link>/website-openpower.foundation/pr-preview/pr-91/specifications/caia/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/specifications/caia/</guid><description>&lt;p&gt;This document defines the Coherent Accelerator Interface Architecture (CAIA) for the IBM® POWER® systems.
+The information contained in this document allows various CAIA-compliant accelerator implementations
+to meet the needs of a wide variety of systems and applications.
+Compatibility with the CAIA allows applications and system software to migrate from one implementation to another with minor changes.&lt;/p&gt;</description></item><item><title>IO Design Architecture (IODA) Specification</title><link>/website-openpower.foundation/pr-preview/pr-91/specifications/ioda/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/specifications/ioda/</guid><description>&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) specification is to describe the chip architecture for key aspects of
+PCIe® based host bridge (PHB) designs for IBM® POWER systems.&lt;/p&gt;</description></item><item><title>PSL / AFU Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-91/specifications/pslafuinterface/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-91/specifications/pslafuinterface/</guid><description>&lt;p&gt;A CAPI based accelerator interfaces to the POWER system through a logic unit called the Power Service Layer (PSL).
+The Accelerator Function Unit (AFU) contains the logic that implements the unique acceleration function.&lt;/p&gt;
+&lt;p&gt;The POWER Service Layer to Accelerator Functional Unit (PSL / AFU) interface communicates to the acceleration logic running on the FPGA.
+Through this interface, the PSL offers services to the AFU.
+The services offered are cache-line oriented and allow the AFU to make buffering versus throughput trade-offs.&lt;/p&gt;
+&lt;p&gt;The interface to the AFU is composed of six independent interfaces :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AFU Command Interface is the interface through which the AFU sends service requests to the PSL.&lt;/li&gt;
+&lt;li&gt;AFU Buffer Interface is the interface through which the PSL moves data to and from the AFU.&lt;/li&gt;
+&lt;li&gt;PSL Response Interface is the interface through which the PSL reports status about service requests.&lt;/li&gt;
+&lt;li&gt;AFU MMIO Interface is the interface through which software reads and writes can access registers within the AFU.&lt;/li&gt;
+&lt;li&gt;AFU Control Interface allows the PSL job management functions to control the state of the AFU.&lt;/li&gt;
+&lt;li&gt;AFU DMA Interface allows the AFU to send native PCIe Writes and Reads and to receive Read Completion data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together these interfaces allow software to control the AFU state and allow the AFU to access data in the system.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Accelerator Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Master Template Guide version 1.0.0.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:aclwg-afu_psl@mailinglist.openpowerfoundation.org"&gt;aclwg-afu_psl@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
