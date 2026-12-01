@@ -1,7 +1,7 @@
 name: PR Preview
 
 # Publishes each pull request to GitHub Pages (the gh-pages branch) at
-# https://openpowerfoundation.github.io/website-openpower.foundation/pr-<N>/
+# https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-<N>/
 # and comments the link. The preview is removed when the PR closes.
 #
 # Setup: a repo admin enables GitHub Pages with the gh-pages branch as its
@@ -49,7 +49,7 @@ jobs:
         if: github.event.action != 'closed'
         run: >-
           hugo --minify --environment staging
-          --baseURL "https://openpowerfoundation.github.io/${{ github.event.repository.name }}/pr-${{ github.event.number }}/"
+          --baseURL "https://openpowerfoundation.github.io/${{ github.event.repository.name }}/pr-preview/pr-${{ github.event.number }}/"
           --destination preview
 
       - name: Deploy preview
