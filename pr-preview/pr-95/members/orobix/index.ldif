@@ -1,0 +1,6 @@
+dn: cn=orobix,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: orobix
+description: Orobix
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

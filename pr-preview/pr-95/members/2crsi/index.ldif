@@ -1,0 +1,6 @@
+dn: cn=2crsi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 2crsi
+description: 2CRSI
+level: 
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

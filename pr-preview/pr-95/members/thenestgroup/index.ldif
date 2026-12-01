@@ -1,0 +1,6 @@
+dn: cn=thenestgroup,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thenestgroup
+description: The NeST Group
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

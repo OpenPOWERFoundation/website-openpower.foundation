@@ -1,0 +1,6 @@
+dn: cn=hexintechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hexintechnologies
+description: Hexin Tech
+level: gold
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

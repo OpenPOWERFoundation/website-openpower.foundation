@@ -1,0 +1,6 @@
+dn: cn=tvarit,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: tvarit
+description: TVARIT
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

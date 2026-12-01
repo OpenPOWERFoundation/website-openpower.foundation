@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Member on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-95/tags/member/</link><description>Recent content in Member on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 04 Apr 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-95/tags/member/feed.xml" rel="self" type="application/rss+xml"/><item><title>Welcome OpenPOWER Foundation's new President and Board Directors</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/welcome-openpower-foundation-new-president-and-directors/</link><pubDate>Tue, 04 Apr 2023 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/welcome-openpower-foundation-new-president-and-directors/</guid><description>&lt;p&gt;Today, we are pleased to welcome the OpenPOWER Foundation&amp;rsquo;s new President, Meow Yee, as well as the new Silver and Academic board member representatives, David Calderwood and Lance Albertson.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is committed to an open, community-driven technology development process, which is critical to the continued growth of open collaboration around the POWER architecture. Our new leadership team has deep technical and business acumen on the POWER platform, and are committed to driving the POWER architecture and ecosystem forward.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;I would like to personally welcome Meow, David, and Lance onto the Board of the OpenPOWER Foundation and look forward to working with them to grow the OpenPOWER ecosystem&lt;/em&gt;&amp;rdquo;, said &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, Executive Director, OpenPOWER Foundation.&lt;/p&gt;
+&lt;p&gt;Meow Yee, is currently the Director, China Power Partnerships &amp;amp; Business Development, for Power Systems at IBM.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;I&amp;rsquo;m delighted and honored to join the OpenPOWER Foundation board. I look forward to collaborating with the OpenPOWER community who are passionate about open innovation. Workgroups such as the POWER ISA, LibreBMC SIG have made significant contributions to open hardware and software development. Collectively we will grow this ecosystem further for shared benefit across our community&lt;/em&gt;&amp;rdquo;,&lt;/p&gt;
+&lt;p&gt;said &lt;a href="https://www.linkedin.com/in/meow-yee/"&gt;Meow Yee&lt;/a&gt;, Director, POWER Systems at IBM.&lt;/p&gt;
+&lt;p&gt;Lance Albertson is the Director for the Oregon State University Open Source Lab (OSUOSL). He is also the OPF HUB workgroup lead, focused on providing free POWER based systems to OSS projects for development work in porting and maintaining support for the POWER platform.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;I believe it&amp;rsquo;s important to provide a platform for FOSS projects to develop and maintain support for the POWER ecosystem. The &lt;a href="https://osuosl.org"&gt;OSU Open Source Lab&lt;/a&gt; has been an integral academic supporter of the POWER ecosystem for over ten years with collaboration starting with IBM and more recently with the OpenPOWER Foundation. Since 2017, we have also collaborated with the &lt;a href="https://cqls.oregonstate.edu"&gt;Center for Quantitative Life Sciences&lt;/a&gt; (CQLS) at Oregon State University to also include improved support for ppc64le and GPU-enabled software, especially in the realm of life sciences and the FOSS ecosystem.&lt;/em&gt;&amp;rdquo;,&lt;/p&gt;
+&lt;p&gt;said &lt;a href="https://www.linkedin.com/in/ramereth/"&gt;Lance Albertson&lt;/a&gt;, Director Open Source Lab, Oregon State University.&lt;/p&gt;
+&lt;p&gt;David Calderwood, is the Chairman of &lt;a href="https://redsemiconductor.com/"&gt;Red Semiconductor Ltd&lt;/a&gt;, a new and exciting company developing next generation silicon based on the POWER architecture. They are commercializing the unique open source LibreSoC work around new vector instructions.&lt;/p&gt;
+&lt;p&gt;“&lt;em&gt;The OpenPOWER instruction set architecture is ideal for embedded computing applications as well as its traditional strength in high-performance Computing applications. The OpenPOWER Foundation encourages its member companies to contribute to enhancements to the ISA, and provides a robust framework ensuring ecosystem-wide compatibility of hardware, software and development tools. At RED Semiconductor we are contributing to the Foundation&amp;rsquo;s ISA Technical Workgroup with our vectorisation instruction prefix that our Vantage chipset will exploit, and I&amp;rsquo;ll be supporting other members in presenting their own optimisations of the OpenPOWER ISA.&lt;/em&gt;”&lt;/p&gt;
+&lt;p&gt;said &lt;a href="https://www.linkedin.com/in/david-calderwood-9b096/"&gt;David Calderwood&lt;/a&gt;, Chairman, Red Semiconductor Ltd.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation looks forward to working with them on the Board of Directors and through their continued efforts within our working groups. We are all committed to developing new and exciting POWER based solutions through open standards and community driven collaboration.&lt;/p&gt;
+&lt;p&gt;You can learn more about our new board members on the &lt;a href="https://openpowerfoundation.org/boardofdirectors/"&gt;OpenPOWER Foundation&amp;rsquo;s website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Regards,
+James Kulina
+Executive Director, OpenPOWER Foundation&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation to showcase LibreBMC, a fully open-source POWER-based BMC at OCP Global Summit</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/openpower-librebmc-showcase-ocpsummit22/</link><pubDate>Tue, 18 Oct 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/openpower-librebmc-showcase-ocpsummit22/</guid><description>&lt;p&gt;OpenPOWER Foundation to showcase &lt;em&gt;LibreBMC&lt;/em&gt;, a fully open-source POWER-based BMC at OCP Global Summit.&lt;/p&gt;
+&lt;p&gt;SAN JOSE, CA — Oct. 18, 2022 — &lt;a href="https://openpowerfoundation.org"&gt;OpenPOWER Foundation&lt;/a&gt;,
+an open developer community for the POWER ISA, will demonstrate a full demo of LibreBMC,
+an open source baseboard management controller (BMC) solution at the &lt;a href="https://www.opencompute.org/summit/global-summit"&gt;2022 Open Compute Project (OCP) Global Summit&lt;/a&gt;.
+This follows on from the project’s &lt;a href="https://openpowerfoundation.org/blog/openpower-foundation-announces-librebmc-a-power-based-fully-open-source-bmc/"&gt;announcement&lt;/a&gt; at last year&amp;rsquo;s OCP Global Summit.&lt;/p&gt;
+&lt;p&gt;BMCs enable remote monitoring and access to servers.
+They underpin the ability for hyperscalers and enterprise data centers to efficiently manage their fleet of servers safely and securely.
+Historically, BMCs are built using legacy proprietary and closed architectures.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is pleased to showcase a full &lt;a href="https://youtu.be/YYNegXDsRoU"&gt;demo&lt;/a&gt; of the LibreBMC project,
+a BMC solution with a completely open source stack of hardware, software, specifications, and tooling.
+The solution as shown uses a processor called &lt;a href="https://github.com/antonblanchard/microwatt"&gt;Microwatt&lt;/a&gt;,
+a community developed softcore based on the fully open &lt;a href="https://openpowerfoundation.org/specifications/isa/"&gt;POWER ISA&lt;/a&gt;.
+It runs the &lt;a href="https://www.openbmc.org/"&gt;OpenBMC&lt;/a&gt; firmware, a &lt;a href="https://linuxfoundation.org"&gt;Linux Foundation&lt;/a&gt; project,
+and the platform adheres to the &lt;a href="https://www.opencompute.org/"&gt;Open Compute Project’s&lt;/a&gt; &lt;a href="https://www.opencompute.org/documents/ocp-dc-scm-spec-rev-1-0-pdf"&gt;DC-SCM specification&lt;/a&gt;.
+LibreBMC was built using open-source tooling and with open source peripheral IP such as &lt;a href="https://github.com/enjoy-digital/litex"&gt;LiteX&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/groups/librebmc/"&gt;LibreBMC&lt;/a&gt; is an open-source community project guided by the OPF Special Integration Group of the same name.
+The project details, including links to all source code and documentation, can be found &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;here&lt;/a&gt;.
+It also has inspired &lt;a href="https://axiado.com/"&gt;Axiado Corporation&lt;/a&gt;, an AI-enhanced hardware security company,
+and &lt;a href="https://openpowerfoundation.org/blog/axiado-joins-openpower/"&gt;new OpenPOWER Foundation Silver member&lt;/a&gt;,
+to develop their own datacenter-ready secure control module (DC-SCM), Smart SCM solution, utilizing both the POWER ISA and OpenBMC firmware.
+Axiado will also be demoing their solution at the OpenPOWER booth.&lt;/p&gt;
+&lt;p&gt;Axiado’s President and CEO &lt;a href="https://www.linkedin.com/in/gopisirineni/"&gt;Gopi Sirineni&lt;/a&gt; added,
+“&lt;em&gt;This is an important milestone for Axiado as it highlights our commitment to the Foundation and greater technical collaboration.
+Open ecosystem design has empowered start-ups such as Axiado to innovate with next generation capabilities previously not possible.
+Our demonstration illustrates what’s possible with open collaboration and how our Smart SCM, powered by TCU, can be used to enhance server security.&lt;/em&gt;”&lt;/p&gt;
+&lt;p&gt;“&lt;em&gt;The community-driven LibreBMC solution demonstrates the kind and pace of innovation that occurs when open collaboration is placed front and center&lt;/em&gt;,”
+said &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, executive director, OpenPOWER Foundation.
+“&lt;em&gt;LibreBMC proves that for a critical infrastructure component such as the baseboard management controller,
+an open platform supported by an active community enables improved performance, reliability, customization, and security.&lt;/em&gt;”&lt;/p&gt;
+&lt;p&gt;Bijan Nowroozi, Chief Technology Officer for the &lt;a href="https://www.opencompute.org/"&gt;Open Compute Project Foundation&lt;/a&gt;,
+said &amp;ldquo;&lt;em&gt;Speaking on behalf of the OCP Community, we are excited to see the progress of OpenPOWER’s LibreBMC project,
+which utilizes OCP&amp;rsquo;s DC-SCM standard that provides a wonderful open interface for platform resilience, management and orchestration capability,
+and enables OpenPOWER’s LibreBMC, to increase security and transparency for a next level BMC that supports POWER, ARM and x86 based systems.&lt;/em&gt;&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;If you have any questions or feedback, you can also &lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;join our Slack workspace&lt;/a&gt;,
+or find us on &lt;a href="https://twitter.com/openpowerorg"&gt;Twitter at @openpowerorg&lt;/a&gt;!&lt;/p&gt;
+&lt;h2 id="about-the-openpower-foundation"&gt;About the OpenPOWER Foundation&lt;/h2&gt;
+&lt;p&gt;The OpenPOWER Foundation is the open steward for the open-source POWER ISA microprocessor architecture.
+The Foundation has 350+ members across software, hardware, and systems developing advanced microprocessors, servers, networking, storage and GPU-acceleration technology
+aimed at delivering more choice, control and flexibility to developers of next-generation, cloud, edge, and HPC data centers.&lt;/p&gt;
+&lt;h2 id="about-axiado"&gt;About Axiado&lt;/h2&gt;
+&lt;p&gt;Axiado Corporation is a security processor company redefining hardware root of trust with hardware-based security technologies, including trusted control/compute unit (TCU) processor with a per-system AI. With its Zero-Trust Secure Vault™ boot and authentication core and Secure AI™ engines, the TCU eliminates breaches at the perimeter of existing cloud infrastructures, 5G base stations, networks, and IoT devices. Company was founded in San José, California, in 2017 with a mission to protect the users of everyday technologies from digital threats. For more information about Axiado, please visit axiado.com or follow @AxiadoCorp.&lt;/p&gt;
+&lt;h2 id="about-open-compute-project"&gt;About Open Compute Project&lt;/h2&gt;
+&lt;p&gt;The Open Compute Project Foundation (OCP) was initiated by Facebook in 2011 with a mission to apply the benefits of open source and open collaboration to hardware and
+rapidly increase the pace of innovation in, near and around the data center’s networking equipment, general purpose and GPU servers, storage devices and appliances, and scalable rack designs.
+OCP’s collaboration model is being applied beyond the data center, helping to advance the telecom industry &amp;amp; EDGE infrastructure.&lt;/p&gt;</description></item><item><title>Axiado Joins OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/axiado-joins-openpower/</link><pubDate>Sun, 16 Oct 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/axiado-joins-openpower/</guid><description>&lt;p&gt;Today, we are pleased to announce that &lt;a href="https://axiado.com/"&gt;Axiado Corporation&lt;/a&gt;, an AI-enhanced hardware security company based in San Jose, CA, has joined the OpenPOWER Foundation as a Silver member.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is committed to an open, community-driven technology development process, which is critical to the continued growth of open collaboration around the POWER architecture.&lt;/p&gt;
+&lt;p&gt;“&lt;em&gt;OpenPOWER Foundation is pleased to welcome Axiado to the foundation and our community, and look forward to our collaboration in the open trusted compute solution space&lt;/em&gt;”,&lt;br /&gt;
+said &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, Executive Director, OpenPOWER Foundation.&lt;br /&gt;
+“&lt;em&gt;Axiado’s datacenter-ready secure control module (DC-SCM) Smart SCM solution was inspired by OpenPOWER’s very own LibreBMC project.
+The rapid adoption and iteration from a fully open community-driven solution, is exactly what the foundation champions.&lt;/em&gt;”&lt;/p&gt;
+&lt;p&gt;Axiado develops trusted control/compute security processors and management platforms.&lt;br /&gt;
+Axiado’s solution provides protection to critical infrastructures and effectively fends off remote network- and local physical-based attacks.&lt;br /&gt;
+It is ideally suited to providing protection for datacenters and mobile networks.&lt;/p&gt;
+&lt;p&gt;“&lt;em&gt;This is an important milestone for Axiado as it highlights our commitment to the Foundation and greater technical collaboration&lt;/em&gt;”,
+said &lt;a href="https://www.linkedin.com/in/gopisirineni/"&gt;Gopi Sirineni&lt;/a&gt;, Axiado’s President &amp;amp; CEO. “Axiado Smart SCM fills several gaps in the market by eliminating fundamental security problems,
+like ransomware, via its ground-up built and integrated solution that minimizes the attack surface in distributed, multi-tenant cloud infrastructures.”&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/josel/"&gt;Josel Lorenzo&lt;/a&gt;, Axiado’s VP of Products continues,
+“&lt;em&gt;Open ecosystem design has empowered start-ups such as Axiado to innovate with next generation capabilities previously not possible. Our Smart SCM, powered by TCU and based on the DC-SCM specification, illustrates what’s possible with open collaboration and how it can enhance server security.&lt;/em&gt;”&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation looks forward to collaborating with Axiado in developing new and exciting security processors for POWER-based platforms through open standards and community driven collaboration.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Want to learn more?&lt;/em&gt;&lt;br /&gt;
+&lt;strong&gt;Check out Axiado’s solution demo at &lt;a href="https://www.opencompute.org/summit/global-summit"&gt;OCP Summit 2022&lt;/a&gt; in San Jose, CA on Oct 18 - 20th.&lt;/strong&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Summit 2022 NA pivoting to webinar series</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/openpower-summit22na-pivot-to-webinars/</link><pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/openpower-summit22na-pivot-to-webinars/</guid><description>&lt;p&gt;The OpenPOWER Foundation has decided to pivot from our single day “OpenPOWER Summit” event to a webinar series.&lt;/p&gt;
+&lt;p&gt;The benefits of this new format are as follows:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Flexible format&lt;/li&gt;
+&lt;li&gt;Expanded engagement&lt;/li&gt;
+&lt;li&gt;Increased cadence&lt;/li&gt;
+&lt;li&gt;Community driven topics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Over the last month, I have been speaking with members of our community and our Board about the OPF Summit event.&lt;br /&gt;
+The feedback has been to develop focused webinars that target community developments across hardware, software, and systems.&lt;br /&gt;
+This approach aligns with our open source community needs.&lt;/p&gt;
+&lt;p&gt;Our new webinar series will provide OPF the ability to continuously highlight the great work our community is doing,
+in a way that will bring increased engagement into OPF workgroups, projects, and initiatives.&lt;br /&gt;
+We want to create webinar series that are accessible, simple, and community focused to provide our community an effective channel in which to highlight their achievements.&lt;/p&gt;
+&lt;p&gt;These new webinars will occur at regular intervals, will have open CFPs for topics in advance for our community, and be streamed to multiple platforms to cover the widest audience.&lt;/p&gt;
+&lt;p&gt;We are opening up the CFP for our first webinar now.
+Please submit your topic and ideas for content.
+If you have questions, please feel free to connect with us on our Slack channel or discussion forum.&lt;/p&gt;
+&lt;p&gt;James Kulina
+Executive Director, OpenPOWER Foundation&lt;/p&gt;</description></item><item><title>21unity Joins OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/21unity-joins-openpowerfoundation/</link><pubDate>Wed, 06 Apr 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/21unity-joins-openpowerfoundation/</guid><description>&lt;p&gt;Today, we are pleased to announce that 21unity, a cloud service provider based in Dieburg, Germany,
+has joined the OpenPOWER Foundation as a Silver member.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is committed to an open, community-driven technology development process,
+which is critical to the continued growth of open collaboration around the POWER architecture.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;OpenPOWER Foundation is pleased to welcome 21unity to the foundation and our community, and look forward
+to our collaboration in community-driven open development that broadens customer computing choice&lt;/em&gt;&amp;rdquo;,
+said &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, Executive Director, OpenPOWER Foundation.&lt;/p&gt;
+&lt;p&gt;21unity has built and released its own collaborative cloud platform called 21unity Collaboration Cloud.
+It features an out of the box and always available Nextcloud Enterprise (files, chat / video, agile boards, mail, contacts, calendar)
+and also includes an ERP system called 21pro.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;21unity presents itself as a solution finder, developer and treasure hunter.
+We thrive on making our customers happy by matching their needs with unexpected and simple solutions, operated in our own data centers.
+Our portfolio includes services and infrastructure solutions such as compute units (HPC clusters), storage, databases, OpenStack,
+container solutions based on Kubernetes as well as new technologies in Machine Learning, Artificial Intelligence, Big Data and
+Internet of Things based on OpenPOWER&lt;/em&gt;&amp;rdquo;, said &lt;a href="https://www.linkedin.com/in/anja-gondolf-1396a968/"&gt;Anja Gondolf&lt;/a&gt;, CEO and Founder.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;&lt;em&gt;OpenPOWER helps us tackle typical challenges like scalability, high availability and stability of our infrastructure.
+We&amp;rsquo;ve joined the OpenPOWER foundation, because 21unity&amp;rsquo;s Cloud is built on OpenPOWER architecture and
+we believe in the benefits of open solutions and the communities building them&lt;/em&gt;&amp;rdquo;,
+says &lt;a href="https://www.linkedin.com/in/christopher-branston-a1903142/"&gt;Christopher Branston&lt;/a&gt;, Head of Marketing.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation looks forward to collaborating with 21unity,
+in developing new and exciting POWER based solutions through open standards and community driven collaboration.&lt;/p&gt;
+&lt;p&gt;Learn more about &lt;a href="https://21unity.de"&gt;21unity&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

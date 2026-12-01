@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hostboot on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-95/tags/hostboot/</link><description>Recent content in Hostboot on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 08 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-95/tags/hostboot/feed.xml" rel="self" type="application/rss+xml"/><item><title>coreboot and Heads as an alternative firmware for OpenPOWER Talos II</title><link>/website-openpower.foundation/pr-preview/pr-95/blog/coreboot-on-talos2/</link><pubDate>Tue, 08 Oct 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/blog/coreboot-on-talos2/</guid><description>&lt;p&gt;This blog post presents coreboot (&lt;a href="https://doc.coreboot.org/#spelling-of-coreboot"&gt;spelled in lower case characters&lt;/a&gt;,
+even when it is the first word in a sentence) and Heads as an alternative to
+Hostboot and Skiroot/Petitboot, respectively. The project was extensive, a list
+of changes (incomplete!) can be found in &lt;a href="https://github.com/linuxboot/heads/issues/1729"&gt;this issue&lt;/a&gt;.
+The work was paid through &lt;a href="https://opencollective.com/3mdeb_com"&gt;Open Collective funds&lt;/a&gt;
+and Insurgo personal investments, as well as 3mdeb investment and &lt;a href="https://nlnet.nl/project/AccessibleSecurity/"&gt;NGI0 PET fund&lt;/a&gt;.
+It took 3 years so far, with results available as part of &lt;a href="https://www.dasharo.com/"&gt;Dasharo firmware distribution&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As described on the &lt;a href="https://coreboot.org"&gt;project&amp;rsquo;s page&lt;/a&gt;,&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;coreboot is an extended firmware platform that delivers a lightning fast and
+secure boot experience on modern computers and embedded systems.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-95/images/blog/coreboot_hu_a630188e76e1d70d.webp" alt="The coreboot logo"&gt;
+&lt;p&gt;It aims to do the bare minimum required to make the hardware usable and pass
+the control to next program, called the payload. In case of Talos II, that
+payload is Skiboot, with &lt;a href="https://github.com/Dasharo/skiboot/tree/raptor-cs_talos-2"&gt;few changes on top&lt;/a&gt;
+to make it play along with Heads.&lt;/p&gt;
+&lt;p&gt;Speaking of &lt;a href="https://github.com/linuxboot/heads"&gt;Heads&lt;/a&gt;, it is:&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;a minimal Linux that (&amp;hellip;) provides a secure, flexible boot environment for
+laptops, workstations and servers.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Heads provides a bootloader menu that starts final operating system through
+kexec call. This is very similar to what Petitboot does, but Heads puts
+security above everything else.&lt;/p&gt;
+&lt;p&gt;It is possible to use coreboot without Heads, but not the other way around.
+Heads depends on structures created by coreboot, which just aren&amp;rsquo;t present when
+booting with Hostboot.&lt;/p&gt;
+&lt;h2 id="building-and-flashing-coreboot"&gt;Building and flashing coreboot&lt;/h2&gt;
+&lt;p&gt;To build coreboot image, follow the steps below:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Clone the coreboot repository:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/coreboot.git \
+--depth=1 -b raptor-cs_talos-2/rel_v0.7.0
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start docker container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;cd coreboot
+docker run --rm -it \
+-v $PWD:/home/coreboot/coreboot \
+-w /home/coreboot/coreboot \
+-u &amp;#34;$(id -u):$(id -g)&amp;#34; \
+coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Configure and start the build process inside of the container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) cp configs/config.raptor-cs-talos-2 .config
+(docker) make olddefconfig
+(docker) make
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;After image is built you can exit the container, either with &lt;code&gt;exit&lt;/code&gt; or Ctrl+D.
+To flash it to your platform:&lt;/p&gt;
+&lt;ol start="0"&gt;
+&lt;li&gt;
+&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;here&lt;/a&gt; and
+&lt;a href="https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware"&gt;update/downgrade&lt;/a&gt;.
+Start the platform once so SEEPROM is also updated, then power off.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Copy images to BMC:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
+scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Log in to BMC through SSH:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Flash both partitions:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Boot the platform as usual and enjoy coreboot running on Talos II:&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;[&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5&lt;/p&gt;
+&lt;h2 id="building-and-flashing-heads"&gt;Building and flashing Heads&lt;/h2&gt;
+&lt;p&gt;Reminder: Heads requires coreboot. Instructions above &lt;strong&gt;must&lt;/strong&gt; be performed
+before flashing Heads. It also requires a &lt;a href="https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard"&gt;compatible USB security dongle&lt;/a&gt;
+and TPM (more about it later).&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;Technically, TPM isn&amp;rsquo;t a hard requirement of Heads, however its usefulness
+without it is very limited, up to a point where it doesn&amp;rsquo;t have any advantages
+over Petitboot.&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Just as earlier, start with cloning the repository:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/heads.git \
+--depth=1 -b raptor-cs_talos-2/release
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start docker container:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;cd heads
+docker run --rm -it \
+-v $PWD:/home/heads/heads \
+-w /home/heads/heads \
+-u &amp;#34;$(id -u):$(id -g)&amp;#34; \
+3mdeb/heads-docker:2.4.0 /bin/bash
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Build:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) make BOARD=talos-2
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This will take a while, wait for it to finish and then exit the container. In
+the process, a coreboot image will also be built, but with slightly different
+configuration. For security and reproducible images, &lt;code&gt;BUILD_TIMELESS&lt;/code&gt; is always
+enabled. While it actually strips file paths, it also removes file names and
+line numbers from asserts in the code. It makes reporting and debugging
+potential issues harder, so we suggest using coreboot built manually, at least
+for the time being.&lt;/p&gt;
+&lt;p&gt;Steps for flashing Heads are similar to those done for coreboot.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Copy the Heads binary to the BMC (assuming in the Heads root directory):&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Log in to the BMC:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Flash the BOOTKERNEL partition with Heads:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Answer yes to the prompt and wait for the process to finish. After that, start
+the platform and begin &lt;a href="https://osresearch.net/Configuring-Keys/"&gt;configuring Heads&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="pnor-emulation"&gt;PNOR emulation&lt;/h2&gt;
+&lt;p&gt;Flash device can be emulated by BMC, which is something we were often using for
+development and testing. This saves a lot of time which would be spent flashing,
+as well as reduces the wear of flash device.&lt;/p&gt;
+&lt;p&gt;However, this still requires System Package v2.00, and if this is different than
+what real flash holds, SEEPROM will have to be updated when switching between
+physical and emulated image. Also, this approach doesn&amp;rsquo;t survive BMC reboots and
+power losses. BMC doesn&amp;rsquo;t have enough space to keep full PNOR image in
+non-volatile memory, so &lt;code&gt;tmpfs&lt;/code&gt; must be used for emulation. Don&amp;rsquo;t try to put
+more than one image in &lt;code&gt;tmpfs&lt;/code&gt; or BMC &lt;strong&gt;will&lt;/strong&gt; run out of RAM, which most likely
+will require manual power cycle.&lt;/p&gt;
+&lt;p&gt;To start, obtain full flash image, either by downloading it from
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;RaptorCS release page&lt;/a&gt; or
+reading from existing image on BMC with:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -r /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding
+additional parameters to use the file instead of physical flash:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to
+&lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;, &lt;code&gt;/tmp/coreboot.rom.signed.ecc&lt;/code&gt; or
+&lt;code&gt;/tmp/zImage.bundled&lt;/code&gt;, respectively.&lt;/p&gt;
+&lt;p&gt;To tell BMC to present the contents of this file as flash, run:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend file:/tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it
+succeeds.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;We&amp;rsquo;ve noticed that sometimes, despite no error message printed, physical flash
+was used anyway. It is easy to spot when one copy has Hostboot and the other
+has coreboot, but it can be missed when both images have different versions of
+coreboot. It caused us few hours of unnecessary debugging of issues that were
+already fixed&amp;hellip;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;With the file now mounted, platform can be started. Host firmware and OS
+shouldn&amp;rsquo;t be able to tell the difference, except for different reported erase
+block size and maybe different access times.&lt;/p&gt;
+&lt;p&gt;To get back to original flash, run:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend vpnor
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but
+will revert to physical device nonetheless. This can be confirmed by checking
+the output of &lt;code&gt;mboxctl --lpc-state&lt;/code&gt;:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;root@talos:~# mboxctl --lpc-state
+LPC Bus Maps: Flash Device
+&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it
+can be simply written to flash, should you choose to accept it:&lt;/p&gt;
+&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -E -p /tmp/talos.pnor
+&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
+&lt;p&gt;For those wondering why we even started this project, here are some of the
+differences between Hostboot and coreboot.&lt;/p&gt;
+&lt;p&gt;First of all, coreboot uses C, while Hostboot was written in C++. The latter can
+be viewed as a complete operating system - it can use multiple threads
+simultaneously, manages virtual memory and uses memory swapping (even before RAM
+is trained). Each major &lt;a href="https://wiki.raptorcs.com/w/images/b/bd/IPL-Flow-POWER9.pdf"&gt;istep&lt;/a&gt;
+(IPL Step, which in turn stands for Initial Program Load) is a separate
+application, with some common dynamically loaded libraries. coreboot, on the
+other hand, runs all of the code in just 3 separate stages - bootblock, romstage
+and ramstage. This allows for tighter linking process, which reduces the final
+size of the code.&lt;/p&gt;
+&lt;p&gt;Another significant difference is reduced amount of RAS (Reliability,
+Availability, Serviceability) features enabled in coreboot. Talos II is often
+used as a workstation, and while RAS has its uses in servers (it is preferred
+to start with partially working hardware than not starting at all), for home
+users booting fast is usually more important. Because of that coreboot doesn&amp;rsquo;t
+support bad DQ masking for DRAM, it can also optionally skip initial RAM
+scrubbing. Because of these reasons, as well as smaller size of code in general,
+booting coreboot is significantly faster than Hostboot - some preliminary
+results can be found &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Another technical difference is the way data is passed to Skiboot. Hostboot uses
+HDAT - a format specific to this particular firmware. For coreboot, a device
+tree conforming to a well-defined specification is used. In fact, Skiboot
+internally converts HDAT to device tree anyway. At the moment, some information
+is not presented by coreboot (&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;,
+&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but those seem to be
+rather cosmetic than anything else - if you know about something that requires
+those pieces of information to be present, let us know.&lt;/p&gt;
+&lt;h2 id="tpm"&gt;TPM&lt;/h2&gt;
+&lt;p&gt;TPM is an integral part of security mechanisms added by Heads. As existing I2C
+TPMs were &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md"&gt;hard to obtain&lt;/a&gt;
+at the time we were working on this part of the project, and LPC TPMs couldn&amp;rsquo;t
+be used &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_lpc.md#tpm-over-lpc-interface"&gt;due to the way POWER9 processor exposed access to LPC bus&lt;/a&gt;,
+we had to &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm.md"&gt;consider other options&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The solution we ended up with was to create our own &lt;a href="https://docs.dasharo.com/variants/talos_2/tpm-support/"&gt;I2C TPM 1.2 module&lt;/a&gt;,
+based on Infineon SLB9645TT1.2 chip. This chip isn&amp;rsquo;t supported by drivers in
+Hostboot and upstream Skiboot, to make use of it you have to use coreboot and
+Dasharo&amp;rsquo;s fork of Skiboot.&lt;/p&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-95/images/blog/TPM-1.2-Talos-II_hu_184d16c7f41bbea0.webp" alt="A TPM 1.2 module installed in the TPM header of a Talos II motherboard"&gt;
+&lt;h2 id="links-and-references"&gt;Links and references&lt;/h2&gt;
+&lt;p&gt;Here are some links to documentation related to this project:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://docs.dasharo.com/variants/talos_2/overview/"&gt;main user documentation page&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://docs.dasharo.com/variants/talos_2/releases/"&gt;release notes and binaries&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/Dasharo/dasharo-issues/labels/raptor-cs_talos-2"&gt;list of known issues&lt;/a&gt;,
+if you want to create new issue remember to add proper tag&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/tree/main/devnotes/scripts"&gt;scripts for dumping debug data and logs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/tree/main/logs/scom_dumps"&gt;dump of SCOM accesses and other debug output divided by isteps&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes"&gt;other uncategorized developer notes&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://osfw.slack.com/archives/C01BHE47JSW"&gt;Open Source Firmware Slack channel dedicated to coreboot on OpenPOWER&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We invite you to test for yourselves and share the results, both good and bad,
+either on channels listed above or in issue.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Talos II running coreboot and heads was presented on Open Source
+Firmware Conference 2024 in Bochum, Germany. Video from the presentaion is
+availabel at &lt;a href="https://vimeo.com/1007701325"&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Abstraction Layer (OPAL) Firmware</title><link>/website-openpower.foundation/pr-preview/pr-95/resources/opal/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-95/resources/opal/</guid><description>&lt;p&gt;This is the official repository for the open source OpenPOWER firmware implementation.
+It contains the repositories for firmware components, along with the build system to produce firmware builds
+for a large range of existing hardware platforms.&lt;/p&gt;</description></item></channel></rss>

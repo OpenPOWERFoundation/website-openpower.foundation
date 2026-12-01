@@ -1,0 +1,6 @@
+dn: cn=inspurpowersystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: inspurpowersystems
+description: Inspur Power Systems
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
