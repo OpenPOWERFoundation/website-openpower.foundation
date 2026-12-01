@@ -11,7 +11,7 @@
 {{ end }}
 {{ $imageprocessing := (printf "%sx%s %s" $width $height "webp") }}
 {{ $image := $imageresource.Fit $imageprocessing }}
-<img src="{{ $image.RelPermalink }}">
+<img src="{{ $image.RelPermalink }}" alt="{{ with .Get "alt" }}{{ . }}{{ else }}{{ .Get "caption" }}{{ end }}">
 {{ with .Get "caption" }}
 <br>
 <i>{{ . }}</i>
