@@ -1,0 +1,6 @@
+dn: cn=cas-mpg-partnerinstituteforcomputationalbiology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: cas-mpg-partnerinstituteforcomputationalbiology
+description: CAS-MPG Partner Institute for Computational Biology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

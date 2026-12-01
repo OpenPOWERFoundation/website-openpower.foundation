@@ -1,0 +1,6 @@
+dn: cn=hassoplattnerinstituteforsoftwareengineering,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hassoplattnerinstituteforsoftwareengineering
+description: Hasso Plattner Institute for Software Engineering
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

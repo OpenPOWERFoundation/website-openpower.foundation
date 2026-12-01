@@ -1,0 +1,6 @@
+dn: cn=paulmackerras,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: paulmackerras
+description: Paul Mackerras
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=universityofwarsaw-interdisciplinarycenterformathematicalandcomputationalmodelling,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofwarsaw-interdisciplinarycenterformathematicalandcomputationalmodelling
+description: University of Warsaw - Interdisciplinary Center for Mathematical and Computational Modelling
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

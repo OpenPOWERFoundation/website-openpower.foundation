@@ -1,0 +1,1730 @@
+
+dn: cn=audisankarauniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: audisankarauniversity
+description: Audisankara University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=technologycongressassociation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: technologycongressassociation
+description: Technology Congress Association
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=dmicollege,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: dmicollege
+description: DMI College of Engineering
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=raptorcomputingsystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: raptorcomputingsystems
+description: Raptor Computing Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vectorcamp,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vectorcamp
+description: VectorCamp
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=solidsilicon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: solidsilicon
+description: Solid Silicon
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=paulmackerras,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: paulmackerras
+description: Paul Mackerras
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=powerm,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: powerm
+description: Power Maroc
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=freebsdfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: freebsdfoundation
+description: FreeBSD Foundation
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=powerprogresscommunity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: powerprogresscommunity
+description: POWER Progress Community
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=yadro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: yadro
+description: YADRO
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nec,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nec
+description: NEC
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=velloreinstituteoftechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: velloreinstituteoftechnology
+description: Vellore Institute of Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=axiado,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: axiado
+description: Axiado
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nasscom,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nasscom
+description: NASSCOM
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=codeconstruct,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: codeconstruct
+description: Code Construct
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=redsemiconductor,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: redsemiconductor
+description: RED Semiconductor
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=21unity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 21unity
+description: 21Unity
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=abhinandansridhararaoprasad,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: abhinandansridhararaoprasad
+description: Abhinandan Sridhara Rao Prasad
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=abhishekkumar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: abhishekkumar
+description: Abhishek Kumar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=alexfok,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: alexfok
+description: Alex Fok
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=alexandrejsobrinho,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: alexandrejsobrinho
+description: Alexandre J. Sobrinho
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=amudhanbalasubramanian,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: amudhanbalasubramanian
+description: Amudhan Balasubramanian
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=andrewdesomma,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: andrewdesomma
+description: Andrew DeSomma
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=benjaminkerensa,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: benjaminkerensa
+description: Benjamin Kerensa
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bharovreddy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bharovreddy
+description: Bharov Reddy
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bilalanwar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bilalanwar
+description: Bilal Anwar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=chrislockhart,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: chrislockhart
+description: Chris Lockhart
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=daleelson,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: daleelson
+description: Dale Elson
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=danchyiking,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: danchyiking
+description: Dan Chyi King
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=danielpocock,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: danielpocock
+description: Daniel Pocock
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=chuong-yucho,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: chuong-yucho
+description: Dr. Chuong-Yu Cho
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=eldadlevy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eldadlevy
+description: Dr. Eldad Levy
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=eugeniobissacott,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eugeniobissacott
+description: Eugenio Bissacott
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=forrestwarthman,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: forrestwarthman
+description: Forrest Warthman
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gsmadhusudan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gsmadhusudan
+description: G.S. Madhusudan
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gaelpaul,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gaelpaul
+description: Gael Paul
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gerrycocco,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gerrycocco
+description: Gerry Cocco
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gordonmckean,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gordonmckean
+description: Gordon McKean
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=greglcoggin,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: greglcoggin
+description: Greg L. Coggin
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gregorybyrd,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gregorybyrd
+description: Gregory Byrd
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=istitutonazionalediastrofisica,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: istitutonazionalediastrofisica
+description: Istituto Nazionale di Astrofisica - INAF
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=iyyankimuralikrishna,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: iyyankimuralikrishna
+description: Iyyanki Muralikrishna
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jaemincho,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jaemincho
+description: Jae Min, Cho
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jamesgrinalds,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jamesgrinalds
+description: James Grinalds
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jameshall,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jameshall
+description: James Hall
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jamessander,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jamessander
+description: James Sander
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=janhenke,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: janhenke
+description: Jan Henke
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jasonmars,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jasonmars
+description: Jason Mars
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jasonrotella,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jasonrotella
+description: Jason Rotella
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=javierromero,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: javierromero
+description: Javier Romero
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jeddeanne,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jeddeanne
+description: Jed Deanne
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jeffreycassidy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jeffreycassidy
+description: Jeffrey Cassidy
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=johnowens,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: johnowens
+description: John Owens
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=johnstreck,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: johnstreck
+description: John Streck
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jonasskeppstedt,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jonasskeppstedt
+description: Jonas Skeppstedt
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=josephconte,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: josephconte
+description: Joseph Conte
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=justinlynn,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: justinlynn
+description: Justin Lynn
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kevinholland,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kevinholland
+description: Kevin Holland
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kevinrakos,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kevinrakos
+description: Kevin Rakos
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kingabdullahuniversityofsaudiarabia,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kingabdullahuniversityofsaudiarabia
+description: King Abdullah University of Saudi Arabia (KAUST)
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kirannarendamehta,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kirannarendamehta
+description: Kiran Narenda Mehta
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=koyasurendraprasad,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: koyasurendraprasad
+description: Koya Surendra Prasad
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=lilyyang,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: lilyyang
+description: Lily Yang
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=mageshkumarkuppusamy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mageshkumarkuppusamy
+description: Mageshkumar Kuppusamy
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=marcoolguin,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: marcoolguin
+description: Marco Olguin
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=marialetiziapiccaro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: marialetiziapiccaro
+description: Maria Letizia Piccaro
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=mattnawrocki,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mattnawrocki
+description: Matt Nawrocki
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=matthaisbrobbel,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: matthaisbrobbel
+description: Matthais Brobbel
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=michaelmayerhofer,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: michaelmayerhofer
+description: Michael Mayerhofer
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=michaelwong,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: michaelwong
+description: Michael Wong
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=mijosafradin,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mijosafradin
+description: Mijo Safradin
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=molefialfredmakuebu,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: molefialfredmakuebu
+description: Molefi Alfred Makuebu
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=mustafaerdogon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mustafaerdogon
+description: Mustafa Erdogon
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=narendrakarmakar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: narendrakarmakar
+description: Narendra Karmakar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=olgabuchonina,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: olgabuchonina
+description: Olga Buchonina
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=pascalpolverini,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: pascalpolverini
+description: Pascal Polverini
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=patrickfitzgerald,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: patrickfitzgerald
+description: Patrick Fitzgerald
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=pierovicini,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: pierovicini
+description: Piero Vicini
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=praveenkumar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: praveenkumar
+description: Praveen Kumar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=hiroshiesaki,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hiroshiesaki
+description: Professor Hiroshi Esaki
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=rajivmisra,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rajivmisra
+description: Rajiv Misra
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=randallross,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: randallross
+description: Randall Ross
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=robertgendron,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: robertgendron
+description: Robert Gendron
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=robertoinnocenti,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: robertoinnocenti
+description: Roberto Innocenti
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=rohiniputtabasavaiah,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rohiniputtabasavaiah
+description: Rohini Puttabasavaiah
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=rojitgupta,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rojitgupta
+description: Rojit Gupta
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=royminor,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: royminor
+description: Roy Minor
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=saurabhshripadkshirsagar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: saurabhshripadkshirsagar
+description: Saurabh Shripad Kshirsagar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=scottjohnson,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: scottjohnson
+description: Scott Johnson
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shawnanastasio,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shawnanastasio
+description: Shawn Anastasio
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=takaakinakajima,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: takaakinakajima
+description: Takaaki Nakajima
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=teguhhofstee,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: teguhhofstee
+description: Teguh Hofstee
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=thoinguyen,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thoinguyen
+description: Thoi Nguyen
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=thomasnorgaard,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thomasnorgaard
+description: Thomas Norgaard
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vkrishnanandivada,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vkrishnanandivada
+description: V Krishna Nandivada
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vikassinghal,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vikassinghal
+description: Vikas Singhal
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vinayagraharkar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vinayagraharkar
+description: Vinay Agraharkar
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=williamrowe,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: williamrowe
+description: William Rowe
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=yfjuan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: yfjuan
+description: YF Juan
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=troyanderson,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: troyanderson
+description: Troy Anderson
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=arjunnag,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: arjunnag
+description: Arjun Nag
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=hexintechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hexintechnologies
+description: Hexin Tech
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=pietervandenabeele,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: pietervandenabeele
+description: Pieter Van Den Abeele
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=hughblemings,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hughblemings
+description: Hugh Blemings
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=openpowerfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: openpowerfoundation
+description: OpenPOWER Foundation
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofcalifornia,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofcalifornia
+description: University of California - CHIPS Lab
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=manikandannagarajan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: manikandannagarajan
+description: Manikandan Nagarajan
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bloombase,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bloombase
+description: Bloombase
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=3goldenbeijingtechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 3goldenbeijingtechnologies
+description: 3 Golden Beijing Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=3mdeb,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 3mdeb
+description: 3MDEB
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=altoscomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: altoscomputing
+description: Altos Computing
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=amwinsystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: amwinsystems
+description: Amwin Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=auburnresearchandtechnologyfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: auburnresearchandtechnologyfoundation
+description: Auburn Research and Technology Foundation
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=avago,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: avago
+description: Avago Technologies U.S. Inc.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=axyonai,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: axyonai
+description: Axyon AI
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=baumanmoscowstatetechnicaluniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: baumanmoscowstatetechnicaluniversity
+description: Bauman Moscow State Technical University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=beijingauphibi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingauphibi
+description: Beijing Auphi Bi
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=beijingcumulativeinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingcumulativeinformationtechnology
+description: Beijing Cumulative Information Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=beijinginnovationopensourcetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijinginnovationopensourcetechnology
+description: Beijing Innovation Open Source Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=beijingsunwayxinyuetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingsunwayxinyuetechnology
+description: Beijing Sunway XinYue Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=beijingyanrongtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingyanrongtechnology
+description: Beijing Yan Rong Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bioretics,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bioretics
+description: Bioretics
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bitssecureitinfrastructure,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bitssecureitinfrastructure
+description: Bits Secure IT Infrastructure
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=borea,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: borea
+description: Borea
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=boston,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: boston
+description: Boston
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bowmicro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bowmicro
+description: Bowmicro
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=brytlyt,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: brytlyt
+description: Brytlyt
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=bvrajuinstituteoftechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bvrajuinstituteoftechnology
+description: BV Raju Institute of Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=cartesiantheatre,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: cartesiantheatre
+description: Cartesian Theatre
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=cas-mpg-partnerinstituteforcomputationalbiology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: cas-mpg-partnerinstituteforcomputationalbiology
+description: CAS-MPG Partner Institute for Computational Biology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=centrefordevelopmentofadvancedcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: centrefordevelopmentofadvancedcomputing
+description: Centre for Development of Advanced Computing
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=centreformodellingandsimulation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: centreformodellingandsimulation
+description: Centre For Modelling and Simulation
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=chengduwenwuinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: chengduwenwuinformationtechnology
+description: Chengdu Wenwu Information Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=codee,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: codee
+description: Codee
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=coimbatoreinstitutetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: coimbatoreinstitutetechnology
+description: Coimbatore Institute Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=collegeofengineeringannauniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: collegeofengineeringannauniversity
+description: College of Engineering Anna University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=computernetworkinformationcenter-chineseacademyofsciences,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: computernetworkinformationcenter-chineseacademyofsciences
+description: Computer Network Information Center, Chinese Academy of Sciences
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=daegugyeongbukinstituteofsciencetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: daegugyeongbukinstituteofsciencetechnology
+description: Daegu Gyeongbuk Institute of Science &amp; Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=denovoanalytics,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: denovoanalytics
+description: De Novo Analytics
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=deepcognition,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: deepcognition
+description: Deep Cognition
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=eacttechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eacttechnologies
+description: EACT Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=easystack,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: easystack
+description: EasyStack
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=emmion,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: emmion
+description: Emmion
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=eoxyssystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eoxyssystems
+description: Eoxys Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=garwoodcenterforcorporateinnovation-ucberkeley,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: garwoodcenterforcorporateinnovation-ucberkeley
+description: Garwood Center for Corporate Innovation - UC Berkeley CA
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=grandvistasystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: grandvistasystems
+description: Grand Vista Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=h3platform,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: h3platform
+description: H3 Platform Inc.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=harbininstituteoftechnologyweihai,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: harbininstituteoftechnologyweihai
+description: Harbin Institute of Technology Weihai
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=hassoplattnerinstituteforsoftwareengineering,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hassoplattnerinstituteforsoftwareengineering
+description: Hasso Plattner Institute for Software Engineering
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=hefechip,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hefechip
+description: HeFeChip Corporation Limited
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=independitintegrativetechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: independitintegrativetechnologies
+description: IndependIT Integrative Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=indianinstituteoftechnology-bombay,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-bombay
+description: Indian Institute of Technology - Bombay
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=indianinstituteoftechnology-hyderabad,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-hyderabad
+description: Indian Institute of Technology - Hyderabad
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=indianinstituteoftechnology-roorkee,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-roorkee
+description: Indian Institute of Technology - Roorkee
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=ingenioustechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ingenioustechnologies
+description: Ingenious Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=innovateit,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: innovateit
+description: Innovate IT Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=institutefordevelopmentandresearchinbankingtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: institutefordevelopmentandresearchinbankingtechnology
+description: Institute for Development and Research in Banking Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=instituteofphysicsoftheczech-academyofsciences,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: instituteofphysicsoftheczech-academyofsciences
+description: Institute of Physics of the Czech Academy of Sciences
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=internationalroboticsschoolofmytyshi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: internationalroboticsschoolofmytyshi
+description: International Robotics School of Mytyshi
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=ircona,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ircona
+description: Ircona
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=jiangsu-itcast-educationaltechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jiangsu-itcast-educationaltechnology
+description: Jiangsu ITCAST Educational Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=juliacomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: juliacomputing
+description: Julia Computing
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kardinal,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kardinal
+description: KARDINAL
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=kylinsoft,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kylinsoft
+description: KylinSoft
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=lawrencelivermorenationallabs,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: lawrencelivermorenationallabs
+description: Lawrence Livermore National Labs
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=livemon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: livemon
+description: LiveMon
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=loyolainstitute,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: loyolainstitute
+description: Loyola Institute of Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=maxplancksociety-garchingcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: maxplancksociety-garchingcomputingcenter
+description: Max Planck Society - Garching Computing Center
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=missinglinkelectronics,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: missinglinkelectronics
+description: Missing Link Electronics
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=multicoreware,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: multicoreware
+description: MulticoreWare
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nanjingbyosoft,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nanjingbyosoft
+description: Nanjing Byosoft
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nationalcenterforhighperformancecomputing-taiwan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nationalcenterforhighperformancecomputing-taiwan
+description: National Center for High-Performance Computing, Taiwan
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nationalinstituteoftechnologywarangal,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nationalinstituteoftechnologywarangal
+description: National Institute of Technology Warangal
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=newhorizoncollege-marathallicampus,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: newhorizoncollege-marathallicampus
+description: New Horizon College - Marathalli Campus
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=northeasternuniversity-softwarecollege,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: northeasternuniversity-softwarecollege
+description: Northeastern University - Software Collage
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=nyriadlimited,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nyriadlimited
+description: Nyriad Limited
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=objectautomationsoftwaresolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: objectautomationsoftwaresolutions
+description: Object Automation Software Solutions Pvt Ltd
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=opencomputingsingapore,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: opencomputingsingapore
+description: Open Computing Singapore
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=orobix,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: orobix
+description: Orobix
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=peterthegreat-saintpetersburgh-polytechnicuniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: peterthegreat-saintpetersburgh-polytechnicuniversity
+description: Peter the Great - Saint Petersburgh - Polytechnic University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=pingantechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: pingantechnology
+description: Ping An Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=planetartificialintelligence,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: planetartificialintelligence
+description: PLANET Artificial Intelligence
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=qbotica,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: qbotica
+description: qBotica
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=reconfigureio,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: reconfigureio
+description: Reconfigure.IO
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=redflagsoftware,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: redflagsoftware
+description: Red Flag Software
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=redoop,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: redoop
+description: Redoop
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=rtds,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rtds
+description: RTDS Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=siengineeringsolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: siengineeringsolutions
+description: S &amp; I Engineering Solutions
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=sensorme,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: sensorme
+description: Sensor-Me
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=daocloud,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: daocloud
+description: Shanghai DaoCloud Network Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shanghaiglotechinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaiglotechinformationtechnology
+description: Shanghai Glotech Information Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shanghaihongpuinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaihongpuinformationtechnology
+description: Shanghai Hongpu Information Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shanghaikyligenceinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaikyligenceinformationtechnology
+description: Shanghai Kyligence Information Technology Co., Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shanghaizhuyuninformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaizhuyuninformationtechnology
+description: Shanghai Zhuyun Information Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shenyangchina-bigdatatechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shenyangchina-bigdatatechnology
+description: Shenyang China - Bigdata Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shenyangyanyuncloudcomputingtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shenyangyanyuncloudcomputingtechnology
+description: Shenyang Yanyun Cloud Computing Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shenzhenyiyuanintelligence,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shenzhenyiyuanintelligence
+description: Shenzhen Yi-Yuan Intelligence
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=smartiqrobots,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: smartiqrobots
+description: Smart IQ Robots
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=sheupspa,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: sheupspa
+description: SME Up Spa
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=splitted-desktopdystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: splitted-desktopdystems
+description: Splitted-Desktop Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=sqreamtechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: sqreamtechnologies
+description: SQream Technologies Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=srisaythasaiinstituteofhigherlearning,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: srisaythasaiinstituteofhigherlearning
+description: Sri Saytha Sai Institute of Higher Learning
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=streamcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: streamcomputing
+description: StreamComputing bv
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=tenxcloud,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: tenxcloud
+description: TenxCloud
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=texasamengineeringexperimentstation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: texasamengineeringexperimentstation
+description: Texas A&amp;M Engineering Experiment Station
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=texasadvancedcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: texasadvancedcomputingcenter
+description: Texas Advanced Computing Center
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=theinstituteofcommunicationandcomputersystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: theinstituteofcommunicationandcomputersystems
+description: The Institute of Communication and Computer Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=thenestgroup,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thenestgroup
+description: The NeST Group
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=thinkparq,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thinkparq
+description: ThinkParQ
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=gsictitechglobalscientificinformationandcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gsictitechglobalscientificinformationandcomputingcenter
+description: Titech, Global Scientific Information and Computing Center
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=ts8technologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ts8technologies
+description: TS8 Technologies
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=tvarit,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: tvarit
+description: TVARIT
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universidaddecastilla-lamancha,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universidaddecastilla-lamancha
+description: Universidad de Castilla - La Mancha
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universitycorporationofatmosphericresearch,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universitycorporationofatmosphericresearch
+description: University Corporation of Atmospheric Research (UCAR)
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofbrasilia-departmentofcomputerscience,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofbrasilia-departmentofcomputerscience
+description: University of Brasilia (UnB) - Departement of Computer Science
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofjaffna-departmentofcomputerscience,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofjaffna-departmentofcomputerscience
+description: University of Jaffna, Department of Computer Science
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofmichigan-advancedresearchcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofmichigan-advancedresearchcomputing
+description: University of Michigan - Advanced Research Computing
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofpeloponnese-computersystemsdesigngroup,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofpeloponnese-computersystemsdesigngroup
+description: University of Peloponnese - Computer Systems Design Group
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofwarsaw-interdisciplinarycenterformathematicalandcomputationalmodelling,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofwarsaw-interdisciplinarycenterformathematicalandcomputationalmodelling
+description: University of Warsaw - Interdisciplinary Center for Mathematical and Computational Modelling
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityofwisconsin-platteville,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofwisconsin-platteville
+description: University of Wisconsin - Platteville
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vereign,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vereign
+description: Vereign AG
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=wallscope,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: wallscope
+description: Wallscope Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=wasedauniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: wasedauniversity
+description: Waseda University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=wuxijinganintelligencetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: wuxijinganintelligencetechnology
+description: Wuxi Jingan Intelligence Technology Co Ltd
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=xissexcellenceinissolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xissexcellenceinissolutions
+description: X-ISS eXcellence in IS Solutions
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=xscalesolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xscalesolutions
+description: X-ScaleSolutions
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=xilinx,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xilinx
+description: Xilinx
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=xinchangdesciencetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xinchangdesciencetechnology
+description: Xinchangde Science Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=xskybeijingdatatechnologycorporationlimited,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xskybeijingdatatechnologycorporationlimited
+description: XSKY Beijing Data Technology Corporation Limited
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=yihecloudbeijingtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: yihecloudbeijingtechnology
+description: YiHe Cloud Beijing Technology Co. Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=zhuhaijiediantechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: zhuhaijiediantechnology
+description: Zhuhai Jiedian Technology
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=shanghaiweidacloudpower,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaiweidacloudpower
+description: Zhuhai Jiedian Technology Co., Ltd.
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=zilliz,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: zilliz
+description: Zilliz
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=2crsi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 2crsi
+description: 2CRSI
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=microsemi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: microsemi
+description: Microsemi
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=allancantle,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: allancantle
+description: Allan Cantle
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=antmicro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: antmicro
+description: Antmicro
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=innoboost,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: innoboost
+description: InnoBoost
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=stevenmunroe,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: stevenmunroe
+description: Steven Munroe
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=inspurpowersystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: inspurpowersystems
+description: Inspur Power Systems
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=oregonstateuniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: oregonstateuniversity
+description: Oregon State University
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=universityoforegon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityoforegon
+description: University of Oregon
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=google,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: google
+description: Google
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=ibm,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ibm
+description: IBM
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=vantosh,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vantosh
+description: VanTosh
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+
+dn: cn=computingcenterfebras,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: computingcenterfebras
+description: Computing Center FEBRAS
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
+
+

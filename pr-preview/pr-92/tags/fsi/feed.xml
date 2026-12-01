@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Fsi on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-92/tags/fsi/</link><description>Recent content in Fsi on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 15 Feb 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-92/tags/fsi/feed.xml" rel="self" type="application/rss+xml"/><item><title>FSI Compliance Specification TS/TH</title><link>/website-openpower.foundation/pr-preview/pr-92/compliance/fsi/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-92/compliance/fsi/</guid><description>&lt;p&gt;The purpose of the OpenPOWER FSI Compliance Test Harness and Test Suite (TH/TS) Specification is
+to provide the test suite requirements to be able to demonstrate OpenPOWER FSI compliance for POWER™ systems.
+The input to this specification is the following specification:
+Field Replaceable Unit (FRU) Service Interface (FSI) – OpenFSI Specification which describes the FSI Protocol in detail,
+including the timing and electrical specification.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &amp;lt;openpower-fsi–thts@mailinglist.openpowerfoundation.org&amp;gt;.&lt;/p&gt;</description></item><item><title>Field Replaceable Unit Service Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-92/specifications/fsi/</link><pubDate>Thu, 13 Oct 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-92/specifications/fsi/</guid><description>&lt;p&gt;This document describes a Field Replaceable Unit (FRU) Support Interface (FSI) suited
+to service all chips in a computer system via a common serial interface.
+Key features are ease of use, easy scalability, robustness, and support for virtualization and
+the tunneling of interrupts and DMA control signals across the interface.
+FSI is superior to similar industry standard interfaces in these and many other features including speed, distance, data protection, and address range.&lt;/p&gt;
+&lt;p&gt;FSI is a point to point two wire interface operating in half duplex mode,
+which is capable of supporting distances of up to 4 meters at up to 166 MHz bus frequency.
+All operations are fully CRC checked to allow error recovery.
+With its versatile architecture, the FSI is suited for a wide range of applications from service access to in-system test.&lt;/p&gt;</description></item></channel></rss>

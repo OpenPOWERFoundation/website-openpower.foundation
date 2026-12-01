@@ -1,0 +1,6 @@
+dn: cn=vinayagraharkar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vinayagraharkar
+description: Vinay Agraharkar
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

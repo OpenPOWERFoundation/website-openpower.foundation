@@ -1,0 +1,6 @@
+dn: cn=srisaythasaiinstituteofhigherlearning,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: srisaythasaiinstituteofhigherlearning
+description: Sri Saytha Sai Institute of Higher Learning
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

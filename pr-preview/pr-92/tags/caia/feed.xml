@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Caia on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-92/tags/caia/</link><description>Recent content in Caia on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 15 Feb 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-92/tags/caia/feed.xml" rel="self" type="application/rss+xml"/><item><title>CAPI Accelerator Compliance Test Specification</title><link>/website-openpower.foundation/pr-preview/pr-92/compliance/caia/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-92/compliance/caia/</guid><description>&lt;p&gt;The purpose of the OpenPOWER CAPI Accelerator Compliance Test Specification is
+to provide the test suite requirements to demonstrate OpenPOWER CAPI Accelerator solution compliance for POWER™ systems.
+The input to this specification are the following specifications which define the hardware interfaces which are the subject of
+this OpenPOWER CAPI Accelerator Compliance document:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OpenPOWER Power Service Layer (PSL) to Accelerator Function Unit (AFU) Interface CAPI Specification,
+which describes the interface to communicate to the acceleration logic running on the FPGA.&lt;/li&gt;
+&lt;li&gt;OpenPOWER Coherent Accelerator Interface Architecture Version (CAIA) Specification
+which describes a coherent accelerator interface structure for coherently attaching accelerators to the POWER systems using a standard PCIe bus.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:capi_accelerator@mailinglist.openpowerfoundation.org"&gt;capi_accelerator@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Coherent Accelerator Interface Architecture</title><link>/website-openpower.foundation/pr-preview/pr-92/specifications/caia/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-92/specifications/caia/</guid><description>&lt;p&gt;This document defines the Coherent Accelerator Interface Architecture (CAIA) for the IBM® POWER® systems.
+The information contained in this document allows various CAIA-compliant accelerator implementations
+to meet the needs of a wide variety of systems and applications.
+Compatibility with the CAIA allows applications and system software to migrate from one implementation to another with minor changes.&lt;/p&gt;</description></item></channel></rss>

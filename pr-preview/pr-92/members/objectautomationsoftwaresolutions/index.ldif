@@ -1,0 +1,6 @@
+dn: cn=objectautomationsoftwaresolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: objectautomationsoftwaresolutions
+description: Object Automation Software Solutions Pvt Ltd
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

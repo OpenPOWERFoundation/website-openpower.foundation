@@ -1,0 +1,6 @@
+dn: cn=istitutonazionalediastrofisica,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: istitutonazionalediastrofisica
+description: Istituto Nazionale di Astrofisica - INAF
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
