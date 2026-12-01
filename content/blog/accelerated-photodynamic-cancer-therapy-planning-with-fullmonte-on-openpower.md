@@ -23,4 +23,4 @@ The work is supported by the Canadian Institutes of Health Research, the Canadia
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

@@ -25,4 +25,4 @@ Data centric visualization provides a platform architecture where the same high-
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/D’Amora-Bruce_OPFS2015_IBM_031015_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

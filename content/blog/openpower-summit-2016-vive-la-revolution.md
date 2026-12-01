@@ -10,7 +10,7 @@ tags:
 
 _By Calista Redmond, President, OpenPOWER Foundation_
 
-[![OpenPOWER_Summit2016_logo2](images/OpenPOWER_Summit2016_logo2-1024x370.jpg)](https://openpowerfoundation.org/openpower-summit-2016/)OpenPOWER Summit is coming up April 5-8 in San Jose and we want you there! In fact, we're making it easier than ever for you to attend by offering [20% off your registration fee](http://bit.ly/1KuWHLD) by using our discount code. Just input [**OPFSUMMIT2016** during checkout](http://bit.ly/1KuWHLD) to get up to $300 off the cost of admission!
+[![OpenPOWER_Summit2016_logo2](/images/OpenPOWER_Summit2016_logo2-1024x370.jpg)](https://openpowerfoundation.org/openpower-summit-2016/)OpenPOWER Summit is coming up April 5-8 in San Jose and we want you there! In fact, we're making it easier than ever for you to attend by offering [20% off your registration fee](http://bit.ly/1KuWHLD) by using our discount code. Just input [**OPFSUMMIT2016** during checkout](http://bit.ly/1KuWHLD) to get up to $300 off the cost of admission!
 
 Can't join us in-person? Be sure to follow us on Twitter at [@OpenPOWERorg](http://twitter.com/openpowerorg) and use the hashtag [#OpenPOWERSummit](https://twitter.com/search?q=%23OpenPOWERSummit&src=typd) to get the latest from our on-the-ground social reporters and join the conversation!
 
@@ -29,7 +29,7 @@ We invite you to join us at the [OpenPOWER Summit](https://openpowerfoundation.o
 
 And of course, grab a drink from our famous OpenPOWER Ice Bar!
 
-[![Ice bar Pic](images/Ice-bar-Pic-1024x683.jpg)](https://openpowerfoundation.org/openpower-summit-2016/)
+[![Ice bar Pic](/images/Ice-bar-Pic-1024x683.jpg)](https://openpowerfoundation.org/openpower-summit-2016/)
 
 To attend the Summit, [register here using the OpenPOWER Member 20% off discount code](http://bit.ly/1KuWHLD) **OPFSUMMIT2016**.
 

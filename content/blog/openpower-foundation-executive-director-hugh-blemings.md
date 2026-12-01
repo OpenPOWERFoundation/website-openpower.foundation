@@ -15,7 +15,7 @@ tags:
 
 Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-\[caption id="attachment\_5108" align="alignright" width="150"\][![Hugh Blemings, Executive Director, OpenPOWER Foundation](images/HughBlemings-20170424-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2017/11/HughBlemings-20170424.jpg) "It's fair to say that POWER has been in my blood in one way or another for nearly 20 years." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
+\[caption id="attachment\_5108" align="alignright" width="150"\][![Hugh Blemings, Executive Director, OpenPOWER Foundation](/images/HughBlemings-20170424-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2017/11/HughBlemings-20170424.jpg) "It's fair to say that POWER has been in my blood in one way or another for nearly 20 years." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
 
 It’s fair to say that POWER has been in my blood in one way or another for nearly 20 years.
 

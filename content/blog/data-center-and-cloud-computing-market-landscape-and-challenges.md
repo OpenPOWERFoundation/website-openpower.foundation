@@ -23,4 +23,4 @@ Manoj Roge is Director of Wired & Data Center Solutions Planning at Xilinx. Mano
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

@@ -19,4 +19,4 @@ It’s been nearly a year since the public launch of OpenPower and the community
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/MacKean-McCredie_OPFS2015_KEYNOTE15-03-16-gm5.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

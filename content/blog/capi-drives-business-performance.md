@@ -20,9 +20,9 @@ Every 48 hours, the world generates as much data as it did from the beginning of
 
 The monumental increase in the flow of data represents an untapped source of insight for data-driven enterprises, and drives increasing pressure on computing systems to endure and analyze it. But today, just raising processor speeds isn't enough. The data-driven economy demands a computing model that delivers equally data-driven insights and breakthroughs at the speed the market demands.
 
-[![CAPI Logo](images/CAPITechnology_Color_Gradient_Stacked_-300x182.png)](http://ibm.co/1MVbP5d)OpenPOWER architecture includes a technology called Coherent Accelerator Processor Interface (CAPI) that enables systems to crunch through the high volume of data by bringing compute and data closer together. CAPI is an interface that enables close integration of devices with the POWER CPU and gives coherent access to system memory. CAPI allows system architects to deploy acceleration in novel ways for an application and allow them to rethink traditional system designs.
+[![CAPI Logo](/images/CAPITechnology_Color_Gradient_Stacked_-300x182.png)](http://ibm.co/1MVbP5d)OpenPOWER architecture includes a technology called Coherent Accelerator Processor Interface (CAPI) that enables systems to crunch through the high volume of data by bringing compute and data closer together. CAPI is an interface that enables close integration of devices with the POWER CPU and gives coherent access to system memory. CAPI allows system architects to deploy acceleration in novel ways for an application and allow them to rethink traditional system designs.
 
-\[caption id="attachment\_1982" align="aligncenter" width="625"\][![CAPI-attached vs. traditional acceleration](images/IBMNR_OPF_CAPI_BlogPost1_Image-02-1024x531.jpg)](http://ibm.co/1MVbP5d) CAPI allows attached accelerators to deeply integrate with POWER CPUs\[/caption\]
+\[caption id="attachment\_1982" align="aligncenter" width="625"\][![CAPI-attached vs. traditional acceleration](/images/IBMNR_OPF_CAPI_BlogPost1_Image-02-1024x531.jpg)](http://ibm.co/1MVbP5d) CAPI allows attached accelerators to deeply integrate with POWER CPUs\[/caption\]
 
 CAPI-attached acceleration has three pillars: accelerated computing, accelerated storage, and accelerated networking. Connected coherently to a POWER CPU to give them direct access to the CPU’s system memory, these techniques leverage accelerators like FPGAs and GPUs, storage devices like flash, and networking devices like Infiniband.   These devices, connected via CAPI, are programmable using simple library calls that enable developers to modify their applications to more easily take advantage of accelerators, storage, and networking devices. The CAPI interface is available to members of the OpenPOWER foundation and other interested developers, and enables a rich ecosystem of data center technology providers to integrate tightly with POWER CPUs to accelerate applications.
 
@@ -70,6 +70,6 @@ _This blog is part of a series:_ _[Pt 2: Using CAPI and Flash for larger, faster
 
 * * *
 
-**_[![Sumit Gupta](images/sumit-headshot.png)](https://openpowerfoundation.org/wp-content/uploads/2015/09/sumit-headshot.png)About Sumit Gupta_**
+**_[![Sumit Gupta](/images/sumit-headshot.png)](https://openpowerfoundation.org/wp-content/uploads/2015/09/sumit-headshot.png)About Sumit Gupta_**
 
 _Sumit Gupta is Vice President, High Performance Computing (HPC) Business Line Executive and OpenPOWER Operations. With more than 20 years of experience, Sumit is a recognized industry expert in the fields of HPC and enterprise data center computing. He is responsible for business management of IBM's HPC business and for operations of IBM's OpenPOWER initiative._

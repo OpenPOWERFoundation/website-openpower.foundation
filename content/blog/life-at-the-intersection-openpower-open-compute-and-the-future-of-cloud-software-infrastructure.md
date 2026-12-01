@@ -35,4 +35,4 @@ Aaron previously spent time at GE, SBC, and AT&T. Over the last 17 years, he’s
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

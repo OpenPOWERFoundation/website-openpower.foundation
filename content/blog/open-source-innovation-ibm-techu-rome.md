@@ -9,7 +9,7 @@ tags:
 
 By Florin Manaila, Senior IT Architect and Inventor, IBM Systems Hardware Europe
 
-[![IBM TechU Rome](images/TechU-Rome-1024x768.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/TechU-Rome.jpg)
+[![IBM TechU Rome](/images/TechU-Rome-1024x768.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/TechU-Rome.jpg)
 
 The IBM Technical University in Rome was the perfect place to gather a large audience from around the globe on topics including AIX, Cognitive, Linux on Power, Power Systems Storage and SDI.
 

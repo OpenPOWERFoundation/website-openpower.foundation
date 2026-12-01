@@ -23,4 +23,4 @@ Albert Mu is Vice President at _MiTAC Computing Technology Corporation_ and Gene
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

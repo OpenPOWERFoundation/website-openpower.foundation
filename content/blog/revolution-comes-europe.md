@@ -9,7 +9,7 @@ tags:
 
 _By Amanda Quartly, OpenPOWER Alliances Europe, IBM_
 
-![opf_banner_004](images/opf_banner_004.png)
+![opf_banner_004](/images/opf_banner_004.png)
 
 The only constant to being involved with the OpenPOWER Foundation is change and innovation, and there is plenty happening! For instance, OpenPOWER members IBM and NVIDIA just launched a new set of servers [built for the cognitive and AI-driven age](https://www.ibm.com/blogs/systems/ibm-nvidia-present-nvlink-server-youve-waiting/). Now it's time for the focus to turn to Europe with the upcoming OpenPOWER European Summit, beginning 26 October through 28 October.
 

@@ -15,6 +15,6 @@ The FP5468G2 is targeted at Deep Learning and AI Cloud applications and packs an
 - 8xV100 or 16sT4 Nvidia GPU
 - Up to 24 3.5" drives, 6 of which support U.2 NVMe
 
-![](images/FP5468G2-20191119-225x300.jpg)
+![](/images/FP5468G2-20191119-225x300.jpg)
 
 More information is available in Inspur's [press release.](https://openpowerfoundation.org/wp-content/uploads/2019/11/IPS-FP5468G2-20191121-Final.pdf)

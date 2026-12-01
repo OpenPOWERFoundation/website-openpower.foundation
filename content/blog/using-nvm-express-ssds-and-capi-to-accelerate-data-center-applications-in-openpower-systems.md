@@ -27,4 +27,4 @@ NVM Express is a standards based method of communication with PCIe attached Non-
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Bates-Stephen_OPFS2015_PMC-Sierra_031015_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

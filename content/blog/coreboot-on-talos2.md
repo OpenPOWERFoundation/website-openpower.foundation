@@ -24,7 +24,7 @@ As described on the [project's page](https://coreboot.org),
 > coreboot is an extended firmware platform that delivers a lightning fast and
 > secure boot experience on modern computers and embedded systems.
 
-{{< image src="blog/coreboot.png" width="900" height="900" >}}
+{{< image src="blog/coreboot.png" width="900" height="900" alt="The coreboot logo" >}}
 
 It aims to do the bare minimum required to make the hardware usable and pass
 the control to next program, called the payload. In case of Talos II, that
@@ -292,7 +292,7 @@ based on Infineon SLB9645TT1.2 chip. This chip isn't supported by drivers in
 Hostboot and upstream Skiboot, to make use of it you have to use coreboot and
 Dasharo's fork of Skiboot.
 
-{{< image src="blog/TPM-1.2-Talos-II.jpg" >}}
+{{< image src="blog/TPM-1.2-Talos-II.jpg" alt="A TPM 1.2 module installed in the TPM header of a Talos II motherboard" >}}
 
 ## Links and references
 

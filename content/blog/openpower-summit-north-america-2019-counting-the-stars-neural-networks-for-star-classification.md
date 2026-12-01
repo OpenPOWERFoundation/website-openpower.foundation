@@ -15,7 +15,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](images/Counting-the-Stars.png)
+![](/images/Counting-the-Stars.png)
 
 The European Space Agency launched the [Gaia Satellite](https://sci.esa.int/web/gaia) in 2013. The satellite contains a 900 million-pixel camera and it takes a photograph of about 2 million stars every hour. As [Atos’](https://atos.net/en/) Jez Wain says, “it’s not your grand-dad’s digital camera.”
 

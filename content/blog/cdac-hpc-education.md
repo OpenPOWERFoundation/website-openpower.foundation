@@ -7,7 +7,7 @@ categories:
 
 _By Dr. VCV Rao and Mr. Sanjay Wandheker_ 
 
-[![CDAC Logo](images/cdac.preview-300x228.png)](https://openpowerfoundation.org/wp-content/uploads/2016/03/cdac.preview.png)
+[![CDAC Logo](/images/cdac.preview-300x228.png)](https://openpowerfoundation.org/wp-content/uploads/2016/03/cdac.preview.png)
 
 An open ecosystem relies on collaboration to thrive, and at the Centre for Advanced Computing (C-DAC), we fully embrace that belief.
 

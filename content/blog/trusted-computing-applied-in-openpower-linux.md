@@ -37,4 +37,4 @@ The prototype implementation on the open power system that abides by the securit
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

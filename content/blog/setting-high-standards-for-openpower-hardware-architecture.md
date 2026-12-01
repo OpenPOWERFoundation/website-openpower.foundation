@@ -7,7 +7,7 @@ categories:
 
  
 
-[![33601413](images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/12/33601413.jpg)By Michael Gschwind, Chief Architect & Senior Manager, Power System Architecture, IBM
+[![33601413](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/12/33601413.jpg)By Michael Gschwind, Chief Architect & Senior Manager, Power System Architecture, IBM
 
 When we founded OpenPOWER to create a new inclusive ecosystem built around collaborative innovation, we knew that innovation needed to be built around a core of common standards.  To ensure interoperability of new technologies and to give assurance to hardware manufacturers, software developers, partners and customers that the choice for OpenPOWER was an investment into the future: a choice for a future with growing performance, growing markets and interoperable solutions built to last.
 

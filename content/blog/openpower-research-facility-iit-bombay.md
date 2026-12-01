@@ -9,7 +9,7 @@ tags:
 
 _By Professor P.S.V. Nataraj, Systems and Control Engineering Group, IIT Bombay_
 
-![iitblogo](images/iitblogo-300x287.png)
+![iitblogo](/images/iitblogo-300x287.png)
 
 During my visit to IBM, Bangalore in April 2014, the idea for having a collaboration between the OpenPOWER Foundation and IIT Bombay (IITB) was born. The OpenPOWER Foundation’s representative, Ganesan Narayanasamy, presented the genesis, objectives, and activities of the Foundation to Prof. Nataraj, and from this conversation IIT Bombay joined the Foundation as an academic member.
 

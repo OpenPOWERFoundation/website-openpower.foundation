@@ -21,7 +21,7 @@ Separate sessions featured the perspectives of clinical users, technology provid
 
 [Dr. Hans Hofmann (UT Austin)](http://cichlid.biosci.utexas.edu/dr.-hans-hofmann.html) presented a global analytical framework for linking genotype information to phenotype information by addressing the biochemistry, cell biology and physiological aspects of an organism, charting the associated computational and analytical challenges. He noted that for personalized medicine approaches to succeed, we must increase our understanding of the causes and consequences of individual and population variation well beyond current genome-wide association and genotype variation studies.
 
-![2015-11-14 10.15.22_2](images/2015-11-14-10.15.22_2-1024x576.jpg)
+![2015-11-14 10.15.22_2](/images/2015-11-14-10.15.22_2-1024x576.jpg)
 
 # **Session 2: Technology Providers Perspective**
 
@@ -33,7 +33,7 @@ Separate sessions featured the perspectives of clinical users, technology provid
 - Broad Best Practices pipeline (BWA/GATK) acceleration on POWER8 demonstrating 2x to 70x analysis speedup of various components of the pipeline - a collaborative effort among IBM, Xilinx and Bluebee
 - Speedup of whole human genome analysis from days to less than half an hour using the [Edico Genome solution on Power](https://forums.xilinx.com/t5/Xcell-Daily-Blog/FPGA-based-Edico-Genome-Dragen-Accelerator-Card-for-IBM/ba-p/665850)
 
-![IMG_3741](images/IMG_3741-1024x768.jpg)
+![IMG_3741](/images/IMG_3741-1024x768.jpg)
 
 # **Session 3: HPC Researchers Perspective**
 
@@ -64,4 +64,4 @@ The panel concluded that the community must address computational approaches tha
 
 **_About Zaid Al-Ars_**
 
-![zaid](images/zaid-150x150.jpg)Zaid Al-Ars is cofounder of [Bluebee](https://www.bluebee.com/), where he leads the development of the Bluebee genomics solutions. Zaid is also an assistant professor at the Computer Engineering Lab of Delft University of Technology, where he leads the research and education activities of the multi/many-core research theme of the lab. Zaid is involved in groundbreaking genomics research projects such as the optimized child cancer diagnostics pipeline with University Medical Center Utrecht and de novo DNA assembly research projects of novel organisms with Leiden University.
+![zaid](/images/zaid-150x150.jpg)Zaid Al-Ars is cofounder of [Bluebee](https://www.bluebee.com/), where he leads the development of the Bluebee genomics solutions. Zaid is also an assistant professor at the Computer Engineering Lab of Delft University of Technology, where he leads the research and education activities of the multi/many-core research theme of the lab. Zaid is involved in groundbreaking genomics research projects such as the optimized child cancer diagnostics pipeline with University Medical Center Utrecht and de novo DNA assembly research projects of novel organisms with Leiden University.

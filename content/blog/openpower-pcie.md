@@ -36,4 +36,4 @@ Eideticom, IBM, Rackspace and Xilinx worked together to create the world’s fir
 
 Click here for more information on the [world’s first PCI Gen4 NVM Express production ready system](http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html).
 
-[![](images/Eideticom-1024x479.png)](https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png)
+[![](/images/Eideticom-1024x479.png)](https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png)

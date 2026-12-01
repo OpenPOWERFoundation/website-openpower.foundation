@@ -23,4 +23,4 @@ OpenPOWER ecosystem has grown fast in China Market with 12 OPF members growth in
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

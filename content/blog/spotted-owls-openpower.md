@@ -21,7 +21,7 @@ IBM offered the opportunity to test our CNN on their new OpenPOWER based Power8 
 | _Generating predictions_ | 00:45:35 | 00:08:44 |
 | _Full data processing_ | 01:22:00 | 00:39:50 |
 
-[![](images/IBM-blog-post-graphic.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IBM-blog-post-graphic.png)
+[![](/images/IBM-blog-post-graphic.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IBM-blog-post-graphic.png)
 
 +++
 

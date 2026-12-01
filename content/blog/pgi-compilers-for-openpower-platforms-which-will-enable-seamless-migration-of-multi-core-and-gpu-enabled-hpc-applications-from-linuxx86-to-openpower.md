@@ -23,4 +23,4 @@ Doug Miles, director, PGI Compilers & Tools, since 2003.  Prior to joining P
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Miles_OPFS2015_031815.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

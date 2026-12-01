@@ -19,4 +19,4 @@ Pradeep K Surisetty  普拉迪普库马 Linux KVM (PowerKVM & zKVM) Test Lead
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Surisetty-Pradeep_OPFS2015_IBM_031115_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

@@ -62,7 +62,7 @@ After the requirements are installed successfully, we can start to download a Po
 
 _Figure 2: Screenshot of PowerAI image downloaded complete_
 
-![](images/Figure-2.png)
+![](/images/Figure-2.png)
 
  
 
@@ -104,7 +104,7 @@ Or
 
 _Figure 3: Screenshot of some frameworks in PowerAI_
 
-![](images/Figure-3.png)
+![](/images/Figure-3.png)
 
  
 

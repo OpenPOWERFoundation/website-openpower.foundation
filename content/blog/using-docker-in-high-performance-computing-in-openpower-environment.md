@@ -27,4 +27,4 @@ We enabled LSF work in openPOWER environment, starting from IBM Power8 Little En
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sanjabi-Sam_OPFS2015_IBM_v2-2.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

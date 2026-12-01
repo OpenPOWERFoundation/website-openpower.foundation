@@ -33,4 +33,4 @@ Jack has authored or co-authored over 70 scientific papers and edited 1 book, sp
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/WellsJack_OPFS2015_ORNL.031815.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

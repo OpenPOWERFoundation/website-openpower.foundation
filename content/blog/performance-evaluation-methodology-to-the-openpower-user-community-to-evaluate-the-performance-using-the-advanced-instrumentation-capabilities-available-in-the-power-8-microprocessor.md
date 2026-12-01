@@ -29,4 +29,4 @@ In the second section of the presentation we will cover the Single Core SMT perf
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sadasivam-Satish_OPFS2015_IBM_031615_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

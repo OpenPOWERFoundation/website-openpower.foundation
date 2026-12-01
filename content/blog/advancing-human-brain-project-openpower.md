@@ -9,7 +9,7 @@ tags:
 
 _By Dr. Dirk Pleiter, Research Group Leader, Jülich Supercomputing Centre_
 
-![Human Brain Project and OpenPOWER members NVIDIA, IBM](images/HBP_Primary_RGB-1-1024x698.png)
+![Human Brain Project and OpenPOWER members NVIDIA, IBM](/images/HBP_Primary_RGB-1-1024x698.png)
 
 The [Human Brain Project](https://www.humanbrainproject.eu/) (HBP), a flagship project [funded by the European Commission](http://ec.europa.eu/research/fp7/index_en.cfm), has set itself an ambitious goal: Unifying our understanding of the human brain. To achieve it, researchers need a High-Performance Analytics and Compute Platform comprised of supercomputers with features that are currently not available, but OpenPOWER is working to make them a reality.
 

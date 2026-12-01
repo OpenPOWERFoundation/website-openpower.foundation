@@ -20,11 +20,11 @@ Last December, there was another OpenPOWER summit in Beijing, a one-day event wh
 
 There were three sub-forums: "OpenPOWER AI and Industry Solutions", "OpenPOWER Platform Software" and "OpenPOWER Hardware, Acceleration in Systems". In the "OpenPOWER Platform Software" sub-forum, **we discussed the new IBM XL compilers on POWER9**. Around 30 participants attended the session, some of whom were speakers from different software vendors. We introduced that **XL compilers fully exploit powerful hardware features of the POWER9 architecture and greatly support heterogeneous parallel programming with CUDA and OpenMP**; we also emphasized that **you can compile your open source software with XL since it [integrates Clang as the front end of the compiler](https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/What_XL_s_adoption_of_Clang_means_to_you?lang=en)**. At the other side of the conference hall, we had one booth in the exhibition area where we demonstrated the capability of the new POWER compilers with videos and flyers.
 
-\[caption id="attachment\_5430" align="aligncenter" width="625"\][![](images/Migrating-to-POWER9-1024x546.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png) Figure 1. Suggestion on how to migrate your application to POWER9\[/caption\]
+\[caption id="attachment\_5430" align="aligncenter" width="625"\][![](/images/Migrating-to-POWER9-1024x546.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png) Figure 1. Suggestion on how to migrate your application to POWER9\[/caption\]
 
-\[caption id="attachment\_5431" align="aligncenter" width="625"\][![](images/POWER9-technology-exploitation-1024x614.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png) Figure 2. Exploit POWER9 technology using XL's POWER9 exploited scalar & vector built-in functions (BIFs)\[/caption\]
+\[caption id="attachment\_5431" align="aligncenter" width="625"\][![](/images/POWER9-technology-exploitation-1024x614.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png) Figure 2. Exploit POWER9 technology using XL's POWER9 exploited scalar & vector built-in functions (BIFs)\[/caption\]
 
-\[caption id="attachment\_5432" align="aligncenter" width="625"\][![](images/POWER9-technology-exploitation-2-1024x536.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png) Figure 3. Exploit POWER9 technology using XL's high-performance math library tuned for POWER9 (MASS)\[/caption\]
+\[caption id="attachment\_5432" align="aligncenter" width="625"\][![](/images/POWER9-technology-exploitation-2-1024x536.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png) Figure 3. Exploit POWER9 technology using XL's high-performance math library tuned for POWER9 (MASS)\[/caption\]
 
 Read more about our POWER9 exploitation here:
 
@@ -41,7 +41,7 @@ Read more about our POWER9 exploitation here:
 
 With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.
 
-\[caption id="attachment\_5433" align="aligncenter" width="625"\][![](images/Compilers-1024x576.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png) Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7\[/caption\]
+\[caption id="attachment\_5433" align="aligncenter" width="625"\][![](/images/Compilers-1024x576.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png) Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7\[/caption\]
 
 During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from GCG, OpenPOWER Foundation, customers, and partners:
 

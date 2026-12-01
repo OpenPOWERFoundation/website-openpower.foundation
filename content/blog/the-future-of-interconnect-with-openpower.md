@@ -23,4 +23,4 @@ Scot Schultz is a HPC technology specialist with broad knowledge in operating sy
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Schultz_OPFS2015_Mellanox_030815_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

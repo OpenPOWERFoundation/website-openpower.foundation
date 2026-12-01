@@ -26,11 +26,11 @@ The figures below show the OpenROAD flow using [OpenROAD-flow-scripts](https://g
 
 ### OpenROAD High-level Flow
 
-{{< image src="blog/openroad_image1.png" >}}
+{{< image src="blog/openroad_image1.png" alt="Flowchart of the OpenROAD flow: Verilog, libraries and constraints go through logic synthesis, floorplanning, placement and optimization, CTS and optimization, global and detail routing and layout finishing to produce the GDSII final layout" >}}
 
 ### OpenROAD Flow Scripts - A detailed Physical Implementation Flow
 
-{{< image src="blog/openroad_image2.png" >}}
+{{< image src="blog/openroad_image2.png" alt="Detailed diagram of the OpenROAD flow scripts steps from RTL to GDSII, grouped into synthesis, floorplan, placement, CTS, routing and finish" >}}
 
 ## Design Methodology
 
@@ -54,7 +54,7 @@ Microwatt has 6 macros that were placed using the automatic macro placement in O
  - Microwatt_FP_DFFRFile
  - Multiply_add_64x64
 
-{{< image src="blog/openroad_image3.png" >}}
+{{< image src="blog/openroad_image3.png" alt="Floorplan of the Microwatt design with the macro cells placed in the die" >}}
 
 macro placement
 
@@ -66,16 +66,16 @@ The figure below shows the PDN grid generated.
 
 This is the complete PDN of the floor plan.
 
-{{< image src="blog/openroad_image4.png" >}}
+{{< image src="blog/openroad_image4.png" alt="Power distribution network (PDN) of the floorplan" >}}
 
 ### Placement
 
 Global Placement places standard cells to minimize wire length and avoid congestion during routing. Detailed placement further legalizes standard cell placement to remove overlaps and fix orientation for optimal routing. This step also includes the use of the resizer to optimize timing using techniques like buffer insertion, sizing, pin swapping etc.
 
-{{< image src="blog/openroad_image5.png" >}}
+{{< image src="blog/openroad_image5.png" alt="Placement density view of the standard cells on the floorplan" >}}
 Figure: Placement Density View
 
-{{< image src="blog/openroad_image6.png" >}}
+{{< image src="blog/openroad_image6.png" alt="Placed design after placement optimization by the resizer" >}}
 
 Figure: Placement Optimization by Resizer
 
@@ -83,12 +83,12 @@ Figure: Placement Optimization by Resizer
 
 ORFS automatically synthesizes clock trees to meet timing constraints and inserts buffers as needed to balance skew on high fanout nets. Filler cells are also added to meet manufacturing density requirements.
 
-{{< image src="blog/openroad_image7.png" >}}
+{{< image src="blog/openroad_image7.png" alt="Layout view of the design with clock buffers and routing in red and green" >}}
 
-{{< image src="blog/openroad_image8.png" >}}
+{{< image src="blog/openroad_image8.png" alt="Clock tree plot with arrival times from 0 to 5 ns" >}}
 Figure: ext_clk Clock Tree Viewer
 
-{{< image src="blog/openroad_image9.png" >}}
+{{< image src="blog/openroad_image9.png" alt="Timing plot with arrival times from 0 to 2 ns" >}}
 
 Figure: jtag_tck Clock Tree Viewer
 
@@ -100,19 +100,19 @@ Shown below are post-CTS timing views for setup and hold times.
 
 #### Setup Timing Path
 
-{{< image src="blog/openroad_image10.png" >}}
+{{< image src="blog/openroad_image10.png" alt="Layout with the setup timing path highlighted" >}}
 Figure: Setup Timing Path
 
-{{< image src="blog/openroad_image11.png" >}}
+{{< image src="blog/openroad_image11.png" alt="Layout with the hold timing path highlighted" >}}
 
 Figure: Hold Timing Path
 
 #### Routing
 
-{{< image src="blog/openroad_image12.png" >}}
+{{< image src="blog/openroad_image12.png" alt="Routing congestion heat map of the design, from low (green) to high (red)" >}}
 Figure: Routing Congestion View
 
-{{< image src="blog/openroad_image13.png" >}}
+{{< image src="blog/openroad_image13.png" alt="Layout after detail routing" >}}
 
 Figure: Detail Routing
 
@@ -120,10 +120,10 @@ Figure: Detail Routing
 
 CTS is shown below by highlighting the clock nets before and after CTS
 
-{{< image src="blog/openroad_image14.png" >}}
+{{< image src="blog/openroad_image14.png" alt="Layout with the ext_clk clock nets highlighted after CTS" >}}
 Figure: ext_clk source CTS
 
-{{< image src="blog/openroad_image15.png" >}}
+{{< image src="blog/openroad_image15.png" alt="Layout with the jtag tck clock nets highlighted after CTS" >}}
 
 Figure: jtag tck source CTS
 
@@ -158,7 +158,7 @@ Once the physical layout (i.e., the GDS file) is complete, the design is ready f
 
 Finally, the design is ready for fabrication. The GDSII layout file is sent to a foundry, where the physical chip is manufactured. Once the chip is fabricated, it can be assembled into a larger system or device, such as a mobile phone or IoT device.
 
-{{< image src="blog/openroad_image16.png" >}}
+{{< image src="blog/openroad_image16.png" alt="Final layout of the Microwatt design ready for fabrication" >}}
 
 Figure: Microwatt Layout generated through OpenROAD
 

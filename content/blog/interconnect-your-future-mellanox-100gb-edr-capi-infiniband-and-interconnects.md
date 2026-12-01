@@ -39,7 +39,7 @@ Already deployed in over 50% of the world’s most powerful super computing syst
 
  
 
-[![CAPI Interconnects with Mellanox Data Flow](images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg)](http://bit.ly/1Vz7KTC)
+[![CAPI Interconnects with Mellanox Data Flow](/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg)](http://bit.ly/1Vz7KTC)
 
 CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher performance and increased scalability. Because CAPI provides a level of integration that removes additional latency compared to platforms featuring traditional PCI-Express bus semantics, the Mellanox interconnect can move data in and out of the system with even greater efficiency.
 

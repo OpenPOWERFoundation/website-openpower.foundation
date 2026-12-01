@@ -25,4 +25,4 @@ In the six years since its creation, the OpenPOWER Foundation has facilitated ou
 
 While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below! 
 
-![](images/9034_IBMPower_OpenPOWERInfographic_080519.png)
+![](/images/9034_IBMPower_OpenPOWERInfographic_080519.png)

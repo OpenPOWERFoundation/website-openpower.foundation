@@ -2,7 +2,7 @@
 title: Telemac-Mascaret v8
 vendor: STFC Daresbury Laboratory
 criteria: 2
-link: opentelemac.org
+link: https://opentelemac.org
 tags:
   - software
 date: 2019-06-25

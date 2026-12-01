@@ -9,7 +9,7 @@ tags:
 
 _By Dr. VCV Rao, Centre for Development of Advanced Computing_
 
-![CDAC Logo](images/cdac.preview-300x228.png)
+![CDAC Logo](/images/cdac.preview-300x228.png)
 
 Recently, the [Centre for Development of Advanced Computing (CDAC)](http://www.cdac.in/) in India held a three-day workshop where presenters from various industries examined the progress and opportunity to leverage OpenPOWER technology. The objective of the workshop was to understand performance and scalability of high performance computing (HPC) application kernels and Big Data processing, and data science applications on RISC-based IBM POWER8 systems with GPUs as a part of the OpenPOWER Foundation.
 

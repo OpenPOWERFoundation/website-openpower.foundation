@@ -43,4 +43,4 @@ Benefit: The OpenPOWER management tool is based on open source products. It can 
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

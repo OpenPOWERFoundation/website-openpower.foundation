@@ -9,7 +9,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-\[caption id="attachment\_5637" align="alignleft" width="150"\][![](images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg) "The OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to hyperscale." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
+\[caption id="attachment\_5637" align="alignleft" width="150"\][![](/images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg) "The OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to hyperscale." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
 
 Last week I was fortunate enough to attend the [Linux Foundation's](https://www.linuxfoundation.org/) [Open Source Summit North America](https://events.linuxfoundation.org/events/open-source-summit-north-america-2018/) (OSS/NA) in Vancouver, Canada representing the OpenPOWER Foundation. The LF of course needs little introduction to this audience, but their OSS events really are a shining example of the power of Open communities and open collaboration.
 

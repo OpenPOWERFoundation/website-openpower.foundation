@@ -11,4 +11,4 @@ The OpenPOWER Foundation is certainly carrying some strong momentum as it enters
 
 [Dr. Bradley McCredie](https://www.linkedin.com/profile/view?id=16651393&authType=NAME_SEARCH&authToken=h87g&locale=en_US&srchid=32272301421437407216&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A32272301421437407216%2CVSRPtargetId%3A16651393%2CVSRPcmpt%3Aprimary) is an IBM Fellow, Vice President of IBM Power Systems Development and President of the OpenPOWER Foundation. Brad first joined IBM focusing on packaging for IBM’s mainframe systems. He later took a position within the IBM Power Systems development organization and has since worked in a variety of development and executive roles for POWER-based systems. In his current role, he oversees the development and delivery of IBM Power Systems that incorporate the latest technology advancements to support clients' changing business needs.
 
-[Back to Summit Details](2015-summit/)
+[Back to Summit Details](https://openpowerfoundation.org/2015-summit/)

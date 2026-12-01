@@ -29,4 +29,4 @@ Kelvin Li is an Advisory Software Developer at IBM Canada Lab in the compiler de
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Lin-Yonghua_OPFS2015_IBM_031315_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

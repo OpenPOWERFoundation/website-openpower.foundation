@@ -17,7 +17,7 @@ tags:
 
 _By Brad Brech, Distinguished Engineer, IBM Power Systems Solutions_
 
-## [![CAPI Flash Benefits Infographic](images/CAPI_Flash_Infographic-475x1024.jpg)](http://ibm.co/1FxOPq9)Business Challenge
+## [![CAPI Flash Benefits Infographic](/images/CAPI_Flash_Infographic-475x1024.jpg)](http://ibm.co/1FxOPq9)Business Challenge
 
 Suppose you’re a game developer with a release coming up. If things go well, your user base could go from zero to hundreds of thousands in no time. And these gamers expect your app to capture and store their data, so the game always knows who's playing and their progress in the game, no matter where they log in. You’re implementing an underlying database to serve these needs.
 
@@ -40,9 +40,9 @@ Here's where CAPI comes in. Because CAPI allows you to attach devices with memor
 CAPI-attached flash enables great things. By CAPI-attaching a 56 TB flash storage array to the POWER8 CPU via an FPGA, the application gets direct access to a large flash array with reduced I/O latency and overhead compared to standard I/O-attached flash. End-users can:
 
 - _Create a fast path to a vast store of memory_
-- _Reduce latency by cutting the number of code instructions to retrieve data from 20,000 to as low as 2000, by eliminating I/O overhead[1](#_ftn1)_
+- _Reduce latency by cutting the number of code instructions to retrieve data from 20,000 to as low as 2000, by eliminating I/O overhead<span id="_ftnref1"></span>[1](#_ftn1)_
 - _Increase performance by increasing bandwidth by up to 5X on a per-thread basis[1](#_ftn1)_
-- _Lower deployment costs by 3X through massive infrastructure consolidation[2](#_ftn2)_
+- _Lower deployment costs by 3X through massive infrastructure consolidation<span id="_ftnref2"></span>[2](#_ftn2)_
 - _Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1[2](#_ftn2)_
 
 <iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
@@ -72,10 +72,10 @@ Keep coming to see blog posts from IBM and other OpenPOWER Foundation partners o
 
 * * *
 
-**_![BradBrech](images/BradBrech.jpg)About Brad Brech_** 
+**_![BradBrech](/images/BradBrech.jpg)About Brad Brech_** 
 
 _Brad Brech is a Distinguished Engineer and the CTO of POWER Solutions in the IBM Systems Division. He is currently focused on POWER and OpenPOWER and solutions and is the Chief Engineer for the CAPI attached Flash solution enabler. His responsibilities include technical strategy, solution identification, and working delivery strategies with solutions teams. Brad is an IBM Distinguished Engineer, a member of the IBM Academy of Technology and past Board member of The Green Grid._
 
-[\[1\]](#_ftnref1)Based on performance analysis comparing typical I/O Model flow (PCIe) to CAPI Attached Coherent Model flow.
+<span id="_ftn1"></span>[\[1\]](#_ftnref1)Based on performance analysis comparing typical I/O Model flow (PCIe) to CAPI Attached Coherent Model flow.
 
-[\[2\]](#_ftnref2) Based on competitive system configuration cost comparisons by IBM and Redis Labs.
+<span id="_ftn2"></span>[\[2\]](#_ftnref2) Based on competitive system configuration cost comparisons by IBM and Redis Labs.
