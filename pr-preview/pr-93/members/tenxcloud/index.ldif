@@ -1,0 +1,6 @@
+dn: cn=tenxcloud,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: tenxcloud
+description: TenxCloud
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

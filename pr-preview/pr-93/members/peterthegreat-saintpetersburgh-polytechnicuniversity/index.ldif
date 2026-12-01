@@ -1,0 +1,6 @@
+dn: cn=peterthegreat-saintpetersburgh-polytechnicuniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: peterthegreat-saintpetersburgh-polytechnicuniversity
+description: Peter the Great - Saint Petersburgh - Polytechnic University
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

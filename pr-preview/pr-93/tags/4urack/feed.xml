@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>4urack on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-93/tags/4urack/</link><description>Recent content in 4urack on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 13 Jan 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-93/tags/4urack/feed.xml" rel="self" type="application/rss+xml"/><item><title>Inspur Power Systems FP5468G2</title><link>/website-openpower.foundation/pr-preview/pr-93/ready/inspurfp5468g2/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/ready/inspurfp5468g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Superior system computing power
+&lt;ul&gt;
+&lt;li&gt;Support 8 V100 or 20 T4 GPUs to provide full-field superior heterogeneous computing power&lt;/li&gt;
+&lt;li&gt;Support 2 POWER9 Sforza processors with up to 44 cores and 176 threads, providing superior scheduling capability&lt;/li&gt;
+&lt;li&gt;Tuning for specific deep learning models, performance up to 20% compared to equivalent X86 platforms&lt;/li&gt;
+&lt;li&gt;Fully compatible with FPGA/AISC, providing application-specific acceleration&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Ultra-high computing density for significant TCO savings
+&lt;ul&gt;
+&lt;li&gt;Compared to regular 2U 4GPU servers, double computing density&lt;/li&gt;
+&lt;li&gt;Supporting the same number of GPUs and comparing to lower-density GPU server cluster , FP5468G2 space saved by 50%, power saved by 23%, measured computing power increased by 8%, price reduced by 34%, for 500 server clusters can save TCO over 10 million dollars&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Flexible heterogeneous topology
+&lt;ul&gt;
+&lt;li&gt;Support three topologies – balance, common and cascade&lt;/li&gt;
+&lt;li&gt;Flexible topology switching based on application scenarios/training models&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Efficient , high-volume local storage and high-speed IO expansion
+&lt;ul&gt;
+&lt;li&gt;Support up to 24 3.5”hard drives, 6 of which support U.2 NVMe SSD providing high read and write speed&lt;/li&gt;
+&lt;li&gt;Support 4 standard PCIe x16 slots, providing 100Gb RDMA high speed network&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Inspur Power Systems FP5466G2</title><link>/website-openpower.foundation/pr-preview/pr-93/ready/inspurfp5466g2/</link><pubDate>Thu, 13 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/ready/inspurfp5466g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Ultra-high density
+&lt;ul&gt;
+&lt;li&gt;4U storage server supporting 40x 3.5″ HDDs and 480T storage capacity&lt;/li&gt;
+&lt;li&gt;M.2 SSDs, install OS system here to enhance booting speed astonishingly.&lt;/li&gt;
+&lt;li&gt;SSDs , caching or meeting additional storage needs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Excellent computing performance
+&lt;ul&gt;
+&lt;li&gt;Supports 2 POWER9 Sforza processors, up to 44 cores and 176 threads per unit&lt;/li&gt;
+&lt;li&gt;Supports 16 DDR4 2666MHz memories per unit , up to 1TB memory capacity&lt;/li&gt;
+&lt;li&gt;Up to 8 PCIe4.0 slots, supporting CAPI 2.0 acceleration interface&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Scale with software-defined storage
+&lt;ul&gt;
+&lt;li&gt;Distributed storage system support Ceph,inspur AS13000, IBM GPFS , offering economic solutions and management of capacity expansion&lt;/li&gt;
+&lt;li&gt;Built for the evolution and growth of unstructured data, file and object storage solutions address requirements with data protection, future-proof flexibility&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM Power System S824L</title><link>/website-openpower.foundation/pr-preview/pr-93/ready/ibms824l/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/ready/ibms824l/</guid><description>&lt;p&gt;The IBM S824L is a 4U Dual-socket POWER8 Rack Server.&lt;/p&gt;</description></item></channel></rss>

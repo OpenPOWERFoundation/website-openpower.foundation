@@ -1,0 +1,6 @@
+dn: cn=missinglinkelectronics,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: missinglinkelectronics
+description: Missing Link Electronics
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

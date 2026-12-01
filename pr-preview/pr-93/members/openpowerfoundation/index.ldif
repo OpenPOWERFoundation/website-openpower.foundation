@@ -1,0 +1,6 @@
+dn: cn=openpowerfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: openpowerfoundation
+description: OpenPOWER Foundation
+level: 
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

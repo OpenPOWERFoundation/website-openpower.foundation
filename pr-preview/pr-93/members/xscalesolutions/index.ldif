@@ -1,0 +1,6 @@
+dn: cn=xscalesolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xscalesolutions
+description: X-ScaleSolutions
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=easystack,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: easystack
+description: EasyStack
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

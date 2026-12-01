@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>OpenPOWER Related Resources on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/</link><description>Recent content in OpenPOWER Related Resources on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 04 Jan 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-93/resources/feed.xml" rel="self" type="application/rss+xml"/><item><title>IBM POWER10 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower10usermanual/</link><pubDate>Mon, 17 Jul 2023 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower10usermanual/</guid><description/></item><item><title>IBM POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9functionalsimulator/</link><pubDate>Thu, 22 Sep 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER9 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER9 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a little endian Linux environment.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER9 architecture.
+While the IBM POWER9 Functional Simulator serves as a full instruction set simulator for the POWER9 processor,
+it may not model all aspects of the IBM Power Systems POWER9 hardware and thus may not exactly reflect the behavior of the POWER9 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER10 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower10functionalsimulator/</link><pubDate>Sun, 09 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower10functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER10 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER10 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a little endian Linux environment.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER10 architecture.
+While the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10 processor,
+it may not model all aspects of the IBM Power Systems POWER10 hardware and thus may not exactly reflect the behavior of the POWER10 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER8 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8functionalsimulator/</link><pubDate>Sun, 09 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER8 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER8 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a Fedora 20 BE (Big Endian) kernel image or a Debian LE (Little Endian) kernel image.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER8 architecture.
+While the IBM POWER8 Functional Simulator serves as a full instruction set simulator for the POWER8 processor,
+it may not model all aspects of the IBM Power Systems POWER8 hardware and thus may not exactly reflect the behavior of the POWER8 hardware.&lt;/p&gt;</description></item><item><title>Power Vector Library</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/powervectorlibrary/</link><pubDate>Sat, 08 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/powervectorlibrary/</guid><description>&lt;p&gt;The Power Vector Library are header files that contain useful functions leveraging the PowerISA Vector Facilities :
+Vector Multimedia Extension (VMX AKA Altivec) and Vector Scalar Extension (VSX). Larger functions like
+quadword multiply and multiple quadword multiply and madd are large enough to justify CPU specific and tuned run-time libraries.
+The user can choose to bind to platform specific static archives or dynamic shared object libraries which automatically
+(dynamic linking with IFUNC resolves) select the correct implementation for the CPU it is running on.&lt;/p&gt;
+&lt;p&gt;The goal of this project to provide well crafted implementations of useful vector and large number operations :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Provide equivalent functions across versions of the PowerISA.
+For example the Vector Multiply-by-10 Unsigned Quadword operations introduced in PowerISA 3.0 (POWER9) can be
+implement in a few vector instructions on earlier PowerISA versions.&lt;/li&gt;
+&lt;li&gt;Provide equivalent functions across versions of the compiler.
+For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm in earlier compiler versions.&lt;/li&gt;
+&lt;li&gt;Provide higher order functions not provided directly by the PowerISA.
+For example vector SIMD implementation for ASCII &lt;code&gt;__isalpha&lt;/code&gt;, etc.
+Another example full &lt;code&gt;__int128&lt;/code&gt; implementations of Count Leading Zeros, Population Count, and Multiply.&lt;/li&gt;
+&lt;li&gt;Provide optimized run-time libraries for quadword integer multiply and multi-quadword integer multiply and add.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM POWER8 Dellovo</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8dellovo/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8dellovo/</guid><description>&lt;p&gt;The POWER8 Dellovo is based on IBM® Power Architecture®, IBM® POWER8® with NVIDIA® NVLink™ Technology systems are designed
+for use in high-performance computing (HPC) and data analytics systems.
+They consist of superscalar multiprocessors that are massively multithreaded.
+The NVLink interconnect enables ultra-fast communication between the central processing unit (CPU) and
+the graphics processing unit (GPU) and between GPUs.
+POWER8 with NVLink systems incorporate the high-speed differential POWER8 Memory Buffer, which supports several DDR technologies.&lt;/p&gt;</description></item><item><title>IBM POWER9 LaGrange</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9lagrange/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9lagrange/</guid><description>&lt;p&gt;The IBM POWER9 LaGrange is based on IBM® Power Architecture®, IBM POWER9 systems target technical computing segments
+by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 LaGrange module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 42 PCIe Lanes and 2 XBus 4B&lt;/p&gt;</description></item><item><title>IBM POWER9 Sforza</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9sforza/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9sforza/</guid><description>&lt;p&gt;The IBM POWER9 Sforza is based on IBM® Power Architecture®,
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Sforza module has the following key characteristics: 50 mm x 50 mm, FC-PLGA, 4 DDR4, 48 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>IBM Software Development Toolkit for Linux on Power (no charge)</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmsofwaredevelopmenttoolkit/</link><pubDate>Tue, 04 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmsofwaredevelopmenttoolkit/</guid><description>&lt;p&gt;The IBM Software Development Kit for Linux on Power (SDK) is a free, Eclipse-based Integrated Development Environment (IDE).
+The SDK integrates C/C++ source development with the Advance Toolchain, Post-Link Optimization,
+and classic Linux performance analysis tools, including Oprofile, Perf and Valgrind.&lt;/p&gt;</description></item><item><title>IBM POWER8 Turismo</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8turismo/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8turismo/</guid><description>&lt;p&gt;The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big data, and analytics.
+They consist of superscalar multiprocessors that are massively multithreaded.
+POWER8 systems incorporate the high-speed differential POWER8 memory buffer, which supports several DDR technologies.
+POWER8 systems use the Coherent Accelerator Processor Interface (CAPI) to attach specialized processors,
+and permit them direct access to the memory address space.&lt;/p&gt;</description></item><item><title>IBM POWER9 Monza</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9monza/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9monza/</guid><description>&lt;p&gt;The IBM POWER9 Monza is based on IBM® Power Architecture®,
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Monza module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 34 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>FPGA Enablement for CAPI2.0</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/fgpaenablementcapi20/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/fgpaenablementcapi20/</guid><description>&lt;p&gt;The purpose of this documentation is to describe how to enable a new customer card to support CAPI SNAP framework.
+SNAP is a open-source programming framework for FPGA Accelerations.
+Its homepage is &lt;a href="https://github.com/open-power/snap"&gt;https://github.com/open-power/snap&lt;/a&gt;.
+With it, you can develop accelerators with CAPI technology easily.&lt;/p&gt;
+&lt;p&gt;This documentation describes the flow and steps to enable a new PCIe FPGA card to have CAPI2.0 features,
+and to support SNAP developing framework.
+If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
+this documentation will guide you on how to enable it.
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+walk through the working flow to enable SNAP.&lt;/p&gt;</description></item><item><title>IBM POWER8 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8usermanual/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower8usermanual/</guid><description>&lt;p&gt;This user’s manual describes the IBM POWER8 processor single-chip module (SCM) features, facilities, components, and use.
+It provides information about the POWER8 processor from a programming model point of view,
+and is intended to be a companion to the Power Instruction Set Architecture (ISA) documentation.
+This document focuses primarily on the microprocessor core and the storage subsystem.
+It is intended for system software and hardware developers and application programmers.&lt;/p&gt;</description></item><item><title>IBM POWER9 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9usermanual/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpower9usermanual/</guid><description>&lt;p&gt;The IBM® POWER9™ processor is a superscalar symmetric multiprocessor designed for use in servers and large-cluster systems.
+It uses 14 nm technology with 17 metal layers.
+The POWER9 processor supports direct-attach memory.
+It supports a maximum symmetric multiprocessing (SMP) size of two sockets and is targeted for scale-out workloads.
+This user’s manual describes the POWER9 processor and provides information about the registers, facilities, initialization,
+and use of the POWER9 processor.
+This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>Porting and Benchmarking of BWAKIT pipeline on Open POWER architecture</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/portingandbenchmarkingofbwakitpipeline/</link><pubDate>Wed, 20 Sep 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/portingandbenchmarkingofbwakitpipeline/</guid><description>&lt;p&gt;This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.&lt;/p&gt;
+&lt;p&gt;Next Generation Sequencing (NGS) technology produces large volume of genome data,
+which gets processed using various open source Bioinformatics tools.
+The configuration and compilation of some of the bioinformatics tools (e.g. BWAKIT, root) are challenging,
+requiring application porting for some architectures (e.g. IBM Power).
+Moreover, the application porting should not change the semantics of the program and output generated
+from different architectures should be similar across different architectures.
+Burrows-Wheeler Aligner (BWA) is the most popular genome mapping application used in BWAKIT toolset.
+The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end solution for genome mapping.
+This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.
+In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Users’ Manuals&lt;/li&gt;
+&lt;li&gt;Datasheets&lt;/li&gt;
+&lt;li&gt;Reference Design documentation&lt;/li&gt;
+&lt;li&gt;Firmware Training&lt;/li&gt;
+&lt;li&gt;Mechanical documentation&lt;/li&gt;
+&lt;li&gt;System Tools&lt;/li&gt;
+&lt;li&gt;much more &amp;hellip; , to foster innovation in developing around POWER.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This new portal replaces IBM Customer Connect’s OpenPOWER Connect space that OpenPOWER Members and
+other OpenPOWER interested parties may have used in the past.&lt;/p&gt;</description></item><item><title>IBM Advanced Toolchain for Linux on Power</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmadvancedtoolchain/</link><pubDate>Tue, 03 May 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmadvancedtoolchain/</guid><description>&lt;p&gt;Set of open source development tools and runtime libraries which allows users to take leading edge advantage of
+IBM’s latest POWER hardware features on Linux&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Development Platform Reference SP010 Design</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/developmentplatformsp010/</link><pubDate>Sun, 24 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/developmentplatformsp010/</guid><description>&lt;p&gt;Collection of hardware designs for the SP010 POWER8 reference platform.
+This OpenPOWER Development Platform Workgroup Note provides the material used for the design of
+the Tyan SP010 development system as a reference for developers of OpenPOWER systems based on the IBM POWER8 chipset.&lt;/p&gt;</description></item><item><title>IBM Performance Optimization and Tuning Techniques for IBM Power Systems Processors Including IBM POWER8</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmperformanceoptimizationandtuningforpower8/</link><pubDate>Sat, 26 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmperformanceoptimizationandtuningforpower8/</guid><description>&lt;p&gt;This IBM® Redbooks® publication focuses on gathering the correct technical information,
+and laying out simple guidance for optimizing code performance on IBM POWER8® processor-based systems.
+There is straightforward performance optimization that can be performed with a minimum of effort and
+without extensive previous experience or in-depth knowledge.&lt;/p&gt;</description></item><item><title>IBM Guide to port Linux on x86 applications to Linux on Power</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmportingapplicationguide/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmportingapplicationguide/</guid><description>&lt;p&gt;Step-by-step IBM Developer Portal guide for porting applications from x86 Linux to POWER,
+including application assessment, port planning and selecting development tools.&lt;/p&gt;</description></item><item><title>IBM Linux® on Power Developer Portal</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/linuxonpowerdeveloperportal/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/linuxonpowerdeveloperportal/</guid><description>&lt;p&gt;IBM® and Linux® deliver servers, software, and solutions built on the IBM Power Systems™ platform.
+IBM’s Power servers run industry standard Linux from Red Hat®, SUSE™ and Canonical’s Ubuntu®.
+This website is your source for technical assistance with Linux software on Power systems (IBM and OpenPOWER),
+including forums for questions, libraries of technical resources and tools, references to free cloud access,
+a database of commonly available packages for Linux on Power, and step-by-step guide to migrating Linux applications.&lt;/p&gt;</description></item><item><title>NVIDIA CUDA for IBM POWER</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/nvidiacudaforpower/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/nvidiacudaforpower/</guid><description>&lt;p&gt;The NVIDIA® CUDA® Toolkit provides a comprehensive development environment for C and C++ developers building GPU-accelerated applications.
+The CUDA Toolkit includes a compiler for NVIDIA GPUs, math libraries, and tools for debugging and optimizing the performance of your applications.
+You’ll also find programming guides, user manuals, API reference, and other documentation to help
+you get started quickly accelerating your application with GPUs.&lt;/p&gt;</description></item><item><title>IBM Power Development Cloud</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpowerdevelopmentcloud/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/ibmpowerdevelopmentcloud/</guid><description>&lt;p&gt;The Power Cloud that enables developers offers no-charge remote access to IBM hardware,
+including IBM POWER9, IBM POWER8 and IBM POWER7+ processor-based servers on the Linux, IBM AIX and IBM i operating systems.
+PDP is intended for Development, Porting and Functional testing.&lt;/p&gt;</description></item><item><title>OpenPOWER Abstraction Layer (OPAL) Firmware</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/opal/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/opal/</guid><description>&lt;p&gt;This is the official repository for the open source OpenPOWER firmware implementation.
+It contains the repositories for firmware components, along with the build system to produce firmware builds
+for a large range of existing hardware platforms.&lt;/p&gt;</description></item><item><title>Porting GPU-Accelerated Applications to POWER8 Systems</title><link>/website-openpower.foundation/pr-preview/pr-93/resources/portinggpuacceleratedapplicationstopower8systems/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/resources/portinggpuacceleratedapplicationstopower8systems/</guid><description>&lt;p&gt;With the US Department of Energy’s announcement of plans to base two future flagship supercomputers on
+IBM POWER CPUs, NVIDIA GPUs, NVIDIA NVLink interconnect, and Mellanox high-speed networking,
+many developers are getting started building GPU-accelerated applications that run on IBM POWER processors.
+The good news is that porting existing applications to this platform is easy.
+In fact, smooth sailing is already being reported by software development leaders such as
+Erik Lindahl, Professor of Biophysics at the Science for Life Laboratory, Stockholm University &amp;amp; KTH,
+developer of the GROMACS molecular dynamics package:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The combination of POWER8 CPUs &amp;amp; NVIDIA Tesla accelerators is amazing.
+It is the highest performance we have ever seen in individual cores,
+and the close integration with accelerators is outstanding for heterogeneous parallelization.
+Thanks to the little endian chip and standard CUDA environment it took us less than 24 hours to port and accelerate GROMACS.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

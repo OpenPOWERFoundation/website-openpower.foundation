@@ -1,0 +1,6 @@
+dn: cn=redflagsoftware,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: redflagsoftware
+description: Red Flag Software
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

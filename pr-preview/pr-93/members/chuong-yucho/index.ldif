@@ -1,0 +1,6 @@
+dn: cn=chuong-yucho,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: chuong-yucho
+description: Dr. Chuong-Yu Cho
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

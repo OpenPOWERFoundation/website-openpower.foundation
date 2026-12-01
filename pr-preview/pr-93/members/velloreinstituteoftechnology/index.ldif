@@ -1,0 +1,6 @@
+dn: cn=velloreinstituteoftechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: velloreinstituteoftechnology
+description: Vellore Institute of Technology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

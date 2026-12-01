@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Opencapi on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-93/tags/opencapi/</link><description>Recent content in Opencapi on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 15 Sep 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-93/tags/opencapi/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Introduces IBM Hardware and Software Contributions at OpenPOWER Summit 2020</title><link>/website-openpower.foundation/pr-preview/pr-93/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</link><pubDate>Tue, 15 Sep 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</guid><description>&lt;p&gt;Today at &lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;OpenPOWER Summit 2020&lt;/a&gt;, OpenPOWER Foundation announced two key technologies contributed by IBM to the open source community.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A2O POWER processor core, an out-of-order follow-up to the A2I core, and associated FPGA environment&lt;/li&gt;
+&lt;li&gt;Open Cognitive Environment (Open-CE), based on IBM’s PowerAI to enable improved consumability of AI and deep learning frameworks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The contributions follow the open sourcing of the &lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;POWER ISA and associated reference designs in August 2019&lt;/a&gt; and the &lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I POWER processor core in June 2020&lt;/a&gt;. They represent IBM’s continued commitment to fostering innovation around the POWER architecture from the OpenPOWER ecosystem.&lt;/p&gt;
+&lt;h2 id="a2o-open-sourced-for-enhanced-single-thread-performance"&gt;A2O open sourced for enhanced single-thread performance&lt;/h2&gt;
+&lt;p&gt;The A2O core is an out-of-order, multi-threaded, 64-bit POWER ISA core that was developed as a processor for customization and embedded use in system-on-chip (SoC) devices. It’s most suitable for single thread performance optimization. A follow-up to its parent high-streaming throughput A2I predecessor, it maintains the same modular design approach and fabric structure. The Auxiliary Execution Unit (AXU) is tightly-coupled to the core, enabling many possibilities for special-purpose designs for new markets tackling the challenges of modern workloads.&lt;/p&gt;
+&lt;p&gt;Speaking of the A2O at OpenPOWER Summit 2020, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;, President of the OpenPOWER Foundation and Director of POWER Open Hardware Business Development at IBM, said, “I’m excited to announce the opening of the out-of-order A2O core design. A2O provides enhanced single-thread performance and is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
+&lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is designed to make foundational AI and deep learning frameworks, libraries and tools like TensorFlow and PyTorch more accessible. Open-CE is a source-to-image project that provides a pre-integrated, multi-architectural set of recipes, build scripts, predefined kubernetes-native continuous integration pipeline code and cutting edge models for building a complete environment of packages and container images for AI development.&lt;/p&gt;
+&lt;p&gt;OpenPOWER member Oregon State University (OSU) also announced an intent to build and offer community binaries related to each tagged release of Open-CE in an effort to grow participation in the project and in the open source AI community as a whole. Community binaries will be offered through an easily consumable conda channel for multiple architectures, including powerpc little endian, both with and without NVIDIA CUDA support.&lt;/p&gt;
+&lt;p&gt;OSU has a longstanding commitment to support open source software. At the &lt;a href="https://osuosl.org/"&gt;OSU Open Source Lab&lt;/a&gt;, for example, researchers develop AI-based tools to answer scientific questions and challenges. Many of the research groups leverage multiple architectures to complete their work, and multi-architecture tools like PowerAI allow them to focus on research rather than software. Open sourcing this resource will make it more accessible and enable it to move at the pace of the research community which is critical to its continued success.&lt;/p&gt;
+&lt;p&gt;“We leverage PowerAI for all of our main AI tools across different architectures. These packages are optimized to take advantage of architecture-specific capabilities other generalized package sets cannot provide,” said &lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;, Assistant Director for Biocomputing at the Center for Genome Research and Biocomputing at Oregon State University. “We see a huge benefit in making this a community-managed resource under the new name Open-CE.”&lt;/p&gt;
+&lt;p&gt;Open-CE is available on GitHub at: &lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__github.com_open-2Dce&amp;amp;d=DwMFaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=5jc3gglf8uSAp74sMS-Yqw&amp;amp;m=KJweb9zWnaGInS4oMj5-BfBtCTXIPVv2-SrMcjpr60E&amp;amp;s=QPdWYqu8f2Rk52JUfMsJHycpMUbHAe2OMg4n7IfDeqc&amp;amp;e="&gt;https://github.com/open-ce&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="allan-cantle-shares-the-omi-advantage-as-new-opencapi-technical-director"&gt;Allan Cantle Shares the OMI Advantage as New OpenCAPI Technical Director&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/allan-cantle-666405/"&gt;Allan Cantle&lt;/a&gt;, CEO of Nallasway and recently appointed Technical Director and Board Advisor of &lt;a href="https://opencapi.org/"&gt;OpenCAPI Consortium&lt;/a&gt; also spoke at OpenPOWER Summit 2020. Cantle previously held positions as CTO of the ISI group within Molex and CEO and Founder of Nallatech. He also has experience with OpenPOWER Foundation as a member of the Board of Directors and Chair of the OpenPOWER Accelerator workgroup from 2016 - 2018.&lt;/p&gt;
+&lt;p&gt;“OpenCAPI is a clear leader with its ultra low latency implementation together with the complimentary Open Memory Interface (OMI),” said Cantle during his keynote at OpenPOWER Summit 2020. “OMI provides best in class memory bandwidth, together with depth, at the lowest possible cost when compared directly with native DDR4 DIMM and HBM Memories.&amp;quot;&lt;/p&gt;
+&lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and 116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE contributions, as well as other developments in the OpenPOWER ecosystem, &lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IBM Announces New Open Source Contributions at OpenPOWER Summit Europe 2019</title><link>/website-openpower.foundation/pr-preview/pr-93/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</link><pubDate>Wed, 22 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</guid><description>&lt;p&gt;By: Mendy Furmanek, Director, OpenPOWER Processor Enablement, IBM and President, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;2019 was an important year for the OpenPOWER Foundation - especially the second half of the year. In the course of a few months, our ecosystem became even more open and the POWER architecture became more accessible to all.&lt;/p&gt;
+&lt;p&gt;In August, IBM made a major announcement at OpenPOWER Summit North America by &lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;open-sourcing the POWER ISA&lt;/a&gt; as well as numerous key hardware reference designs. With these announcements, IBM became the only architecture with a stack that is entirely open system - from the foundation of the processor ISA through the software stack.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IBM-1.png" alt="IBM has a completely open system, from the processor ISA to the software stack."&gt;&lt;/p&gt;
+&lt;p&gt;With exploding amounts of data involved in modern workloads, we believe that open source hardware and an innovative ecosystem is key for the industry. So to lead the industry forward in that direction, we’ve continued to make additional contributions to the open source community.&lt;/p&gt;
+&lt;p&gt;Then, I announced two new contributions at OpenPOWER Summit Europe in October, both dealing with CAPI FlashGT and OpenCAPI technology.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;CAPI FlashGT - Accelerated NVMe Controller FPGA IP&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IBM-2.png" alt="CAPI FlashGT"&gt;CAPI Flash has already been available, but our open-sourcing of the FlashGT component makes the entire CAPI Flash stack completely open.&lt;/p&gt;
+&lt;p&gt;Each time an application runs a system call to the operating system, it adds latency - time and overhead in the kernel stack. FlashGT takes a portion of that process and moves it from software to hardware, so much of the kernel instructions and interface is not needed in the software stack. The end result is a faster and more efficient process - lower latency, higher bandwidth.&lt;/p&gt;
+&lt;p&gt;With a reduction of instructions running on the CPU / core, there can be a dramatic increase in CPU offload. Initial performance testing shows significant improvements:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;6x 4k random read IOPs per core&lt;/li&gt;
+&lt;li&gt;2.5x 4k random write IOPs per core&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;More information on &lt;a href="https://github.com/open-power/capi2-flashgt"&gt;CAPI FlashGT can be found here.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenCAPI Acceleration Framework (OC-Accel)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OC-Accel is the Integrated Development Environment (IDE) for creating application FPGA-based accelerators. Put simply, it enables virtual memory sharing among processors and OpenCAPI devices.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IBM-3.png" alt="OpenCAPI Acceleration Framework (OC-Accel)"&gt;&lt;/p&gt;
+&lt;p&gt;Numerous layers of logic are needed to create an OpenCAPI device, including physical, data link and transportation layers. These have been available previously. But our open-sourcing of the OC-Accel bridge makes everything needed for an OpenCAPI device available today.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IBM-4.png" alt="OpenCAPI Acceleration Framework (OC-Accel)"&gt;&lt;/p&gt;
+&lt;p&gt;OC-Accel includes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Hardware logic to hide the details of TLX protocol&lt;/li&gt;
+&lt;li&gt;Software libraries for application code to communicate with&lt;/li&gt;
+&lt;li&gt;Scripts and strategies to construct an FPGA project&lt;/li&gt;
+&lt;li&gt;Simulation environment&lt;/li&gt;
+&lt;li&gt;Workflow for coding, debugging, implementation and deployment&lt;/li&gt;
+&lt;li&gt;High level synthesis support&lt;/li&gt;
+&lt;li&gt;Examples and documents to get started&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;More information on &lt;a href="https://github.com/OpenCAPI/oc-accel"&gt;OC-Accel can be found here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Now in 2020, we are still at the beginning of our open source journey. When we look at the world today, we know that the only way for the industry to succeed is through open collaboration - a rising tide lifts all boats, as the saying goes. We’re proud to be part of the movement that is enabling the ecosystem to innovate more quickly with our IP and making great strides in computing. Thank you for being a part of the movement with us!&lt;/p&gt;
+&lt;p&gt;Please view my full session from OpenPOWER Summit Europe 2019 below.&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>2019 OpenPOWER + OpenCAPI Heterogeneous Computing Design Contest</title><link>/website-openpower.foundation/pr-preview/pr-93/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</guid><description>&lt;p&gt;After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest, we&amp;rsquo;re excited to see its return in 2019! Groups from research institutions or universities in China are welcome to apply. You can find more information on the contest from our OpenPOWER ecosystem friends in China below. Good luck to all of the participants!&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/KV-English-1024x556.jpg" alt=""&gt;&lt;/p&gt;
+&lt;h1 id="2019-openpower--opencapi异构计算大赛"&gt;2019 OpenPOWER + OpenCAPI异构计算大赛&lt;/h1&gt;
+&lt;p&gt;人工智能、物联网、深度学习、人脸识别、无人驾驶……&lt;/p&gt;
+&lt;p&gt;耳熟能详的词汇背后，隐藏着怎样的技术？&lt;/p&gt;
+&lt;p&gt;丰富的应用、便捷的生活&lt;/p&gt;
+&lt;p&gt;身处全民数字化时代的你，是否想过&lt;/p&gt;
+&lt;p&gt;是什么在支持着我们？&lt;/p&gt;
+&lt;p&gt;在这一切的背后都离不开大量提供强劲计算能力的服务器以及被日益关注的异构计算。&lt;/p&gt;
+&lt;p&gt;在OpenPOWER服务器系统上实现异构计算，利用CAPI接口连接FPGA，设计硬件加速器，可以显著提升系统性能，&lt;/p&gt;
+&lt;p&gt;打破计算和数据传输的瓶颈，降低机器的购置和运维成本，实现异构计算的各种可能。&lt;/p&gt;
+&lt;p&gt;回顾2018 OpenPOWER/CAPI + OpenCAPI异构计算大赛，&lt;/p&gt;
+&lt;p&gt;来自17所高校的27支代表队伍报名参加比赛！&lt;/p&gt;
+&lt;p&gt;经过3个月的实际开发、调试、测试和调优，&lt;/p&gt;
+&lt;p&gt;成功开发出基于CAPI/OpenCAPI的设计原型，实践异构计算。&lt;/p&gt;
+&lt;p&gt;他们出色的学习及开发能力让我们相信他们可以逐渐成长为科技创新的中坚力量！&lt;/p&gt;
+&lt;p&gt;而今年，&lt;/p&gt;
+&lt;p&gt;打破藩篱，引领加速，&lt;/p&gt;
+&lt;p&gt;你准备好了吗？&lt;/p&gt;
+&lt;h2 id="大赛介绍"&gt;大赛介绍&lt;/h2&gt;
+&lt;p&gt;2019 OpenPOWER + OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中国承办，浪潮商用机器有限公司协办，多家OpenPOWER基金会成员支持，旨在鼓励大学和科研机构了解和实践异构计算，利用OpenPOWER系统上FPGA异构计算的先进技术，开拓视野、积极创新、加速推动科技创新实际应用。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;参赛者将有机会与OpenPOWER基金会多家会员合作，在先进的OpenPOWER系统平台上实践开发，感受专业领域的开发环境和方法学，并获得企业导师一对一技术指导。获奖学生除了获取奖金之外，还有机会成为IBM的实习生以及工作优先录取的机会！&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;另外OpenPOWER基金会也欢迎高校加入成为学术/协会成员（无入会费用，详见：&lt;a href="https://openpowerfoundation.org/membership/levels/"&gt;https://openpowerfoundation.org/membership/levels/&lt;/a&gt;）。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;长按扫码报名及提交您的初赛方案&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;（报名及方案提交开放时间：2019.9.24-2019.10.25）&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;h2 id="大赛主体单位"&gt;大赛主体单位&lt;/h2&gt;
+&lt;p&gt;【主办单位】&lt;/p&gt;
+&lt;p&gt;OpenPOWER基金会&lt;/p&gt;
+&lt;p&gt;OpenCAPI联盟&lt;/p&gt;
+&lt;p&gt;【承办单位】&lt;/p&gt;
+&lt;p&gt;IBM中国&lt;/p&gt;
+&lt;p&gt;【协办单位】&lt;/p&gt;
+&lt;p&gt;浪潮商用机器有限公司&lt;/p&gt;
+&lt;p&gt;【合作单位】&lt;/p&gt;
+&lt;p&gt;Alpha Data&lt;/p&gt;
+&lt;p&gt;联捷科技（CT-Accel）&lt;/p&gt;
+&lt;p&gt;北京迈络思科技有限公司（Mellanox）&lt;/p&gt;
+&lt;p&gt;赛灵思电子科技（上海）有限公司（Xilinx）&lt;/p&gt;
+&lt;h2 id="竞赛背景"&gt;竞赛背景&lt;/h2&gt;
+&lt;p&gt;异构计算（Heterogeneous Computing）是指使用一种以上处理器的系统。这种多核心的系统不仅通过增加处理器内核提升性能，还纳入专门的处理能力，例如GPU或FPGA来应对特定的任务。&lt;/p&gt;
+&lt;p&gt;近年来，随着硅芯片逼近物理和经济成本上的极限，摩尔定律已趋近失效。但与之相对的却是，互联网的蓬勃发展、信息量爆炸式增长以及AI技术研究和应用普及，都对计算能力的要求变的更高。而异构计算，将关注点不仅局限在CPU性能的提升，而是打破CPU和外围设备间数据传输的瓶颈，让更多的硬件设备参与计算，如用专用硬件完成密集计算或者外设管理等，从而显著提高系统性能。毫无疑问，异构计算是提高计算力的主流方向。&lt;/p&gt;
+&lt;p&gt;参加OpenCAPI异构计算设计大赛，不仅可以了解当今处理器和系统硬件上最领先的技术，更可以成为把您的聪明才智孵化成某项突破性研究或应用的起点。&lt;/p&gt;
+&lt;h2 id="竞赛对象"&gt;竞赛对象&lt;/h2&gt;
+&lt;p&gt;参赛对象为国内任何对大赛有兴趣的大学或研究机构。大赛以学校为单位组织报名，比赛形式为团体赛。具体要求如下：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;每支队伍由一名以上学生及一位指导老师组成。指导老师是参赛队所属高校的正式教师，一位老师可以指导多支参赛队&lt;/li&gt;
+&lt;li&gt;允许一个学校有多只代表队&lt;/li&gt;
+&lt;li&gt;报名时应具备在校学籍&lt;/li&gt;
+&lt;li&gt;参赛队员应保证报名信息准确有效&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="竞赛奖励"&gt;竞赛奖励&lt;/h2&gt;
+&lt;p&gt;初赛入围的10支参赛队将进入复赛。复赛设立一、二、三等奖及鼓励奖。奖金如下（税前金额）：&lt;/p&gt;
+&lt;p&gt;一等奖   1支团队  奖金人民币2.5万元&lt;/p&gt;
+&lt;p&gt;二等奖   1支团队  奖金人民币2万元&lt;/p&gt;
+&lt;p&gt;三等奖   1支团队  奖金人民币 1.5万元&lt;/p&gt;
+&lt;p&gt;鼓励奖   进入复赛的其他7支队伍 奖金人民币5千元&lt;/p&gt;
+&lt;h2 id="赛程和赛制"&gt;赛程和赛制&lt;/h2&gt;
+&lt;p&gt;本次竞赛分初赛和复赛两个阶段。初赛采用网上评审方式，复赛采用公开项目答辩的评审方式。 赛程安排如下：&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td width="88"&gt;赛程&lt;/td&gt;&lt;td width="205"&gt;时间&lt;/td&gt;&lt;td width="293"&gt;内容&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td rowspan="3" width="88"&gt;初赛&lt;/td&gt;&lt;td width="205"&gt;9/24-10/25&lt;/td&gt;&lt;td width="293"&gt;初赛方案设计及提交&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;10/26-11/06&lt;/td&gt;&lt;td width="293"&gt;初赛专家评审&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;11/07&lt;/td&gt;&lt;td width="293"&gt;公布复赛入围的10支团队的名单&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td rowspan="3" width="88"&gt;复赛&lt;/td&gt;&lt;td width="205"&gt;11/08-03/06/2020&lt;/td&gt;&lt;td width="293"&gt;复赛作品开发及提交&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;03/07/2020-03/14/2020&lt;/td&gt;&lt;td width="293"&gt;复赛专家评审&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;03/18/2020&lt;/td&gt;&lt;td width="293"&gt;复赛答辩及颁奖典礼&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;**初赛：**参赛队选择可被加速的应用场景，构思系统设计。提出具有创新想法的设计方案。&lt;/p&gt;
+&lt;p&gt;以下几类供参考，并无限制：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;解决计算能力瓶颈：大规模并行数据处理能力可以应用于神经网络，图像视频，密码学，网络安全，数据库、以及广泛领域中的数据计算（金融，地质，生物、材料、物理等）。&lt;/li&gt;
+&lt;li&gt;解决数据传输瓶颈：超高的数据传输带宽可以应用于网络传输，定义更灵活的数据存储方式，并且利用FPGA在数据传输过程中顺便进行数据处理，极大地减轻服务器端的CPU压力。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;IBM资深专家指导参赛团队结合研究领域，选择应用场景。各团队构思系统设计，进行可行性分析，划分算法流程，软硬件分配，估算带宽，计算密度和效率。在这一阶段，只需以书面报告形式提交方案构想，即提交架构设计和性能预测分析报告。&lt;/p&gt;
+&lt;p&gt;**复赛：**参赛队和IBM资深专家一起审阅系统设计，并进入具体开发阶段。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;开发环境为主办单位和合作单位提供，包括OpenPOWER服务器和支持CAPI接口的FPGA板卡搭建的远程环境。主要工作包括软件/硬件开发、调试、记录和分析测试结果。&lt;/li&gt;
+&lt;li&gt;具体开发过程中，企业导师一对一辅导，协助参赛者把设计实现成原型。复赛作品要求以论文形式提交原型开发报告和分析测试结果。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;详细的提交内容以及方式，将在后续的竞赛过程中发布，以大赛主办方发布的最新内容为准。&lt;/p&gt;
+&lt;h2 id="更多详情"&gt;更多详情&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;CAPI和OpenCAPI&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;CAPI的全称是Coherent Acceleration Processor Interface，它是允许外部设备（I/O Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现场可编程门阵列硬件，它有令人惊叹的并行处理能力并完全可以自由定制，但它连在系统中时，仍然是个外部设备。它要参与到异构计算中，和CPU协同工作，不能共享内存怎么行呢？从技术上看，用CAPI接口连接FPGA作为异构计算平台有以下好处：&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;它是带一致性的加速接口，FPGA可以直接像CPU一样直接访问内存。避免软硬件协同设计中的地址转换操作，大大简化编程思路，进而降低研发开销，缩短开发周期。&lt;/li&gt;
+&lt;li&gt;主机端程序完全工作在用户态，无须编写PCIE设备驱动程序。&lt;/li&gt;
+&lt;li&gt;FPGA作为I/O设备，和主机通讯的延时更短。&lt;/li&gt;
+&lt;li&gt;在FPGA处理能力增加的场景下，带宽瓶颈日益凸显。它是业内最领先的PCIE Gen4 (16Gbps) 和OpenCAPI (25Gbps) 通道，妥妥的大带宽！&lt;/li&gt;
+&lt;li&gt;OpenCAPI还支持I/O通道的内存扩展，由此探索存储级内存（SCM）对大数据应用的加速。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;OpenCAPI是独立的标准化组织（&lt;a href="http://www.opencapi.org"&gt;www.opencapi.org&lt;/a&gt;），它将新一代CAPI技术规范开放出来，致力于推动高速硬件接口设计全面进入带内存一致性的时代，顺应异构计算的潮流，并为之提供了坚实的技术支撑。OpenCAPI首先在Power9发布，搭载Power9和OpenPOWER9服务器，但它的设计特性并没有绑定在Power架构上，完全可以嵌入其它种类的处理器架构。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Power Systems和OpenPOWER&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;2013年IBM开放Power服务器架构，成立OpenPOWER基金会(&lt;a href="https://openpowerfoundation.org/"&gt;https://openpowerfoundation.org/&lt;/a&gt;)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于 Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express 4.0、新一代NVIDIA NVLink及OpenCAPI的处理器，基于该处理器的系统可以大幅提升Chainer、TensorFlow及Caffe等各大人工智能框架的性能，并加速Kinetica等数据库。提供超越过往所有设计的高速信号总线带宽。如此一来，数据科学家能够实现以更快的速度构建包括科研范畴的深度学习洞察、实时欺诈检测和信用风险分析等范围的应用。POWER9是美国能源部Summit及Sierra超级计算机的核心，这两台超级计算机是当今世界上性能最强的数据密集型超级计算机。&lt;/p&gt;</description></item><item><title>OpenCAPI POWER Platform Architecture Guide</title><link>/website-openpower.foundation/pr-preview/pr-93/specifications/ocpa/</link><pubDate>Fri, 18 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/specifications/ocpa/</guid><description>&lt;p&gt;The OpenCAPI POWER Platform Architecture (OCPA) defines an accelerator interface structure for
+coherently attaching accelerators to the IBM Power Systems™ using an OpenCAPI Physical Link.
+The intent is to allow implementation of a wide range of accelerators to optimally address many different market segments.
+The target audience is firmware and operating system developers.&lt;/p&gt;</description></item><item><title>Advanced Accelerator Adapter 25Gbps I/O Compliance Specification</title><link>/website-openpower.foundation/pr-preview/pr-93/compliance/advancedacceleratoradapter/</link><pubDate>Mon, 05 Nov 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/compliance/advancedacceleratoradapter/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Advanced Accelerator Adapter Compliance 25Gbps I/O Test Harness and Test Suite specification is
+to provide the test suite requirements to demonstrate OpenPOWER Advanced Accelerator Adapter 25G I/O compliance for POWER9™ systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the following specification :
+OpenPOWER Advanced Accelerator Adapter Electro-Mechanical Specification
+which describes electro-mechanical specification for advanced accelerator adapters within the OpenPOWER ecosystem supported by IBM POWER9.&lt;/p&gt;
+&lt;p&gt;There are two accelerator approaches for the 25Gbit/sec interface and
+the compliance for each approach is defined in this document.
+The first approach is a Mezzanine Adapter Card which is attached to the system planar via two connectors.
+The Mezzanine Adapter Card for OpenPOWER systems based on the POWER9 processor attaches to the 25Gbit/sec interface native to
+the POWER9 and plugs into the mezzanine card connectors.&lt;/p&gt;
+&lt;p&gt;The second approach is a Cabled Interface Extension to an adapter card.
+It uses a PCIe card as an example but the cabled extension does not require the adapter card be PCIe.
+POWER9 platforms support the optional cabling of the 25Gbit/sec Advanced Accelerator Interface to
+the advanced accelerator adapter in a riser card plugged into a PCIe slot in the same system.
+In addition, the adapter could be located in different drawer of the rack.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:openpower-25gio-thts@mailinglist.openpowerfoundation.org"&gt;openpower-25gio-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Alpha Data ADM-PCIE-9V3</title><link>/website-openpower.foundation/pr-preview/pr-93/ready/alphadataadmpcie9v3/</link><pubDate>Mon, 24 Sep 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/ready/alphadataadmpcie9v3/</guid><description>&lt;p&gt;The ADM-PCIE-9V3 is a half-length, low profile, PCI Express Add-In Card featuring the powerful and efficient Xilinx Virtex UltraScale Plus VU3P-2 FPGA.&lt;/p&gt;
+&lt;p&gt;The ADM-PCIE-9V3 features a 16 lane PCIe Gen3 or 8 lane Gen4 capable interface, which allows for maximum data throughput.
+The ADM-PCIE-9V3 is equipped with front IO via 2x QSFP28 sockets, each supporting one 100GbE or four 25GbE interfaces.
+Full profile card slots can also support two additional 100GbE interfaces via Samtec FireFly® modules,
+allowing this board to become a massive network device with 4x 100GbE ports.
+The board also includes two 1G x72 DDR4-2400 ECC memory banks each provide 8GiB of on-board DDR4-2400 memory (72 bits wide).
+System monitoring of temperature, voltage, and current gives developers accurate feedback of power utilization for their designs.
+An optional Board Support Package (BSP) with example FPGA designs, application software, mature Application Programming Interface (API) and
+driver support for MS Windows and Linux is available.
+The ADC-PCIE-9V3 comes with low-profile and full-height front brackets (low-profile bracket fitted as standard) and
+an optional blower for low air-flow systems.&lt;/p&gt;</description></item><item><title>Advanced Accelerator Adapter Electro-Mechanical Specification</title><link>/website-openpower.foundation/pr-preview/pr-93/specifications/advancedacceleratoradapter/</link><pubDate>Wed, 17 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/specifications/advancedacceleratoradapter/</guid><description>&lt;p&gt;The Advanced Accelerator Adapter Electro-Mechanical Specification defines an electro-mechanical specification for
+advanced accelerator adapters within the OpenPOWER eco-system supported by IBM® POWER9™.
+POWER9 modules present a 25Gbps interface organized into groups of 8 bit-lanes.
+Innovation within the community is encouraged for systems that support accelerated computing and
+the accelerator adapters needed to make heterogeneous / accelerated computing solutions available to the market.&lt;/p&gt;
+&lt;p&gt;This specification defines two accelerator approaches.
+The first approach is a mezzanine card attached to the system planar via two connectors.
+This approach is defined in Part I: Mezzanine Adapter Card.&lt;/p&gt;
+&lt;p&gt;The second approach is via cable and is defined in Cabled Interface Extension.
+While the accelerator card form factor is not defined in this specification Part II : Cabled Interface Extension assumes a PCIe® card for illustration.&lt;/p&gt;
+&lt;p&gt;The electrical characteristics of the 25Gbps channel are defined in Part III: 25 Gbit/sec Electrical Channel.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Workgroup Specification work product owned by the 25G IO Interoperability Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Document Development Guide version 1.1.0.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org"&gt;25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Scaling-up Apache Spark</title><link>/website-openpower.foundation/pr-preview/pr-93/blog/scaling-apache-spark/</link><pubDate>Wed, 06 Dec 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/blog/scaling-apache-spark/</guid><description>&lt;p&gt;&lt;strong&gt;By Ahsan Javed Awan, Research Associate, Imperial College London&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;I recently completed my doctoral thesis, in which I characterize the performance of in-memory data analytics with Apache Spark on scale-up servers.&lt;/p&gt;
+&lt;p&gt;The sheer increase in the volume of data over the last decade has triggered research in cluster computing frameworks that enable web enterprises to extract big insights from big data. While Apache Spark defines the state of the art in big data analytics platforms for exploiting data-flow and in-memory computing and for exhibiting superior scale-out performance on the commodity machines, little effort has been devoted to understanding the performance of in-memory data analytics with Spark on modern scale-up servers.&lt;/p&gt;
+&lt;p&gt;Scale-out big data processing frameworks fail to fully exploit the potential of modern off-the-shelf commodity machines (scale-up servers) and require modern servers to be augmented with programmable accelerators near-memory and near-storage.&lt;/p&gt;
+&lt;h2 id="the-practicalities-of-near-data-accelerators-augmented-scale-up-servers-for-in-memory-data-analytics"&gt;&lt;strong&gt;The Practicalities of Near Data Accelerators Augmented Scale-up Servers for In-Memory Data Analytics&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Traditionally, cluster computing frameworks like Apache Flink, Apache Spark and Apache Storm are being increasingly used to run real-time streaming analytics. These frameworks have been designed to use the cluster of commodity machines. Keeping in view the poor multi-core scalability of such frameworks, we hypothesize that scale-up machines augmented with coherently attached FPGA can deliver enhanced performance for in-memory big data analytics.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;h3 id="high-level-design"&gt;&lt;strong&gt;High level design&lt;/strong&gt;&lt;/h3&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The figure below shows our high-level solution. The naive approach of offloading the hot-spot functions identified by profiler like Intel Vtune does not work here, as our profiling experience with Apache Spark and Apache Flink reveals, there is no single hot-spot function that contributes to more than 50% of the total execution time, and instead there are different hot-spot functions, each contributing up to 10-15% of the total execution time.&lt;/p&gt;
+&lt;p&gt;Other ways of accelerating big data processing frameworks like Apache Spark are offloading the tasks or offloading the entire algorithm. By comparing previous studies, we find that offloading the entire algorithm incurs less JVM-FPGA communication overhead than offloading the individual tasks. Thus, we choose offloading the entire algorithm outside the Spark-framework, even though the algorithm is still written following the MapReduce programming model. The mapping decisions between CPU and FPGA are taken outside the JVM.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;h3 id="capi-specific-optimization"&gt;&lt;strong&gt;CAPI specific optimization&lt;/strong&gt;&lt;/h3&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;CAPI allows to couple the hardware and software threads in a very fine-grained manner. Shared virtual memory is the key innovation of the OpenCL standard and allow host and device platforms to operate on shared data-structures using the same virtual address space. We pass the pointers to the CAPI accelerators to read the data directly from the Java heap, which removes the overhead of pinned buffers on host memory. Due to CAPI, the accelerators have access to the whole system memory of TB scale and thus accelerators can work on big data sets.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;h3 id="hdl-vs-hll"&gt;&lt;strong&gt;HDL vs. HLL&lt;/strong&gt;&lt;/h3&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The main obstacle for the adoption of FPGAs in big data analytics frameworks is the high programming complexity of hardware description language (HDL). In recent years, there have been several efforts from the main FPGA and system vendors to allow users to program FPGA using high-level synthesis (HLS), like OpenCL or specific-domain languages like OpenSPL. Although HDLs can provide the higher speedup, the low programming complexity of HLL makes them very attractive in the big data community. We use SDSoC to generate the hardware accelerators.  With the support of OpenCAPI in SDAccel, it would even become easier to integrate customized hardware accelerators with the Power 9 processors.&lt;/p&gt;
+&lt;h2 id="contrasts-from-existing-literature"&gt;&lt;strong&gt;Contrasts from existing literature&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Our work differs from existing literature in five ways:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;We focus on hiding the data communication overhead by offloading the entire algorithm and exploiting data-reuse on the FPGA side. In our work, data is read from the Java heap for optimized C++ processing on the CPUs and hardware acceleration of the FPGAs and final results are copied back into Spark using memory mapped byte buffers.&lt;/li&gt;
+&lt;li&gt;We exploit CAPI to further reduce the communication cost.&lt;/li&gt;
+&lt;li&gt;We use co-processing on the CPUs as well as FPGA to finish all the map tasks as quickly as possible.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="recommendations-to-improve-performance-of-spark-on-a-scale-up-server"&gt;&lt;strong&gt;Recommendations to improve performance of Spark on a scale-up server&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Our work finds that performance bottlenecks in Spark workloads on a scale-up server are frequent data accesses to DRAM, thread level load imbalance, garbage collection overhead and wait time on file I/O. To improve the performance of Spark workloads on a scale-up server, we make the following recommendations:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Spark users should prefer DataFrames over RDDs while developing Spark applications and input data rates should be large enough for real-time streaming analytics to exhibit better instruction retirement.&lt;/li&gt;
+&lt;li&gt;Spark should be configured to use executors with memory size less than or equal to 32GB and restrict each executor to use NUMA local memory.&lt;/li&gt;
+&lt;li&gt;GC scheme should be matched to the workload.&lt;/li&gt;
+&lt;li&gt;Next-line L1-D and adjacent cache line L2 prefetchers should be turned off and DDR3 speed should be configured to 1333 MT/s.&lt;/li&gt;
+&lt;li&gt;Hyper-threading should be turned on, SMT-4 mode in Power 8/9 processors is a sweet spot for Spark workloads.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="future-work"&gt;&lt;strong&gt;Future Work:&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;The recently released IBM Power System AC922 features Power9, NVLink, PCIe-Gen4 and OpenCAPI. The seamless integration of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of scale-in clusters (fewer powerful nodes connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark MLlib on such systems.&lt;/p&gt;
+&lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;:&lt;/h2&gt;
+&lt;p&gt;Awan, A. J. (2017). &lt;em&gt;Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server&lt;/em&gt; (Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Server"&gt;https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Serv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities"&gt;https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
