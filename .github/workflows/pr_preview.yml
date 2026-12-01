@@ -36,7 +36,12 @@ jobs:
 
       - name: Install Dart Sass (latest)
         if: github.event.action != 'closed'
-        run: sudo snap install dart-sass
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       # The staging environment points the forms at an address that never
       # resolves, so a submission can't open a real ticket.

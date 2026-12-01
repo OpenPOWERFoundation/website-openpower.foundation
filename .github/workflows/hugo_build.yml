@@ -27,7 +27,12 @@ jobs:
           extended: true
 
       - name: Install Dart Sass (latest)
-        run: sudo snap install dart-sass
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - uses: actions/setup-node@v4
         with:
@@ -72,7 +77,13 @@ jobs:
           hugo-version: latest
           extended: true
 
-      - run: sudo snap install dart-sass
+      - name: Install Dart Sass (latest)
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       - uses: actions/setup-node@v4
         with:
