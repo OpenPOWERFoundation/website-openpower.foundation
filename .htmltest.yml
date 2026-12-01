@@ -22,5 +22,9 @@ IgnoreURLs:
   # icons are added.
   - '^/img/favicon\.png$'
   - '^/img/apple-touch-icon\.png$'
-  # Groups without a calendar.ics param render an empty, escaped URL.
-  - '#ZgotmplZ'
+  # About 165 images in old blog posts (WordPress thumbnails such as
+  # images/Wistron-logo-300x101.jpg) were never migrated and are not in the
+  # Wayback Machine either. Posts write them as "images/<name>" relative to the
+  # page, which can never resolve. Recovered images use "/images/<name>" and are
+  # still checked. Remove this once the remaining posts drop or replace them.
+  - "^images/"
