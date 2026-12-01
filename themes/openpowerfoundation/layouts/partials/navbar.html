@@ -10,21 +10,21 @@
 			<div class="header__menu-col col">
 				<div class="header__uppermenu d-flex flex-nowrap justify-content-center align-items-center">
 					<ul class="header__uppermenu d-lg-flex justify-content-end list-unstyled">
-					&nbsp;|&nbsp;
+					<li class="header__uppermenu-separator" aria-hidden="true">&nbsp;|&nbsp;</li>
 					{{ range .Site.Menus.discuss }}
 						<li><a href="{{ .URL }}"><div class="tooltip-wrapper"><i class="{{ .Pre }}"></i><div class="tooltip-text">{{ .Name }}</div></div></a></li>
 					{{ end }}
-					&nbsp;|&nbsp;
+					<li class="header__uppermenu-separator" aria-hidden="true">&nbsp;|&nbsp;</li>
 					{{ range .Site.Menus.code }}
 						<li><a href="{{ .URL }}"><div class="tooltip-wrapper"><i class="{{ .Pre }}"></i><div class="tooltip-text">{{ .Name }}</div></div></a></li>
 					{{ end }}
-					&nbsp;|&nbsp;
+					<li class="header__uppermenu-separator" aria-hidden="true">&nbsp;|&nbsp;</li>
 					{{ range .Site.Menus.social }}
 						<li><a href="{{ .URL }}"><div class="tooltip-wrapper"><i class="{{ .Pre }}"></i><div class="tooltip-text">{{ .Name }}</div></div></a></li>
 					{{ end }}
-					&nbsp;|&nbsp;
+					<li class="header__uppermenu-separator" aria-hidden="true">&nbsp;|&nbsp;</li>
 						<li><a href="{{ "/passport/" | relURL }}">Sign up for your OPF Passport</a></li>
-					&nbsp;|&nbsp;
+					<li class="header__uppermenu-separator" aria-hidden="true">&nbsp;|&nbsp;</li>
 					</ul>
 				</div>
 				<div class="header__menu-col-row">

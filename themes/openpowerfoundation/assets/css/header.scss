@@ -108,6 +108,12 @@ body {
 				margin-left: 0.25em;
 				margin-right: 0.25em;
 			}
+			// Separators are list items so the list stays valid, but keep the
+			// spacing they had as bare text.
+			.header__uppermenu-separator {
+				margin-left: 0;
+				margin-right: 0;
+			}
 			@media screen and (max-width: $lg) {
 				display: none;
 			}
