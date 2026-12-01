@@ -1,6 +1,6 @@
 ---
 title: Object Automation Software Solutions Pvt Ltd
-image: objectautomationsoftwaresolutions.jpg
+image: objectautomationsoftwaresolutions.webp
 country: India
 link: http://object-automation.com/
 level: silver
