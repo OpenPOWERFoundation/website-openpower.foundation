@@ -35,8 +35,8 @@
 						{{ if eq $memberstatus true }}
 							<div class="col-lg-{{ $col }} pt-2 pb-0 pb-lg-3">
 								<div class="box">
-									<a href="{{ .RelPermalink }}">
 									{{ if .Param "image" }}
+										<a href="{{ .RelPermalink }}">
 										{{ $imagename := .Param "image" }}
 										{{ $imagelocation := (printf "%s/%s" "images/members/" $imagename) }}
 										{{ $imageresource := resources.Get $imagelocation }}
