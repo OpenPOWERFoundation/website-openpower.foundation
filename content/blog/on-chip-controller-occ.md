@@ -23,4 +23,4 @@ Todd Rosedahl. IBM Chief Power/Thermal/Energy Management Engineer on POWER. Todd
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

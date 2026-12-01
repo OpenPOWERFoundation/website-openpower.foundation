@@ -7,7 +7,7 @@ categories:
 
 _By John Zannos, Chairman, OpenPOWER Foundation_
 
-![OpenPOWER_Summit2016_logo2](images/OpenPOWER_Summit2016_logo2-1024x370.jpg)
+![OpenPOWER_Summit2016_logo2](/images/OpenPOWER_Summit2016_logo2-1024x370.jpg)
 
 As we reach the pinnacle of our second [OpenPOWER Summit](https://openpowerfoundation.org/openpower-summit-2016/) in San Jose, I want to take a minute to recognize all of our members who have contributed to the momentum and growth we’ve seen since we gathered here last year for our inaugural event.
 

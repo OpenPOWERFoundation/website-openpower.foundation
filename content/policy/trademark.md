@@ -39,8 +39,8 @@ Your failure to adhere to the Trademark License Agreement and these Guidelines m
 3. **OpenPOWER Core Marks**
 
 - **List of Core Marks**. The following marks are referred to herein as the “**Core Marks**”:
-	- The following word marks (the “Core Word Marks”): {{< image src="policy/coretrademarks.png" >}}
-	- The following logo (the “Core Logo”): {{< image src="policy/corelogos.png" >}}
+	- The following word marks (the “Core Word Marks”): {{< image src="policy/coretrademarks.png" alt="The core word marks OPENPOWER and OpenPOWER with the registered trademark symbol" >}}
+	- The following logo (the “Core Logo”): {{< image src="policy/corelogos.png" alt="The OpenPOWER core logos: the color logo and the white-on-black logo" >}}
 - **Permitted Uses of Core Marks**. The Core Marks listed above may be used for the following purposes:
 	- Indicating your membership in the OpenPOWER Foundation if you are, in fact, a member in good standing of the Foundation; and
 	- Promoting events, contests, and industry activities—other than the sale of products or services—organized or sponsored

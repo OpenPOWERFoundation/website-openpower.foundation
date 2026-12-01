@@ -1,7 +1,7 @@
 ---
 title: Kyligence Enterprise
 vendor: Kyligence
-link: kyligence.io/enterprise/
+link: https://kyligence.io/enterprise/
 tags:
   - software
   - olap

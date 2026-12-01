@@ -34,7 +34,7 @@ Nimbix works to grow the Power ecosystem for application software and broaden th
 
 Leo will be part of the team instructing cloud development and porting to Power tracks at the Congress. "As an OpenPOWER Foundation member,” Leo said,, “I will be working with participants to get their applications running on Power in the cloud and providing them with tips and tools they can use to continue developing OpenPOWER applications post-conference.”
 
-\[caption id="attachment\_4790" align="aligncenter" width="880"\][![OpenPOWER Developer Congress](images/OPDC-Web-Banner.jpg)](https://openpowerfoundation.org/wp-content/uploads/2017/05/OPDC-Web-Banner.jpg) [Click here to register for the OpenPOWER Developer Congress](https://openpowerfoundation.org/openpower-developer-congress/) - May 22-25 in San Francisco.\[/caption\]
+\[caption id="attachment\_4790" align="aligncenter" width="880"\][![OpenPOWER Developer Congress](/images/OPDC-Web-Banner.jpg)](https://openpowerfoundation.org/wp-content/uploads/2017/05/OPDC-Web-Banner.jpg) [Click here to register for the OpenPOWER Developer Congress](https://openpowerfoundation.org/openpower-developer-congress/) - May 22-25 in San Francisco.\[/caption\]
 
 ## **Mellanox Educates on Caffe, Chainer, and TensorFlow**
 

@@ -49,4 +49,4 @@ In order to simplify programming and enable code portability, we define two SIMD
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind1_OPF2015_IBM_031315_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

@@ -7,7 +7,7 @@ categories:
 
 _By Alejandra Gando, Director of Communications, Yachay EP_
 
-![ibm_yachay1](images/IBM_Yachay1.jpg)
+![ibm_yachay1](/images/IBM_Yachay1.jpg)
 
 The pursuit of supercomputing represents a major step forward for Ecuador and Yachay EP, with IBM and OpenPOWER, is leading the way.
 

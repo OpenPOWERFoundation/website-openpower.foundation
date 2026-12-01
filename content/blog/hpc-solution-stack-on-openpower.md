@@ -21,7 +21,7 @@ As a brand new platform based on IBM POWER technology, the customer is asking if
 
 Our experience: This demo will show the capability of IBM OpenPOWER that can be the foundation of the complicated High Performance Computing complete solution. From the HPC cluster deployment, job scheduling, system management, application management to the science computing workloads on top of them, all these components can be well constructed on top of IBM OpenPOWER platform with good usability and performance. Also this demo shows the simplicity of migrating a complete x86 based HPC stack to the OpenPOWER platform.  In this demo, the Platform Cluster Manager (PCM) and xCat will serve as the deployment and management facilitators of the solution, the Platform HPC will be the total solution integrated with Platform LSF (Load Sharing Facility), Platform MPI, and other HPC related middleware, and two of the popular HPC applications will be demonstrated on this stack.
 
-[![Abstractimage1](images/Abstractimage1-300x269.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/01/Abstractimage1.jpg)
+[![Abstractimage1](/images/Abstractimage1-300x269.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/01/Abstractimage1.jpg)
 
 There are three steps in above:
 
@@ -43,4 +43,4 @@ Integration with other application in OpenPOWER environment
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

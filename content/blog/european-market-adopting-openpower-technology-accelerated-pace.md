@@ -78,4 +78,4 @@ Media Contact: Crystal Monahan Text100 for OpenPOWER Tel: +1 617.399.4921 Email:
 
 **ThinkParQ** "It is very important for our customers that BeeGFS delivers highest I/O performance and takes full advantage of the latest technologies,” said ThinkParQ CEO Sven Breuner. “The OpenPOWER platform comes with outstanding performance features and has a very promising roadmap, which make it an ideal basis for such demanding applications."
 
-![openpower_europe_slide-02_02-1](images/OpenPOWER_Europe_Slide-02_02-1.jpg)
+![openpower_europe_slide-02_02-1](/images/OpenPOWER_Europe_Slide-02_02-1.jpg)

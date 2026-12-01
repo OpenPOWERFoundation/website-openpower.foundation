@@ -1,0 +1,27 @@
+name: Markdownlint Check
+
+# Advisory for now: existing content does not pass yet, so failures are shown
+# but do not block a merge. Remove continue-on-error once the content is clean.
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+# The checks only read the repository
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Markdownlint Check
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          config: "./.markdownlint.yaml"
+          globs: |
+            **/*.md
+            !themes/**
+            !node_modules/**

@@ -42,4 +42,4 @@ The OpenPOWER Foundation is an open technical community based on the POWER archi
 - OpenPOWER thrives as an open development community
 - Founded December 2013 by Google, NVIDIA, Tyan, Mellanox and IBM, the organization has grown to more than 100 members worldwide from all sectors of the data center ecosystem at large. For more information, visit [www.openpowerfoundation.org](http://www.openpowerfoundation.org) 
 
-**Media Contact:** Kristin Bryson OpenPOWER Media Relations Office: [914-766-4221](tel:914-766-4221) Cell: [203-241-9190](tel:203-241-9190) Email: [kabryson@us.ibm.com](mailto:kabryson@us.ibm.com)
+**Media Contact:** Kristin Bryson OpenPOWER Media Relations Office: <a href="tel:914-766-4221">914-766-4221</a> Cell: <a href="tel:203-241-9190">203-241-9190</a> Email: [kabryson@us.ibm.com](mailto:kabryson@us.ibm.com)

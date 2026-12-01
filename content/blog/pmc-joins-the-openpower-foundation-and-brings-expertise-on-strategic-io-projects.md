@@ -32,4 +32,4 @@ PMC (Nasdaq:PMCS) is the semiconductor and software solutions innovator transfor
 
 Source: PMC-Sierra, Inc.
 
-PMC-Sierra, Inc. Kim Mason Communications Manager, PMC [+1 604-415-6239](tel:%2B1%20604-415-6239) [kim.mason@pmcs.com](mailto:kim.mason@pmcs.com) or US Editorial: Sarmishta Ramesh [+1 303-296-4423](tel:%2B1%20303-296-4423) [pmcogilvy@ogilvy.com](mailto:pmcogilvy@ogilvy.com)
+PMC-Sierra, Inc. Kim Mason Communications Manager, PMC <a href="tel:%2B1%20604-415-6239">+1 604-415-6239</a> [kim.mason@pmcs.com](mailto:kim.mason@pmcs.com) or US Editorial: Sarmishta Ramesh <a href="tel:%2B1%20303-296-4423">+1 303-296-4423</a> [pmcogilvy@ogilvy.com](mailto:pmcogilvy@ogilvy.com)

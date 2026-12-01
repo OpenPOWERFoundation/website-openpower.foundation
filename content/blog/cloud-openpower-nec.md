@@ -17,7 +17,7 @@ Since the fabric is [ExpEther](http://www.expether.org/index.html), open standar
 
 The figure shown below is the RD computing platform at Osaka University. In use since 2013, it provides GPU computing power for university students and researchers at Osaka University and other universities throughout Japan.
 
-![NEC RDCP 1](images/NEC-RDCP-1-1024x469.png)
+![NEC RDCP 1](/images/NEC-RDCP-1-1024x469.png)
 
 The most differentiating point of the system is that the computing resource are custom-configured by attaching necessary devices in the standard PCIe level, meaning you can scale up the performance of a certain function by attaching PCIe standard devices without any modification of software or hardware.
 
@@ -25,7 +25,7 @@ For example, if you need the processing power of four GPUs for machine learning,
 
 ## [ExpEther Technology](https://openpowerfoundation.org/blogs/nec-acceleration-for-power/)
 
-![nec rdcp 2](images/nec-rdcp-2-1024x414.png)
+![nec rdcp 2](/images/nec-rdcp-2-1024x414.png)
 
 From the software view, Ethernet is transparent. Therefore the combination of the ExpEther engine chip and Ethernet is equivalent to a single hop PCIe standard switch, even if multiple Ethernet switches exist in the network. By adopting this distributed switch architecture, the system can extend the connection distance to a few kilometers and thousands of port counts. And it is still just a standard PCI Express switch, so the customer can reutilize vast assets of PCIe hardware and software without any modification.
 
@@ -35,17 +35,17 @@ By using ExpEther technology as a fabric for interconnects, a RD computing syste
 
 We have made an experimental set up with Tyan POWERR8 Server, Habanero, and ExpEther. The 40G ExpEther HBA is mounted into the POWER8 Server, with a NVIDIA K80 GPU and a SSD in remote locations connected through a standard 40GbE Mellanox switch.
 
-![nec rdcp 3](images/nec-rdcp-3-1024x619.png)
+![nec rdcp 3](/images/nec-rdcp-3-1024x619.png)
 
 We measured the GPU performance by using CUDA N-Body. The figure below shows that we can get comparable performance with ExpEther to the K80 directly inserted in the PCIe slot inside the server. This is because the most of the simulation process has been executed in the GPUs without interaction to the host node and other GPUs. Of course, results may vary depending on the workload.
 
-![nec rdcp 4](images/nec-rdcp-4-1024x590.png)
+![nec rdcp 4](/images/nec-rdcp-4-1024x590.png)
 
 As for the remotely mounted SSD, we saw about 463K IOPS in FIO benchmark testing (Random 4KB Read). This IOPS performance value is almost the same as the local mounted SSD, meaning that there is no performance degradation in the SSD Read.
 
-![nec rdcp 5](images/nec-rdcp-5.jpg)
+![nec rdcp 5](/images/nec-rdcp-5.jpg)
 
-![nec rdcp 6](images/nec-rdcp-6-1024x652.png)
+![nec rdcp 6](/images/nec-rdcp-6-1024x652.png)
 
 Conclusion
 

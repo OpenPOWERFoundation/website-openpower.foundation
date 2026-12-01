@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-By Michael Gschwind, STSM & Senior Manager, System Architecture, IBM [![33601413](images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2014/08/33601413.jpg)
+By Michael Gschwind, STSM & Senior Manager, System Architecture, IBM [![33601413](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2014/08/33601413.jpg)
 
 Later today at [HOT CHIPS](http://www.hotchips.org/) a leading semiconductor conference, I will be providing an update on IBM’s POWER8 processor and how, through the [OpenPOWER Foundation](http://www.openpowerfoundation.org/), we are making great strides opening the processor up not just from a hardware perspective, but also at the software level.
 

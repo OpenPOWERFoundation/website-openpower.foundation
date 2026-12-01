@@ -25,4 +25,4 @@ Chandler has taken the lead on all IBM POWER related projects within Rice’s R
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Wilkerson-Chandler_OPFS2015_RiceUniversity_031115_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

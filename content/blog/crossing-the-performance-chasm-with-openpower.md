@@ -29,4 +29,4 @@ _Sponsored by IBM_ **Srini Chari, Ph.D., MBA** [**chari@cabotpartners.com**](mai
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Chari-Srini_OPFS2015_IBMCabotPartners_031315_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

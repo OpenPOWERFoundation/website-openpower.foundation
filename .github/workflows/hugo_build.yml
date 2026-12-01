@@ -1,0 +1,111 @@
+name: Hugo Build Check
+
+# Builds the site, then checks internal links and assets (htmltest) and runs a
+# WCAG 2.1 AA accessibility scan (pa11y-ci) against the built output.
+# Required checks: the build and htmltest steps. The accessibility scan is
+# advisory until the existing pages pass.
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+# The checks only read the repository
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build, link check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # enableGitInfo reads each page's history
+
+      # The theme needs Hugo 0.158 or newer and compiles its SCSS through an
+      # external Dart Sass binary, so CI builds with the latest of both.
+      - name: Install Hugo (latest)
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+
+      - name: Install Dart Sass (latest)
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: Install npm dependencies
+        run: npm ci
+
+      # The staging environment turns off the real form endpoint
+      - name: Build site
+        run: hugo --minify --cleanDestinationDir --printPathWarnings --environment staging
+
+      - name: Install htmltest
+        run: curl -s https://htmltest.wjdp.uk | bash -s -- -b ./bin
+
+      - name: Check internal links and assets (htmltest)
+        run: ./bin/htmltest -c .htmltest.yml
+
+      # Every alias stub must land on a real page (no chains/loops).
+      - name: Check alias redirects
+        run: python3 scripts/check-aliases.py public
+
+      - name: Upload built site
+        uses: actions/upload-artifact@v4
+        with:
+          name: public
+          path: public
+          retention-days: 7
+
+  accessibility:
+    name: Accessibility scan (advisory)
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+
+      - name: Install Dart Sass (latest)
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      - run: hugo --minify --environment staging
+
+      - name: Serve built site
+        run: |
+          python3 -m http.server 8080 --directory public &
+          for i in $(seq 1 20); do
+            curl -fs http://localhost:8080/ > /dev/null && break
+            sleep 0.5
+          done
+
+      # WCAG 2.1 AA, see .pa11yci.js for the ignored widgets
+      - name: Accessibility scan (pa11y-ci, WCAG 2.1 AA)
+        run: npx pa11y-ci --config .pa11yci.js

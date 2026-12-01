@@ -25,4 +25,4 @@ So to those who are attending, welcome! I look forward to seeing you here in San
 
 Yours in collaboration, _Gordon_
 
-![OpenPOWER-summit-infographic-v4.5](images/OpenPOWER-summit-infographic-v4.5.jpg)
+![OpenPOWER-summit-infographic-v4.5](/images/OpenPOWER-summit-infographic-v4.5.jpg)

@@ -11,7 +11,7 @@ _By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM S
 
 I am pleased to announce that several major deep learning frameworks are **[now available](http://ibm.co/1YpWn5h)** on OpenPOWER as software "distros" (distributions) that are easily installable using the Ubuntu system installer.
 
-![open key new 5](images/open-key-new-5.jpg)
+![open key new 5](/images/open-key-new-5.jpg)
 
 As evidenced by new deep learning announcements and use cases from IBM Power Systems users like [University of Maryland Baltimore County](http://www.techtimes.com/articles/157356/20160510/umbc-ibm-collaborate-cybersecurity.htm), [the University of Illinois](http://www.zdnet.com/article/ibm-is-building-a-cognitive-computing-research-center-with-the-university-of-illinois/), and the [STFC-Hartree Centre](http://insidehpc.com/2015/06/uk-hartree-center-partners-with-ibm-on-big-data/), OpenPOWER is fast emerging as the premier platform for cognitive computing.
 
@@ -45,4 +45,4 @@ Contact me at [mkg@us.ibm.com](mailto:mkg@us.ibm.com) to get started with an eva
 
 * * *
 
-[![](images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr. Michael Gschwind is Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development of hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical leader for IBM's key transformational initiatives, leading the development of the OpenPOWER Hardware Architecture as well as the software interfaces of the OpenPOWER Software Ecosystem. In previous assignments, he was a chief architect for Blue Gene, POWER8, POWER7, and Cell BE. Dr. Gschwind is a Fellow of the IEEE, an IBM Master Inventor and a Member of the IBM Academy of Technology._
+[![](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr. Michael Gschwind is Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development of hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical leader for IBM's key transformational initiatives, leading the development of the OpenPOWER Hardware Architecture as well as the software interfaces of the OpenPOWER Software Ecosystem. In previous assignments, he was a chief architect for Blue Gene, POWER8, POWER7, and Cell BE. Dr. Gschwind is a Fellow of the IEEE, an IBM Master Inventor and a Member of the IBM Academy of Technology._

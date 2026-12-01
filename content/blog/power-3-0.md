@@ -12,7 +12,7 @@ _By Michael Gschwind, Chief Architect & Senior Manager, Power System Architectu
 
 I am excited to announce the availability of the next generation of the Power Architecture, ushering in a new era for systems. The new [Power Instruction Set Architecture 3.0](http://ibm.co/1SyPMlO) (Power ISA 3.0) marks the first generation of architecture developed and released since the creation of the OpenPOWER Foundation, building upon and sustaining the growth of the Foundation’s open ecosystem of collaborative innovation.
 
-![OpenPOWER_Summit2016_logo2](images/OpenPOWER_Summit2016_logo2-1024x370.jpg)
+![OpenPOWER_Summit2016_logo2](/images/OpenPOWER_Summit2016_logo2-1024x370.jpg)
 
 The Power ISA 3.0 architecture reflects the values of our open ecosystem, enhancing the platform by continuing the evolution of the RISC ISA concepts pioneered by the Power Architecture to deliver high-performance scalable systems optimized around workload needs. The new architecture specification include enhancements such as:
 
@@ -34,4 +34,4 @@ To learn more about the Power Instruction Set Architecture, read the full descri
 
 * * *
 
-[![mkg](images/mkg.jpeg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Michael Gschwind is a Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group.   He was also a Chief Architect responsible for creating the little-endian Power software environment which forms the foundation of the OpenPOWER ecosystem and the software environment for the Cell SPE, the first general purpose programmable accelerator. Dr. Gschwind is an IBM Master Inventor, a member of the IBM Academy and a Fellow of the IEEE._
+[![mkg](/images/mkg.jpeg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Michael Gschwind is a Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group.   He was also a Chief Architect responsible for creating the little-endian Power software environment which forms the foundation of the OpenPOWER ecosystem and the software environment for the Cell SPE, the first general purpose programmable accelerator. Dr. Gschwind is an IBM Master Inventor, a member of the IBM Academy and a Fellow of the IEEE._

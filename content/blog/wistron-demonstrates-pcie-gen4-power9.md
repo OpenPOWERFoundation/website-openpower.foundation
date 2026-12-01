@@ -9,7 +9,7 @@ tags:
 
 _By Wistron Corporation_
 
-[![Wistron P9 products with PCIe Gen4 ](images/Wistron-1-300x145.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-1.png)[![Wistron P9 products with PCIe Gen4 ](images/Wistron-2-300x160.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-2.png)
+[![Wistron P9 products with PCIe Gen4 ](/images/Wistron-1-300x145.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-1.png)[![Wistron P9 products with PCIe Gen4 ](/images/Wistron-2-300x160.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-2.png)
 
 Wistron P9 products with PCIe Gen4
 
@@ -23,7 +23,7 @@ First, we needed to have an add-in card which supports both PCIe Gen4 and Gen3. 
 
 Table 1. Theoretical bandwidth
 
-[![Mellanox ConnectX-5 100G/EDR dual-port InfiniBand Adapter](images/Mellanox-300x225.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Mellanox.png)
+[![Mellanox ConnectX-5 100G/EDR dual-port InfiniBand Adapter](/images/Mellanox-300x225.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Mellanox.png)
 
 Figure 1. Mellanox ConnectX-5 100G/EDR dual-port InfiniBand Adapter
 
@@ -39,7 +39,7 @@ Table 2. Configuration between OpenPOWER P9 and x86 systems
 
 After installing OFED® successfully, its inbox commands are available under OS. We executed a “ib\_write\_bw” command to check the average I/O bandwidth of each link at the same time and summarize it. To achieve the upper limit of clients, we used P9 Gen4 as a server to connect different clients. The test result is shown below in Figure 2:
 
-[![Bandwidth Average of P9 Gen4, P9 Gen3 and x86 Gen3](images/Figure-2.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Figure-2.png)
+[![Bandwidth Average of P9 Gen4, P9 Gen3 and x86 Gen3](/images/Figure-2.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Figure-2.png)
 
 Figure 2. Bandwidth Average of P9 Gen4, P9 Gen3 and x86 Gen3
 
@@ -49,7 +49,7 @@ The I/O bandwidth results meet our expectation. When we connect both ports from 
 
 In the latency portion of our test, considering most users are still using x86 Gen3 as the client, we set up different servers and re-ran the same test with another command, “ib\_write\_lat,” in one link. The result is 2 bytes of latency as shown below in Figure 3:
 
-[![Latency Result of P9 Gen4 and x86 Gen3](images/Figure-3.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Figure-3.png)
+[![Latency Result of P9 Gen4 and x86 Gen3](/images/Figure-3.png)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Figure-3.png)
 
 Figure 3. Latency Result of P9 Gen4 and x86 Gen3
 
@@ -61,6 +61,6 @@ For more information, please contact: [EBG\_sales@wistron.com](mailto:EBG_sales
 
 ## About Wistron
 
-[![Wistron](images/Wistron-logo-300x101.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-logo.jpg)
+[![Wistron](/images/Wistron-logo-300x101.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/06/Wistron-logo.jpg)
 
 As a long-standing partner with IBM, Wistron utilizes more than 10 years PowerPC design and manufacture experience to offer robust services across diverse technical platforms. Wistron provides tailored, flexible business models from barebones to rack integration delivery to meet various business needs.

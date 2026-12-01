@@ -29,4 +29,4 @@ In this presentation, we would like to share how we built the cloud IaaS and Paa
 
 **Speaker Name:** Yonghua Lin ([linyh@cn.ibm.com](mailto:linyh@cn.ibm.com)), IBM Research China Yonghua Lin is the Senior Technical Staff Member and Senior Manager of Cloud Infrastructure group in IBM Research. She has worked on system architecture research in IBM for 12 years. Her work covered all kinds of IBM multicore processors in the past 10 years, including IBM network processor, IBM Cell processor, PRISM, IBM POWER 6, and POWER 7, etc. She was the initiator of mobile infrastructure on cloud from 2007 which has become the Network Function Virtualization today. She led IBM team built up the FIRST optimized cloud for 4G mobile infrastructures, and successfully demonstrated in ITU, Mobile World Congress, etc. She was the founder of SuperVessel cloud to support OpenPOWER research and development in industry. She herself has more than 40 patents granted worldwide and publications in top conferences and journals.
 
-[Back to Summit Details](2015-summit/)
+[Back to Summit Details](https://openpowerfoundation.org/2015-summit/)

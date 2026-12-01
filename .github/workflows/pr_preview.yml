@@ -1,0 +1,58 @@
+name: PR Preview
+
+# Publishes each pull request to GitHub Pages (the gh-pages branch) at
+# https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-<N>/
+# and comments the link. The preview is removed when the PR closes.
+#
+# Setup: a repo admin enables GitHub Pages with the gh-pages branch as its
+# source. Pull requests from forks get no preview (their token can't write).
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, closed]
+
+concurrency: preview-${{ github.ref }}
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  preview:
+    name: Deploy preview
+    runs-on: ubuntu-latest
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    steps:
+      - uses: actions/checkout@v4
+        if: github.event.action != 'closed'
+        with:
+          fetch-depth: 0
+
+      - name: Install Hugo (latest)
+        if: github.event.action != 'closed'
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+
+      - name: Install Dart Sass (latest)
+        if: github.event.action != 'closed'
+        run: |
+          gh release download --repo sass/dart-sass --pattern '*linux-x64.tar.gz' --dir "$RUNNER_TEMP/dart-sass"
+          tar -xzf "$RUNNER_TEMP"/dart-sass/*.tar.gz -C "$RUNNER_TEMP/dart-sass"
+          echo "$RUNNER_TEMP/dart-sass/dart-sass" >> "$GITHUB_PATH"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      # The staging environment points the forms at an address that never
+      # resolves, so a submission can't open a real ticket.
+      - name: Build site
+        if: github.event.action != 'closed'
+        run: >-
+          hugo --minify --environment staging
+          --baseURL "https://openpowerfoundation.github.io/${{ github.event.repository.name }}/pr-preview/pr-${{ github.event.number }}/"
+          --destination preview
+
+      - name: Deploy preview
+        uses: rossjrw/pr-preview-action@v1
+        with:
+          source-dir: preview

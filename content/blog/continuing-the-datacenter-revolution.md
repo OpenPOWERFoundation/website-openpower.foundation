@@ -34,7 +34,7 @@ In driving OpenPOWER’s vision forward, we are fortunate to have at our disposa
 
 So, now that you've heard our vision for 2016, how can you get involved?
 
-[![OpenPOWER_Summit2016_logo_950](images/OpenPOWER_Summit2016_logo_950.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/10/OpenPOWER_Summit2016_logo_950.jpg)
+[![OpenPOWER_Summit2016_logo_950](/images/OpenPOWER_Summit2016_logo_950.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/10/OpenPOWER_Summit2016_logo_950.jpg)
 
 - **Make the most out of the 2016 OpenPOWER Summit** – Register to attend, exhibit, submit a poster or present at this year’s North American OpenPOWER Summit in San Jose April 5-7. And, think about what OpenPOWER-related news you can reveal at the show.  We are expecting 200+ press and analysts to attend, so this an opportunity for Members to get some attention.  Be on the lookout for a “Call for News” email soon.  Click [here](https://openpowerfoundation.org/openpower-summit-2016/) to register and get more details.  Specific questions can be directed to the Summit Steering Committee at [opfs2016sg@openpowerfoundation.org](mailto:opfs2016sg@openpowerfoundation.org).
 - **Contribute your technical expertise** – Share your technical abilities and drive innovation with fellow technology industry leaders through any of the established [Technical Work Groups](https://openpowerfoundation.org/technical/working-groups/). Contact Technical Steering Committee Chair Jeff Brown at [jeffdb@us.ibm.com](mailto:jeffdb@us.ibm.com) to learn more or to join a work group.

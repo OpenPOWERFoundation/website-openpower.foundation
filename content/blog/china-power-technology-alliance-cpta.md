@@ -17,4 +17,4 @@ OpenPOWER ecosystem has grown fast in China Market with 12 OPF members growth in
 
 Zhu Ya Dong (to be confirmed), Chairman of PowerCore, China, Platinum Member of OpenPOWER Foundation
 
-[Back to Summit Details](2015-summit/)
+[Back to Summit Details](https://openpowerfoundation.org/2015-summit/)

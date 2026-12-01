@@ -21,4 +21,4 @@ Berni Schiefer Technical Executive (aka DE) , Information Management Performance
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Meraji_OPFS2015_IBM_031715.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

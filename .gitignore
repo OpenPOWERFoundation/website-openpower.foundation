@@ -39,3 +39,8 @@ Session.vim
 tags
 # Persistent undo
 [._]*.un~
+
+## Node / CI
+node_modules/
+# htmltest cache
+tmp/

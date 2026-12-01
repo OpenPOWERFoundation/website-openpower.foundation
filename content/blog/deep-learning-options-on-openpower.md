@@ -12,7 +12,7 @@ tags:
 
 _By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems_
 
-![open key new 5](images/open-key-new-5.jpg)
+![open key new 5](/images/open-key-new-5.jpg)
 
 I am pleased to announce a major update to the deep learning frameworks available for OpenPOWER as software “distros” (distributions) that are as easily installable as ever using the Ubuntu system installer.
 

@@ -7,7 +7,7 @@ tags:
   - "featured"
 ---
 
-_By Sam Ponedal, Social Strategist[![barreleye fish](images/barreleye-fish.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/10/barreleye-fish.jpg)_
+_By Sam Ponedal, Social Strategist[![barreleye fish](/images/barreleye-fish.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/10/barreleye-fish.jpg)_
 
 Last year at Open Compute Summit,OpenPOWER member Rackspace stole the show when they announced their plans to develop [Barreleye, their new mega-server built with open standards across the board](https://openpowerfoundation.org/blogs/openpower-open-compute-rackspace-barreleye/). In the year since, OpenPOWER members have jumped on the Barreleye bandwagon, and it’s easy to see why when Barreleye was described by Rackspace’s Aaron Sullivan as having “the capacity for phenomenal virtual machine, container, and bare metal compute services.”
 
@@ -21,7 +21,7 @@ Mark III Systems is currently working with our OpenPOWER community ecosystem par
 
 ## [Penguin Computing](http://www.penguincomputing.com/products/rackmount-servers/openpower-servers/)
 
-_Jussi Kukkonen, Director of Product Management[![penguin](images/penguin.png)](http://www.penguincomputing.com/products/rackmount-servers/openpower-servers/)_
+_Jussi Kukkonen, Director of Product Management[![penguin](/images/penguin.png)](http://www.penguincomputing.com/products/rackmount-servers/openpower-servers/)_
 
 Since its inception in 1998, Penguin Computing's focus has been providing customers choice and flexibility by enabling open source systems in the data center. This pursuit of platform choices led Penguin to join the Open Compute Project in 2013 and OpenPOWER Foundation in 2015. Our introduction of the [Penguin Magna 1015 system](http://www.penguincomputing.com/products/rackmount-servers/openpower-servers/) combines the OpenPOWER processor platform with the Open Compute Project physical form factor. This architecture is consistent with Penguin's continuing commitment and investment in Open Compute Project and emphasis on customer-driven choice. Penguin's well established Linux practice, solution delivery and support capabilities are now available to customers evaluating and deploying OpenPOWER solutions.
 

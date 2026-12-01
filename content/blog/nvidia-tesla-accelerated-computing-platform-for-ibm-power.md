@@ -15,4 +15,4 @@ Learn how applications can be accelerated on IBM Power8 systems with NVIDIA
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

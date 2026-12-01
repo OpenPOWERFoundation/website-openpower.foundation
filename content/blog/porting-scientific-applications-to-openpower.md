@@ -27,4 +27,4 @@ Forschungszentrum Jülich – a member of the Helmholtz Association – is one o
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

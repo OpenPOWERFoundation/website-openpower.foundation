@@ -22,7 +22,7 @@ The [CAPI](http://ibm.biz/powercapi) infrastructure, introduced on POWER8 in 201
 
 As a result, FPGA experts around the world created CAPI accelerators, many of which are listed at [ibm.biz/powercapi\_examples](http://ibm.biz/powercapi_examples). These are creative, compelling acceleration algorithms that open doors to capabilities previously beyond reach.
 
-\[caption id="attachment\_4243" align="aligncenter" width="320"\]![faces](images/Faces.gif) Check out “Facial analysis for emotion detection” (ibm.biz/powercapi\_SS\_emotionDetect) from SiliconScapes for a slick example.\[/caption\]
+\[caption id="attachment\_4243" align="aligncenter" width="320"\]![faces](/images/Faces.gif) Check out “Facial analysis for emotion detection” (ibm.biz/powercapi\_SS\_emotionDetect) from SiliconScapes for a slick example.\[/caption\]
 
 But there’s still a skills gap between the FPGA experts (computer engineers) and the programming experts working for most Independent Software Vendors (ISVs).  For FPGAs to deliver on their promise of higher performance at lower cost and lower power, we need further enablement for ISVs to embrace FPGA acceleration.
 

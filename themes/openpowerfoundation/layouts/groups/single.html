@@ -126,8 +126,8 @@ document.write("&nbsp;"+timezone);
 						{{ end }}
 						{{ if .Param "calendar" }}
 							<li><i class="fas fa-calendar-alt"></i> Calendar :<ul>
-								<li><a href="{{ .Param "calendar.web" }}">WebCal</a></li>
-								<li><a href="{{ .Param "calendar.ics" }}">ICS</a></li>
+								{{ with .Param "calendar.web" }}<li><a href="{{ . }}">WebCal</a></li>{{ end }}
+								{{ with .Param "calendar.ics" }}<li><a href="{{ . | safeURL }}">ICS</a></li>{{ end }}
 							</ul></li>
 						{{ end }}
 						{{ if .Param "git" }}

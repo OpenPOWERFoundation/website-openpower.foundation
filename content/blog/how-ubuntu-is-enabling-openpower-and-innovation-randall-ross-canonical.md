@@ -33,4 +33,4 @@ Randall Ross (Canonical’s Ubuntu Community Manager, for OpenPOWER & POWER8) Je
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Randall-Ross_OPFS2015_Canonical_031715.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

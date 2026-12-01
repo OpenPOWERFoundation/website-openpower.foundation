@@ -31,4 +31,4 @@ Programmable Gate Array (FPGA) logic. Algo-Logic uses gateware to accelerate dat
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>

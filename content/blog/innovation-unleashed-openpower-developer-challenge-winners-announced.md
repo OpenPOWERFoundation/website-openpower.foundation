@@ -15,7 +15,7 @@ As part of the Challenge, we provided developers access to the [SuperVessel Deve
 
 And now, after months of forward thinking, collaboration and propelling innovative technologies ever forward, I am excited to announce the four winners of the inaugural OpenPOWER Developer Challenge!
 
-![6443_social_tile_winners_fb_low](images/6443_Social_Tile_Winners_FB_LOW.gif)
+![6443_social_tile_winners_fb_low](/images/6443_Social_Tile_Winners_FB_LOW.gif)
 
 - **Scaling Up And Out A Bioinformatics Algorithm, by Zaid Al-Ars, Johan Peltenburg, Matthijs Brobbel, Shanshan Ren, and Tudor Voicu from Delft University of Technology** – Winner of the The Open Road Test
 - **EmergencyPredictionOnSpark, by Antonio Carlos Furtado from the University of Alberta** – Winner of The Accelerated Spark Rally

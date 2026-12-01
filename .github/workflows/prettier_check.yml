@@ -1,0 +1,33 @@
+name: Prettier Check
+
+# Advisory for now: existing content does not pass yet, so failures are shown
+# but do not block a merge. Remove continue-on-error once the content is clean.
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+# The checks only read the repository
+permissions:
+  contents: read
+
+jobs:
+  prettier:
+    name: Prettier Check
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      # Install from package.json so the go-template plugin in .prettierrc is
+      # available. The files to skip are listed in .prettierignore.
+      - name: Install npm dependencies
+        run: npm ci
+
+      - name: Check formatting
+        run: npx prettier --check .

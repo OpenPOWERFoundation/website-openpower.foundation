@@ -28,4 +28,4 @@ For the past 3 years Nick has been leading Altera’s computing acceleration ini
 
  [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Finamore-Nick_OPFS2015_Altera_031215_final.pdf)
 
-[Back to Summit Details](javascript:history.back())
+<a href="javascript:history.back()">Back to Summit Details</a>
