@@ -9,6 +9,10 @@ on:
   push:
     branches: [master]
 
+# The checks only read the repository
+permissions:
+  contents: read
+
 jobs:
   build:
     name: Build, link check

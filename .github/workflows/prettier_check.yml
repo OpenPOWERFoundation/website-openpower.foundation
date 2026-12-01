@@ -7,6 +7,10 @@ on:
   push:
     branches: [master]
 
+# The checks only read the repository
+permissions:
+  contents: read
+
 jobs:
   prettier:
     name: Prettier Check
