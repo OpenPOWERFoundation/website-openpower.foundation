@@ -1,0 +1,6 @@
+dn: cn=universityofjaffna-departmentofcomputerscience,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofjaffna-departmentofcomputerscience
+description: University of Jaffna, Department of Computer Science
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

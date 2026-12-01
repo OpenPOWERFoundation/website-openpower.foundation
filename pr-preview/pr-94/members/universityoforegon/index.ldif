@@ -1,0 +1,6 @@
+dn: cn=universityoforegon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityoforegon
+description: University of Oregon
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

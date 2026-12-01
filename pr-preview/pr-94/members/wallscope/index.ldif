@@ -1,0 +1,6 @@
+dn: cn=wallscope,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: wallscope
+description: Wallscope Ltd.
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

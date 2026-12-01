@@ -1,0 +1,6 @@
+dn: cn=thomasnorgaard,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: thomasnorgaard
+description: Thomas Norgaard
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

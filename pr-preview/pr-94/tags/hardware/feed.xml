@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hardware on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-94/tags/hardware/</link><description>Recent content in Hardware on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 26 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-94/tags/hardware/feed.xml" rel="self" type="application/rss+xml"/><item><title>Memory Bus Specification</title><link>/website-openpower.foundation/pr-preview/pr-94/specifications/memorybus/</link><pubDate>Wed, 26 May 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/specifications/memorybus/</guid><description>&lt;p&gt;The OpenPOWER Memory Bus (OPMB) Specification defines the OpenPOWER Memory Bus Architecture.
+The architecture and specification are used to develop Memory Function Units (MFU) and
+to integration of those MFUs into the OpenPOWER system structure.
+An MFU is a logic block developed by a member of the OpenPOWER eco-system to attach special purpose memory technology and
+function processing for data stored in the memory technology.
+An example of MFU might be a database function accelerator which attaches dense flash memory technology.&lt;/p&gt;
+&lt;p&gt;This figure illustrates the concept.
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-94/images/specifications/opmb-mbd_hu_2afead538a5c4962.webp" alt="Block diagram of the OpenPOWER memory buffering device between the host CPU and the memory media"&gt;
+&lt;/p&gt;
+&lt;p&gt;Comments regarding the specification content and suggestions for updates may be submitted to the following mailing list:
+&lt;a href="mailto:memwg-opmb@mailinglist.openpowerfoundation.org"&gt;memwg-opmb@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Introducing IBM® POWER10 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-94/blog/introducing-ibm-power10-functional-simulator/</link><pubDate>Fri, 02 Oct 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/blog/introducing-ibm-power10-functional-simulator/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/bradford-thomasson-9b89044/"&gt;Brad Thomasson&lt;/a&gt;, Cognitive Software Engineer, IBM&lt;/p&gt;
+&lt;p&gt;After announcing the newest &lt;a href="https://newsroom.ibm.com/2020-08-17-IBM-Reveals-Next-Generation-IBM-POWER10-Processor"&gt;IBM POWER10 processor at the Hot Chips 2020 in August&lt;/a&gt;, our IBM Cognitive Systems Simulation team is now proud to present the &lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute. This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
+&lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10 processor, it may not model all aspects of the IBM Power Systems POWER10 hardware and thus may not exactly reflect the behavior of the POWER10 hardware.&lt;/p&gt;
+&lt;p&gt;Features/support available in the simulator include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;POWER10 hardware reference model&lt;/li&gt;
+&lt;li&gt;Full instruction set simulator for Power ISA as implemented in POWER10&lt;/li&gt;
+&lt;li&gt;Models complex SMP effects&lt;/li&gt;
+&lt;li&gt;Architectural modeled areas:
+&lt;ul&gt;
+&lt;li&gt;Functional behavior of all units (Load/Store, FXU, FPU, DFP, VMX, VSX, etc.)&lt;/li&gt;
+&lt;li&gt;Exceptions and Interrupt handling&lt;/li&gt;
+&lt;li&gt;Address translation, both Paravirtualized HPT and two level Radix Tree&lt;/li&gt;
+&lt;li&gt;Memory and basic translation cache modeling (SLBs, TLBs, ERATs)&lt;/li&gt;
+&lt;li&gt;Instruction Prefix Support&lt;/li&gt;
+&lt;li&gt;VSX Matrix-Multiply Assist (MMA) Instructions for AI&lt;/li&gt;
+&lt;li&gt;Reduced-Precision instructions to accelerate matrix multiplication&lt;/li&gt;
+&lt;li&gt;Copy-Paste Facility&lt;/li&gt;
+&lt;li&gt;New AIL/HAIL programmability feature for Linux/Hybrid cloud&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux and Hypervisor development and debug platform&lt;/li&gt;
+&lt;li&gt;TCL command-line interface provides:
+&lt;ul&gt;
+&lt;li&gt;Custom user initialization scripts&lt;/li&gt;
+&lt;li&gt;Processor state control for debug: Step, Run, Cycle run-to, Stop, etc.&lt;/li&gt;
+&lt;li&gt;Register and Memory R/W interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our Cognitive Systems Simulation team through the &lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt; or consider joining the &lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;OpenPOWER Foundation Slack workspace&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>FPGA Enablement for CAPI2.0</title><link>/website-openpower.foundation/pr-preview/pr-94/resources/fgpaenablementcapi20/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/resources/fgpaenablementcapi20/</guid><description>&lt;p&gt;The purpose of this documentation is to describe how to enable a new customer card to support CAPI SNAP framework.
+SNAP is a open-source programming framework for FPGA Accelerations.
+Its homepage is &lt;a href="https://github.com/open-power/snap"&gt;https://github.com/open-power/snap&lt;/a&gt;.
+With it, you can develop accelerators with CAPI technology easily.&lt;/p&gt;
+&lt;p&gt;This documentation describes the flow and steps to enable a new PCIe FPGA card to have CAPI2.0 features,
+and to support SNAP developing framework.
+If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
+this documentation will guide you on how to enable it.
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+walk through the working flow to enable SNAP.&lt;/p&gt;</description></item><item><title>FSI Compliance Specification TS/TH</title><link>/website-openpower.foundation/pr-preview/pr-94/compliance/fsi/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/compliance/fsi/</guid><description>&lt;p&gt;The purpose of the OpenPOWER FSI Compliance Test Harness and Test Suite (TH/TS) Specification is
+to provide the test suite requirements to be able to demonstrate OpenPOWER FSI compliance for POWER™ systems.
+The input to this specification is the following specification:
+Field Replaceable Unit (FRU) Service Interface (FSI) – OpenFSI Specification which describes the FSI Protocol in detail,
+including the timing and electrical specification.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &amp;lt;openpower-fsi–thts@mailinglist.openpowerfoundation.org&amp;gt;.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-94/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt; &amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
+&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL, and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the first port of Ubuntu working on POWER.&lt;/p&gt;
+&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
+&lt;h2 id="software-and-hardware"&gt;&lt;strong&gt;Software and Hardware&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;If you only have hardware at your fingertips, you’re missing out on the full stack of options.&lt;/p&gt;
+&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community at the ecosystem level in software, and I want to build that up and support developers in the software space to attract and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
+&lt;h2 id="on-ai-and-machine-learning"&gt;&lt;strong&gt;On AI and Machine Learning&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations to get more power from the same amount of space. For instance, four POWER machines can generate the same results as 10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
+&lt;h2 id="the-power-ecosystem"&gt;&lt;strong&gt;The POWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
+&lt;p&gt;Once you realize what you can get out of power, it’s pretty bad ass.&lt;/p&gt;
+&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation. &lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Porting and Benchmarking of BWAKIT pipeline on Open POWER architecture</title><link>/website-openpower.foundation/pr-preview/pr-94/resources/portingandbenchmarkingofbwakitpipeline/</link><pubDate>Wed, 20 Sep 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/resources/portingandbenchmarkingofbwakitpipeline/</guid><description>&lt;p&gt;This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.&lt;/p&gt;
+&lt;p&gt;Next Generation Sequencing (NGS) technology produces large volume of genome data,
+which gets processed using various open source Bioinformatics tools.
+The configuration and compilation of some of the bioinformatics tools (e.g. BWAKIT, root) are challenging,
+requiring application porting for some architectures (e.g. IBM Power).
+Moreover, the application porting should not change the semantics of the program and output generated
+from different architectures should be similar across different architectures.
+Burrows-Wheeler Aligner (BWA) is the most popular genome mapping application used in BWAKIT toolset.
+The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end solution for genome mapping.
+This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.
+In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Field Replaceable Unit Service Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-94/specifications/fsi/</link><pubDate>Thu, 13 Oct 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/specifications/fsi/</guid><description>&lt;p&gt;This document describes a Field Replaceable Unit (FRU) Support Interface (FSI) suited
+to service all chips in a computer system via a common serial interface.
+Key features are ease of use, easy scalability, robustness, and support for virtualization and
+the tunneling of interrupts and DMA control signals across the interface.
+FSI is superior to similar industry standard interfaces in these and many other features including speed, distance, data protection, and address range.&lt;/p&gt;
+&lt;p&gt;FSI is a point to point two wire interface operating in half duplex mode,
+which is capable of supporting distances of up to 4 meters at up to 166 MHz bus frequency.
+All operations are fully CRC checked to allow error recovery.
+With its versatile architecture, the FSI is suited for a wide range of applications from service access to in-system test.&lt;/p&gt;</description></item><item><title>IO Design Architecture (IODA) Specification</title><link>/website-openpower.foundation/pr-preview/pr-94/specifications/ioda/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/specifications/ioda/</guid><description>&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) specification is to describe the chip architecture for key aspects of
+PCIe® based host bridge (PHB) designs for IBM® POWER systems.&lt;/p&gt;</description></item></channel></rss>

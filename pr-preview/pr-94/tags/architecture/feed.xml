@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Architecture on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-94/tags/architecture/</link><description>Recent content in Architecture on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 28 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-94/tags/architecture/feed.xml" rel="self" type="application/rss+xml"/><item><title>PowerVM on POWER Architecture Reference</title><link>/website-openpower.foundation/pr-preview/pr-94/specifications/papr/</link><pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/specifications/papr/</guid><description>&lt;h2 id="power-architecture-platform-requirements"&gt;Power Architecture Platform Requirements.&lt;/h2&gt;
+&lt;p&gt;The purpose of this document is to detail a stable platform architecture to be used by:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Platforms defined by the POWER ISA Specification that desire to be compatible with operating systems that run on the PowerVM Hypervisor.&lt;/li&gt;
+&lt;li&gt;Operating systems that desire to be compatible with running on the PowerVM Hypervisor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This architecture specification provides a comprehensive computer system platform-to-software interface definition.
+It documents minimum system requirements, enabling the development and porting of software to a range of compatible industry-standard computer systems from workstations through servers based on the PowerISA.&lt;/p&gt;
+&lt;p&gt;This document is maintained by IBM and is made available through the OpenPOWER Foundation to support the work of the OpenPOWER Foundation and open source communities in supporting the POWER platform.
+Comments, questions, and suggestions can be submitted through the OpenPOWER Foundation Request Tracker.&lt;/p&gt;</description></item><item><title>Linux on POWER Architecture Reference</title><link>/website-openpower.foundation/pr-preview/pr-94/specifications/linuxonpower/</link><pubDate>Thu, 02 Jul 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/specifications/linuxonpower/</guid><description>&lt;p&gt;The purpose of this document is to detail a stable platform architecture to be used by platforms defined by the POWER ISA Specification.&lt;/p&gt;
+&lt;p&gt;This architecture specification provides a comprehensive computer system platform-to-software interface definition,
+combined with minimum system requirements, that enables the development of and software porting to
+a range of compatible industry-standard computer systems from workstations through servers.
+These systems are based on the requirements defined in the Power Instruction Set Architecture (ISA).
+The definition supports the development of both uni-processor and multi-processor system implementations.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the System Software Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Master Template Guide version 1.0.0.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org"&gt;syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-94/compliance/architecture/</link><pubDate>Tue, 23 Jul 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-94/compliance/architecture/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Architecture Compliance Definition document is to give a consistent approach
+to compliance under the guidance of the Compliance Work Group.&lt;/p&gt;
+&lt;p&gt;It contains the following :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Document the OpenPOWER specifications that contain the interfaces that are required to be OpenPOWER compliant&lt;/li&gt;
+&lt;li&gt;Document an overview of the Compliance Test Harness and Test Suite Specifications that have been developed in the Compliance Work Group,
+and an outline of the contents expected in each specification&lt;/li&gt;
+&lt;li&gt;Document procedures on how to measure and document compliance and where to submit the report for compliance&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Version 1.1.0 of the document is based on the POWER8™ systems and the POWER9™ systems and
+reflects work by the Compliance Work Group to improve the document.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Architecture Compliance Definition document is a Standards Track, Work Group Specification owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments about this document may be submitted to the Compliance Workgroup by emailing to &lt;a href="mailto:openpower-arch-comp-def@mailinglist.openpowerfoundation.org"&gt;openpower-arch-comp-def@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
