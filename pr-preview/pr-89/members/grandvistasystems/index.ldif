@@ -1,0 +1,6 @@
+dn: cn=grandvistasystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: grandvistasystems
+description: Grand Vista Systems
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

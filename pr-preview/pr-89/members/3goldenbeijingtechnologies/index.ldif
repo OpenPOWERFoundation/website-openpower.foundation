@@ -1,0 +1,6 @@
+dn: cn=3goldenbeijingtechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 3goldenbeijingtechnologies
+description: 3 Golden Beijing Technologies
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

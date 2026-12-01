@@ -1,0 +1,6 @@
+dn: cn=daocloud,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: daocloud
+description: Shanghai DaoCloud Network Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

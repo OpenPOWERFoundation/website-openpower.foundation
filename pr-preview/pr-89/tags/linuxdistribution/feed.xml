@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Linuxdistribution on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-89/tags/linuxdistribution/</link><description>Recent content in Linuxdistribution on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 13 Jan 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-89/tags/linuxdistribution/feed.xml" rel="self" type="application/rss+xml"/><item><title>PowerEL 7</title><link>/website-openpower.foundation/pr-89/ready/powerel7/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/ready/powerel7/</guid><description>&lt;p&gt;PowerEL stands for Power Enterprise Linux,
+it originates from a requirement to have a fully free open source distribution for the IBM POWER 8 and higher platform.
+The distribution takes it&amp;rsquo;s inspiration and origin from various Open Source Enterprise Linux distributions such as
+Red Hat, CentOS, Oracle Linux, Fedora, SuSE, and others.
+PowerEL has been optimized for specific CPU features,
+such as IBM Power8 or higher and Intel x86 AVX or higher, so it only works on cpu&amp;rsquo;s with at least this set of features available.
+PowerEL provides a very convenient way of more packages out of the box.
+PowerEL uses the distro tag pel and uses the same ABI as the open source rhel based systems, so you can use existing binaries on PowerEL.&lt;/p&gt;</description></item><item><title>SuSE Linux Enterprise Server (SLES) for POWER</title><link>/website-openpower.foundation/pr-89/ready/suse-sles-for-power/</link><pubDate>Wed, 28 Nov 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/ready/suse-sles-for-power/</guid><description>&lt;p&gt;SUSE Linux Enterprise Server (SLES) for Power is an open-source Linux operating system built on top of
+the free and open source Linux kernel and is distributed with system and application software
+from other open source projects.
+SLES for Power is available for computer systems based on IBM Power processors and is available
+in big-endian (SLES 11) and little-endian (SLES 12 and SLES 15) variants.&lt;/p&gt;</description></item><item><title>Debian GNU/Linux ppc64el</title><link>/website-openpower.foundation/pr-89/ready/debian/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/ready/debian/</guid><description>&lt;p&gt;Little Endian (LE) Linux supporting the 64-bit POWER Instruction Set Architecture (ISA) is a foundational part of
+the OpenPOWER System software stack and supports the development of OpenPOWER applications
+including future applications leveraging NVIDIA GPUs.
+The development community will now benefit from the creation of an open source software community for the development
+of a new ppc64el port, a Debian GNU/Linux distribution.
+To view additional information about this porting effort including how to access the repository of binaries and pre-installed images,
+visit Debian-ppc mailing list on the Debian wiki.
+To report bugs or other issues related to the Debian ppc64el tool as work begins in this community,
+developers are encouraged to join the debian-ppc mailing list or use the Debian bug reporting site at Debian bug reporting site.&lt;/p&gt;</description></item></channel></rss>

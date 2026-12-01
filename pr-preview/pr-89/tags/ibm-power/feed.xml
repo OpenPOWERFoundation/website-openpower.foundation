@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ibm-Power on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-89/tags/ibm-power/</link><description>Recent content in Ibm-Power on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 02 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-89/tags/ibm-power/feed.xml" rel="self" type="application/rss+xml"/><item><title>Introducing IBM® POWER10 Functional Simulator</title><link>/website-openpower.foundation/pr-89/blog/introducing-ibm-power10-functional-simulator/</link><pubDate>Fri, 02 Oct 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/blog/introducing-ibm-power10-functional-simulator/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/bradford-thomasson-9b89044/"&gt;Brad Thomasson&lt;/a&gt;, Cognitive Software Engineer, IBM&lt;/p&gt;
+&lt;p&gt;After announcing the newest &lt;a href="https://newsroom.ibm.com/2020-08-17-IBM-Reveals-Next-Generation-IBM-POWER10-Processor"&gt;IBM POWER10 processor at the Hot Chips 2020 in August&lt;/a&gt;, our IBM Cognitive Systems Simulation team is now proud to present the &lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute. This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
+&lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10 processor, it may not model all aspects of the IBM Power Systems POWER10 hardware and thus may not exactly reflect the behavior of the POWER10 hardware.&lt;/p&gt;
+&lt;p&gt;Features/support available in the simulator include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;POWER10 hardware reference model&lt;/li&gt;
+&lt;li&gt;Full instruction set simulator for Power ISA as implemented in POWER10&lt;/li&gt;
+&lt;li&gt;Models complex SMP effects&lt;/li&gt;
+&lt;li&gt;Architectural modeled areas:
+&lt;ul&gt;
+&lt;li&gt;Functional behavior of all units (Load/Store, FXU, FPU, DFP, VMX, VSX, etc.)&lt;/li&gt;
+&lt;li&gt;Exceptions and Interrupt handling&lt;/li&gt;
+&lt;li&gt;Address translation, both Paravirtualized HPT and two level Radix Tree&lt;/li&gt;
+&lt;li&gt;Memory and basic translation cache modeling (SLBs, TLBs, ERATs)&lt;/li&gt;
+&lt;li&gt;Instruction Prefix Support&lt;/li&gt;
+&lt;li&gt;VSX Matrix-Multiply Assist (MMA) Instructions for AI&lt;/li&gt;
+&lt;li&gt;Reduced-Precision instructions to accelerate matrix multiplication&lt;/li&gt;
+&lt;li&gt;Copy-Paste Facility&lt;/li&gt;
+&lt;li&gt;New AIL/HAIL programmability feature for Linux/Hybrid cloud&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux and Hypervisor development and debug platform&lt;/li&gt;
+&lt;li&gt;TCL command-line interface provides:
+&lt;ul&gt;
+&lt;li&gt;Custom user initialization scripts&lt;/li&gt;
+&lt;li&gt;Processor state control for debug: Step, Run, Cycle run-to, Stop, etc.&lt;/li&gt;
+&lt;li&gt;Register and Memory R/W interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our Cognitive Systems Simulation team through the &lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt; or consider joining the &lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;OpenPOWER Foundation Slack workspace&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Partners and Experts Host an Introduction to POWER at IEM, Kolkata</title><link>/website-openpower.foundation/pr-89/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;Earlier this month, the &lt;a href="http://iem.edu.in/"&gt;Institute of Engineering &amp;amp; Management&lt;/a&gt; in Kolkata, India welcomed OpenPOWER experts and novices to a full day workshop to discuss how to use IBM POWER systems for big data analysis and artificial intelligence applications.&lt;/p&gt;
+&lt;p&gt;More than 200 participants from around Kolkata attended; attendees included not only students and faculty from local universities, but also professionals from the state’s Ministry of Higher Education.&lt;/p&gt;
+&lt;p&gt;After an introduction to the OpenPOWER platform, partners and researchers across industries shared their experience using IBM POWER to support genomics programs, image analytics and more. &lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Professor Arghya Kusum Das&lt;/a&gt; from the University of Wisconsin at Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see the white paper &lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;Another crowd-favorite session was the Introduction to Watson Machine Learning Acceleration (WML-A). Participants got hands-on experience with WML-A through &lt;a href="https://jupyter.org/"&gt;JupyterLab Notebook&lt;/a&gt; .&lt;/p&gt;
+&lt;p&gt;Please see the full workshop on &lt;a href="https://m.youtube.com/watch?v=GYH69Yr75h4"&gt;YouTube&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you are interested in attending a similar session, we are looking to schedule more worldwide, including in India and the U.S. Be sure to also check out &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit 2019 Europe&lt;/a&gt;, happening next month (October 31-November 1) in Lyons, France!&lt;/p&gt;</description></item></channel></rss>

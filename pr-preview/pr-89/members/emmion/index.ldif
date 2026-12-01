@@ -1,0 +1,6 @@
+dn: cn=emmion,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: emmion
+description: Emmion
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

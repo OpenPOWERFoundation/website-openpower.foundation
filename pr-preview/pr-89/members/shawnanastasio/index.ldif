@@ -1,0 +1,6 @@
+dn: cn=shawnanastasio,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shawnanastasio
+description: Shawn Anastasio
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

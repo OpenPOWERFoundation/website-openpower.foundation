@@ -1,0 +1,6 @@
+dn: cn=ingenioustechnologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ingenioustechnologies
+description: Ingenious Technologies
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

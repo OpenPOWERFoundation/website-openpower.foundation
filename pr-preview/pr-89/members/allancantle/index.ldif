@@ -1,0 +1,6 @@
+dn: cn=allancantle,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: allancantle
+description: Allan Cantle
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Isc-High-Performance-Conference on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-89/tags/isc-high-performance-conference/</link><description>Recent content in Isc-High-Performance-Conference on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 13 Apr 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-89/tags/isc-high-performance-conference/feed.xml" rel="self" type="application/rss+xml"/><item><title>Call for Papers: International Workshop on OpenPOWER for HPC</title><link>/website-openpower.foundation/pr-89/blog/international-workshop-openpower-hpc/</link><pubDate>Fri, 13 Apr 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-89/blog/international-workshop-openpower-hpc/</guid><description>&lt;p&gt;In collaboration with the ISC High Performance Conference, the OpenPOWER Foundation is organizing the third HPC workshop in Frankfurt, Germany.&lt;/p&gt;
+&lt;p&gt;These workshops have always been a place for experts from different scientific and engineering background to come together and identify common ground and discuss how they are using OpenPOWER technologies.&lt;/p&gt;
+&lt;p&gt;The organizers from Oak Ridge National Lab (ORNL) and Juelich Supercomputing Centre are calling for papers describing the latest advances in OpenPOWER.&lt;/p&gt;
+&lt;p&gt;These papers should address challenges in system architecture, networking, memory designs, exploitation of accelerators, programming models and porting applications in machine learning, data analytics, modelling and simulation. Early experience using IBM POWER9 processors and NVIDIA Volta GPUs are of interest.&lt;/p&gt;
+&lt;p&gt;Topics of interest include, but are not limited to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Porting applications experiences to OpenPOWER nodes to exploit its HPC and data analytics capabilities&lt;/li&gt;
+&lt;li&gt;Designs and use models for GPU and FPGA-accelerated applications&lt;/li&gt;
+&lt;li&gt;Co-designing the HPC software stack&lt;/li&gt;
+&lt;li&gt;Programming models for HPC and data analytics,&lt;/li&gt;
+&lt;li&gt;Tools eco-system to improve productivity on OpenPOWER architectures&lt;/li&gt;
+&lt;li&gt;System architectural choices&lt;/li&gt;
+&lt;li&gt;Low level communication APIs, I/O frameworks&lt;/li&gt;
+&lt;li&gt;Runtime environments and schedulers&lt;/li&gt;
+&lt;li&gt;Power-aware computing and power optimization studies for OpenPOWER&lt;/li&gt;
+&lt;li&gt;Benchmarking and validation studies on OpenPOWER architectures&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If you are interested in having your paper submitted, the deadline is &lt;strong&gt;April 22, 2018.&lt;/strong&gt;  All contributions are planned to be published in the ISC'18 Joint Workshop Proceeding Volume.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://easychair.org/conferences/?conf=iwoph18"&gt;Papers should be uploaded here&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

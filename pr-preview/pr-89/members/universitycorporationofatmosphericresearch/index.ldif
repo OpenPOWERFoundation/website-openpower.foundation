@@ -1,0 +1,6 @@
+dn: cn=universitycorporationofatmosphericresearch,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universitycorporationofatmosphericresearch
+description: University Corporation of Atmospheric Research (UCAR)
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
