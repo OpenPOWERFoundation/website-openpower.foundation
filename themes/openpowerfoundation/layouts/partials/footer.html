@@ -53,7 +53,7 @@
 					{{ range .Site.Menus.social }}
 						<li>
 							<div class="tooltip-wrapper">
-								<a target="_blank" class="social__item" href="{{ .URL }}"><i class="{{ .Pre }}"></i></a>
+								<a target="_blank" class="social__item" href="{{ .URL }}" aria-label="{{ .Name }}"><i class="{{ .Pre }}" aria-hidden="true"></i></a>
 								<div class="tooltip-text">{{ .Name }}</div>
 							</div>
 						</li>
@@ -63,7 +63,7 @@
 					{{ range .Site.Menus.discuss }}
 						<li>
 							<div class="tooltip-wrapper">
-								<a target="_blank" class="social__item" href="{{ .URL }}"><i class="{{ .Pre }}"></i></a>
+								<a target="_blank" class="social__item" href="{{ .URL }}" aria-label="{{ .Name }}"><i class="{{ .Pre }}" aria-hidden="true"></i></a>
 								<div class="tooltip-text">{{ .Name }}</div>
 							</div>
 						</li>
@@ -73,7 +73,7 @@
 					{{ range .Site.Menus.code }}
 						<li>
 							<div class="tooltip-wrapper">
-								<a target="_blank" class="social__item" href="{{ .URL }}"><i class="{{ .Pre }}"></i></a>
+								<a target="_blank" class="social__item" href="{{ .URL }}" aria-label="{{ .Name }}"><i class="{{ .Pre }}" aria-hidden="true"></i></a>
 								<div class="tooltip-text">{{ .Name }}</div>
 							</div>
 						</li>
