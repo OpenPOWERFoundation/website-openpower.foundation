@@ -1,0 +1,6 @@
+dn: cn=rajivmisra,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rajivmisra
+description: Rajiv Misra
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

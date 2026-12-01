@@ -1,0 +1,6 @@
+dn: cn=centreformodellingandsimulation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: centreformodellingandsimulation
+description: Centre For Modelling and Simulation
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

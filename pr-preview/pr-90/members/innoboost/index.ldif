@@ -1,0 +1,6 @@
+dn: cn=innoboost,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: innoboost
+description: InnoBoost
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

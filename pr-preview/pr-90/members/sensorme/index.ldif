@@ -1,0 +1,6 @@
+dn: cn=sensorme,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: sensorme
+description: Sensor-Me
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

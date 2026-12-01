@@ -1,0 +1,6 @@
+dn: cn=kylinsoft,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kylinsoft
+description: KylinSoft
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

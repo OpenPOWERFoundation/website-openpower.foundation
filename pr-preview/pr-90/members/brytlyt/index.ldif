@@ -1,0 +1,6 @@
+dn: cn=brytlyt,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: brytlyt
+description: Brytlyt
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

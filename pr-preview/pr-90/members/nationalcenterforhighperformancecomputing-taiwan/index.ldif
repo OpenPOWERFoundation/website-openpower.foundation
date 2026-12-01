@@ -1,0 +1,6 @@
+dn: cn=nationalcenterforhighperformancecomputing-taiwan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nationalcenterforhighperformancecomputing-taiwan
+description: National Center for High-Performance Computing, Taiwan
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

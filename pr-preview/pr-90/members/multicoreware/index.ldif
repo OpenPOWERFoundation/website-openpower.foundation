@@ -1,0 +1,6 @@
+dn: cn=multicoreware,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: multicoreware
+description: MulticoreWare
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

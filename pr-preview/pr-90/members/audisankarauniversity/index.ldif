@@ -1,0 +1,6 @@
+dn: cn=audisankarauniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: audisankarauniversity
+description: Audisankara University
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

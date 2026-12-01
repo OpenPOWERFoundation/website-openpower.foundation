@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Software on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/software/</link><description>Recent content in Software on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 28 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/software/feed.xml" rel="self" type="application/rss+xml"/><item><title>PowerVM on POWER Architecture Reference</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/papr/</link><pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/papr/</guid><description>&lt;h2 id="power-architecture-platform-requirements"&gt;Power Architecture Platform Requirements.&lt;/h2&gt;
+&lt;p&gt;The purpose of this document is to detail a stable platform architecture to be used by:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Platforms defined by the POWER ISA Specification that desire to be compatible with operating systems that run on the PowerVM Hypervisor.&lt;/li&gt;
+&lt;li&gt;Operating systems that desire to be compatible with running on the PowerVM Hypervisor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This architecture specification provides a comprehensive computer system platform-to-software interface definition.
+It documents minimum system requirements, enabling the development and porting of software to a range of compatible industry-standard computer systems from workstations through servers based on the PowerISA.&lt;/p&gt;
+&lt;p&gt;This document is maintained by IBM and is made available through the OpenPOWER Foundation to support the work of the OpenPOWER Foundation and open source communities in supporting the POWER platform.
+Comments, questions, and suggestions can be submitted through the OpenPOWER Foundation Request Tracker.&lt;/p&gt;</description></item><item><title>Codee</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/codee/</link><pubDate>Fri, 24 Feb 2023 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/codee/</guid><description>&lt;p&gt;Codee is a software development tool that provides automated code inspection specifically designed to improve the performance of C/C++/Fortran applications.&lt;br /&gt;
+It provides a systematic predictable approach to optimize C/C++/Fortran source code for the target environment.&lt;br /&gt;
+The tool scans the C/C++/Fortran source code without executing it, and produces a report for the developer indicating the issue,
+its location, why it penalizes performance, and how to fix it in order to make the code run faster.&lt;br /&gt;
+It is designed to interoperate with CI/CD systems.&lt;/p&gt;
+&lt;p&gt;Codee provides a performance optimization report with human-readable actionable items : opportunities, recommendations, defects and remarks.&lt;br /&gt;
+It annotates CPU and GPU codes with OpenMP, OpenACC and compiler-specific directives.&lt;br /&gt;
+It also detects defects in these directives, enabling the early detection of race conditions and data movement issues.&lt;/p&gt;</description></item><item><title>Power Vector Library</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/powervectorlibrary/</link><pubDate>Sat, 08 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/powervectorlibrary/</guid><description>&lt;p&gt;The Power Vector Library are header files that contain useful functions leveraging the PowerISA Vector Facilities :
+Vector Multimedia Extension (VMX AKA Altivec) and Vector Scalar Extension (VSX). Larger functions like
+quadword multiply and multiple quadword multiply and madd are large enough to justify CPU specific and tuned run-time libraries.
+The user can choose to bind to platform specific static archives or dynamic shared object libraries which automatically
+(dynamic linking with IFUNC resolves) select the correct implementation for the CPU it is running on.&lt;/p&gt;
+&lt;p&gt;The goal of this project to provide well crafted implementations of useful vector and large number operations :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Provide equivalent functions across versions of the PowerISA.
+For example the Vector Multiply-by-10 Unsigned Quadword operations introduced in PowerISA 3.0 (POWER9) can be
+implement in a few vector instructions on earlier PowerISA versions.&lt;/li&gt;
+&lt;li&gt;Provide equivalent functions across versions of the compiler.
+For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm in earlier compiler versions.&lt;/li&gt;
+&lt;li&gt;Provide higher order functions not provided directly by the PowerISA.
+For example vector SIMD implementation for ASCII &lt;code&gt;__isalpha&lt;/code&gt;, etc.
+Another example full &lt;code&gt;__int128&lt;/code&gt; implementations of Count Leading Zeros, Population Count, and Multiply.&lt;/li&gt;
+&lt;li&gt;Provide optimized run-time libraries for quadword integer multiply and multi-quadword integer multiply and add.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM Software Development Toolkit for Linux on Power (no charge)</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmsofwaredevelopmenttoolkit/</link><pubDate>Tue, 04 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmsofwaredevelopmenttoolkit/</guid><description>&lt;p&gt;The IBM Software Development Kit for Linux on Power (SDK) is a free, Eclipse-based Integrated Development Environment (IDE).
+The SDK integrates C/C++ source development with the Advance Toolchain, Post-Link Optimization,
+and classic Linux performance analysis tools, including Oprofile, Perf and Valgrind.&lt;/p&gt;</description></item><item><title>Vector Intrinsics Programming Reference Specification</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/vectorintrinsicprogrammingreference/</link><pubDate>Wed, 24 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/vectorintrinsicprogrammingreference/</guid><description>&lt;p&gt;The purpose of this document is to provide a guide for vector programming on OpenPOWER systems,
+with an emphasis on examples of best practices.
+It further provides a reference for intrinsics provided by compliant compilers on OpenPOWER systems.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the System Software Workgroup
+and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Master Template Guide version 1.0.0. Comments, questions, etc. can be submitted to the public forun for this document.&lt;/p&gt;</description></item><item><title>Linux on POWER Architecture Reference</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/linuxonpower/</link><pubDate>Thu, 02 Jul 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/linuxonpower/</guid><description>&lt;p&gt;The purpose of this document is to detail a stable platform architecture to be used by platforms defined by the POWER ISA Specification.&lt;/p&gt;
+&lt;p&gt;This architecture specification provides a comprehensive computer system platform-to-software interface definition,
+combined with minimum system requirements, that enables the development of and software porting to
+a range of compatible industry-standard computer systems from workstations through servers.
+These systems are based on the requirements defined in the Power Instruction Set Architecture (ISA).
+The definition supports the development of both uni-processor and multi-processor system implementations.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the System Software Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Master Template Guide version 1.0.0.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org"&gt;syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>FPGA Enablement for CAPI2.0</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/fgpaenablementcapi20/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/fgpaenablementcapi20/</guid><description>&lt;p&gt;The purpose of this documentation is to describe how to enable a new customer card to support CAPI SNAP framework.
+SNAP is a open-source programming framework for FPGA Accelerations.
+Its homepage is &lt;a href="https://github.com/open-power/snap"&gt;https://github.com/open-power/snap&lt;/a&gt;.
+With it, you can develop accelerators with CAPI technology easily.&lt;/p&gt;
+&lt;p&gt;This documentation describes the flow and steps to enable a new PCIe FPGA card to have CAPI2.0 features,
+and to support SNAP developing framework.
+If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
+this documentation will guide you on how to enable it.
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+walk through the working flow to enable SNAP.&lt;/p&gt;</description></item><item><title>PowerEL 7</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/powerel7/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/powerel7/</guid><description>&lt;p&gt;PowerEL stands for Power Enterprise Linux,
+it originates from a requirement to have a fully free open source distribution for the IBM POWER 8 and higher platform.
+The distribution takes it&amp;rsquo;s inspiration and origin from various Open Source Enterprise Linux distributions such as
+Red Hat, CentOS, Oracle Linux, Fedora, SuSE, and others.
+PowerEL has been optimized for specific CPU features,
+such as IBM Power8 or higher and Intel x86 AVX or higher, so it only works on cpu&amp;rsquo;s with at least this set of features available.
+PowerEL provides a very convenient way of more packages out of the box.
+PowerEL uses the distro tag pel and uses the same ABI as the open source rhel based systems, so you can use existing binaries on PowerEL.&lt;/p&gt;</description></item><item><title>Helios Music</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/heliosmusic/</link><pubDate>Thu, 26 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/heliosmusic/</guid><description>&lt;p&gt;Helios is a powerful B2B technology to allow searching of large commercial music libraries by using music itself as the search key.
+There are many uses for Helios. Here are a few examples.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You have a digital jukebox in bars, restaurants, and pubs.
+You want venue patrons to be able to play more music like whatever they just paid to hear.&lt;/li&gt;
+&lt;li&gt;You have a music catalogue management platform that publishers and labels use to track their digital assets.
+Your customers want to be able to search within their own catalogue using your slick platform.&lt;/li&gt;
+&lt;li&gt;You have an online digital music store and you’d like to be able to make intelligent product recommendations to your customers
+based on what songs they&amp;rsquo;ve already got in their shopping cart before they check out.&lt;/li&gt;
+&lt;li&gt;You have a streaming music service whose DJs need inspiration for coming up with either channel based or custom curated playlists faster.&lt;/li&gt;
+&lt;li&gt;You market software for DJs, such as plugins to manage their library.
+While they&amp;rsquo;re playing live a plugin in their favourite software suggests some tracks to mix or play next.&lt;/li&gt;
+&lt;li&gt;You have a commercial music library of any size. Perhaps you are a major record label, perhaps independent,
+or maybe you&amp;rsquo;ve amalgamated music from multiple labels, independent artists, or publishers.
+You need to assist your clients obtain synchronization licenses quickly for appropriate pieces of music for their
+film, TV, documentary, commercials, video games, or some other context.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;There are countless other examples, but let&amp;rsquo;s talk about this last one.
+Nearly always your client approaches you with samples already in hand.
+&amp;ldquo;Hey, do you have anything like this?&amp;rdquo;
+This could be an MP3 or a YouTube video URL.
+Because Helios allows you to search the catalogue using music itself as the search key,
+you could use the customer’s samples directly to help them find what they’re looking for.&lt;/p&gt;
+&lt;p&gt;Traditionally, in the absence of such technology, the way this has been done for decades may surprise many.
+It is both costly and involves many hours or even days of manual human labour which delays the business process.
+The business must manually search, usually using textual tags, and listen to a great deal of irrelevant music in the hopes of
+finding the one the client is actually willing to spend money on.&lt;/p&gt;</description></item><item><title>Haiecon Restabelecer 2.0</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/haieconrestabelecer20/</link><pubDate>Wed, 25 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/haieconrestabelecer20/</guid><description>&lt;p&gt;HAIECON created a platform combining elements of Artificial Intelligence with Extended Intelligence and Cognitive procedures
+which as a result creates commodity class asset applicable in financial sector.
+This particular solution uses cognitive frameworks for individual loan applicant modelling, clients ratings and best recovery strategy recommendation.
+For clients rating, HAIECON is using more than 300 parameters and final success rate is 13% better than other solutions in Brazil!&lt;/p&gt;
+&lt;p&gt;IBM Cloud Private and AC922 are key components of hybrid cloud architecture.
+IBM Watson is used for sentiment analysis.
+Clients data need to be kept in private cloud, as per Brazilian data regulation, for each company who want to use
+this solution for credit assessment and managing non-performing loans.&lt;/p&gt;</description></item><item><title>Telemac-Mascaret v8</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/stfctelemacmascaret8/</link><pubDate>Tue, 25 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/stfctelemacmascaret8/</guid><description>&lt;p&gt;The TELEMAC-MASCARET system is a powerful integrated modelling tool for use in the field of free-surface flows.
+Having been used in the context of very many studies throughout the world (several hundred to date),
+it has become one of the major standards in its field.&lt;/p&gt;
+&lt;p&gt;The various simulation modules use high-capacity algorithms based on the finite-element method.
+Space is discretised in the form of an unstructured grid of triangular elements,
+which means that it can be refined particularly in areas of special interest.
+Parallelization on distributed memory machines is handled by MPI.&lt;/p&gt;</description></item><item><title>SuSE Linux Enterprise Server (SLES) for POWER</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/suse-sles-for-power/</link><pubDate>Wed, 28 Nov 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/suse-sles-for-power/</guid><description>&lt;p&gt;SUSE Linux Enterprise Server (SLES) for Power is an open-source Linux operating system built on top of
+the free and open source Linux kernel and is distributed with system and application software
+from other open source projects.
+SLES for Power is available for computer systems based on IBM Power processors and is available
+in big-endian (SLES 11) and little-endian (SLES 12 and SLES 15) variants.&lt;/p&gt;</description></item><item><title>Kyligence Enterprise</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/kyligenceenterprise/</link><pubDate>Tue, 09 Oct 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/kyligenceenterprise/</guid><description>&lt;p&gt;Kyligence provides a leading intelligent OLAP platform powered by Apache Kylin to enable interactive big data analytics
+with high concurrency from on-premises to the cloud.&lt;/p&gt;
+&lt;p&gt;Kyligence flagship product Kyligence Enterprise, powered by Apache Kylin, brings instant insights on massive datasets
+for business users and data analysts. With cutting-edge machine learning technology and intelligent data modeling functionality,
+it greatly improves productivity of big data analytics.&lt;/p&gt;
+&lt;p&gt;Kylgience&amp;rsquo;s core strengths include:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Blazing Performance&lt;/li&gt;
+&lt;li&gt;Intelligent Auto-modeling&lt;/li&gt;
+&lt;li&gt;Unified Data Analytics Platform&lt;/li&gt;
+&lt;/ol&gt;</description></item><item><title>Cyberlabs Insights</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/cyberlabsinsights/</link><pubDate>Tue, 12 Jun 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/cyberlabsinsights/</guid><description>&lt;p&gt;An applications that combines facial recognition, objects detection and computer vision with a neural network to extract useful insights.&lt;/p&gt;</description></item><item><title>Cyberlabs Vision MetaServer</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/cyberlabsvisionmetaserver/</link><pubDate>Tue, 12 Jun 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/cyberlabsvisionmetaserver/</guid><description>&lt;p&gt;Cyberlabs Vision MetaServer is a solution for Face Recognition and Mood Recognition running on AC922 Server with NVIDIA V100 GPUs,
+operating System Red Hat Enterprise Linux 7.4, compiled using the IBM Advance Toolchain.&lt;/p&gt;</description></item><item><title>Neokylin Linux</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/neokylin/</link><pubDate>Tue, 12 Jun 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/neokylin/</guid><description>&lt;p&gt;Neokylin Advanced System Virtualization Edition is specialized for enterprise data center, possessing functions like virtualization management,
+dynamic migration, high availability protection, load balance and energy-saving dispatching.
+It can increase data utilization, decrease energy consumption and breakdown rate, and improve manageability of application system.
+Therefore, Virtualization edition is the best strategic choice for users requesting lower cost, faster reward and free application model.&lt;/p&gt;
+&lt;p&gt;The Desktop Virtualization for Neokylin secure cloud operating system dedicates to solve problems in running desktop system,
+such as the difficulties in controling enterprise information scattered in desktop system,
+high cost but low efficiency of IT maintenance and high energy consumption.
+With virtualization, all the data was collected and stored into the clustered data center,
+to ensure the confidentiality, simplify the deployment and maintenance of hardware and software, and save a lot of electricity.&lt;/p&gt;
+&lt;p&gt;NeoKylin Linux Security OS is self-determination, controlled and high grade security Operating System software,
+which is based on LSM mechanism of SELinux subsystem framework, provides the privilege management function by Separation of the Three Powers,
+customized system security based on customers requirement.
+It provides the unified Security Management Centre(SMC), which supports security mode switching, the important data encryption storage,
+management of privilege users, personal Identification based two-factor certification, the least privilege of process,
+Type-Based Access Control with role, network safety protection, fine grain Security Auditing, delete the files in security, etc.
+It takes all-directional system safety protection for subscriber of government and enterprise.&lt;/p&gt;
+&lt;p&gt;NeoKylin Linux Advanced Server Operating System comes with several kernel-level features and power management capabilities
+that let you get the maximum performance from your systems.
+These features lead to greater performance for your critical workloads and processes.
+NeoKylin Linux Advanced Server provides management tools which easily to deploy database and middleware.
+It&amp;rsquo;s easy for the manager to monitor memory, storage and networking resources through Integrated monitor tool based on web in real time.
+NeoKylin Linux Advanced Server is a versatile platform that can be deployed on physical systems,
+as a guest on the major hypervisors, or in the cloud.
+It also includes a complete LAMP stack (Apache/Tomcat, PHP/Perl/Python, MySQL/PostgreSQL),
+file and print services (NFS, CIFS/SMB, CUPS), and authentication services (openldap, kerberos5).&lt;/p&gt;
+&lt;p&gt;Based on the HA software products of NeoKylin Server Software, NeoKylin HA Cluster Software, with three advantages of &amp;ldquo;reliable system&amp;rdquo;,
+&amp;ldquo;reliable data&amp;rdquo; and &amp;ldquo;reliable applic hardware and software systems and the stability and reliabilitation&amp;rdquo;,
+aims to achieve HA protection for business systems, improvesy of applications running,
+provides the anti-fault system to support the reliability requirements of the key business systems and
+provides users with efficient and reliable services.&lt;/p&gt;
+&lt;p&gt;Neokylin Linux Advanced Server Operating System V7 Update2 (NKAS V7U2) was developed by CS2C with years of Linux developing experience,
+NKAS V7U2 is a Chinese Linux Operating System with various functions, high security, easy management and high performances,
+catering to business performance, expansibility and performance requirements at the virtualization, cloud computing and big data times.
+It is based on CMMI5 standard, aimed at key business and data workload and widely deployed in physical and virtualized environment,
+public cloud platform, private cloud as well as hybrid cloud environment.&lt;/p&gt;</description></item><item><title>Vector Intrinsics Porting Guide</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/vectorintrinsicportingguide/</link><pubDate>Mon, 08 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/vectorintrinsicportingguide/</guid><description>&lt;p&gt;The goal of this project is to provide functional equivalents of the Intel MMX, SSE, and AVX intrinsic functions,
+that are commonly used in Linux applications, and make them (or equivalents) available for the PowerPC64LE platform.&lt;/p&gt;
+&lt;p&gt;This document is a Work Group Note work product owned by the System Software Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:syssw-programming-guides@mailinglist.openpowerfoundation.org"&gt;syssw-programming-guides@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>NEC ExpressClusterX</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/necexpressclusterx/</link><pubDate>Wed, 29 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/necexpressclusterx/</guid><description>&lt;p&gt;The NEC ExpressClusterX is a software solution for High Availability preventing data loss and
+protecting your IT system which finally leads to saving time and money.
+NEC EXPRESSCLUSTER X is supported on POWER9 and prior.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt; &amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
+&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL, and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the first port of Ubuntu working on POWER.&lt;/p&gt;
+&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
+&lt;h2 id="software-and-hardware"&gt;&lt;strong&gt;Software and Hardware&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;If you only have hardware at your fingertips, you’re missing out on the full stack of options.&lt;/p&gt;
+&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community at the ecosystem level in software, and I want to build that up and support developers in the software space to attract and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
+&lt;h2 id="on-ai-and-machine-learning"&gt;&lt;strong&gt;On AI and Machine Learning&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations to get more power from the same amount of space. For instance, four POWER machines can generate the same results as 10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
+&lt;h2 id="the-power-ecosystem"&gt;&lt;strong&gt;The POWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
+&lt;p&gt;Once you realize what you can get out of power, it’s pretty bad ass.&lt;/p&gt;
+&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation. &lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Porting and Benchmarking of BWAKIT pipeline on Open POWER architecture</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/portingandbenchmarkingofbwakitpipeline/</link><pubDate>Wed, 20 Sep 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/portingandbenchmarkingofbwakitpipeline/</guid><description>&lt;p&gt;This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.&lt;/p&gt;
+&lt;p&gt;Next Generation Sequencing (NGS) technology produces large volume of genome data,
+which gets processed using various open source Bioinformatics tools.
+The configuration and compilation of some of the bioinformatics tools (e.g. BWAKIT, root) are challenging,
+requiring application porting for some architectures (e.g. IBM Power).
+Moreover, the application porting should not change the semantics of the program and output generated
+from different architectures should be similar across different architectures.
+Burrows-Wheeler Aligner (BWA) is the most popular genome mapping application used in BWAKIT toolset.
+The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end solution for genome mapping.
+This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.
+In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM Cloud Builder for OpenPOWER based System</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ibmcloudbuilder/</link><pubDate>Wed, 29 Jun 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ibmcloudbuilder/</guid><description>&lt;p&gt;This project is to deploy cloud environment for OpenPOWER-based system with OpenStack and Ceph.
+It also provides a reference cloud configuration for OpenPOWER.&lt;/p&gt;</description></item><item><title>IBM Advanced Toolchain for Linux on Power</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmadvancedtoolchain/</link><pubDate>Tue, 03 May 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmadvancedtoolchain/</guid><description>&lt;p&gt;Set of open source development tools and runtime libraries which allows users to take leading edge advantage of
+IBM’s latest POWER hardware features on Linux&lt;/p&gt;</description></item><item><title>AuvizDNN</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/auvizdnn/</link><pubDate>Mon, 02 May 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/auvizdnn/</guid><description>&lt;p&gt;AuvizDNN is an optimized library of functions similar to CuDNN to create deep learning algorithms on FPGA accelerators.&lt;/p&gt;</description></item><item><title>IBM XL C/C++ Compiler</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlcpp/</link><pubDate>Wed, 13 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlcpp/</guid><description>&lt;p&gt;The IBM XL C/C++ compiler for C and C++ on Linux LE on Power systems.&lt;/p&gt;</description></item><item><title>IBM XL C/C++ Compiler Community Edition</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlcppce/</link><pubDate>Wed, 13 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlcppce/</guid><description>&lt;p&gt;The IBM XL C/C++ Community Edition compiler for C and C++ on Linux LE on Power systems.
+&lt;em&gt;Free of Charge&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM XL Fortran Compiler</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlfortran/</link><pubDate>Wed, 13 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ibmxlfortran/</guid><description>&lt;p&gt;The IBM XL Fortran compiler for Linux LE on Power systems.&lt;/p&gt;</description></item><item><title>Ubuntu Linux</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ubuntu/</link><pubDate>Tue, 05 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ubuntu/</guid><description>&lt;p&gt;Ubuntu Leading OS for Cloud &amp;amp; Scaleout computing&lt;/p&gt;</description></item><item><title>IBM Performance Optimization and Tuning Techniques for IBM Power Systems Processors Including IBM POWER8</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmperformanceoptimizationandtuningforpower8/</link><pubDate>Sat, 26 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmperformanceoptimizationandtuningforpower8/</guid><description>&lt;p&gt;This IBM® Redbooks® publication focuses on gathering the correct technical information,
+and laying out simple guidance for optimizing code performance on IBM POWER8® processor-based systems.
+There is straightforward performance optimization that can be performed with a minimum of effort and
+without extensive previous experience or in-depth knowledge.&lt;/p&gt;</description></item><item><title>IBM Linux® on Power Developer Portal</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/linuxonpowerdeveloperportal/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/linuxonpowerdeveloperportal/</guid><description>&lt;p&gt;IBM® and Linux® deliver servers, software, and solutions built on the IBM Power Systems™ platform.
+IBM’s Power servers run industry standard Linux from Red Hat®, SUSE™ and Canonical’s Ubuntu®.
+This website is your source for technical assistance with Linux software on Power systems (IBM and OpenPOWER),
+including forums for questions, libraries of technical resources and tools, references to free cloud access,
+a database of commonly available packages for Linux on Power, and step-by-step guide to migrating Linux applications.&lt;/p&gt;</description></item><item><title>OpenPOWER Abstraction Layer (OPAL) Firmware</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/opal/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/opal/</guid><description>&lt;p&gt;This is the official repository for the open source OpenPOWER firmware implementation.
+It contains the repositories for firmware components, along with the build system to produce firmware builds
+for a large range of existing hardware platforms.&lt;/p&gt;</description></item><item><title>Porting GPU-Accelerated Applications to POWER8 Systems</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/portinggpuacceleratedapplicationstopower8systems/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/portinggpuacceleratedapplicationstopower8systems/</guid><description>&lt;p&gt;With the US Department of Energy’s announcement of plans to base two future flagship supercomputers on
+IBM POWER CPUs, NVIDIA GPUs, NVIDIA NVLink interconnect, and Mellanox high-speed networking,
+many developers are getting started building GPU-accelerated applications that run on IBM POWER processors.
+The good news is that porting existing applications to this platform is easy.
+In fact, smooth sailing is already being reported by software development leaders such as
+Erik Lindahl, Professor of Biophysics at the Science for Life Laboratory, Stockholm University &amp;amp; KTH,
+developer of the GROMACS molecular dynamics package:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The combination of POWER8 CPUs &amp;amp; NVIDIA Tesla accelerators is amazing.
+It is the highest performance we have ever seen in individual cores,
+and the close integration with accelerators is outstanding for heterogeneous parallelization.
+Thanks to the little endian chip and standard CUDA environment it took us less than 24 hours to port and accelerate GROMACS.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

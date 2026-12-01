@@ -1,0 +1,6 @@
+dn: cn=shenyangchina-bigdatatechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shenyangchina-bigdatatechnology
+description: Shenyang China - Bigdata Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
