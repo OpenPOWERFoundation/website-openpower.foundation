@@ -5,7 +5,6 @@ pipeline {
     disableConcurrentBuilds()
   }
   environment {
-    GITHUB_TOKEN = credentials('site_pr_builder')
     CHECKOUT_PATH = '/var/www/openpowerfoundation.org/website-openpower.foundation'
     DEPLOY_PATH = '/var/www/openpowerfoundation.org/public'
   }
@@ -32,6 +31,8 @@ pipeline {
         // Build into the workspace and only then copy, so a failed build
         // leaves the live site untouched.
         sh 'make -C "$CHECKOUT_PATH" build DEST="$WORKSPACE/build"'
+        // An empty or broken build must never reach rsync --delete
+        sh 'test -s "$WORKSPACE/build/index.html"'
         sh 'rsync -aH --delete "$WORKSPACE/build/" "$DEPLOY_PATH/"'
       }
     }
