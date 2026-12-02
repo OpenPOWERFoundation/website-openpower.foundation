@@ -34,7 +34,11 @@
 	</div>
 	</section>
 	<section id="become-member">
-		<h2 class="text-center mb-5 pb-3">{{ .Param "become-member.title" }}</h2>
+		{{ with .Param "become-member.title" }}
+		<h2 class="text-center mb-5 pb-3">{{ . }}</h2>
+		{{ else }}
+		<div class="mb-5 pb-3"></div>
+		{{ end }}
 		<div class="row">
 		{{ range .Param "become-member.options" }}
 			<article class="post__article col-md-6 text-center">

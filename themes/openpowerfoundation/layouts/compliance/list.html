@@ -25,6 +25,7 @@
 				<div class="my-auto" >
 					<form action="{{ .RelPermalink }}" onkeyup="executeInlineSearch()">
 						<input id="search-query" aria-label="Search" placeholder="Search..." name="s" autocomplete="off" search autofocus/>
+						<button type="submit" class="sr-only">Search</button>
 					</form>
 					<div id="search-results"><h3 class="search-results-title">Matching items</h3></div>
 				</div>
