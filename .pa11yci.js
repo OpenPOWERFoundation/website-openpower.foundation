@@ -79,7 +79,12 @@ module.exports = {
           if (!full && /^(blog|tags|members|ready|persons)\/.+/.test(url)) {
             continue;
           }
-          urls.push(`${base}/${url && url + "/"}`);
+          const target = `${base}/${url && url + "/"}`;
+          // The form sections fade in with WOW.js. axe measures contrast
+          // on the first frame, while the section is still partly
+          // transparent, and reports failures that are gone a moment
+          // later. Give pages with a form time to finish animating.
+          urls.push(/<form[\s>]/i.test(page) ? { url: target, wait: 2000 } : target);
         }
       }
     };
@@ -97,6 +102,9 @@ module.exports = {
     // Sorted so the scan log is deterministic and easy to grep: the walk
     // emits directory-traversal order, and POSIX leaves readdir ordering
     // unspecified. Costs ~0.03ms — the scan itself is minutes.
-    return urls.concat([`${base}/404.html`]).sort();
+    const key = (entry) => (typeof entry === "string" ? entry : entry.url);
+    return urls
+      .concat([`${base}/404.html`])
+      .sort((a, b) => key(a).localeCompare(key(b)));
   })(),
 };
