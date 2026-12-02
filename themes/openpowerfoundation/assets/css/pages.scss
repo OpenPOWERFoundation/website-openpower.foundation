@@ -47,7 +47,8 @@
 		}
 	}
 }
-#membersingle {
+#membersingle,
+.membersingle {
 	padding-top: 3.75rem;
 }
 
@@ -159,7 +160,7 @@
 }
 
 section#steeringcomittee {
-	#person {
+	.steering-person {
 		#person-header {
 			position: absolute;
 		}
@@ -181,8 +182,9 @@ section#steeringcomittee {
 	padding-top: 6.25rem;
 	padding-bottom: 2.75rem;
 	font-size: 18px;
-	#hubprovider {
+	.hubprovider {
 		display: flex;
+		padding-top: 3.75rem;
 		min-height: 100px;
 		a {
 			text-decoration: underline;
@@ -194,7 +196,7 @@ section#steeringcomittee {
 			color: #000;
 		}
 	}
-	#hubprovider:hover {
+	.hubprovider:hover {
 		color: $white;
 		background-color: $primary;
 		a {
@@ -207,8 +209,9 @@ section#steeringcomittee {
 }
 #hubprovider {
 	padding-top: 3.75rem;
-	#hubprovider {
+	.hubprovider {
 		display: flex;
+		padding-top: 3.75rem;
 		align-items: center;
 		min-height: 100px;
 		a {
@@ -266,7 +269,8 @@ section#steeringcomittee {
 	}
 }
 
-#specifications {
+#specifications,
+.specifications {
 	padding-top: 3.75rem;
 }
 #specifications-single {
