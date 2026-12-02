@@ -11,35 +11,35 @@ var formname = "form.passportForm";
 		<input type="hidden" name="custom_fields" value="UID:uid,FirstName:firstname,LastName:lastname,DisplayName:displayname,Member:member,WorkingGroups:workgroups" />
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="text" name="uid" class="form-control" id="uid" placeholder="Your Unique OPF Passport User ID" data-rule="minlen:2" data-msg="Please enter at least 2 characters" />
+				<input aria-label="Your Unique OPF Passport User ID" type="text" name="uid" class="form-control" id="uid" placeholder="Your Unique OPF Passport User ID" data-rule="minlen:2" data-msg="Please enter at least 2 characters" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="email" class="form-control" name="email" id="email" placeholder="Your Email Address linked to your OPF Passport" data-rule="email" data-msg="Please enter a valid email address" />
+				<input aria-label="Your Email Address linked to your OPF Passport" type="email" class="form-control" name="email" id="email" placeholder="Your Email Address linked to your OPF Passport" data-rule="email" data-msg="Please enter a valid email address" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-6">
-				<input type="text" class="form-control" name="firstname" id="firstname" placeholder="Your First Name" data-rule="minlen:4" data-msg="Please enter your First Name" />
+				<input aria-label="Your First Name" type="text" class="form-control" name="firstname" id="firstname" placeholder="Your First Name" data-rule="minlen:4" data-msg="Please enter your First Name" />
 				<div class="validation"></div>
 			</div>
 			<div class="form-group col-lg-6">
-				<input type="text" class="form-control" name="lastname" id="lastname" placeholder="Your Last Name" data-rule="minlen:4" data-msg="Please enter your Last NameL" />
+				<input aria-label="Your Last Name" type="text" class="form-control" name="lastname" id="lastname" placeholder="Your Last Name" data-rule="minlen:4" data-msg="Please enter your Last NameL" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="text" name="displayname" class="form-control" id="displayname" placeholder="Your Display Name used by OPF Passport" data-rule="minlen:4" data-msg="Please enter your Display Name" />
+				<input aria-label="Your Display Name used by OPF Passport" type="text" name="displayname" class="form-control" id="displayname" placeholder="Your Display Name used by OPF Passport" data-rule="minlen:4" data-msg="Please enter your Display Name" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input name="member" id="member" class="member-value" placeholder="Member Entiry Affiliation" value="">
+				<input aria-label="Member Entiry Affiliation" name="member" id="member" class="member-value" placeholder="Member Entiry Affiliation" value="">
 				<ul class="member-list">
 				{{ range sort (where .Site.RegularPages "Section" "members") "Title" }}
 					<li>{{ .Title }}</li>
@@ -50,8 +50,9 @@ var formname = "form.passportForm";
 		<div class="form-row">
 			{{ range where .Site.RegularPages "Section" "groups" }}
 				<div class="form-group col-lg-6">
-					<input type="checkbox" class="mr-2" id="workgroups" name="workgroups" value="{{ .Title }}">
-					{{ .Title }} (<i>{{ .Param "Participation" }}</i>)<br>
+					{{ $wgid := printf "workgroup-%s" .File.ContentBaseName }}
+					<input type="checkbox" class="mr-2" id="{{ $wgid }}" name="workgroups" value="{{ .Title }}">
+					<label for="{{ $wgid }}" class="mb-0">{{ .Title }} (<i>{{ .Param "Participation" }}</i>)</label><br>
 				</div>
 			{{ end }}
 		</div>

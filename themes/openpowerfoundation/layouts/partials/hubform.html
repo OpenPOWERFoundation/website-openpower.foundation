@@ -15,31 +15,31 @@ var formname = "form.hubRequestForm";
 			<input type="hidden" name="provider" id="provider" value="{{ .Title }} ({{ .File.BaseFileName }})">
 			<div class="form-row">
 				<div class="form-group col-lg-6">
-					<input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
+					<input aria-label="Your Name" type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
 					<div class="validation"></div>
 				</div>
 				<div class="form-group col-lg-6">
-					<input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email address" />
-					<div class="validation"></div>
-				</div>
-			</div>
-			<div class="form-row">
-				<div class="form-group col-lg-6">
-					<input type="text" class="form-control" name="companyname" id="companyname" placeholder="Your Company/Project Name" data-rule="minlen:4" data-msg="Please enter your Company Name" />
-					<div class="validation"></div>
-				</div>
-				<div class="form-group col-lg-6">
-					<input type="text" class="form-control" name="companyurl" id="companyurl" placeholder="Your Company/Project URL" data-rule="minlen:8" data-msg="Please enter your Company URL" />
+					<input aria-label="Your Email" type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email address" />
 					<div class="validation"></div>
 				</div>
 			</div>
 			<div class="form-row">
 				<div class="form-group col-lg-6">
-					<input type="text" class="form-control" name="projectname" id="projectname" placeholder="Project/Product Name" data-rule="minlen:4" data-msg="Please enter the project name" />
+					<input aria-label="Your Company/Project Name" type="text" class="form-control" name="companyname" id="companyname" placeholder="Your Company/Project Name" data-rule="minlen:4" data-msg="Please enter your Company Name" />
 					<div class="validation"></div>
 				</div>
 				<div class="form-group col-lg-6">
-					<input type="text" class="form-control" name="projecturl" id="projecturl" placeholder="Project/Product SCM URL" data-rule="minlen:8" data-msg="Please enter the project URL" />
+					<input aria-label="Your Company/Project URL" type="text" class="form-control" name="companyurl" id="companyurl" placeholder="Your Company/Project URL" data-rule="minlen:8" data-msg="Please enter your Company URL" />
+					<div class="validation"></div>
+				</div>
+			</div>
+			<div class="form-row">
+				<div class="form-group col-lg-6">
+					<input aria-label="Project/Product Name" type="text" class="form-control" name="projectname" id="projectname" placeholder="Project/Product Name" data-rule="minlen:4" data-msg="Please enter the project name" />
+					<div class="validation"></div>
+				</div>
+				<div class="form-group col-lg-6">
+					<input aria-label="Project/Product SCM URL" type="text" class="form-control" name="projecturl" id="projecturl" placeholder="Project/Product SCM URL" data-rule="minlen:8" data-msg="Please enter the project URL" />
 					<div class="validation"></div>
 				</div>
 			</div>
@@ -47,7 +47,7 @@ var formname = "form.hubRequestForm";
 				{{ if .Param "projects" }}
 					<div class="form-group col-lg-6">
 						What is your project?
-						<select id="projecttype" name="projecttype">
+						<select aria-label="What is your project?" id="projecttype" name="projecttype">
 						{{ range .Param "projects" }}
 							<option value="{{ . }}">{{ . }}</option>
 						{{ end }}
@@ -57,7 +57,7 @@ var formname = "form.hubRequestForm";
 				{{ if .Param "systems" }}
 					<div class="form-group col-lg-6">
 						What POWER system would you like?
-						<select id="system" name="system">
+						<select aria-label="What POWER system would you like?" id="system" name="system">
 						{{- $limits := .Param "systemlimits" | default slice }}
 						{{ range .Param "systems" }}
 							{{- $limit := index (where $limits "system" .) 0 }}
@@ -69,7 +69,7 @@ var formname = "form.hubRequestForm";
 				{{ if .Param "provides" }}
 					<div class="form-group col-lg-6">
 						What POWER resources do you require?
-						<select id="provides" name="provides">
+						<select aria-label="What POWER resources do you require?" id="provides" name="provides">
 						{{ range .Param "provides" }}
 							<option value="{{ . }}">{{ . }}</option>
 						{{ end }}
@@ -79,7 +79,7 @@ var formname = "form.hubRequestForm";
 				{{ if .Param "addons" }}
 					<div class="form-group col-lg-6">
 						What POWER addons do you require?
-						<select id="addons" name="addons">
+						<select aria-label="What POWER addons do you require?" id="addons" name="addons">
 						{{- $limits := .Param "addonlimits" | default slice }}
 						{{ range .Param "addons" }}
 							{{- $limit := index (where $limits "addon" .) 0 }}
@@ -101,7 +101,7 @@ var formname = "form.hubRequestForm";
 							{{- $note = $os.note }}
 							{{- $os = $os.available }}
 						{{- end }}
-						<select id="operatingsystem" name="operatingsystem">
+						<select aria-label="Operating system" id="operatingsystem" name="operatingsystem">
 						{{ range $os }}
 							<option value="{{ . }}">{{ . }}</option>
 						{{ end }}
@@ -169,13 +169,13 @@ var formname = "form.hubRequestForm";
 			<div class="form-row">
 				<div class="form-group col-lg-6">
 					SSH Public Key :
-					<textarea class="form-control" name="sshpubkey" id="sshpubkey" rows="3" placeholder="Paste your public SSH key (e.g. the contents of id_ed25519.pub), or select the .pub file below to fill this in."></textarea>
-					<input type="file" id="sshpubkeyupload" class="file" onChange="getFileContents(event)" accept=".pub"><br>
+					<textarea aria-label="Paste your public SSH key (e.g. the contents of id_ed25519.pub), or select the .pub file below to fill this in." class="form-control" name="sshpubkey" id="sshpubkey" rows="3" placeholder="Paste your public SSH key (e.g. the contents of id_ed25519.pub), or select the .pub file below to fill this in."></textarea>
+					<input type="file" aria-label="SSH public key file" id="sshpubkeyupload" class="file" onChange="getFileContents(event)" accept=".pub"><br>
 					<span class="comment">Paste your public SSH key, or select your <u>.pub</u> file to fill it in automatically.</span>
 				</div>
 			</div>
 			<div class="form-group">
-				<textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write a short explanation about getting access. (Why, How, Whatfor, how long)" placeholder="Please write a short explanation about getting access. (Why, How, Whatfor, how long)"></textarea>
+				<textarea aria-label="Please write a short explanation about getting access. (Why, How, Whatfor, how long)" class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write a short explanation about getting access. (Why, How, Whatfor, how long)" placeholder="Please write a short explanation about getting access. (Why, How, Whatfor, how long)"></textarea>
 				<div class="validation"></div>
 			</div>
 			{{- $vm := slice "VM details" }}

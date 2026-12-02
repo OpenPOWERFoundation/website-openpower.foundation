@@ -11,19 +11,19 @@ var formname = "form.contactForm";
 			<input type="hidden" name="mail_subject_key" value="subject" />
 			<div class="form-row">
 				<div class="form-group col-lg-12">
-					<input type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
+					<input aria-label="Your Name" type="text" name="name" class="form-control" id="name" placeholder="Your Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
 					<div class="validation"></div>
 				</div>
 			</div>
 			<div class="form-row">
 				<div class="form-group col-lg-12">
-					<input type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email address" />
+					<input aria-label="Your Email" type="email" class="form-control" name="email" id="email" placeholder="Your Email" data-rule="email" data-msg="Please enter a valid email address" />
 					<div class="validation"></div>
 				</div>
 			</div>
 			<div class="form-row">
 				<div class="form-group col-lg-12">
-					<div class="contactee"><select name="send_to" id="contact">
+					<div class="contactee"><select name="send_to" id="send_to" aria-label="Send to">
 					{{ range .Param "contacts" }}
 						<option value="{{ .queue }}">{{ .name }}</option>
 					{{ end }}
@@ -32,13 +32,13 @@ var formname = "form.contactForm";
 			</div>
 			<div class="form-row">
 				<div class="form-group col-lg-12">
-					<input type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 characters" />
+					<input aria-label="Subject" type="text" class="form-control" name="subject" id="subject" placeholder="Subject" data-rule="minlen:4" data-msg="Please enter at least 8 characters" />
 					<div class="validation"></div>
 				</div>
 			</div>
 			<div class="form-row">
 				<div class="form-group col-lg-12">
-					<textarea class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
+					<textarea aria-label="Message" class="form-control" name="message" rows="5" data-rule="required" data-msg="Please write something for us" placeholder="Message"></textarea>
 					<div class="validation"></div>
 				</div>
 			</div>
