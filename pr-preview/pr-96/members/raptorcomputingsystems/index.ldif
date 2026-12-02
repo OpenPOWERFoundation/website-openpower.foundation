@@ -1,0 +1,6 @@
+dn: cn=raptorcomputingsystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: raptorcomputingsystems
+description: Raptor Computing Systems
+level: platinum
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Instructionsetarchitecture on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-96/tags/instructionsetarchitecture/</link><description>Recent content in Instructionsetarchitecture on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 30 Aug 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-96/tags/instructionsetarchitecture/feed.xml" rel="self" type="application/rss+xml"/><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-96/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-96/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER processors.&lt;br /&gt;
+It defines the instructions the processor executes.&lt;/p&gt;
+&lt;p&gt;It is comprised of three books and a set of appendices.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Book I
+&lt;ul&gt;
+&lt;li&gt;Power ISA User Instruction Set Architecture, covers the base instruction set and related facilities available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book II
+&lt;ul&gt;
+&lt;li&gt;Power ISA Virtual Environment Architecture, defines the storage model and related instructions and facilities available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book III
+&lt;ul&gt;
+&lt;li&gt;Power ISA Operating Environment Architecture, defines the supervisor instructions and related facilities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Instruction Set Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-96/compliance/isa/</link><pubDate>Thu, 07 May 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-96/compliance/isa/</guid><description>&lt;p&gt;The OpenPOWER ISA Compliance Definition defines the test suite requirements to demonstrate OpenPOWER ISA Profile compliance for POWER systems.
+The purpose of the OpenPOWER ISA Profile Compliance Test Harness and Test Suite (TH/TS) Specification,
+is to provide the test suite requirements to be able to demonstrate OpenPOWER ISA Profile compliance for POWER based systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the IBM POWER ISA, implementation of all of the ISA is required, there are no optional sections.&lt;/p&gt;
+&lt;p&gt;The testing of a processor implementation’s compliance against the Power ISA – OpenPOWER Profile ensures
+that software shown to execute properly on one compliant processor implementation will execute properly on
+a different also compliant processor implementation.
+The testing is not intended to show that the processor implementation under test is robust
+under all possible operating conditions, inputs, or event time interactions.
+It is intend to show that the processor implementation under test implemented the ISA
+as specified and the ISA specification was interpreted by the processor developers as intended by the ISA specification author.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:openpower-isa-thts@mailinglist.openpowerfoundation.org"&gt;openpower-isa-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

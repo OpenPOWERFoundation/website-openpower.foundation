@@ -1,0 +1,6 @@
+dn: cn=reconfigureio,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: reconfigureio
+description: Reconfigure.IO
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=indianinstituteoftechnology-bombay,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-bombay
+description: Indian Institute of Technology - Bombay
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
