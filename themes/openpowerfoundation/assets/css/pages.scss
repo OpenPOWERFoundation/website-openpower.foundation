@@ -301,6 +301,20 @@ section#steeringcomittee {
 		font-size: 1rem;
 	}
 	.tags {
-		color: #888888;
+		color: #666666;
+	}
+}
+
+// Bootstrap 4.0.0's blue (#007bff) page links and current-page marker are
+// 3.98:1 against white, under the 4.5:1 AA ratio, so use a dark grey for the
+// links and the theme's own blue for the marker.
+.pagination {
+	.page-link {
+		color: #495057;
+	}
+	.page-item.active .page-link {
+		background-color: #2566f4;
+		border-color: #2566f4;
+		color: #ffffff;
 	}
 }
