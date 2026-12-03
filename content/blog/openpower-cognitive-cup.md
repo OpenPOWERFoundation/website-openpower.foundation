@@ -66,9 +66,9 @@ We’ll even reward bonus points to solutions that combine the Cognitive Cup and
 Spark parallelism with Cognitive Applications, these tracks use a common cloud image that includes both our deep
 learning frameworks and Spark.
 
-### To learn more about the SuperVessel environment, [watch our Google Hangout](http://bit.ly/296L5Rw) and hear from experts on how to access and sign up for a SuperVessel virtual machine.
+### To learn more about the SuperVessel environment, [watch our Google Hangout](http://bit.ly/296L5Rw) and hear from experts on how to access and sign up for a SuperVessel virtual machine
 
-### To sign up for the Developer Challenge, visit [http://openpower.devpost.com](http://openpower.devpost.com).
+### To sign up for the Developer Challenge, visit [http://openpower.devpost.com](http://openpower.devpost.com)
 
 ---
 

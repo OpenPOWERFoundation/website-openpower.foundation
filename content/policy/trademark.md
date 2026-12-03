@@ -44,7 +44,7 @@ OpenPOWER Mark, you must comply with the following procedure for obtaining OpenP
 By approving your use of a Mark, OpenPOWER grants you a limited, non-exclusive, non- sub-licensable, non-transferable,
 non-assignable, revocable, royalty-free license to use the Marks listed in the Application Approval Statement for the
 specific purposes described in the Application Approval Statement pursuant to the terms of the Trademark License
-Agreement, available from admin@openpowerfoundation.org. Your use of the approved OpenPOWER Mark must be in accordance
+Agreement, available from <admin@openpowerfoundation.org>. Your use of the approved OpenPOWER Mark must be in accordance
 with the Trademark License Agreement and these Guidelines. Your failure to adhere to the Trademark License Agreement and
 these Guidelines may result in termination of your right to use the approved Marks.
 

@@ -44,7 +44,7 @@ the system:
 To learn more about Express Ethernet technology and the work being done at NEC, view the full video session and
 presentation below.
 
-https://www.youtube.com/watch?v=lTaBIhgiNB4
+<https://www.youtube.com/watch?v=lTaBIhgiNB4>
 
 <iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/ID1BEDPhGvQHyi" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 

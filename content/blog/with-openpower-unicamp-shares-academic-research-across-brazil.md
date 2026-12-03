@@ -116,7 +116,7 @@ teams to migrate packages to Power by having dedicated compiler machines. Among 
 - Performance benchmark and comparison study of processor architectures: This project aims to build a reliable benchmark
   study between most known hardware architectures, complementing research that we developed in the past.
 
-## If you're curious about our projects, you can visit our webpage [openpower.ic.unicamp.br](http://openpower.ic.unicamp.br/) or get in touch with one of our staff members, and if you're interested in more great projects being developed with OpenPOWER, join the [OpenPOWER Developer Challenge](http://bit.ly/1RUu76u).
+## If you're curious about our projects, you can visit our webpage [openpower.ic.unicamp.br](http://openpower.ic.unicamp.br/) or get in touch with one of our staff members, and if you're interested in more great projects being developed with OpenPOWER, join the [OpenPOWER Developer Challenge](http://bit.ly/1RUu76u)
 
 ---
 

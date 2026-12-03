@@ -77,12 +77,12 @@ Getting started is easy, and our goal is to provide you with the resources you n
 continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
 can stay up to date.
 
-### Learn more about the Data Engine for NoSQL:
+### Learn more about the Data Engine for NoSQL
 
 - [Data Engine for NoSQL Solution Brief](http://ibm.co/1KTPS44)
 - [Data Engine for NoSQL Whitepaper](http://ibm.co/1izYfXN)
 
-### Deploy Data Engine for NoSQL:
+### Deploy Data Engine for NoSQL
 
 - [Contact IBM about Data Engine for NoSQL](http://ibm.co/1FxOPq9) to build the Data Engine for NoSQL configuration for
   you

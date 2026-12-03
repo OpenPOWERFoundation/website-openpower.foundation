@@ -2,7 +2,7 @@
 
 This repository is the source that builds the static front public website of the OpenPOWER Foundation.
 
-- https://openpowerfoundation.org/
+- <https://openpowerfoundation.org/>
 
 ## Static Site
 
@@ -19,7 +19,7 @@ make formsender
 make serve
 ```
 
-Submit a form at http://localhost:1314/ and formsender writes the ticket it would have created (queue, subject, custom
+Submit a form at <http://localhost:1314/> and formsender writes the ticket it would have created (queue, subject, custom
 fields and body) to its log. The development config points the forms at it and uses Cloudflare's always-passing
 Turnstile test key. To test unreleased formsender changes, set `FORMSENDER_SRC` to a formsender checkout and it is built
 from there:

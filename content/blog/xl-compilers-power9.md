@@ -86,7 +86,7 @@ GCG, OpenPOWER Foundation, customers, and partners:
   artificial intelligence, and big data. In September, Inspur and IBM announced that they would set up a joint venture
   to develop open Power server products that fit into the Chinese market.
 
-### We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects:
+### We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects
 
 - **Inspur showed an upcoming dual OpenPOWER9 server prototype machine**. This product can support all NVMe SSD and has
   four P100 GPU cards to meet the requirements of smart computing. Inspur also announced that they would fully support

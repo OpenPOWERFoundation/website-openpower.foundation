@@ -7,10 +7,11 @@ categories:
 
 ### Abstract
 
-SuperVessel cloud (www.ptopenlab.com) is the cloud platform built on top of POWER/OpenPOWER architecture technologies.
-It aims to provide the open remote access for all the ecosystem developers and university students. We (IBM Research
-China, IBM System Technology Lab in China and partners) have built and launched this cloud for more than 3 months, and
-rapidly attracted the public users from more than 30 universities, including those from GCG and the United States.
+SuperVessel cloud ([www.ptopenlab.com](https://www.ptopenlab.com)) is the cloud platform built on top of POWER/OpenPOWER
+architecture technologies. It aims to provide the open remote access for all the ecosystem developers and university
+students. We (IBM Research China, IBM System Technology Lab in China and partners) have built and launched this cloud
+for more than 3 months, and rapidly attracted the public users from more than 30 universities, including those from GCG
+and the United States.
 
 The cloud was built on OpenStack and enabled
 

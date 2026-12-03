@@ -77,5 +77,9 @@ eliminated. Removal of chiller and CRAC units leads to huge energy savings, whic
 
 Learn more about efficient hybrid cooling systems for high ambient temperature data centres in the video below.
 
+<!-- markdownlint-disable MD034 -->
+
 \[video width="640" height="352"
 mp4="http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/02/Blog-Video\_Singapore.mp4"\]\[/video\]
+
+<!-- markdownlint-enable MD034 -->

@@ -40,7 +40,7 @@ exploring hydrodynamics, gravity and radiation transport.
 
 View Harris’ full session video and slides below.
 
-https://www.youtube.com/watch?v=5e6IUzl6A6Q
+<https://www.youtube.com/watch?v=5e6IUzl6A6Q>
 
 <iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/xZtUdi7A6afbi" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 

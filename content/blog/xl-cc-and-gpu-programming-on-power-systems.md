@@ -20,7 +20,7 @@ joint presentation with nVidia and IBM will contain details of the S824L System,
 and how it interoperates with the POWER8 processor. It will also describe the nVidia software stack and how it works
 with the POWER8 compilers.
 
-### Speaker Bio:
+### Speaker Bio
 
 Kelvin Li is an Advisory Software Developer at IBM Canada Lab in the compiler development area.  He has experiences in
 Fortran, C and C++ compiler development.  His interest is in parallel programming models and languages.  He is the IBM

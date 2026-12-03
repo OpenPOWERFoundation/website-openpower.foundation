@@ -141,7 +141,7 @@ Figure: Routing Congestion View
 
 Figure: Detail Routing
 
-#### Show CTS after detailed placement.
+#### Show CTS after detailed placement
 
 CTS is shown below by highlighting the clock nets before and after CTS
 

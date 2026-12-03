@@ -67,7 +67,7 @@ Coupled with the higher performance POWER8 CPUs, the overall workflow for applic
 language processing, and computer vision that employ deep learning benefits from a massive performance leap thanks to
 data-centric system design and optimization.
 
-## [To get started with the MLDL frameworks, download the installation instructions here](http://ibm.co/1YpWn5h).
+## [To get started with the MLDL frameworks, download the installation instructions here](http://ibm.co/1YpWn5h)
 
 Contact me at [mkg@us.ibm.com](mailto:mkg@us.ibm.com) to get started with an evaluation.
 

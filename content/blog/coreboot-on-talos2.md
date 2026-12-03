@@ -99,7 +99,7 @@ After image is built you can exit the container, either with `exit` or Ctrl+D. T
 
 4. Boot the platform as usual and enjoy coreboot running on Talos II:
 
-[![asciicast](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg)]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5
+[![asciicast](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg)](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5)
 
 ## Building and flashing Heads
 
@@ -249,9 +249,9 @@ preliminary results can be found
 Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(https://github.com/Dasharo/dasharo-issues/issues/446, https://github.com/Dasharo/dasharo-issues/issues/32), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.
+(<https://github.com/Dasharo/dasharo-issues/issues/446>, <https://github.com/Dasharo/dasharo-issues/issues/32>), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.
 
 ## TPM
 

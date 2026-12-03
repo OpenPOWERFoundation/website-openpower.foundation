@@ -162,7 +162,7 @@ OpenCAPI是独立的标准化组织（[www.opencapi.org](http://www.opencapi.org
 在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power
 Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。
 
-2013年IBM开放Power服务器架构，成立OpenPOWER基金会(https://openpowerfoundation.org/)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于
+2013年IBM开放Power服务器架构，成立OpenPOWER基金会(<https://openpowerfoundation.org/>)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于
 Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。
 
 2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express

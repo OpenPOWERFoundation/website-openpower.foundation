@@ -50,7 +50,7 @@ making it available to the growing open technical commons, we’ll enable innova
 space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop
 on POWER through its mature ISA and software ecosystem will be nearly limitless.
 
-https://www.youtube.com/watch?v=v95CNTCCim0
+<https://www.youtube.com/watch?v=v95CNTCCim0>
 
 ## **The Impact of an Open POWER ISA and Open Source Designs**
 

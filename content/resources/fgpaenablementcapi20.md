@@ -13,7 +13,7 @@ draft: false
 
 The purpose of this documentation is to describe how to enable a new customer card to support CAPI SNAP framework.
 SNAP is a open-source programming framework for FPGA Accelerations.
-Its homepage is https://github.com/open-power/snap.
+Its homepage is <https://github.com/open-power/snap>.
 With it, you can develop accelerators with CAPI technology easily.  
 
 This documentation describes the flow and steps to enable a new PCIe FPGA card to have CAPI2.0 features,

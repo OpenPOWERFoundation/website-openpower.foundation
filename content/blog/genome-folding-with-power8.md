@@ -33,7 +33,7 @@ Lurking just beneath the surface, this announcement represents a major computati
 have been using IBM’s new POWER8 scale-out systems packed with NVIDIA Tesla K40 GPU accelerators to build a 3-D
 visualization of the human genome and model the reaction of the genome to this surgical procedure.
 
-https://www.youtube.com/watch?v=Tn5qgEqWgW8
+<https://www.youtube.com/watch?v=Tn5qgEqWgW8>
 
 The total length of the human genome is over 3 billion base pairs (a typical measure of the size of a human or mammalian
 genome) and the data required to analyze a single person’s genome can easily exceed a terabyte: enough to fill a stack

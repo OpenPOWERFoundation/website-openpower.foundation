@@ -102,8 +102,8 @@ whether as a result of new information, future events or otherwise._
 _QLogic and the QLogic logo are registered trademarks of QLogic Corporation. Other trademarks and registered trademarks
 are the property of the companies with which they are associated._
 
-### CONTACT:
+### CONTACT
 
-Media Contact: Steve Sturgeon QLogic Corporation 858.472.5669 steve.sturgeon@qlogic.com
+Media Contact: Steve Sturgeon QLogic Corporation 858.472.5669 <steve.sturgeon@qlogic.com>
 
-Investor Contact: Doug Naylor QLogic Corporation 949.542.1330 doug.naylor@qlogic.com
+Investor Contact: Doug Naylor QLogic Corporation 949.542.1330 <doug.naylor@qlogic.com>

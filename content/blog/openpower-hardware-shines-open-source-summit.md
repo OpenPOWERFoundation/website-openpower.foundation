@@ -33,7 +33,7 @@ machine up to 22 cores/socket for a monster 176 threads if you want, and it’ll
 (For the record, all this computing power did little to improve my gaming abilities when I tried
 [Xonotic](https://www.xonotic.org/)…)
 
-https://twitter.com/hughhalf/status/1035568611174305792
+<https://twitter.com/hughhalf/status/1035568611174305792>
 
 Performance aside, there was one consistent theme in the majority of conversations we had with conference attendees that
 really resonated with folks – the openness of OpenPOWER systems. The Talos II as configured was running entirely libré

@@ -53,4 +53,4 @@ The new distribution includes major performance enhancements in all key  areas:
 - **cuDNN** v5.1 enables Linux on Power cognitive applications to take full advantage of the latest GPU processing
   features and the newest GPU accelerators.
 
-## [To get started with or upgrade to the latest version of the MLDL frameworks, download the installation instructions](http://ibm.co/1YpWn5h).
+## [To get started with or upgrade to the latest version of the MLDL frameworks, download the installation instructions](http://ibm.co/1YpWn5h)

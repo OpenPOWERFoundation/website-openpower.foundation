@@ -99,11 +99,11 @@ of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of sc
 connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark
 MLlib on such systems.
 
-## **Further Reading**:
+## **Further Reading**
 
 Awan, A. J. (2017). _Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server_
 (Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)
 
 [https://www.academia.edu/35196109/Performance\_Characterization\_and\_Optimization\_of\_In-Memory\_Data\_Analytics\_on\_a\_Scale-up\_Serv](https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Server)
 
-https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities
+<https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities>

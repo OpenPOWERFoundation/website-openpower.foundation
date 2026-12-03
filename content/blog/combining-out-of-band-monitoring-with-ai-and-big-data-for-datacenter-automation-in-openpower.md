@@ -48,7 +48,7 @@ Future works of this emerging practice of automating datacenters include:
 
 If you’d like to learn more, Bartolini’s full session and slides are below.
 
-https://www.youtube.com/watch?v=bJ-R7SiFyho
+<https://www.youtube.com/watch?v=bJ-R7SiFyho>
 
 <iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/2FoaV2CommbJWg" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
 

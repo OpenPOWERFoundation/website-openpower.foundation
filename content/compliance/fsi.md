@@ -23,4 +23,4 @@ Specification which describes the FSI Protocol in detail, including the timing a
 This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
 in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
 questions, etc. can be submitted to the public mailing list for this document at
-<openpower-fsi–thts@mailinglist.openpowerfoundation.org>.
+<openpower-fsi–<thts@mailinglist.openpowerfoundation.org>>.

@@ -23,7 +23,7 @@ diverse applications in biometrics, DNA familial search, data security, petascal
 2016 I’ll be highlighting two applications – massive graph network analytics and fuzzy logic based text/data analysis.
 More details on some of the DRC applications can be found at [here](http://drccomputer.com/solutions.html).
 
-https://www.youtube.com/watch?v=DZZuur8LXOY
+<https://www.youtube.com/watch?v=DZZuur8LXOY>
 
 We are working closely with the CAPI group at IBM to integrate the DRC FPGA-based solutions into Power systems. One of
 the early results of this cooperation was a demonstration of the DRC graph network analytics at SC15 running on a
