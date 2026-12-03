@@ -13,6 +13,8 @@ approvedrfcs:
       download: "https://files.openpowerfoundation.org/s/EqWNkokQNHZcgcY"
     - title: "RFC02680: Post-Quantum Cryptography (PQC) Acceleration"
       download: "https://files.openpowerfoundation.org/s/oKMdtXcyNB9xc49"
+    - title: "RFC02678: VSX Vector"
+      download: "https://files.openpowerfoundation.org/s/pETJqY3pnkqcic4"
 aliases:
   - "powerisa/"
   - "power31/"
