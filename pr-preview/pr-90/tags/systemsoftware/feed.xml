@@ -1,27 +1,28 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Systemsoftware on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/systemsoftware/</link><description>Recent content in Systemsoftware on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 15 Mar 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/systemsoftware/feed.xml" rel="self" type="application/rss+xml"/><item><title>64-bit ELF ABI Specification for OpenPOWER Architecture</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/64bitelfabi/</link><pubDate>Mon, 15 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/64bitelfabi/</guid><description>&lt;p&gt;The ABI (application binary interface) specification provides the definitions for the machine interface and
-inter-object interfaces for the little-endian POWER architecture.&lt;/p&gt;
-&lt;p&gt;This specification defines the OpenPOWER ELF ABI which is derived from and represents the first major update to the Power ABI
-since the original release of the IBM® RS/6000® ABI.
-It was developed to make extensive use of new functions available in OpenPOWER-compliant processors.
-It expects an OpenPOWER-compliant processor to implement at least Power ISA v2.07B with all OpenPOWER Architecture instruction categories
-as well as OpenPOWER-defined implementation characteristics for some implementation-specific features.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Systemsoftware on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/systemsoftware/</link><description>Recent content in Systemsoftware on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 15 Mar 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/systemsoftware/feed.xml" rel="self" type="application/rss+xml"/><item><title>64-bit ELF ABI Specification for OpenPOWER Architecture</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/64bitelfabi/</link><pubDate>Mon, 15 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/64bitelfabi/</guid><description>&lt;p&gt;The ABI (application binary interface) specification provides the definitions for the machine interface and inter-object
+interfaces for the little-endian POWER architecture.&lt;/p&gt;
+&lt;p&gt;This specification defines the OpenPOWER ELF ABI which is derived from and represents the first major update to the
+Power ABI since the original release of the IBM® RS/6000® ABI. It was developed to make extensive use of new functions
+available in OpenPOWER-compliant processors. It expects an OpenPOWER-compliant processor to implement at least Power ISA
+v2.07B with all OpenPOWER Architecture instruction categories as well as OpenPOWER-defined implementation
+characteristics for some implementation-specific features.&lt;/p&gt;
 &lt;p&gt;The Executable and Linking Format (ELF) defines a linking interface for executables and shared objects in two parts :
-the first part is the generic System V ABI, the second part is a processor-specific supplement.
-This document, the OpenPOWER ABI for Linux Supplement for the Power Architecture 64-bit ELF V2 ABI,
-is the OpenPOWER-compliant processor-specific supplement for use with ELF on 64-bit IBM Power Architecture® systems.
-This is not a complete System V ABI supplement because it does not define any library interfaces.
-This document establishes both big-endian and little-endian application binary interfaces.
-OpenPOWER-compliant processors in the 64-bit Power Architecture can execute in either big-endian or little-endian mode.
-Executables and executable-generated data (in general) that subscribes to either byte ordering is not portable to a system running in the other mode.&lt;/p&gt;
+the first part is the generic System V ABI, the second part is a processor-specific supplement. This document, the
+OpenPOWER ABI for Linux Supplement for the Power Architecture 64-bit ELF V2 ABI, is the OpenPOWER-compliant
+processor-specific supplement for use with ELF on 64-bit IBM Power Architecture® systems. This is not a complete System
+V ABI supplement because it does not define any library interfaces. This document establishes both big-endian and
+little-endian application binary interfaces. OpenPOWER-compliant processors in the 64-bit Power Architecture can execute
+in either big-endian or little-endian mode. Executables and executable-generated data (in general) that subscribes to
+either byte ordering is not portable to a system running in the other mode.&lt;/p&gt;
 &lt;p&gt;Comments, questions, etc. can be submitted to the public mailing list for this document at
-&lt;a href="mailto:syssw-elfv2abi@mailinglist.openpowerfoundation.org"&gt;syssw-elfv2abi@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>64-bit ELF ABI Compliance TH/TS Specification for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-90/compliance/64bitelfabi/</link><pubDate>Tue, 27 Jun 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/compliance/64bitelfabi/</guid><description>&lt;p&gt;This document provides requirements on a test implementation targeting the Application Binary Interface (ABI) for OpenPOWER.
-Currently, this test implementation is shipped with the gcc sources, and so forms part of the official gcc build and test process.&lt;/p&gt;
-&lt;p&gt;The OpenPOWER ELFv2 Application Binary Interface (ABI) Compliance Test Harness and Test Suite (TH/TS) Specification provides
-the test suite requirements to demonstrate compliance with the OpenPOWER 64-bit ELFv2 ABI Specification.
-It describes the tests required in the test suite and a test harness needed to execute the test suite.
-It also describes the successful execution of the test suite, including what it means for an optional feature to fail.&lt;/p&gt;
-&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
-handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
-It was created using the Master Template Guide version 1.0.0.&lt;/p&gt;
+&lt;a href="mailto:syssw-elfv2abi@mailinglist.openpowerfoundation.org"&gt;syssw-elfv2abi@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>64-bit ELF ABI Compliance TH/TS Specification for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-90/compliance/64bitelfabi/</link><pubDate>Tue, 27 Jun 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/compliance/64bitelfabi/</guid><description>&lt;p&gt;This document provides requirements on a test implementation targeting the Application Binary Interface (ABI) for
+OpenPOWER. Currently, this test implementation is shipped with the gcc sources, and so forms part of the official gcc
+build and test process.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER ELFv2 Application Binary Interface (ABI) Compliance Test Harness and Test Suite (TH/TS) Specification
+provides the test suite requirements to demonstrate compliance with the OpenPOWER 64-bit ELFv2 ABI Specification. It
+describes the tests required in the test suite and a test harness needed to execute the test suite. It also describes
+the successful execution of the test suite, including what it means for an optional feature to fail.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. It was
+created using the Master Template Guide version 1.0.0.&lt;/p&gt;
 &lt;p&gt;Comments, questions, etc. can be submitted to the public mailing list for this document at
 &lt;a href="mailto:openpower-elfv2abi-thts@mailinglist.openpowerfoundation.org"&gt;openpower-elfv2abi-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

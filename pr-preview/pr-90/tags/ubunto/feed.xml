@@ -1,14 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ubunto on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/ubunto/</link><description>Recent content in Ubunto on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 30 Oct 2017 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/ubunto/feed.xml" rel="self" type="application/rss+xml"/><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt; &amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
-&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
-&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL, and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the first port of Ubuntu working on POWER.&lt;/p&gt;
-&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo;
+width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt;
+&amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson,
+Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of
+high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
+&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL,
+and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop
+Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor
+project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the
+first port of Ubuntu working on POWER.&lt;/p&gt;
+&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance
+that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to
+developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
 &lt;h2 id="software-and-hardware"&gt;&lt;strong&gt;Software and Hardware&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;If you only have hardware at your fingertips, you’re missing out on the full stack of options.&lt;/p&gt;
-&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community at the ecosystem level in software, and I want to build that up and support developers in the software space to attract and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
+&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community
+at the ecosystem level in software, and I want to build that up and support developers in the software space to attract
+and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
 &lt;h2 id="on-ai-and-machine-learning"&gt;&lt;strong&gt;On AI and Machine Learning&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations to get more power from the same amount of space. For instance, four POWER machines can generate the same results as 10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
+&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these
+technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations
+to get more power from the same amount of space. For instance, four POWER machines can generate the same results as
+10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
 &lt;h2 id="the-power-ecosystem"&gt;&lt;strong&gt;The POWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
+&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make
+developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
 &lt;p&gt;Once you realize what you can get out of power, it’s pretty bad ass.&lt;/p&gt;
-&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation. &lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation.
+&lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

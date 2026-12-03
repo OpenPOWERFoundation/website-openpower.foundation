@@ -1,47 +1,84 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Apache-Spark on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/apache-spark/</link><description>Recent content in Apache-Spark on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 06 Dec 2017 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/apache-spark/feed.xml" rel="self" type="application/rss+xml"/><item><title>Scaling-up Apache Spark</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/scaling-apache-spark/</link><pubDate>Wed, 06 Dec 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/scaling-apache-spark/</guid><description>&lt;p&gt;&lt;strong&gt;By Ahsan Javed Awan, Research Associate, Imperial College London&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;I recently completed my doctoral thesis, in which I characterize the performance of in-memory data analytics with Apache Spark on scale-up servers.&lt;/p&gt;
-&lt;p&gt;The sheer increase in the volume of data over the last decade has triggered research in cluster computing frameworks that enable web enterprises to extract big insights from big data. While Apache Spark defines the state of the art in big data analytics platforms for exploiting data-flow and in-memory computing and for exhibiting superior scale-out performance on the commodity machines, little effort has been devoted to understanding the performance of in-memory data analytics with Spark on modern scale-up servers.&lt;/p&gt;
-&lt;p&gt;Scale-out big data processing frameworks fail to fully exploit the potential of modern off-the-shelf commodity machines (scale-up servers) and require modern servers to be augmented with programmable accelerators near-memory and near-storage.&lt;/p&gt;
+&lt;p&gt;I recently completed my doctoral thesis, in which I characterize the performance of in-memory data analytics with Apache
+Spark on scale-up servers.&lt;/p&gt;
+&lt;p&gt;The sheer increase in the volume of data over the last decade has triggered research in cluster computing frameworks
+that enable web enterprises to extract big insights from big data. While Apache Spark defines the state of the art in
+big data analytics platforms for exploiting data-flow and in-memory computing and for exhibiting superior scale-out
+performance on the commodity machines, little effort has been devoted to understanding the performance of in-memory data
+analytics with Spark on modern scale-up servers.&lt;/p&gt;
+&lt;p&gt;Scale-out big data processing frameworks fail to fully exploit the potential of modern off-the-shelf commodity machines
+(scale-up servers) and require modern servers to be augmented with programmable accelerators near-memory and
+near-storage.&lt;/p&gt;
 &lt;h2 id="the-practicalities-of-near-data-accelerators-augmented-scale-up-servers-for-in-memory-data-analytics"&gt;&lt;strong&gt;The Practicalities of Near Data Accelerators Augmented Scale-up Servers for In-Memory Data Analytics&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;Traditionally, cluster computing frameworks like Apache Flink, Apache Spark and Apache Storm are being increasingly used to run real-time streaming analytics. These frameworks have been designed to use the cluster of commodity machines. Keeping in view the poor multi-core scalability of such frameworks, we hypothesize that scale-up machines augmented with coherently attached FPGA can deliver enhanced performance for in-memory big data analytics.&lt;/p&gt;
+&lt;p&gt;Traditionally, cluster computing frameworks like Apache Flink, Apache Spark and Apache Storm are being increasingly used
+to run real-time streaming analytics. These frameworks have been designed to use the cluster of commodity machines.
+Keeping in view the poor multi-core scalability of such frameworks, we hypothesize that scale-up machines augmented with
+coherently attached FPGA can deliver enhanced performance for in-memory big data analytics.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;h3 id="high-level-design"&gt;&lt;strong&gt;High level design&lt;/strong&gt;&lt;/h3&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The figure below shows our high-level solution. The naive approach of offloading the hot-spot functions identified by profiler like Intel Vtune does not work here, as our profiling experience with Apache Spark and Apache Flink reveals, there is no single hot-spot function that contributes to more than 50% of the total execution time, and instead there are different hot-spot functions, each contributing up to 10-15% of the total execution time.&lt;/p&gt;
-&lt;p&gt;Other ways of accelerating big data processing frameworks like Apache Spark are offloading the tasks or offloading the entire algorithm. By comparing previous studies, we find that offloading the entire algorithm incurs less JVM-FPGA communication overhead than offloading the individual tasks. Thus, we choose offloading the entire algorithm outside the Spark-framework, even though the algorithm is still written following the MapReduce programming model. The mapping decisions between CPU and FPGA are taken outside the JVM.&lt;/p&gt;
+&lt;p&gt;The figure below shows our high-level solution. The naive approach of offloading the hot-spot functions identified by
+profiler like Intel Vtune does not work here, as our profiling experience with Apache Spark and Apache Flink reveals,
+there is no single hot-spot function that contributes to more than 50% of the total execution time, and instead there
+are different hot-spot functions, each contributing up to 10-15% of the total execution time.&lt;/p&gt;
+&lt;p&gt;Other ways of accelerating big data processing frameworks like Apache Spark are offloading the tasks or offloading the
+entire algorithm. By comparing previous studies, we find that offloading the entire algorithm incurs less JVM-FPGA
+communication overhead than offloading the individual tasks. Thus, we choose offloading the entire algorithm outside the
+Spark-framework, even though the algorithm is still written following the MapReduce programming model. The mapping
+decisions between CPU and FPGA are taken outside the JVM.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;h3 id="capi-specific-optimization"&gt;&lt;strong&gt;CAPI specific optimization&lt;/strong&gt;&lt;/h3&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;CAPI allows to couple the hardware and software threads in a very fine-grained manner. Shared virtual memory is the key innovation of the OpenCL standard and allow host and device platforms to operate on shared data-structures using the same virtual address space. We pass the pointers to the CAPI accelerators to read the data directly from the Java heap, which removes the overhead of pinned buffers on host memory. Due to CAPI, the accelerators have access to the whole system memory of TB scale and thus accelerators can work on big data sets.&lt;/p&gt;
+&lt;p&gt;CAPI allows to couple the hardware and software threads in a very fine-grained manner. Shared virtual memory is the key
+innovation of the OpenCL standard and allow host and device platforms to operate on shared data-structures using the
+same virtual address space. We pass the pointers to the CAPI accelerators to read the data directly from the Java heap,
+which removes the overhead of pinned buffers on host memory. Due to CAPI, the accelerators have access to the whole
+system memory of TB scale and thus accelerators can work on big data sets.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;h3 id="hdl-vs-hll"&gt;&lt;strong&gt;HDL vs. HLL&lt;/strong&gt;&lt;/h3&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;The main obstacle for the adoption of FPGAs in big data analytics frameworks is the high programming complexity of hardware description language (HDL). In recent years, there have been several efforts from the main FPGA and system vendors to allow users to program FPGA using high-level synthesis (HLS), like OpenCL or specific-domain languages like OpenSPL. Although HDLs can provide the higher speedup, the low programming complexity of HLL makes them very attractive in the big data community. We use SDSoC to generate the hardware accelerators.  With the support of OpenCAPI in SDAccel, it would even become easier to integrate customized hardware accelerators with the Power 9 processors.&lt;/p&gt;
+&lt;p&gt;The main obstacle for the adoption of FPGAs in big data analytics frameworks is the high programming complexity of
+hardware description language (HDL). In recent years, there have been several efforts from the main FPGA and system
+vendors to allow users to program FPGA using high-level synthesis (HLS), like OpenCL or specific-domain languages like
+OpenSPL. Although HDLs can provide the higher speedup, the low programming complexity of HLL makes them very attractive
+in the big data community. We use SDSoC to generate the hardware accelerators.  With the support of OpenCAPI in SDAccel,
+it would even become easier to integrate customized hardware accelerators with the Power 9 processors.&lt;/p&gt;
 &lt;h2 id="contrasts-from-existing-literature"&gt;&lt;strong&gt;Contrasts from existing literature&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Our work differs from existing literature in five ways:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;We focus on hiding the data communication overhead by offloading the entire algorithm and exploiting data-reuse on the FPGA side. In our work, data is read from the Java heap for optimized C++ processing on the CPUs and hardware acceleration of the FPGAs and final results are copied back into Spark using memory mapped byte buffers.&lt;/li&gt;
+&lt;li&gt;We focus on hiding the data communication overhead by offloading the entire algorithm and exploiting data-reuse on
+the FPGA side. In our work, data is read from the Java heap for optimized C++ processing on the CPUs and hardware
+acceleration of the FPGAs and final results are copied back into Spark using memory mapped byte buffers.&lt;/li&gt;
 &lt;li&gt;We exploit CAPI to further reduce the communication cost.&lt;/li&gt;
 &lt;li&gt;We use co-processing on the CPUs as well as FPGA to finish all the map tasks as quickly as possible.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id="recommendations-to-improve-performance-of-spark-on-a-scale-up-server"&gt;&lt;strong&gt;Recommendations to improve performance of Spark on a scale-up server&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;Our work finds that performance bottlenecks in Spark workloads on a scale-up server are frequent data accesses to DRAM, thread level load imbalance, garbage collection overhead and wait time on file I/O. To improve the performance of Spark workloads on a scale-up server, we make the following recommendations:&lt;/p&gt;
+&lt;p&gt;Our work finds that performance bottlenecks in Spark workloads on a scale-up server are frequent data accesses to DRAM,
+thread level load imbalance, garbage collection overhead and wait time on file I/O. To improve the performance of Spark
+workloads on a scale-up server, we make the following recommendations:&lt;/p&gt;
 &lt;ol&gt;
-&lt;li&gt;Spark users should prefer DataFrames over RDDs while developing Spark applications and input data rates should be large enough for real-time streaming analytics to exhibit better instruction retirement.&lt;/li&gt;
-&lt;li&gt;Spark should be configured to use executors with memory size less than or equal to 32GB and restrict each executor to use NUMA local memory.&lt;/li&gt;
+&lt;li&gt;Spark users should prefer DataFrames over RDDs while developing Spark applications and input data rates should be
+large enough for real-time streaming analytics to exhibit better instruction retirement.&lt;/li&gt;
+&lt;li&gt;Spark should be configured to use executors with memory size less than or equal to 32GB and restrict each executor to
+use NUMA local memory.&lt;/li&gt;
 &lt;li&gt;GC scheme should be matched to the workload.&lt;/li&gt;
-&lt;li&gt;Next-line L1-D and adjacent cache line L2 prefetchers should be turned off and DDR3 speed should be configured to 1333 MT/s.&lt;/li&gt;
+&lt;li&gt;Next-line L1-D and adjacent cache line L2 prefetchers should be turned off and DDR3 speed should be configured to
+1333 MT/s.&lt;/li&gt;
 &lt;li&gt;Hyper-threading should be turned on, SMT-4 mode in Power 8/9 processors is a sweet spot for Spark workloads.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id="future-work"&gt;&lt;strong&gt;Future Work:&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;The recently released IBM Power System AC922 features Power9, NVLink, PCIe-Gen4 and OpenCAPI. The seamless integration of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of scale-in clusters (fewer powerful nodes connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark MLlib on such systems.&lt;/p&gt;
+&lt;p&gt;The recently released IBM Power System AC922 features Power9, NVLink, PCIe-Gen4 and OpenCAPI. The seamless integration
+of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of scale-in clusters (fewer powerful nodes
+connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark
+MLlib on such systems.&lt;/p&gt;
 &lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;:&lt;/h2&gt;
-&lt;p&gt;Awan, A. J. (2017). &lt;em&gt;Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server&lt;/em&gt; (Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)&lt;/p&gt;
+&lt;p&gt;Awan, A. J. (2017). &lt;em&gt;Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server&lt;/em&gt;
+(Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Server"&gt;https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Serv&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities"&gt;https://databricks.com/session/near-data-computing-architectures-apache-spark-challenges-opportunities&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

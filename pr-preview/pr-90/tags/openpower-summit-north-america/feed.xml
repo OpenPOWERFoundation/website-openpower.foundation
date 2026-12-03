@@ -1,22 +1,54 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Openpower-Summit-North-America on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/openpower-summit-north-america/</link><description>Recent content in Openpower-Summit-North-America on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 09 Oct 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/openpower-summit-north-america/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Summit North America 2019: Introducing the Microwatt FPGA Soft CPU Core</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</link><pubDate>Wed, 09 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/Microwatt.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt;The success of open source software has made the march toward open hardware that extends down to the chip level inevitable. With the &lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;release of the IBM POWER ISA&lt;/a&gt; at OpenPOWER Summit North America, we are one step closer to achieving that vision as an open technical commons.&lt;/p&gt;
-&lt;p&gt;The number of inquiries that we have received since this announcement tells us we’re on the right track! Specifically, the Microwatt FPGA Soft CPU Core written in VHDL that was developed by &lt;a href="https://www.linkedin.com/in/antonblanchard/?originalSubdomain=au"&gt;Anton Blanchard&lt;/a&gt; and his colleagues at IBM has all but stolen the show.&lt;/p&gt;
-&lt;p&gt;While originally intended as a proof of concept, the core has garnered global interest from the open community - with intrepid early adopters contributing code to extend and improve it (check out some of the code on Github, &lt;a href="https://github.com/antonblanchard/microwatt"&gt;here&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;So why the excitement? On the lowest level of the stack, Microwatt gives interested parties a way to play with custom instructions and changes to the CPU itself. As one open source developer put it to me “It’s just a &lt;em&gt;make&lt;/em&gt; away”&lt;/p&gt;
-&lt;p&gt;Microwatt also gives developers the opportunity to try out a basic 64-bit POWER core on low cost FPGA hardware or even in a software simulation environment.&lt;/p&gt;
-&lt;p&gt;Taken together these in turn open up the possibility of embedded and purpose-built accelerator applications based on POWER - developed with something like Microwatt, implemented on a high end FPGA, ASIC or custom silicon. That’s pretty cool.&lt;/p&gt;
-&lt;p&gt;I mentioned in a passing &lt;a href="https://twitter.com/hughhalf/status/1179613610219171841"&gt;tweet&lt;/a&gt; last week that I was lucky enough to be privy to discussions about where this could all lead. If you’re at &lt;a href="https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/"&gt;Open Source Summit&lt;/a&gt; this month, I encourage you to stay an extra day or two to check out our upcoming &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt; - we are currently adding additional open hardware sessions, and I have a &lt;em&gt;hunch&lt;/em&gt; that there may be a pretty special announcement about Microwatt and other things on the open ISA too.&lt;/p&gt;
+&lt;p&gt;The success of open source software has made the march toward open hardware that extends down to the chip level
+inevitable. With the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;release of the IBM POWER ISA&lt;/a&gt; at
+OpenPOWER Summit North America, we are one step closer to achieving that vision as an open technical commons.&lt;/p&gt;
+&lt;p&gt;The number of inquiries that we have received since this announcement tells us we’re on the right track! Specifically,
+the Microwatt FPGA Soft CPU Core written in VHDL that was developed by
+&lt;a href="https://www.linkedin.com/in/antonblanchard/?originalSubdomain=au"&gt;Anton Blanchard&lt;/a&gt; and his colleagues at IBM has all
+but stolen the show.&lt;/p&gt;
+&lt;p&gt;While originally intended as a proof of concept, the core has garnered global interest from the open community - with
+intrepid early adopters contributing code to extend and improve it (check out some of the code on Github,
+&lt;a href="https://github.com/antonblanchard/microwatt"&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;So why the excitement? On the lowest level of the stack, Microwatt gives interested parties a way to play with custom
+instructions and changes to the CPU itself. As one open source developer put it to me “It’s just a &lt;em&gt;make&lt;/em&gt; away”&lt;/p&gt;
+&lt;p&gt;Microwatt also gives developers the opportunity to try out a basic 64-bit POWER core on low cost FPGA hardware or even
+in a software simulation environment.&lt;/p&gt;
+&lt;p&gt;Taken together these in turn open up the possibility of embedded and purpose-built accelerator applications based on
+POWER - developed with something like Microwatt, implemented on a high end FPGA, ASIC or custom silicon. That’s pretty
+cool.&lt;/p&gt;
+&lt;p&gt;I mentioned in a passing &lt;a href="https://twitter.com/hughhalf/status/1179613610219171841"&gt;tweet&lt;/a&gt; last week that I was lucky
+enough to be privy to discussions about where this could all lead. If you’re at
+&lt;a href="https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/"&gt;Open Source Summit&lt;/a&gt; this month, I
+encourage you to stay an extra day or two to check out our upcoming
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt; - we are currently adding
+additional open hardware sessions, and I have a &lt;em&gt;hunch&lt;/em&gt; that there may be a pretty special announcement about Microwatt
+and other things on the open ISA too.&lt;/p&gt;
 &lt;p&gt;Watch Anton’s entire session on Microwatt at the OpenPOWER Summit North America below.&lt;/p&gt;
 &lt;iframe src="https://www.youtube.com/embed/JdMTLs7EMM0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Unleash the Power of Customized Accelerators</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</link><pubDate>Wed, 25 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/OpenCAPI.png" alt=""&gt;&lt;/p&gt;
 &lt;p&gt;Porting functions to FPGA has never been so easy!&lt;/p&gt;
-&lt;p&gt;At this year’s &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt;, IBM’s Yong Lu hosted a session on the OpenCAPI Acceleration Framework, abbreviated as OC-Accel. OC-Accel is a platform that enables programmers and computer engineers to quickly create FPGA-based accelerations.&lt;/p&gt;
-&lt;p&gt;Developers can use OC-Accel to boost acceleration performance. The framework enables global memory sharing, open and easy developing, improved latency and increased throughput. (In fact, OC-Accel actually enables the best throughput performance in the world!)&lt;/p&gt;
+&lt;p&gt;At this year’s
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt;, IBM’s
+Yong Lu hosted a session on the OpenCAPI Acceleration Framework, abbreviated as OC-Accel. OC-Accel is a platform that
+enables programmers and computer engineers to quickly create FPGA-based accelerations.&lt;/p&gt;
+&lt;p&gt;Developers can use OC-Accel to boost acceleration performance. The framework enables global memory sharing, open and
+easy developing, improved latency and increased throughput. (In fact, OC-Accel actually enables the best throughput
+performance in the world!)&lt;/p&gt;
 &lt;p&gt;To learn more about the benefits of OC-Accel, watch the full session below.&lt;/p&gt;
 &lt;iframe src="https://www.youtube.com/embed/AkzNsinaEs0" width="840" height="472" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Counting the Stars - Neural Networks for Star Classification</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-counting-the-stars-neural-networks-for-star-classification/</link><pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-2019-counting-the-stars-neural-networks-for-star-classification/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/Counting-the-Stars.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt;The European Space Agency launched the &lt;a href="https://sci.esa.int/web/gaia"&gt;Gaia Satellite&lt;/a&gt; in 2013. The satellite contains a 900 million-pixel camera and it takes a photograph of about 2 million stars every hour. As &lt;a href="https://atos.net/en/"&gt;Atos’&lt;/a&gt; Jez Wain says, “it’s not your grand-dad’s digital camera.”&lt;/p&gt;
-&lt;p&gt;Attendees at &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt; this year were treated to a session by Wain on how machine learning can be used to help classify stars. After all, there are 200 billion stars in the Milky Way, and the European Space Agency&amp;rsquo;s Gaia project has only mapped about 1% of them. The stars now need to be classified in much the same way as we classify animals and plants. Atos is working with the University of Geneva to investigate the use of machine learning to help with this classification problem. Wain’s talk described the Gaia project before presenting the approach taken to construct and optimize a neural network capable of classifying the different star types.&lt;/p&gt;
+&lt;p&gt;The European Space Agency launched the &lt;a href="https://sci.esa.int/web/gaia"&gt;Gaia Satellite&lt;/a&gt; in 2013. The satellite contains a
+900 million-pixel camera and it takes a photograph of about 2 million stars every hour. As &lt;a href="https://atos.net/en/"&gt;Atos’&lt;/a&gt;
+Jez Wain says, “it’s not your grand-dad’s digital camera.”&lt;/p&gt;
+&lt;p&gt;Attendees at
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt; this
+year were treated to a session by Wain on how machine learning can be used to help classify stars. After all, there are
+200 billion stars in the Milky Way, and the European Space Agency&amp;rsquo;s Gaia project has only mapped about 1% of them. The
+stars now need to be classified in much the same way as we classify animals and plants. Atos is working with the
+University of Geneva to investigate the use of machine learning to help with this classification problem. Wain’s talk
+described the Gaia project before presenting the approach taken to construct and optimize a neural network capable of
+classifying the different star types.&lt;/p&gt;
 &lt;p&gt;Watch the full session below.&lt;/p&gt;
 &lt;iframe src="https://www.youtube.com/embed/4xfnTc5uLUk" width="840" height="472" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_start"&gt;﻿&lt;/span&gt;&lt;/iframe&gt;</description></item></channel></rss>

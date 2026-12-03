@@ -11,7 +11,9 @@
 &lt;li&gt;Ultra-high computing density for significant TCO savings
 &lt;ul&gt;
 &lt;li&gt;Compared to regular 2U 4GPU servers, double computing density&lt;/li&gt;
-&lt;li&gt;Supporting the same number of GPUs and comparing to lower-density GPU server cluster , FP5468G2 space saved by 50%, power saved by 23%, measured computing power increased by 8%, price reduced by 34%, for 500 server clusters can save TCO over 10 million dollars&lt;/li&gt;
+&lt;li&gt;Supporting the same number of GPUs and comparing to lower-density GPU server cluster , FP5468G2 space saved by 50%,
+power saved by 23%, measured computing power increased by 8%, price reduced by 34%, for 500 server clusters can save
+TCO over 10 million dollars&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;li&gt;Flexible heterogeneous topology
@@ -44,8 +46,10 @@
 &lt;/li&gt;
 &lt;li&gt;Scale with software-defined storage
 &lt;ul&gt;
-&lt;li&gt;Distributed storage system support Ceph,inspur AS13000, IBM GPFS , offering economic solutions and management of capacity expansion&lt;/li&gt;
-&lt;li&gt;Built for the evolution and growth of unstructured data, file and object storage solutions address requirements with data protection, future-proof flexibility&lt;/li&gt;
+&lt;li&gt;Distributed storage system support Ceph,inspur AS13000, IBM GPFS , offering economic solutions and management of
+capacity expansion&lt;/li&gt;
+&lt;li&gt;Built for the evolution and growth of unstructured data, file and object storage solutions address requirements with
+data protection, future-proof flexibility&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>IBM Power System S824L</title><link>/website-openpower.foundation/pr-preview/pr-90/ready/ibms824l/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/ready/ibms824l/</guid><description>&lt;p&gt;The IBM S824L is a 4U Dual-socket POWER8 Rack Server.&lt;/p&gt;</description></item></channel></rss>

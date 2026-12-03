@@ -1,101 +1,271 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Wistron on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/wistron/</link><description>Recent content in Wistron on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 07 Nov 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/wistron/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems, accelerators, adapters, commercial and open source software. Then in August of this year, we, along with IBM, &lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;took our commitment to being open even deeper into the stack&lt;/a&gt; with the opening of the POWER instruction set architecture (ISA).&lt;/p&gt;
-&lt;p&gt;During my opening remarks at the recent OpenPOWER Summit in Lyon, I sketched the linkage between two distinct extremes of hardware in the OpenPOWER Ecosystem and the impact this has on our ecosystem overall.&lt;/p&gt;
-&lt;p&gt;At one extreme we have the world&amp;rsquo;s fastest supercomputers - for example the &lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt; and &lt;a href="https://computing.llnl.gov/computers/sierra"&gt;Sierra&lt;/a&gt; systems in the US that draw on the expertise of over a dozen OpenPOWER Foundation members including IBM, Nvidia, Mellanox and Red Hat.&lt;/p&gt;
-&lt;p&gt;At the other extreme is the release of the &lt;a href="https://github.com/antonblanchard/microwatt"&gt;Microwatt FPGA Soft CPU Core[0]&lt;/a&gt;. Implemented in VHDL and released under an open source license, this proof of concept core runs at about 100MHz and fits on an embedded board barely 2.5” by 1”. Performance is modest to be sure, but in this particular case, it’s not so much about the FLOPS as it is about flexibility.&lt;/p&gt;
-&lt;p&gt;See, both Microwatt and Summit/Sierra &lt;em&gt;share a common Instruction Set Architecture&lt;/em&gt;. Granted, Microwatt at present is confined to the subset of integer instructions, but the toolchain (compilers, linkers, loaders etc.) used to create software for it are identical and can generate code without modification for either run time environment[1].  Indeed, the developers of Microwatt used a recent version of Fedora to build the binaries to exercise the implementation during development.&lt;/p&gt;
+&lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the
+Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of
+mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems,
+accelerators, adapters, commercial and open source software. Then in August of this year, we, along with IBM,
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;took our commitment to being open even deeper into the stack&lt;/a&gt;
+with the opening of the POWER instruction set architecture (ISA).&lt;/p&gt;
+&lt;p&gt;During my opening remarks at the recent OpenPOWER Summit in Lyon, I sketched the linkage between two distinct extremes
+of hardware in the OpenPOWER Ecosystem and the impact this has on our ecosystem overall.&lt;/p&gt;
+&lt;p&gt;At one extreme we have the world&amp;rsquo;s fastest supercomputers - for example the &lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt;
+and &lt;a href="https://computing.llnl.gov/computers/sierra"&gt;Sierra&lt;/a&gt; systems in the US that draw on the expertise of over a dozen
+OpenPOWER Foundation members including IBM, Nvidia, Mellanox and Red Hat.&lt;/p&gt;
+&lt;p&gt;At the other extreme is the release of the
+&lt;a href="https://github.com/antonblanchard/microwatt"&gt;Microwatt FPGA Soft CPU Core[0]&lt;/a&gt;. Implemented in VHDL and released under
+an open source license, this proof of concept core runs at about 100MHz and fits on an embedded board barely 2.5” by 1”.
+Performance is modest to be sure, but in this particular case, it’s not so much about the FLOPS as it is about
+flexibility.&lt;/p&gt;
+&lt;p&gt;See, both Microwatt and Summit/Sierra &lt;em&gt;share a common Instruction Set Architecture&lt;/em&gt;. Granted, Microwatt at present is
+confined to the subset of integer instructions, but the toolchain (compilers, linkers, loaders etc.) used to create
+software for it are identical and can generate code without modification for either run time environment[1].  Indeed,
+the developers of Microwatt used a recent version of Fedora to build the binaries to exercise the implementation during
+development.&lt;/p&gt;
 &lt;p&gt;This commonality of instruction set architecture accomplishes several things.&lt;/p&gt;
-&lt;p&gt;First, it provides groups interested in developing bespoke acceleration hardware that needs extensions to the ISA with a stable and mature environment in which to experiment, prototype and implement. You could put Microwatt core(s) into a large Xilinx FPGA alongside your specialised FPGA acceleration logic, add your custom instructions to the ISA[2] and do your proof of concept before migrating to an ASIC or Full Silicon solution. Along the way, you’ll be able to participate in the ISA Working Group to ensure the instructions you add will fit into the official ISA going forward.&lt;/p&gt;
-&lt;p&gt;Secondly, a common ISA gives developers of embedded systems a mature 64 bit ISA and associated ecosystem to work with whether their target be FPGAs, ASICs or full custom silicon SoC. It is clear from conversations that we have had since the opening of the ISA was announced in August that there is an appetite for a high performance, open 64 bit ISA solution to complement the increasingly vibrant (and, in a good way, less complex) 32 bit Open ISAs that have captured so much mindshare.&lt;/p&gt;
-&lt;p&gt;Last, but by no means least, this architecture enables an even lower cost entry point for individual developers looking to “tinker” with a 64 bit POWER platform - a great compliment to things like &lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing’s&lt;/a&gt; developer and mid range Blackbird and Talos II POWER9 based systems, or &lt;a href="https://www.inspurpower.com/"&gt;Inspur&lt;/a&gt;, &lt;a href="https://www-355.ibm.com/systems/power/openpower/"&gt;IBM&lt;/a&gt;, &lt;a href="https://yadro.com/tatlin"&gt;Yadro&lt;/a&gt; and &lt;a href="https://openpowerfoundation.org/wistron-introduces-new-concepts-and-demonstrates-mihawk-results-at-openpower-china-summit-2018/"&gt;Wistron’s&lt;/a&gt; high-end servers that power data centres and supercomputers around the globe.&lt;/p&gt;
+&lt;p&gt;First, it provides groups interested in developing bespoke acceleration hardware that needs extensions to the ISA with a
+stable and mature environment in which to experiment, prototype and implement. You could put Microwatt core(s) into a
+large Xilinx FPGA alongside your specialised FPGA acceleration logic, add your custom instructions to the ISA[2] and
+do your proof of concept before migrating to an ASIC or Full Silicon solution. Along the way, you’ll be able to
+participate in the ISA Working Group to ensure the instructions you add will fit into the official ISA going forward.&lt;/p&gt;
+&lt;p&gt;Secondly, a common ISA gives developers of embedded systems a mature 64 bit ISA and associated ecosystem to work with
+whether their target be FPGAs, ASICs or full custom silicon SoC. It is clear from conversations that we have had since
+the opening of the ISA was announced in August that there is an appetite for a high performance, open 64 bit ISA
+solution to complement the increasingly vibrant (and, in a good way, less complex) 32 bit Open ISAs that have captured
+so much mindshare.&lt;/p&gt;
+&lt;p&gt;Last, but by no means least, this architecture enables an even lower cost entry point for individual developers looking
+to “tinker” with a 64 bit POWER platform - a great compliment to things like
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing’s&lt;/a&gt; developer and mid range Blackbird and Talos II POWER9 based systems, or
+&lt;a href="https://www.inspurpower.com/"&gt;Inspur&lt;/a&gt;, &lt;a href="https://www-355.ibm.com/systems/power/openpower/"&gt;IBM&lt;/a&gt;,
+&lt;a href="https://yadro.com/tatlin"&gt;Yadro&lt;/a&gt; and
+&lt;a href="https://openpowerfoundation.org/wistron-introduces-new-concepts-and-demonstrates-mihawk-results-at-openpower-china-summit-2018/"&gt;Wistron’s&lt;/a&gt;
+high-end servers that power data centres and supercomputers around the globe.&lt;/p&gt;
 &lt;p&gt;All from a common ISA (a very mature one at that).&lt;/p&gt;
-&lt;p&gt;In her &lt;a href="https://www.youtube.com/watch?v=ufBtrGJVF6g&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=31&amp;amp;t=2s"&gt;keynote at the OpenPOWER Summit&lt;/a&gt; in Lyons last week, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;, President of the OpenPOWER Foundation, compared an ecosystem to the sea - when the tide rises, all the boats, large and small, rise up with it. Likewise a software or hardware ecosystem - as more ways to contribute arise, everyone benefits. The recent opening of the POWER ISA and the release of Microwatt provide two new ways to get involved in the OpenPOWER ecosystem.&lt;/p&gt;
-&lt;p&gt;If you’re at &lt;a href="https://sc19.supercomputing.org/"&gt;SC19 in Denver&lt;/a&gt; this month, drop by the OpenPOWER Booth (Booth 1494) or our stand in the &lt;a href="https://www.ibm.com/it-infrastructure/resources/events/supercomputing"&gt;IBM Booth (Booth 1525)&lt;/a&gt; to chat about how you can do just that. Perhaps you are an individual contributor who would like to develop on OpenPOWER. Perhaps you are looking to develop a custom acceleration solution and want a robust and mature ISA to underpin your work, or perhaps you are looking to develop an indiginous microprocessor for hyperscale and HPC application and want to draw on a proven HPC-ready ISA.&lt;/p&gt;
+&lt;p&gt;In her
+&lt;a href="https://www.youtube.com/watch?v=ufBtrGJVF6g&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=31&amp;amp;t=2s"&gt;keynote at the OpenPOWER Summit&lt;/a&gt;
+in Lyons last week, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;, President of the OpenPOWER
+Foundation, compared an ecosystem to the sea - when the tide rises, all the boats, large and small, rise up with it.
+Likewise a software or hardware ecosystem - as more ways to contribute arise, everyone benefits. The recent opening of
+the POWER ISA and the release of Microwatt provide two new ways to get involved in the OpenPOWER ecosystem.&lt;/p&gt;
+&lt;p&gt;If you’re at &lt;a href="https://sc19.supercomputing.org/"&gt;SC19 in Denver&lt;/a&gt; this month, drop by the OpenPOWER Booth (Booth 1494) or
+our stand in the &lt;a href="https://www.ibm.com/it-infrastructure/resources/events/supercomputing"&gt;IBM Booth (Booth 1525)&lt;/a&gt; to chat
+about how you can do just that. Perhaps you are an individual contributor who would like to develop on OpenPOWER.
+Perhaps you are looking to develop a custom acceleration solution and want a robust and mature ISA to underpin your
+work, or perhaps you are looking to develop an indiginous microprocessor for hyperscale and HPC application and want to
+draw on a proven HPC-ready ISA.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER can help you get there.&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;We look forward to you joining us in this new chapter in OpenPOWER’s journey!&lt;/p&gt;
-&lt;p&gt;P.S. Rumor has it that Microwatt will be ready to run a standard Linux distro in the not too distant future, stay tuned… ;)&lt;/p&gt;
+&lt;p&gt;P.S. Rumor has it that Microwatt will be ready to run a standard Linux distro in the not too distant future, stay tuned…
+;)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;FOOTNOTES&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;[0] To hear more about Microwatt, check out Anton Blanchard and Michael Neuling’s presentation at the EU Summit on our &lt;a href="https://www.youtube.com/watch?v=qXUh7w_mfR0&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=6&amp;amp;t=355s"&gt;Youtube channel&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;[1] For the very technically inclined, Microwatt uses the standard PPC64LE toolchain with compiler flags set to prevent generation of floating point and vector instructions which, in its current form at least, microwatt doesn’t implement.&lt;/p&gt;
-&lt;p&gt;As an example - &lt;code&gt;CFLAGS = -Os -g -Wall -std=c99 -msoft-float -mno-string -mno-multiple -mno-vsx -mno-altivec -mlittle-endian -fno-stack-protector -mstrict-align -ffreestanding -fdata-sections -ffunction-sections&lt;/code&gt;&lt;/p&gt;
-&lt;p&gt;[2] There is even &lt;a href="https://www.talospace.com/2019/09/a-beginners-guide-to-hacking-microwatt.html"&gt;a tutorial&lt;/a&gt;, contributed by an open source community member, on how to add a simple instruction already available&lt;/p&gt;</description></item><item><title>The Next Step in the OpenPOWER Foundation Journey</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/the-next-step-in-the-openpower-foundation-journey/</link><pubDate>Tue, 20 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/the-next-step-in-the-openpower-foundation-journey/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/hugh-blemings/?originalSubdomain=au"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;Today marks one of the most important days in the life of the OpenPOWER Foundation. With IBM announcing new contributions to the open source community including the POWER Instruction Set Architecture (ISA) and key hardware reference designs at &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America 2019&lt;/a&gt;, the future has never looked brighter for the POWER architecture.&lt;/p&gt;
+&lt;p&gt;[0] To hear more about Microwatt, check out Anton Blanchard and Michael Neuling’s presentation at the EU Summit on our
+&lt;a href="https://www.youtube.com/watch?v=qXUh7w_mfR0&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=6&amp;amp;t=355s"&gt;Youtube channel&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[1] For the very technically inclined, Microwatt uses the standard PPC64LE toolchain with compiler flags set to
+prevent generation of floating point and vector instructions which, in its current form at least, microwatt doesn’t
+implement.&lt;/p&gt;
+&lt;p&gt;As an example -
+&lt;code&gt;CFLAGS = -Os -g -Wall -std=c99 -msoft-float -mno-string -mno-multiple -mno-vsx -mno-altivec -mlittle-endian -fno-stack-protector -mstrict-align -ffreestanding -fdata-sections -ffunction-sections&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;[2] There is even &lt;a href="https://www.talospace.com/2019/09/a-beginners-guide-to-hacking-microwatt.html"&gt;a tutorial&lt;/a&gt;,
+contributed by an open source community member, on how to add a simple instruction already available&lt;/p&gt;</description></item><item><title>The Next Step in the OpenPOWER Foundation Journey</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/the-next-step-in-the-openpower-foundation-journey/</link><pubDate>Tue, 20 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/the-next-step-in-the-openpower-foundation-journey/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/hugh-blemings/?originalSubdomain=au"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER
+Foundation&lt;/p&gt;
+&lt;p&gt;Today marks one of the most important days in the life of the OpenPOWER Foundation. With IBM announcing new
+contributions to the open source community including the POWER Instruction Set Architecture (ISA) and key hardware
+reference designs at
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America 2019&lt;/a&gt;,
+the future has never looked brighter for the POWER architecture.&lt;/p&gt;
 &lt;h2 id="openpower-foundation-aligns-with-linux-foundation"&gt;&lt;strong&gt;OpenPOWER Foundation Aligns with Linux Foundation&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;The OpenPOWER Foundation will now join projects and organizations like OpenBMC, CHIPS Alliance, OpenHPC and so many others within the &lt;a href="https://www.linuxfoundation.org/"&gt;Linux Foundation&lt;/a&gt;. The Linux Foundation is the premier open source group, and we’re excited to be working more closely with them.&lt;/p&gt;
-&lt;p&gt;Since our founding in 2013, IEEE-ISTO has been our home, and we owe so much to its team. It’s as a result of IEEE-ISTO’s support and guidance that we’ve been able to expand to more than 350 members and that we’re ready to take the next step in our evolution. On behalf of our membership, our board of directors and myself, we place on record our thanks to the IEEE-ISTO team.&lt;/p&gt;
-&lt;p&gt;By moving the POWER ISA under an open model - guided by the OpenPOWER Foundation within the Linux Foundation - and making it available to the growing open technical commons, we’ll enable innovation in the open hardware and software space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop on POWER through its mature ISA and software ecosystem will be nearly limitless.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation will now join projects and organizations like OpenBMC, CHIPS Alliance, OpenHPC and so many
+others within the &lt;a href="https://www.linuxfoundation.org/"&gt;Linux Foundation&lt;/a&gt;. The Linux Foundation is the premier open source
+group, and we’re excited to be working more closely with them.&lt;/p&gt;
+&lt;p&gt;Since our founding in 2013, IEEE-ISTO has been our home, and we owe so much to its team. It’s as a result of IEEE-ISTO’s
+support and guidance that we’ve been able to expand to more than 350 members and that we’re ready to take the next step
+in our evolution. On behalf of our membership, our board of directors and myself, we place on record our thanks to the
+IEEE-ISTO team.&lt;/p&gt;
+&lt;p&gt;By moving the POWER ISA under an open model - guided by the OpenPOWER Foundation within the Linux Foundation - and
+making it available to the growing open technical commons, we’ll enable innovation in the open hardware and software
+space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop
+on POWER through its mature ISA and software ecosystem will be nearly limitless.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=v95CNTCCim0"&gt;https://www.youtube.com/watch?v=v95CNTCCim0&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;h2 id="the-impact-of-an-open-power-isa-and-open-source-designs"&gt;&lt;strong&gt;The Impact of an Open POWER ISA and Open Source Designs&lt;/strong&gt;&lt;/h2&gt;
-&lt;p&gt;We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily the case. In fact, we believe the open source community can leverage the contributions made by IBM rather quickly.&lt;/p&gt;
-&lt;p&gt;In addition to open sourcing the POWER ISA, IBM is also contributing a newly developed softcore to the community. In a very short time, an IBM engineer was able to develop a softcore on the POWER ISA, and get it up and running on a Xilinx FPGA. This softcore implementation is being demonstrated this week at OpenPOWER Summit North America.&lt;/p&gt;
-&lt;p&gt;“This is the first tangible outcome of the opening of the POWER ISA,” said Mendy Furmanek, President, OpenPOWER Foundation and Director, OpenPOWER Processor Enablement, IBM. “It’s an example of the type of innovation that can be brought forward by the community as a result of newly open-sourced contributions.”&lt;/p&gt;
-&lt;p&gt;IBM is also contributing reference designs for OpenCAPI and Open Memory Interface (OMI) to the open source community. OpenPOWER Foundation and OpenCAPI Consortium member Microchip Technology was recently awarded &lt;a href="https://www.businesswire.com/news/home/20190807005938/en/Flash-Memory-Summit-Announces-2019-Show-Award"&gt;Best Of Show at Flash Memory Summit 2019&lt;/a&gt; for its newly announced serial memory controller, which leverages interface designs IBM is contributing.&lt;/p&gt;
-&lt;p&gt;While these designs are architecture-agnostic, they will help to grow and advance the OpenPOWER ecosystem. OpenPOWER Foundation partners including IBM and Google share their perspectives on the news in &lt;a href="https://investor.microsemi.com/2019-08-05-Microchip-Enters-Memory-Infrastructure-Market-with-Serial-Memory-Controller-for-High-performance-Data-Center-Computing"&gt;Microchip&amp;rsquo;s announcement of the SMC 1000 8x25G.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily
+the case. In fact, we believe the open source community can leverage the contributions made by IBM rather quickly.&lt;/p&gt;
+&lt;p&gt;In addition to open sourcing the POWER ISA, IBM is also contributing a newly developed softcore to the community. In a
+very short time, an IBM engineer was able to develop a softcore on the POWER ISA, and get it up and running on a Xilinx
+FPGA. This softcore implementation is being demonstrated this week at OpenPOWER Summit North America.&lt;/p&gt;
+&lt;p&gt;“This is the first tangible outcome of the opening of the POWER ISA,” said Mendy Furmanek, President, OpenPOWER
+Foundation and Director, OpenPOWER Processor Enablement, IBM. “It’s an example of the type of innovation that can be
+brought forward by the community as a result of newly open-sourced contributions.”&lt;/p&gt;
+&lt;p&gt;IBM is also contributing reference designs for OpenCAPI and Open Memory Interface (OMI) to the open source community.
+OpenPOWER Foundation and OpenCAPI Consortium member Microchip Technology was recently awarded
+&lt;a href="https://www.businesswire.com/news/home/20190807005938/en/Flash-Memory-Summit-Announces-2019-Show-Award"&gt;Best Of Show at Flash Memory Summit 2019&lt;/a&gt;
+for its newly announced serial memory controller, which leverages interface designs IBM is contributing.&lt;/p&gt;
+&lt;p&gt;While these designs are architecture-agnostic, they will help to grow and advance the OpenPOWER ecosystem. OpenPOWER
+Foundation partners including IBM and Google share their perspectives on the news in
+&lt;a href="https://investor.microsemi.com/2019-08-05-Microchip-Enters-Memory-Infrastructure-Market-with-Serial-Memory-Controller-for-High-performance-Data-Center-Computing"&gt;Microchip&amp;rsquo;s announcement of the SMC 1000 8x25G.&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="excitement-from-the-openpower-ecosystem"&gt;&lt;strong&gt;Excitement From the OpenPOWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve already heard incredibly positive feedback on today&amp;rsquo;s announcements from a number of our partners:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment with our community. The opening of the POWER ISA and alignment of the OpenPOWER Foundation with the Linux Foundation is a reflection of our mature, sustainable and growing ecosystem. These changes will result in more consortia-driven initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
+with our community. The opening of the POWER ISA and alignment of the OpenPOWER Foundation with the Linux Foundation
+is a reflection of our mature, sustainable and growing ecosystem. These changes will result in more consortia-driven
+initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman
+of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage, datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as well as value in the openness of OpenPOWER technology and software stack. Inspur Power Systems is very excited about the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps.&amp;rdquo; - John Hu, General Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
+market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage,
+datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as
+well as value in the openness of OpenPOWER technology and software stack. Inspur Power Systems is very excited about
+the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We
+congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps.&amp;rdquo; - John Hu, General
+Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but for any application that is intended to last. With this single, vital step, Raptor Computing Systems can now offer truly high performance systems with absolutely no compromises on user freedom. Make no mistake, this is a milestone for the industry &amp;ndash; computing as it should have been, and can be again, thanks to IBM&amp;rsquo;s willingness to embrace open systems and Raptor Computing Systems&amp;rsquo; commitment to owner control.” - Timothy Pearson, CTO, &lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
+POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but
+for any application that is intended to last. With this single, vital step, Raptor Computing Systems can now offer
+truly high performance systems with absolutely no compromises on user freedom. Make no mistake, this is a milestone
+for the industry &amp;ndash; computing as it should have been, and can be again, thanks to IBM&amp;rsquo;s willingness to embrace open
+systems and Raptor Computing Systems&amp;rsquo; commitment to owner control.” - Timothy Pearson, CTO,
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help improve the quality and efficiency of the software developed on this platform. The tools developed at the University of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory, &lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
+improve the quality and efficiency of the software developed on this platform. The tools developed at the University
+of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the
+performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software
+ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory,
+&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of Open—solutions built on our POWER9  &amp;ldquo;MiHawk&amp;rdquo; server has a great combination of high performance and ability to run an entirely open software stack, from firmware to applications. By leveraging POWER9s impressive memory capability, PCIe Gen4, and OpenCAPI technologies this server excels in AI, cloud, and BigData. We&amp;rsquo;re excited to see IBM and the OpenPOWER Foundation take the ecosystem to the next level of openness with the announcements today and are already considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
+one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of
+Open—solutions built on our POWER9  &amp;ldquo;MiHawk&amp;rdquo; server has a great combination of high performance and ability to run an
+entirely open software stack, from firmware to applications. By leveraging POWER9s impressive memory capability, PCIe
+Gen4, and OpenCAPI technologies this server excels in AI, cloud, and BigData. We&amp;rsquo;re excited to see IBM and the
+OpenPOWER Foundation take the ecosystem to the next level of openness with the announcements today and are already
+considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise
+Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for &lt;a href="https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/"&gt;hybrid memory systems&lt;/a&gt;. As advocates for open hardware standards we&amp;rsquo;re pleased to see the POWER ISA opened up, a positive step for the overall ecosystem and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
+&lt;a href="https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/"&gt;hybrid memory systems&lt;/a&gt;. As advocates
+for open hardware standards we&amp;rsquo;re pleased to see the POWER ISA opened up, a positive step for the overall ecosystem
+and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the first commercially supported distributions on the architecture. As a long-time participant in open technical communities, software and more recently hardware, it&amp;rsquo;s great to see IBM and the OpenPOWER Foundation continuing their drive toward a truly open hardware and software stack that&amp;rsquo;s enterprise-ready. We look forward to the next generation of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
+first commercially supported distributions on the architecture. As a long-time participant in open technical
+communities, software and more recently hardware, it&amp;rsquo;s great to see IBM and the OpenPOWER Foundation continuing their
+drive toward a truly open hardware and software stack that&amp;rsquo;s enterprise-ready. We look forward to the next generation
+of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards
+and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing architectures. In particular Molex &amp;amp; BittWare are looking forward to potentially leveraging the new OMI, Open Memory Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO, &lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
+architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product
+development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing
+architectures. In particular Molex &amp;amp; BittWare are looking forward to potentially leveraging the new OMI, Open Memory
+Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO,
+&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data to move through the system more efficiently in the areas of accelerators, networking and storage, as well as general compute off-load. We at SmartDV believe that having an ecosystem where industry leaders can drive innovation through an open environment is critical for mass adoption and acceptance. And at SmartDV we offer the first commercially available OpenCAPI Bus Functional Model that supports OpenCAPI 3.0 as well as 3.1 to verify OpenCAPI initiatives that includes an extensive test suite that performs random or directed protocol tests to create a range of scenarios to effectively verify the design under test. SmartDV is also offering a synthesizable OpenCAPI transactor for emulation and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
+excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data
+to move through the system more efficiently in the areas of accelerators, networking and storage, as well as general
+compute off-load. We at SmartDV believe that having an ecosystem where industry leaders can drive innovation through
+an open environment is critical for mass adoption and acceptance. And at SmartDV we offer the first commercially
+available OpenCAPI Bus Functional Model that supports OpenCAPI 3.0 as well as 3.1 to verify OpenCAPI initiatives that
+includes an extensive test suite that performs random or directed protocol tests to create a range of scenarios to
+effectively verify the design under test. SmartDV is also offering a synthesizable OpenCAPI transactor for emulation
+and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice
+President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware and software products that are reliable, safe and secure. To meet the challenges of today&amp;rsquo;s complex systems, the industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the latest methodologies, we are ready to support the emerging open hardware development landscape.&amp;rdquo; - Dr. Mike Bartley, Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
+and software products that are reliable, safe and secure. To meet the challenges of today&amp;rsquo;s complex systems, the
+industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the
+opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the
+latest methodologies, we are ready to support the emerging open hardware development landscape.&amp;rdquo; - Dr. Mike Bartley,
+Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt; &lt;/p&gt;
-&lt;p&gt;Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or consider joining us at our upcoming &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt;!&lt;/p&gt;</description></item><item><title>Exploring the Power of New Possibilities</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/exploring-the-power-of-new-possibilities/</link><pubDate>Mon, 19 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/exploring-the-power-of-new-possibilities/</guid><description>&lt;p&gt;By Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;In the six years since its creation, the OpenPOWER Foundation has facilitated our members combining their unique technologies and expertise, and through this enabled some major breakthroughs in modern computing. With more than 350 members from all around the world and from all layers of the hardware/software stack, together we’re opening doors to a new level of open.&lt;/p&gt;
-&lt;p&gt;While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below!&lt;/p&gt;
+&lt;p&gt;Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant
+juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or
+consider joining us at our upcoming
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt;!&lt;/p&gt;</description></item><item><title>Exploring the Power of New Possibilities</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/exploring-the-power-of-new-possibilities/</link><pubDate>Mon, 19 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/exploring-the-power-of-new-possibilities/</guid><description>&lt;p&gt;By Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;In the six years since its creation, the OpenPOWER Foundation has facilitated our members combining their unique
+technologies and expertise, and through this enabled some major breakthroughs in modern computing. With more than 350
+members from all around the world and from all layers of the hardware/software stack, together we’re opening doors to a
+new level of open.&lt;/p&gt;
+&lt;p&gt;While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to
+reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below!&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/9034_IBMPower_OpenPOWERInfographic_080519.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER and Open Compute Open the Data Center</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-open-compute-data-center/</link><pubDate>Wed, 08 Mar 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-open-compute-data-center/</guid><description>&lt;p&gt;&lt;em&gt;By Bryan Talik, President, OpenPOWER Foundation&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/open-compute-summit.jpg" alt="Open Compute Summit 2017"&gt;&lt;/p&gt;
-&lt;p&gt;The old adage “birds of a feather flock together” often proves true, and the members of the OpenPOWER Foundation are a testament to that wisdom. In fact, members of the OpenPOWER Foundation are coming together at the &lt;a href="http://www.opencompute.org/ocp-u.s.-summit-2017/"&gt;2017 U.S. Open Compute Summit&lt;/a&gt; in Santa Clara, CA on March 8 to celebrate openness.&lt;/p&gt;
+&lt;p&gt;The old adage “birds of a feather flock together” often proves true, and the members of the OpenPOWER Foundation are a
+testament to that wisdom. In fact, members of the OpenPOWER Foundation are coming together at the
+&lt;a href="http://www.opencompute.org/ocp-u.s.-summit-2017/"&gt;2017 U.S. Open Compute Summit&lt;/a&gt; in Santa Clara, CA on March 8 to
+celebrate openness.&lt;/p&gt;
 &lt;h2 id="living-and-breathing-open-values"&gt;Living and Breathing Open Values&lt;/h2&gt;
-&lt;p&gt;To say that OpenPOWER and its members embrace open collaboration would be an understatement, and at Open Compute Summit our members are living by that value.&lt;/p&gt;
-&lt;p&gt;Andy Walsh, &lt;a href="https://www.xilinx.com/"&gt;Xilinx&lt;/a&gt; Director of Strategic Market Development and OpenPOWER Foundation Board member explains, “We very much support open standards and the broad innovation they foster. Open Compute and OpenPOWER are catalysts in enabling new data center capabilities in computing, storage, and networking.”  &lt;/p&gt;
-&lt;p&gt;“Open standards and communities lead to rapid innovation,” says Adam Smith, CEO of &lt;a href="http://www.alpha-data.com/"&gt;Alpha Data&lt;/a&gt;.  “We are proud to support the latest advances of OpenPOWER accelerator technology featuring Xilinx FPGAs. Alpha Data’s production-ready FPGA accelerator boards provide leading edge development platforms for the highest performance solutions, significantly reducing the development time required to accelerate applications using FPGAs.”&lt;/p&gt;
+&lt;p&gt;To say that OpenPOWER and its members embrace open collaboration would be an understatement, and at Open Compute Summit
+our members are living by that value.&lt;/p&gt;
+&lt;p&gt;Andy Walsh, &lt;a href="https://www.xilinx.com/"&gt;Xilinx&lt;/a&gt; Director of Strategic Market Development and OpenPOWER Foundation Board
+member explains, “We very much support open standards and the broad innovation they foster. Open Compute and OpenPOWER
+are catalysts in enabling new data center capabilities in computing, storage, and networking.”  &lt;/p&gt;
+&lt;p&gt;“Open standards and communities lead to rapid innovation,” says Adam Smith, CEO of
+&lt;a href="http://www.alpha-data.com/"&gt;Alpha Data&lt;/a&gt;.  “We are proud to support the latest advances of OpenPOWER accelerator
+technology featuring Xilinx FPGAs. Alpha Data’s production-ready FPGA accelerator boards provide leading edge
+development platforms for the highest performance solutions, significantly reducing the development time required to
+accelerate applications using FPGAs.”&lt;/p&gt;
 &lt;p&gt;Some members even see collaboration as they key to satisfying the performance demands that the computing market craves.&lt;/p&gt;
-&lt;p&gt;“The computing industry is at an inflection point between conventional processing and specialized processing,” &lt;a href="http://blog.rackspace.com/the-latest-zaius-barreleye-g2-open-compute-openpower-server/"&gt;said Aaron Sullivan, distinguished engineer at Rackspace&lt;/a&gt;. “To satisfy this shift in our industry, Rackspace and Google announced an OCP-OpenPOWER server platform last year, codenamed Zaius and Barreleye G2. At the OCP Summit, both companies are putting on the first public display of Zaius and Barreleye G2, marking a radical step forward for OCP and our industry. This server platform will advance the performance, bandwidth and power consumption demands for emerging applications that leverage machine learning, cognitive systems, real-time analytics and big data platforms. We look forward to our continued work alongside Google, OpenPOWER, OpenCAPI, and other Zaius project members, sharing the benefits with contributors and consumers across the world.”&lt;/p&gt;
+&lt;p&gt;“The computing industry is at an inflection point between conventional processing and specialized processing,”
+&lt;a href="http://blog.rackspace.com/the-latest-zaius-barreleye-g2-open-compute-openpower-server/"&gt;said Aaron Sullivan, distinguished engineer at Rackspace&lt;/a&gt;.
+“To satisfy this shift in our industry, Rackspace and Google announced an OCP-OpenPOWER server platform last year,
+codenamed Zaius and Barreleye G2. At the OCP Summit, both companies are putting on the first public display of Zaius and
+Barreleye G2, marking a radical step forward for OCP and our industry. This server platform will advance the
+performance, bandwidth and power consumption demands for emerging applications that leverage machine learning, cognitive
+systems, real-time analytics and big data platforms. We look forward to our continued work alongside Google, OpenPOWER,
+OpenCAPI, and other Zaius project members, sharing the benefits with contributors and consumers across the world.”&lt;/p&gt;
 &lt;h2 id="get-hands-on-with-openpower-at-booth-c10"&gt;Get Hands on with OpenPOWER at Booth C10&lt;/h2&gt;
-&lt;p&gt;To showcase all of the great Open Compute Project collaborations our members are designing, developing, and producing we’ll have our own booth for the second year in a row! Come join us at booth C10 at the Santa Clara Convention center to see the latest demonstrations:&lt;/p&gt;
+&lt;p&gt;To showcase all of the great Open Compute Project collaborations our members are designing, developing, and producing
+we’ll have our own booth for the second year in a row! Come join us at booth C10 at the Santa Clara Convention center to
+see the latest demonstrations:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Prototypes of the product &lt;a href="https://blog.rackspace.com/first-look-zaius-server-platform-google-rackspace-collaboration"&gt;codenamed Zaius&lt;/a&gt;, the Open Compute POWER9server platform designed by Google and Rackspace in collaboration with ODM partner Ingrasys Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to create a starting point for your own server design.&lt;/li&gt;
+&lt;li&gt;Prototypes of the product
+&lt;a href="https://blog.rackspace.com/first-look-zaius-server-platform-google-rackspace-collaboration"&gt;codenamed Zaius&lt;/a&gt;, the
+Open Compute POWER9server platform designed by Google and Rackspace in collaboration with ODM partner Ingrasys
+Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
+specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
+create a starting point for your own server design.&lt;/li&gt;
 &lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. &lt;/li&gt;
-&lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
-&lt;li&gt;Wistron and E4 Computing will showcase their &lt;a href="http://cms-en.e4company.com//media/36581/pr_e4ce_wistron_ocpsummit_march8.pdf"&gt;newly announced OCP-form factor POWER8 server&lt;/a&gt;. Featuring two POWER8 processors, four NVIDIA Tesla P100 GPUs with the NVLink interconnect, and liquid cooling, the new platform represents an ideal OCP-compliant HPC system.&lt;/li&gt;
-&lt;li&gt;In collaboration with many partners – IBM, Xilinx, and Alpha Data will have a line-up of several FPGA adaptors designed for POWER8 and POWER9.  Featuring PCIe Gen3 CAPI1.0 for POWER8, PCIe Gen4 CAPI2.0 and 25G/s CAPI3.0 for POWER9, these new FPGAs bring acceleration to a whole new level.  OpenPOWER member engineers will be on-hand to provide information regarding the CAPI SNAP developer and programming framework as well as OpenCAPI.&lt;/li&gt;
-&lt;li&gt;IBM will showcase their work performed at &lt;a href="https://code.facebook.com/posts/1155412364497262/facebook-opens-lab-to-others-to-validate-infrastructure-software/"&gt;Facebook&amp;rsquo;s Disaggregate Lab&lt;/a&gt; — where they tested Leopard and Knox with IBM&amp;rsquo;s Spectrum Scale software. This demonstrates the flexibility of using high performance open hardware with software-defined storage.&lt;/li&gt;
-&lt;li&gt;Additionally, IBM has previously tested POWER8-based OCP and OpenPOWER Barreleye servers with IBM&amp;rsquo;s Spectrum Scale software, a full-featured global parallel file system with roots in High Performance Computing and now widely adopted in commercial enterprises across all industries for data management at petabyte scale. This work will also be shown at our booth.&lt;/li&gt;
+&lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
+features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
+and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
+&lt;li&gt;Wistron and E4 Computing will showcase their
+&lt;a href="http://cms-en.e4company.com//media/36581/pr_e4ce_wistron_ocpsummit_march8.pdf"&gt;newly announced OCP-form factor POWER8 server&lt;/a&gt;.
+Featuring two POWER8 processors, four NVIDIA Tesla P100 GPUs with the NVLink interconnect, and liquid cooling, the new
+platform represents an ideal OCP-compliant HPC system.&lt;/li&gt;
+&lt;li&gt;In collaboration with many partners – IBM, Xilinx, and Alpha Data will have a line-up of several FPGA adaptors
+designed for POWER8 and POWER9.  Featuring PCIe Gen3 CAPI1.0 for POWER8, PCIe Gen4 CAPI2.0 and 25G/s CAPI3.0 for
+POWER9, these new FPGAs bring acceleration to a whole new level.  OpenPOWER member engineers will be on-hand to
+provide information regarding the CAPI SNAP developer and programming framework as well as OpenCAPI.&lt;/li&gt;
+&lt;li&gt;IBM will showcase their work performed at
+&lt;a href="https://code.facebook.com/posts/1155412364497262/facebook-opens-lab-to-others-to-validate-infrastructure-software/"&gt;Facebook&amp;rsquo;s Disaggregate Lab&lt;/a&gt;
+— where they tested Leopard and Knox with IBM&amp;rsquo;s Spectrum Scale software. This demonstrates the flexibility of using
+high performance open hardware with software-defined storage.&lt;/li&gt;
+&lt;li&gt;Additionally, IBM has previously tested POWER8-based OCP and OpenPOWER Barreleye servers with IBM&amp;rsquo;s Spectrum Scale
+software, a full-featured global parallel file system with roots in High Performance Computing and now widely adopted
+in commercial enterprises across all industries for data management at petabyte scale. This work will also be shown at
+our booth.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;It is very exciting to see how the ecosystem is coming together to revolutionize the datacenter, and Open Compute Summit is a great opportunity to network and build collaborative relationships with other open-minded organizations.&lt;/p&gt;
+&lt;p&gt;It is very exciting to see how the ecosystem is coming together to revolutionize the datacenter, and Open Compute Summit
+is a great opportunity to network and build collaborative relationships with other open-minded organizations.&lt;/p&gt;
 &lt;p&gt;Hope to see you at the Summit and booth C10!&lt;/p&gt;</description></item></channel></rss>
