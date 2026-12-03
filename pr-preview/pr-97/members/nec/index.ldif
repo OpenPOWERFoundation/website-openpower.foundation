@@ -1,0 +1,6 @@
+dn: cn=nec,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nec
+description: NEC
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Memory on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-97/tags/memory/</link><description>Recent content in Memory on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 26 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-97/tags/memory/feed.xml" rel="self" type="application/rss+xml"/><item><title>Memory Bus Specification</title><link>/website-openpower.foundation/pr-preview/pr-97/specifications/memorybus/</link><pubDate>Wed, 26 May 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-97/specifications/memorybus/</guid><description>&lt;p&gt;The OpenPOWER Memory Bus (OPMB) Specification defines the OpenPOWER Memory Bus Architecture.
+The architecture and specification are used to develop Memory Function Units (MFU) and
+to integration of those MFUs into the OpenPOWER system structure.
+An MFU is a logic block developed by a member of the OpenPOWER eco-system to attach special purpose memory technology and
+function processing for data stored in the memory technology.
+An example of MFU might be a database function accelerator which attaches dense flash memory technology.&lt;/p&gt;
+&lt;p&gt;This figure illustrates the concept.
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-97/images/specifications/opmb-mbd_hu_2afead538a5c4962.webp" alt="Block diagram of the OpenPOWER memory buffering device between the host CPU and the memory media"&gt;
+&lt;/p&gt;
+&lt;p&gt;Comments regarding the specification content and suggestions for updates may be submitted to the following mailing list:
+&lt;a href="mailto:memwg-opmb@mailinglist.openpowerfoundation.org"&gt;memwg-opmb@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

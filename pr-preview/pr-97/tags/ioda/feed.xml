@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ioda on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-97/tags/ioda/</link><description>Recent content in Ioda on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 10 Nov 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-97/tags/ioda/feed.xml" rel="self" type="application/rss+xml"/><item><title>I/O Design Architecture Compliance Test Harness and Test Suite</title><link>/website-openpower.foundation/pr-preview/pr-97/compliance/ioda/</link><pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-97/compliance/ioda/</guid><description>&lt;p&gt;This is the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification.&lt;/p&gt;
+&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification is
+to provide the test suite requirements to be able to demonstrate OpenPOWER I/O Design Architecture, compliance for POWER(TM) systems.
+It describes the tests required in the test suite and a test harness needed to execute the test suite.
+It also describes the successful execution of the test suite, including what it means for an optional feature to fail.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the OpenPOWER I/O Design Architecture (IODA) Specification
+which describes the chip architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER systems.&lt;/p&gt;
+&lt;p&gt;This specification defines the PHB hardware and firmware requirements for these functions:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;MMIO Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;DMA and MSI Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State and Enhanced Error Handling,&lt;/li&gt;
+&lt;li&gt;Error-Injection,&lt;/li&gt;
+&lt;li&gt;DMA with No Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Multilevel TCE Tables,&lt;/li&gt;
+&lt;li&gt;DMA Read Sync Register,&lt;/li&gt;
+&lt;li&gt;Message-Signalled Interrupt,&lt;/li&gt;
+&lt;li&gt;PCIe Configura- tion Space, and&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State Table.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This document is proposed as a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and
+handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IO Design Architecture (IODA) Specification</title><link>/website-openpower.foundation/pr-preview/pr-97/specifications/ioda/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-97/specifications/ioda/</guid><description>&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) specification is to describe the chip architecture for key aspects of
+PCIe® based host bridge (PHB) designs for IBM® POWER systems.&lt;/p&gt;</description></item></channel></rss>

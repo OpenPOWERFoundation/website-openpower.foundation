@@ -1,0 +1,6 @@
+dn: cn=indianinstituteoftechnology-hyderabad,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-hyderabad
+description: Indian Institute of Technology - Hyderabad
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

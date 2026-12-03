@@ -1,0 +1,6 @@
+dn: cn=streamcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: streamcomputing
+description: StreamComputing bv
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

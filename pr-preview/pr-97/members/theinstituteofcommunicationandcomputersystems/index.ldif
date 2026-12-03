@@ -1,0 +1,6 @@
+dn: cn=theinstituteofcommunicationandcomputersystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: theinstituteofcommunicationandcomputersystems
+description: The Institute of Communication and Computer Systems
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
