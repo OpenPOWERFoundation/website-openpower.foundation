@@ -51,7 +51,7 @@ Integration with other application in OpenPOWER environment
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf">}}
+{{< iframe pdf="2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf)
 

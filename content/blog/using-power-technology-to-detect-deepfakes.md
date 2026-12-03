@@ -46,4 +46,4 @@ performance boost over other similar setups. This allowed them to train their mo
 
 Learn more about the students’ work and demonstration here:
 
-{{< iframe src="https://www.youtube.com/embed/vl-57zMG014">}}
+{{< iframe youtube="vl-57zMG014" >}}

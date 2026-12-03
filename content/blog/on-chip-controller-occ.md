@@ -26,7 +26,7 @@ On Chip Controller (OCC) which recently was released as open source.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf">}}
+{{< iframe pdf="2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf)
 

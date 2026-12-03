@@ -59,7 +59,7 @@ experience building datacenter switches, trading systems, and real-time data pro
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf">}}
+{{< iframe pdf="2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf)
 

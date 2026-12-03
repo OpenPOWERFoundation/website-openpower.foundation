@@ -38,7 +38,7 @@ IEEE.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Bates-Stephen_OPFS2015_PMC-Sierra_031015_final.pdf">}}
+{{< iframe pdf="2015/03/Bates-Stephen_OPFS2015_PMC-Sierra_031015_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Bates-Stephen_OPFS2015_PMC-Sierra_031015_final.pdf)
 

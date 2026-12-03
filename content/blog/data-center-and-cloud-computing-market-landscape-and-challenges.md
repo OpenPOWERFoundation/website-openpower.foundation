@@ -33,7 +33,7 @@ Texas, Arlington and BSEE from University of Bombay.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf">}}
+{{< iframe pdf="2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf)
 

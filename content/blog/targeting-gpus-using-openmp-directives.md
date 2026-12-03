@@ -48,9 +48,9 @@ transport, and a handful of 3D spectral transport simulations. Moreover, this is
 
 View Mr. Budiardga’s full session video and slides below.
 
-{{< iframe src="https://www.youtube.com/embed/q3iN_EWTvqg">}}
+{{< iframe youtube="q3iN_EWTvqg" >}}
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/CTwRbjwNLrHMvz">}}
+{{< iframe slideshare="CTwRbjwNLrHMvz" >}}
 
 **[Targeting GPUs using OpenMP Directives on Summit with GenASiS: A Simple and Effective Fortran Experience](//www.slideshare.net/ganesannarayanasamy/targeting-gpus-using-openmp-directives-on-summit-with-genasis-a-simple-and-effective-fortran-experience "Targeting GPUs using OpenMP Directives on Summit with GenASiS: A Simple and Effective Fortran Experience")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**

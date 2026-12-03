@@ -15,7 +15,7 @@ OEMs to accelerate discovery and insight.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf">}}
+{{< iframe pdf="2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf)
 

@@ -30,7 +30,7 @@ IBM
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf">}}
+{{< iframe pdf="2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf)
 

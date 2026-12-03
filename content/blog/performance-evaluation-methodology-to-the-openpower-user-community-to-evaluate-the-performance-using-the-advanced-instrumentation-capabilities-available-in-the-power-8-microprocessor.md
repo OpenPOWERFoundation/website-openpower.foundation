@@ -44,7 +44,7 @@ different units of the microprocessor.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Sadasivam-Satish_OPFS2015_IBM_031615_final.pdf">}}
+{{< iframe pdf="2015/03/Sadasivam-Satish_OPFS2015_IBM_031615_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sadasivam-Satish_OPFS2015_IBM_031615_final.pdf)
 

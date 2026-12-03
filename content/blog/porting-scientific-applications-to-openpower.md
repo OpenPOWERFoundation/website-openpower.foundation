@@ -41,7 +41,7 @@ as part of the Gauss Centre for Supercomputing (GCS). JSC operates supercomputer
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf">}}
+{{< iframe pdf="2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf)
 

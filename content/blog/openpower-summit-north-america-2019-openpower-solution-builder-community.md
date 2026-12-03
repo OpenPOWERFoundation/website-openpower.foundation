@@ -36,4 +36,4 @@ plans to expand to additional systems and workloads!
 
 Watch the entire session below.
 
-{{< iframe src="https://www.youtube.com/embed/HR6dRhmLh60">}}
+{{< iframe youtube="HR6dRhmLh60" >}}

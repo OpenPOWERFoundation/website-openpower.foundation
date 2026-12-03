@@ -19,7 +19,7 @@ community recently on developing AI solutions for patient care in our rural faci
 institute catering to a rural population of around one million. I attended the OpenPOWER Summit Europe to discuss the
 need and opportunity for deploying AI solutions in our work.
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/7A5W1wzbDtaDzh">}}
+{{< iframe slideshare="7A5W1wzbDtaDzh" >}}
 
 **[Artificial Intelligence in Healthcare at OpenPOWER Summit Europe](//www.slideshare.net/OpenPOWERorg/artificial-intelligence-in-healthcare-at-openpower-summit-europe "Artificial Intelligence in Healthcare at OpenPOWER Summit Europe")**
 from **[OpenPOWERorg](https://www.slideshare.net/OpenPOWERorg)**

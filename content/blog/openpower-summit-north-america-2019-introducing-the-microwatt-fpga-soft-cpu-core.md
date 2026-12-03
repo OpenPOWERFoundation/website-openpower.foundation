@@ -52,4 +52,4 @@ and other things on the open ISA too.
 
 Watch Anton’s entire session on Microwatt at the OpenPOWER Summit North America below.
 
-{{< iframe src="https://www.youtube.com/embed/JdMTLs7EMM0">}}
+{{< iframe youtube="JdMTLs7EMM0" >}}

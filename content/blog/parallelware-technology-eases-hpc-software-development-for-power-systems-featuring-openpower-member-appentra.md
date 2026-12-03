@@ -44,7 +44,7 @@ video and slides below.
 
 <https://www.youtube.com/watch?v=6unHYjQruEg>
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/LFrg0y165DM5zN">}}
+{{< iframe slideshare="LFrg0y165DM5zN" >}}
 
 **[How Parallelware technology eases HPC software development for POWER systems](//www.slideshare.net/ganesannarayanasamy/how-parallelware-technology-eases-hpc-software-development-for-power-systems "How Parallelware technology eases HPC software development for POWER systems")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**

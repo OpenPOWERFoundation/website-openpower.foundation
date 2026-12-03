@@ -69,7 +69,7 @@ I/O-attached flash. End-users can:
 - _Lower deployment costs by 3X through massive infrastructure consolidation<span id="_ftnref2"></span>[2](#_ftn2)_
 - _Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1[2](#_ftn2)_
 
-{{< iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&showinfo=0">}}
+{{< iframe youtube="cCmFc_0xsvA?rel=0&showinfo=0" >}}
 
 ## Get Started with Data Engine for NoSQL
 

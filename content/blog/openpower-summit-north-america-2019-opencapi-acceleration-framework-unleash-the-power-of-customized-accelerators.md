@@ -30,4 +30,4 @@ performance in the world!)
 
 To learn more about the benefits of OC-Accel, watch the full session below.
 
-{{< iframe src="https://www.youtube.com/embed/AkzNsinaEs0" width="840" height="472">}}
+{{< iframe youtube="AkzNsinaEs0" width="840" height="472" >}}

@@ -1,8 +1,11 @@
 {{- /*
-  Embeds a PDF, YouTube video, SlideShare deck or other page in an iframe, so posts don't carry raw HTML.
+  Embeds a PDF, YouTube video, SlideShare deck or Google form in an iframe, so posts don't carry raw HTML
+  or bare URLs.
 
-  Parameters: src (required); title, width, height, style and scrolling, each with a default
-  chosen from the kind of src. Videos and slide decks also allow fullscreen.
+  Give one of: pdf (a path under wp-content/uploads on the old openpowerfoundation.org site),
+  youtube (a video id, optionally with ?query), slideshare (a deck key), form (a Google form path
+  after /forms/d/), or src (any full URL). Optional: title, width, height, style and scrolling, each
+  with a default chosen from the kind of embed. Videos and slide decks also allow fullscreen.
 */ -}}
 {{- $src := .Get "src" -}}
 {{- $title := "Embedded content" -}}
@@ -11,22 +14,26 @@
 {{- $style := "" -}}
 {{- $scrolling := "" -}}
 {{- $fullscreen := false -}}
-{{- if in $src "youtube.com" -}}
+{{- with .Get "pdf" -}}
+  {{- $src = printf "https://openpowerfoundation.org/wp-content/uploads/%s" . -}}
+  {{- $title = "Presentation slides (PDF)" -}}
+{{- else with .Get "youtube" -}}
+  {{- $src = printf "https://www.youtube.com/embed/%s" . -}}
   {{- $title = "YouTube video" -}}
   {{- $width = "560" -}}
   {{- $height = "315" -}}
   {{- $fullscreen = true -}}
-{{- else if in $src "slideshare.net" -}}
+{{- else with .Get "slideshare" -}}
+  {{- $src = printf "//www.slideshare.net/slideshow/embed_code/key/%s" . -}}
   {{- $title = "SlideShare presentation" -}}
   {{- $width = "595" -}}
   {{- $height = "485" -}}
   {{- $style = "border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" -}}
   {{- $scrolling = "no" -}}
   {{- $fullscreen = true -}}
-{{- else if in $src "docs.google.com" -}}
+{{- else with .Get "form" -}}
+  {{- $src = printf "https://docs.google.com/forms/d/%s" . -}}
   {{- $title = "Google form" -}}
-{{- else if strings.HasSuffix (lower (index (split $src "?") 0)) ".pdf" -}}
-  {{- $title = "Presentation slides (PDF)" -}}
 {{- end -}}
 <iframe src="{{ $src | safeURL }}" title="{{ .Get "title" | default $title }}" width="{{ .Get "width" | default $width }}" height="{{ .Get "height" | default $height }}" frameborder="0"
   {{- with .Get "style" | default $style }} style="{{ . | safeCSS }}"{{ end }}

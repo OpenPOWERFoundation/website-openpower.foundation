@@ -32,4 +32,4 @@ classifying the different star types.
 
 Watch the full session below.
 
-{{< iframe src="https://www.youtube.com/embed/4xfnTc5uLUk" width="840" height="472">}}
+{{< iframe youtube="4xfnTc5uLUk" width="840" height="472" >}}

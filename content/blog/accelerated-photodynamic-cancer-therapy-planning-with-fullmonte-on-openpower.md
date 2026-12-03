@@ -38,7 +38,7 @@ Research Council, IBM, Altera, Bluespec, and the Southern Ontario Smart Computin
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf">}}
+{{< iframe pdf="2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf)
 

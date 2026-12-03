@@ -24,7 +24,7 @@ National Center for Computational Sciences Oak Ridge National Laboratory Oak Rid
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/04/20150318-GTC.pdf">}}
+{{< iframe pdf="2015/04/20150318-GTC.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/04/20150318-GTC.pdf)
 

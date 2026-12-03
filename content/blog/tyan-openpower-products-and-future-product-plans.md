@@ -31,7 +31,7 @@ Engineering Management from Stanford University.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf">}}
+{{< iframe pdf="2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf)
 

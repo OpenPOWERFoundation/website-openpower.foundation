@@ -46,7 +46,7 @@ presentation below.
 
 <https://www.youtube.com/watch?v=lTaBIhgiNB4>
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/ID1BEDPhGvQHyi">}}
+{{< iframe slideshare="ID1BEDPhGvQHyi" >}}
 
 **[PCI Express switch over Ethernet or Distributed IO Systems for Ubiquitous Computing and IoT Solutions](//www.slideshare.net/ganesannarayanasamy/pci-express-switch-over-ethernet-or-distributed-io-systems-for-ubiquitous-computing-and-iot-solutions "PCI Express switch over Ethernet or Distributed IO Systems for Ubiquitous Computing and IoT Solutions")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**

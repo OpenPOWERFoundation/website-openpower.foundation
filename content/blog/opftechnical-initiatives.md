@@ -42,7 +42,7 @@ Master Inventor.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/JDBrown_OPFS2015_030615.pdf">}}
+{{< iframe pdf="2015/03/JDBrown_OPFS2015_030615.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/JDBrown_OPFS2015_030615.pdf)
 

@@ -37,7 +37,7 @@ engineer at Cray Research Superservers and Floating Point Systems. He can be rea
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Miles_OPFS2015_031815.pdf">}}
+{{< iframe pdf="2015/03/Miles_OPFS2015_031815.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Miles_OPFS2015_031815.pdf)
 

@@ -58,7 +58,7 @@ a little solitude.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf">}}
+{{< iframe pdf="2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf)
 

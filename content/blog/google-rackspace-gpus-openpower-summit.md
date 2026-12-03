@@ -13,7 +13,7 @@ made headlines around the world? That's right: OpenPOWER Summit 2016!
 Check out our Slideshare below to see some of the great content, quotes from industry leaders, and announcements that
 you missed.
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/naxqMLbjIdddrm" width="760" height="570">}}
+{{< iframe slideshare="naxqMLbjIdddrm" width="760" height="570" >}}
 
 **[OpenPOWER Summit Day 2 Recap](//www.slideshare.net/OpenPOWERorg/openpower-summit-day-2-recap "OpenPOWER Summit Day 2 Recap")**
 from **[OpenPOWERorg](//www.slideshare.net/OpenPOWERorg)**

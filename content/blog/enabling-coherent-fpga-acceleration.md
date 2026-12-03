@@ -40,7 +40,7 @@ University and a MSC in Corporate Leadership from Napier University.
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cantle_OPFS2015_Nallatech_031315_final.pdf">}}
+{{< iframe pdf="2015/03/Cantle_OPFS2015_Nallatech_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cantle_OPFS2015_Nallatech_031315_final.pdf)
 

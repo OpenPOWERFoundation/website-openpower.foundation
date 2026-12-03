@@ -29,7 +29,7 @@ members. It’ll also create a clarity between CPTA and OPF in China, for OPF me
 
 ### Presentation
 
-{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf">}}
+{{< iframe pdf="2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf)
 

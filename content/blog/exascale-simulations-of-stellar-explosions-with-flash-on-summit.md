@@ -42,7 +42,7 @@ View Harris’ full session video and slides below.
 
 <https://www.youtube.com/watch?v=5e6IUzl6A6Q>
 
-{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/xZtUdi7A6afbi">}}
+{{< iframe slideshare="xZtUdi7A6afbi" >}}
 
 **[Towards Exascale Simulations of Stellar Explosions with FLASH](//www.slideshare.net/ganesannarayanasamy/towards-exascale-simulations-of-stellar-explosions-with-flash "Towards Exascale Simulations of Stellar Explosions with FLASH")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**
