@@ -56,7 +56,7 @@ Microwatt core, do an excellent job of showcasing the versatility of the Power I
 
 ![A2O POWER Processor Core](images/a2o-power-processor-core.png)
 
-![](images/a2o-power-processor-core-design.png)
+![A2O POWER processor core design](images/a2o-power-processor-core-design.png)
 
 The A2O core is available on GitHub at: [https://github.com/openpower-cores/a20](https://github.com/openpower-cores/a2o)
 
@@ -104,7 +104,7 @@ OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DR
 116x over HBMs, while only adding <10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
 OMI - in production today - make it a clear choice for the industry.
 
-![](images/The-OMI-Advantage-1-1024x576.png)
+![The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency](images/The-OMI-Advantage-1-1024x576.png)
 
 OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE

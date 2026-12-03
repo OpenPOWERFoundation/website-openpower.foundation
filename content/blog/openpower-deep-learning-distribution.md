@@ -73,9 +73,9 @@ Contact me at [mkg@us.ibm.com](mailto:mkg@us.ibm.com) to get started with an eva
 
 ---
 
-[![](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr. Michael Gschwind is
-Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development of
-hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
+[![Dr. Michael Gschwind, IBM](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr.
+Michael Gschwind is Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development
+of hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
 leader for IBM's key transformational initiatives, leading the development of the OpenPOWER Hardware Architecture as
 well as the software interfaces of the OpenPOWER Software Ecosystem. In previous assignments, he was a chief architect
 for Blue Gene, POWER8, POWER7, and Cell BE. Dr. Gschwind is a Fellow of the IEEE, an IBM Master Inventor and a Member of

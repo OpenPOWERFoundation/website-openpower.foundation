@@ -20,7 +20,7 @@ and PowerAI. Students and faculty from the University were joined by experts fro
 [EBV Elektronik](https://www.avnet.com/wps/portal/ebv/) and the [Barcelona Supercomputing Center](https://www.bsc.es/)
 for a great session!
 
-![](images/Reims.png)
+![OpenPOWER, POWER9 and PowerAI workshop at the University of Reims](images/Reims.png)
 
 Multiple topics relating to POWER9, deep learning and PowerAI were discussed.
 

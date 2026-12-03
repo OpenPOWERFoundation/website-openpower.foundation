@@ -20,11 +20,11 @@ help caregivers immediately provide the proper response. For this reason, the sy
 meaning of different actions and whether the action was made by a patient or others. To achieve this goal, the training
 algorithm will include object detection and face recognition, both requiring extensive GPU computing resources.
 
-![](images/wistron-3.png)
+![Face recognition example](images/wistron-3.png)
 
-![](images/wistron-2.png)
+![Patient status detection example](images/wistron-2.png)
 
-![](images/wistron-1.png)
+![Second patient status detection example](images/wistron-1.png)
 
 Figure 1. Example of patient status detection (Right and middle) and face recognition (Left)
 
@@ -36,11 +36,11 @@ technology by the coherence between Power8 CPU and NVIDIA SXM2 P100 GPU, which p
 every link of GPU-CPU and GPU-GPU. And the last, due to Polaris Plus has four physical independent GPU, the system is
 able to serve four users training model at the same time.
 
-![](images/wistron-4.jpg)
+![Power8 Polaris Plus server](images/wistron-4.jpg)
 
 Figure 2. Power8 Polaris Plus
 
-![](images/wistron-5.jpg)
+![Power8 Polaris Plus server, second view](images/wistron-5.jpg)
 
 According to VCC’s data, their original equipment—one GTX 1080 GPU installed on an x86 workstation—required
 approximately one month to train a big model with enough accuracy for commercial purposes. After using the OpenPOWER

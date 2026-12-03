@@ -45,7 +45,7 @@ OpenPOWER based systems with GPGPU support.
 | _Generating predictions_ | 00:45:35       | 00:08:44                  |
 | _Full data processing_   | 01:22:00       | 00:39:50                  |
 
-[![](/images/IBM-blog-post-graphic.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IBM-blog-post-graphic.png)
+[![Owl call pipeline: recordings are cut into clips, turned into spectrograms and classified by a CNN as owl species or noise](/images/IBM-blog-post-graphic.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IBM-blog-post-graphic.png)
 
 +++
 

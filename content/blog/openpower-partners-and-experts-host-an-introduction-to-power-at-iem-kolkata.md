@@ -17,7 +17,7 @@ tags:
 
 By [Ganesan Narayanasamy](https://www.linkedin.com/in/ganesannarayanasamy/)
 
-![](images/Kolkata-1.jpg)
+![OpenPOWER workshop at the Institute of Engineering and Management, Kolkata](images/Kolkata-1.jpg)
 
 Earlier this month, the [Institute of Engineering & Management](http://iem.edu.in/) in Kolkata, India welcomed OpenPOWER
 experts and novices to a full day workshop to discuss how to use IBM POWER systems for big data analysis and artificial
@@ -32,7 +32,7 @@ using IBM POWER to support genomics programs, image analytics and more.
 Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see
 the white paper [here](https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf)).
 
-![](images/Kolkata-2-1024x576.jpg)
+![A session at the IEM Kolkata OpenPOWER workshop](images/Kolkata-2-1024x576.jpg)
 
 Another crowd-favorite session was the Introduction to Watson Machine Learning Acceleration (WML-A). Participants got
 hands-on experience with WML-A through [JupyterLab Notebook](https://jupyter.org/) .

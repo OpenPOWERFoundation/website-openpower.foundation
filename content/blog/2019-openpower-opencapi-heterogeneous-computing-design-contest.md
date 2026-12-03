@@ -14,7 +14,7 @@ After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computin
 its return in 2019! Groups from research institutions or universities in China are welcome to apply. You can find more
 information on the contest from our OpenPOWER ecosystem friends in China below. Good luck to all of the participants!
 
-![](images/KV-English-1024x556.jpg)
+![Banner for the 2019 OpenPOWER and OpenCAPI Heterogeneous Computing Design Contest](images/KV-English-1024x556.jpg)
 
 ## 2019 OpenPOWER + OpenCAPI异构计算大赛
 

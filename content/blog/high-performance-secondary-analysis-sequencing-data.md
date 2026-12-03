@@ -29,7 +29,7 @@ servers. The standard pipeline shown below consists of three steps and are defin
 below shows the pipeline currently supported by Parabricks.
 
 \[caption id="attachment\_5912" align="aligncenter"
-width="757"\][![](images/Parabricks.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Parabricks.png)
+width="757"\][![Parabricks GPU-accelerated GATK 4 secondary analysis pipeline](images/Parabricks.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Parabricks.png)
 Figure 1 - Parabricks GPU accelerated pipeline\[/caption\]
 
 ## **Power Hardware Configuration**

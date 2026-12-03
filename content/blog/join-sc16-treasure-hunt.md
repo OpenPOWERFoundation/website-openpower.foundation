@@ -21,7 +21,7 @@ a wearable trophy for your successful completion of our Treasure Hunt!
 
 ### ![openpower-tshirt-full-mockup-v3c](images/OpenPOWER-Tshirt-Full-Mockup-V3c-1024x673.jpg)Here is your first clue
 
-![](images/ChallengeTemplate_Clue1_v2.png)
+![SC16 HexMarksTheSpot treasure hunt, clue 1](images/ChallengeTemplate_Clue1_v2.png)
 
 To solve this clue, watch this
 [new video showcasing how OpenPOWER members Kinetica, NVIDIA, and IBM](https://www.youtube.com/watch?v=GZAFzlWN8FU) are
@@ -43,7 +43,7 @@ answer the question in the Google form below!
 
 ### Almost halfway there! Here's the third clue in the #HexMarksTheSpot Treasure Hunt
 
-![](images/ChallengeTemplate_Clue3_v2.png)
+![SC16 HexMarksTheSpot treasure hunt, clue 3](images/ChallengeTemplate_Clue3_v2.png)
 
 _Hounding_ for the solution? Visit [http://bit.ly/DogDemo](http://bit.ly/DogDemo) to try out the OpenPOWER Dog
 Identification Demo using GPUs! **Share a screenshot of your ID'd dog on Twitter using the hashtag #HexMarksTheSpot to

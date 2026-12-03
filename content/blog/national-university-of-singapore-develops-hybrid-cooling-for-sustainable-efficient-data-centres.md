@@ -31,7 +31,7 @@ sustained a reduction of temperature for about 2.5°C. In other words, oblique f
 achieve same bottom chip temperature. We have successfully cooled 350-400 W/cm2 high heat flux (chip-size) using the
 oblique-fin heat sinks.
 
-![](/images/Singapore-Blog.png)
+![NUS oblique-fin heat sink compared with the EK Supremacy EVO and other cold plates: about 2.5 °C cooler at the same pumping power](/images/Singapore-Blog.png)
 
 ### **Hybrid Cooling Solution**
 
@@ -40,7 +40,7 @@ the cooling load in a server based on the heat flux of its components. Active el
 high performance liquid/two-phase cold plates while other auxiliary components will be thermally managed by rack-level
 air cooling, thus supporting higher ambient temperature operations and significantly reducing energy consumption.
 
-![](/images/Singapore-Blog-2.png)
+![Hybrid-cooled server with liquid cold plates on the active components and air cooling for the rest](/images/Singapore-Blog-2.png)
 
 ### **Triple-fluid Heat Exchanger**
 
@@ -49,7 +49,7 @@ supply water from dry cooler and server coolant, as well as between supply water
 exchanger can be fitted to the rear of the rack as a rear-door heat exchanger. As such, it enables high ambient
 temperature operations and totally eliminates the need for chilling and is truly free cooling.
 
-![](/images/Singapore-Blog-3.png)
+![Triple-fluid heat exchanger with hot-water headers for chip cooling, warm-water headers from the dry cooler and fins for air cooling](/images/Singapore-Blog-3.png)
 
 ### **Ultra-high Density Data Centre**
 
@@ -65,7 +65,7 @@ for supply air and raised floor for return air. As a result, multi-story data ce
 i.e. more real estate is made available for accommodating additional server racks instead of wasted space for piping and
 ducting networks.
 
-![](/images/Singapore-Blog-4-1024x511.png)
+![Floor plans of a conventional data center, one with ultra-high racks, and an ultra-high-density data center with stacked racks](/images/Singapore-Blog-4-1024x511.png)
 
 ### **Schematic of Cooling System**
 
@@ -73,7 +73,7 @@ The integration of the above components result in a data centre which has better
 for specific components on the server. System is operational in high ambient temperature, thus the need for chilling is
 eliminated. Removal of chiller and CRAC units leads to huge energy savings, which results in ultra-low PUE.
 
-![](/images/Singapore-Blog-5-1024x467.png)
+![Cooling system schematic: server rack, rear triple-fluid heat exchanger with fans, and an outdoor dry cooler with no chiller](/images/Singapore-Blog-5-1024x467.png)
 
 Learn more about efficient hybrid cooling systems for high ambient temperature data centres in the video below.
 

@@ -76,7 +76,7 @@ apply OpenPOWER technology to push the boundaries of computing ever further, tog
 
 **_About Author_**
 
-![](images/Screen-Shot-2016-01-05-at-5.36.01-PM-150x150.png)[Ganesan Narayanasamy](https://www.linkedin.com/in/ganesannarayanasamy)
+![Ganesan Narayanasamy](images/Screen-Shot-2016-01-05-at-5.36.01-PM-150x150.png)[Ganesan Narayanasamy](https://www.linkedin.com/in/ganesannarayanasamy)
 is a Senior Manager with IBM Systems Lab and brings 15 years experience in High Performance Computing R&D and technical
 leadership to his many activities within the OpenPOWER Foundation including leadership of the Foundation's Academic
 Discussion Working Group.  He's passionate about working with universities and research institutes with whom he's

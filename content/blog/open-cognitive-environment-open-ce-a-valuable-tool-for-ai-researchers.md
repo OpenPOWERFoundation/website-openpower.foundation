@@ -63,4 +63,4 @@ research like this. We plan to start looking at how to bring this processing clo
 devices where the data is collected. Having Open-CE to be accessible on these edge devices can help maintain continuity
 and increase usage.
 
-![](images/Picture1.png)
+![Figure 1, from the paper: the workflow monitoring several species](images/Picture1.png)

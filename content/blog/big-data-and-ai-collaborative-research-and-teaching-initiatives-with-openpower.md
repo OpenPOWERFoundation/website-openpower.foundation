@@ -15,7 +15,7 @@ tags:
 
 [Arghya Kusum Das](https://www.linkedin.com/in/arghya-kusum-das-567a4761/), Ph.D., Asst. Professor, UW-Platteville
 
-![](images/Blog-Post_2.19.20.png)
+![Title graphic: Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER](images/Blog-Post_2.19.20.png)
 
 In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
 work closely with hardware system designers to improve the quality of the institute’s research and teaching.

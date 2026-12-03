@@ -57,7 +57,7 @@ be showed with the command:
 
 _Figure 1: List available versions of Docker-CE_
 
-![](images/Figure-1.png)
+![Terminal output of apt-cache madison listing the available Docker CE versions](images/Figure-1.png)
 
 So we need to specify the version to install Docker-CE as the command below:
 
@@ -75,7 +75,7 @@ latest version with all frameworks installed as an example.
 
 _Figure 2: Screenshot of PowerAI image downloaded complete_
 
-![](/images/Figure-2.png)
+![Screenshot of the PowerAI image download completing](/images/Figure-2.png)
 
 To start the PowerAI container:
 
@@ -87,7 +87,7 @@ Or
 
 _Figure 3: Screenshot of some frameworks in PowerAI_
 
-![](/images/Figure-3.png)
+![Screenshot listing some of the frameworks in PowerAI](/images/Figure-3.png)
 
 With the IBM PowerAI solution, we can easily set up a development environment for AI applications on our P9 Mihawk.
 Users can focus more on their application developments with no need to worry about software dependency problems.
@@ -97,6 +97,6 @@ or [phoebe\_li@wistron.com](mailto:phoebe_li@wistron.com).
 
 ## **About Wistron**
 
-![](images/Summit-China-5.jpg)As a long-standing partner with IBM, Wistron utilizes more than 10 years PowerPC design
-and manufacture experience to offer robust services across diverse technical platforms. Wistron provides tailored,
-flexible business models from barebones to rack integration delivery to meet various business needs.
+![Wistron logo](images/Summit-China-5.jpg)As a long-standing partner with IBM, Wistron utilizes more than 10 years
+PowerPC design and manufacture experience to offer robust services across diverse technical platforms. Wistron provides
+tailored, flexible business models from barebones to rack integration delivery to meet various business needs.

@@ -9,7 +9,7 @@ categories:
 By [Dr. Sujatha Jamuna Anand](https://www.linkedin.com/in/dr-sujatha-jamuna-anand-4251ba92/), Principal, Loyola
 Institute of Technology
 
-![](images/loyola-1-300x150.jpg)
+![OpenPOWER and AI workshop at Loyola Institute of Technology, Chennai](images/loyola-1-300x150.jpg)
 
 We recently held the OpenPOWER and AI training workshop in Chennai, India. In addition to faculty and students from
 [Loyola Institute of Technology](https://litedu.in/), we were joined by academic and industry experts from
@@ -40,4 +40,4 @@ life, and what steps are needed to move AI out of the lab and into mainstream bu
 The OpenPOWER and AI Workshop provided opportunities for young students to initiate their own AI-related projects and
 collaborations.
 
-![](images/loyola-2-300x225.jpg)
+![Students at the OpenPOWER and AI workshop at Loyola Institute of Technology](images/loyola-2-300x225.jpg)

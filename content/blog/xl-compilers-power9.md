@@ -40,15 +40,15 @@ At the other side of the conference hall, we had one booth in the exhibition are
 of the new POWER compilers with videos and flyers.
 
 \[caption id="attachment\_5430" align="aligncenter"
-width="625"\][![](/images/Migrating-to-POWER9-1024x546.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png)
+width="625"\][![Migrating to POWER9: start with POWER8 options, then add POWER9 options, libraries and built-in functions](/images/Migrating-to-POWER9-1024x546.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png)
 Figure 1. Suggestion on how to migrate your application to POWER9\[/caption\]
 
 \[caption id="attachment\_5431" align="aligncenter"
-width="625"\][![](/images/POWER9-technology-exploitation-1024x614.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png)
+width="625"\][![Word cloud of POWER9 scalar, vector and BCD built-in functions](/images/POWER9-technology-exploitation-1024x614.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png)
 Figure 2. Exploit POWER9 technology using XL's POWER9 exploited scalar & vector built-in functions (BIFs)\[/caption\]
 
 \[caption id="attachment\_5432" align="aligncenter"
-width="625"\][![](/images/POWER9-technology-exploitation-2-1024x536.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png)
+width="625"\][![Word cloud of MASS math library functions tuned for POWER9](/images/POWER9-technology-exploitation-2-1024x536.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png)
 Figure 3. Exploit POWER9 technology using XL's high-performance math library tuned for POWER9 (MASS)\[/caption\]
 
 Read more about our POWER9 exploitation here:
@@ -67,7 +67,7 @@ Read more about our POWER9 exploitation here:
 With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.
 
 \[caption id="attachment\_5433" align="aligncenter"
-width="625"\][![](/images/Compilers-1024x576.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png)
+width="625"\][![IBM XL compilers on POWER9: up to 1.66x faster on the tonto benchmark than GCC 7](/images/Compilers-1024x576.png)](https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png)
 Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7\[/caption\]
 
 During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from

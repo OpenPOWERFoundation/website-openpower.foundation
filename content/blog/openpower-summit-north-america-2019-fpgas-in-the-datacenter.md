@@ -14,7 +14,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](/images/Nimbix.png)
+![OpenPOWER Summit NA 2019 title slide: FPGAs in the Datacentre, Steve Hebert, Nimbix](/images/Nimbix.png)
 
 FPGAs have been in the data center for a long time - so when we talk about them today, what we’re really discussing is
 the new way that FPGAs are being applied in computing.

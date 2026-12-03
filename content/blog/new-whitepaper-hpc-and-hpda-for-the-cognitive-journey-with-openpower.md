@@ -29,7 +29,7 @@ Read the Executive Summary and download the full version [here](http://ibm.co/29
 
 ---
 
-[![](images/Chari.png)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)
+[![Dr. Srini Chari, co-founder of Cabot Partners](images/Chari.png)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)
 
 _Dr. Srini Chari has over 30 years of experience in information technology and emerging computing technologies. His
 current focus areas include high performance computing, analytics and cloud computing. Prior to co-founding the IT

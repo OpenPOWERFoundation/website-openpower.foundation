@@ -15,7 +15,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](images/OpenCAPI.png)
+![OpenPOWER Summit NA 2019 title slide: OpenCAPI Acceleration Framework, Yong Lu, IBM](images/OpenCAPI.png)
 
 Porting functions to FPGA has never been so easy!
 

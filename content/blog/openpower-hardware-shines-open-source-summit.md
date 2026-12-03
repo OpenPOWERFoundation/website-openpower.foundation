@@ -10,8 +10,8 @@ tags:
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
 \[caption id="attachment\_5637" align="alignleft"
-width="150"\][![](/images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg) "The
-OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to
+width="150"\][![Hugh Blemings, Executive Director, OpenPOWER Foundation](/images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg)
+"The OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to
 hyperscale." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
 
 Last week I was fortunate enough to attend the [Linux Foundation's](https://www.linuxfoundation.org/)

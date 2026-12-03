@@ -13,7 +13,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](images/Solution-Builder.png)
+![OpenPOWER Summit NA 2019 title slide: OpenPower Solution Builder Community, John Pace, Mark III, and Christopher Sullivan, Oregon State University](images/Solution-Builder.png)
 
 Do you design on and maintain POWER and OpenPOWER solution stacks? Are you looking for a community of POWER builders to
 exchange ideas with? The OpenPOWER Solution Builder Community might be just what you’re looking for.

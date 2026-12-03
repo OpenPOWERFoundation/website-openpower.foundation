@@ -16,8 +16,9 @@ tags:
 By: [Hugh Blemings](https://www.linkedin.com/in/hugh-blemings/detail/recent-activity/), Executive Director, OpenPOWER
 Foundation
 
-\[caption id="attachment\_7341" align="alignnone" width="700"\]![](images/OpenISA-1024x576.jpg) Hugh Blemings and
-Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.\[/caption\]
+\[caption id="attachment\_7341" align="alignnone"
+width="700"\]![Hugh Blemings and Alistair Francis at the OpenISA miniconf, linux.conf.au 2020](images/OpenISA-1024x576.jpg)
+Hugh Blemings and Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.\[/caption\]
 
 In mid-January, I made what has become an annual pilgrimage to [linux.conf.au](https://linux.conf.au/) - the Linux/Open
 Source conference of choice for antipodeans, not to mention a sizeable contingent of presenters and attendees from

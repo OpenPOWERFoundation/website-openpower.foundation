@@ -16,7 +16,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](images/Microwatt.png)
+![OpenPOWER Summit NA 2019 title slide: Keynote and Technology Demonstration, Anton Blanchard, IBM, and Joe DeLaere, Xilinx](images/Microwatt.png)
 
 The success of open source software has made the march toward open hardware that extends down to the chip level
 inevitable. With the

@@ -26,8 +26,9 @@ our IBM Cognitive Systems Simulation team is now proud to present the
 This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux
 applications to the POWER10 architecture, and enable new ones to be created.
 
-\[caption id="attachment\_7638" align="aligncenter" width="1024"\]![](images/POWER10-1024x683.jpeg) _A close-up of the
-first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM_\[/caption\]
+\[caption id="attachment\_7638" align="aligncenter"
+width="1024"\]![Close-up of the IBM POWER10 processor](images/POWER10-1024x683.jpeg) _A close-up of the first
+commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM_\[/caption\]
 
 This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute.
 This includes loading, booting and running a little endian Linux environment.

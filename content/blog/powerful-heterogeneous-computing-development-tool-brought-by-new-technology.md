@@ -62,7 +62,7 @@ inspired us. These two features seem to be particularly suitable for our needs, 
 combining hardware and software, two software threads with a hardware thread. The function of software and hardware is
 divided per the diagram below:
 
-![](images/Capi-image-1-1024x569.png)
+![Diagram of the work split between two software threads and one FPGA hardware thread](images/Capi-image-1-1024x569.png)
 
 The first thread (software thread) is responsible for preparing the data to be processed. It reads the data into the
 memory from the hard disk and preprocess. Once finished, it puts the data pointer into the global variable, and then
@@ -72,7 +72,7 @@ the data to be processed is retrieved from the global variables. The third threa
 to be processed through global variables and then releases the memory space. The three threads are independent of each
 other and execute asynchronously, which greatly improves the overall efficiency.
 
-![](images/Capi-image-2-1024x594.png)
+![Diagram of the three threads running asynchronously and passing data through global variables](images/Capi-image-2-1024x594.png)
 
 In this multi-threaded framework, although the FPGA is still called by the CPU, it is approximately uninterrupted doing
 data processing, which maximizes the efficiency of FPGA. Scheduling control between threads is implemented at the
