@@ -46,7 +46,8 @@ GitHub Actions run on every pull request and on pushes to `master`:
 - **Hugo Build Check** builds the site with the staging environment, runs [htmltest](https://github.com/wjdp/htmltest)
   on the internal links and assets (`.htmltest.yml`) and checks the alias redirects. It also runs a WCAG 2.1 AA scan
   with pa11y-ci (`.pa11yci.js`), which is advisory for now.
-- **Markdownlint Check** and **Prettier Check** are advisory for now; existing content doesn't pass yet.
+- **Markdownlint Check** is advisory for now; existing content doesn't pass yet. **Prettier Check** must pass, so run
+  `npm run format` before committing.
 - **PR Preview** publishes each pull request from this repository to GitHub Pages at
   `https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-<N>/` and removes it when the PR
   closes. A few links that the theme hardcodes without the base URL point at the production site from a preview.
