@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-### **Summit to feature 50+ member presentations, keynote speakers, technology demos and more**
+## **Summit to feature 50+ member presentations, keynote speakers, technology demos and more**
 
 **SAN JOSE, Calif., February 09, 2016 –** Today, the [OpenPOWER Foundation](https://openpowerfoundation.org/) announced
 the lineup of speakers for the [OpenPOWER Summit 2016](https://openpowerfoundation.org/openpower-summit-2016/), taking

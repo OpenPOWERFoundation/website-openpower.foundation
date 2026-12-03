@@ -7,7 +7,7 @@ categories:
 
 Speakers:  Bruce D’Amora and Gordon Fossum Organization: IBM T.J. Watson Research, Data Centric Systems Group
 
-### Abstract
+## Abstract
 
 The traditional workflow for high-performance computing simulation and analytics is to prepare the input data set, run a
 simulation, and visualize the results as a post-processing step. This process generally requires multiple computer

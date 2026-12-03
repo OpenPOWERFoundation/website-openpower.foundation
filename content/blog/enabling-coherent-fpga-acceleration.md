@@ -9,7 +9,7 @@ categories:
 [Allan Cantle](https://www.linkedin.com/profile/view?id=1004910&authType=NAME_SEARCH&authToken=ckHg&locale=en_US&srchid=32272301421438603123&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A32272301421438603123%2CVSRPtargetId%3A1004910%2CVSRPcmpt%3Aprimary)
 – President & Founder, Nallatech **Speaker Organization:** ISI / Nallatech
 
-### Presentation Objective
+## Presentation Objective
 
 To introduce the audience to IBM’s Coherent Attached Processor Interface, CAPI, Hardware Development Kit, HDK, that is
 provided by Nallatech and provide an overview of FPGA Acceleration.

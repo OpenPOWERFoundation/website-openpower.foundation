@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objective
+## Objective
 
 - To show-case a broadly relevant data center application on FPGAs and OpenPOWER and the benefits it can bring
 - To demonstrate the advantages that OpenPOWER’s shared virtual memory concept offers

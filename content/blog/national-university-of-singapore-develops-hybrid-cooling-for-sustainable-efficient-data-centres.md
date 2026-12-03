@@ -16,7 +16,7 @@ contribute our R&D expertise on electronics cooling and thermal solutions. With 
 researchers, engineers and entrepreneurs, as well as nearly two decades of research practice in this area, we are
 confident that OpenPOWER Foundation will help us in the development of our solutions.
 
-### **Sustainable Green Data Centre**
+## **Sustainable Green Data Centre**
 
 The current data centre landscape in Singapore is set to grow exponentially, especially after the opening of the China
 Mobile International Data Centre and of Facebook announcing their intention to set up a billion-dollar data centre

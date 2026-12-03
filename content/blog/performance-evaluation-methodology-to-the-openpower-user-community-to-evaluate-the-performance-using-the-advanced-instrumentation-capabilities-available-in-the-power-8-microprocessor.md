@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Speaker’s Bio
+## Speaker’s Bio
 
 Satish Kumar Sadasivam is a Senior Performance Engineer and a Master Inventor at IBM STG responsible for Compiler and
 Hardware Performance analysis and optimization of IBM Power Processors and Compilers. He has 9+ years of experience in

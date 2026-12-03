@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 In this technology preview demonstration, we will show the concurrent execution of an analytical workload on a POWER8
 server with K40 GPUs. DB2 will detect both the presence of GPU cards in the server and the opportunity in queries to

@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Executive Summary
+## Executive Summary
 
 The increasing use of smart phones, sensors and social media is a reality across many industries today. It is not just
 where and how business is conducted that is changing, but the speed and scope of the business decision-making process is

@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 As the Chair of the OpenPOWER Technical Steering Committee Mr. Brown will be discussing the technical agenda of the
 OpenPOWER Foundation and the structure of foundation workgroups.  He will describe the scope and objectives of key

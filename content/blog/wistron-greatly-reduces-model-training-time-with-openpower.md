@@ -54,7 +54,7 @@ product coming soon, which will enable users to expand their servers with up to 
 If you would like to know more information, please contact us at [mike\_liao@wistron.com](mailto:mike_liao@wistron.com)
 or [phoebe\_li@wistron.com](mailto:phoebe_li@wistron.com).
 
-#### **About Wistron**
+## **About Wistron**
 
 As a long-standing partner with IBM, Wistron utilizes more than 10 years PowerPC design and manufacture experience to
 offer robust services across diverse technical platforms. Wistron provides tailored, flexible business models from

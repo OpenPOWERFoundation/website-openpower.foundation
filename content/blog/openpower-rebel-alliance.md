@@ -13,9 +13,9 @@ tags:
 
 _By Sam Ponedal, Social Strategist for OpenPOWER_
 
-# [![Social-Tiles-Rebel-Alliance_Draft03_02](images/Social-Tiles-Rebel-Alliance_Draft03_02.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/12/Social-Tiles-Rebel-Alliance_Draft03_02.jpg)
+## [![Social-Tiles-Rebel-Alliance_Draft03_02](images/Social-Tiles-Rebel-Alliance_Draft03_02.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/12/Social-Tiles-Rebel-Alliance_Draft03_02.jpg)
 
-# Episode 8: OpenPOWER
+## Episode 8: OpenPOWER
 
 _OpenPOWER_
 

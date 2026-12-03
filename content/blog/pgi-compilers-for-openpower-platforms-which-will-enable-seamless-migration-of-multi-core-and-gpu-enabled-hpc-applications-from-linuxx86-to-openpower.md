@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation objective
+## Presentation objective
 
 PGI Fortran, C and C++ compilers & tools are used on Linux/x86 processor-based systems at over 5000 high-performance
 computing (HPC) sites around the world.  They are distinguished by HPC-focused optimizations including automatic SIMD

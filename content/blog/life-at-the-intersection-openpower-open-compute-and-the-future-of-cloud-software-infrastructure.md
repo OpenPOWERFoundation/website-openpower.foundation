@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objectives
+## Objectives
 
 1. Provide Rackspace’s a point of view about what “the Cloud” needs from OpenPOWER, OCP, and developers in major
    software initiatives (Open Stack, Linux, Hypervisors, etc).

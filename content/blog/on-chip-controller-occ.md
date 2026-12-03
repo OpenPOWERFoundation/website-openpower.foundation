@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objective
+## Objective
 
 Demonstrate POWER processor and memory capabilities that can be exploited using open source OCC firmware.
 

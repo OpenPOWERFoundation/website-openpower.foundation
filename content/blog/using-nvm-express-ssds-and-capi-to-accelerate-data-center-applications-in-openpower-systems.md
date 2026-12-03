@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Organization
+## Organization
 
 PMC-Sierra, OpenPOWER Silver Member
 

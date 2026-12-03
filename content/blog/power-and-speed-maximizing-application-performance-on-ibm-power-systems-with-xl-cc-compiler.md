@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objective
+## Presentation Objective
 
 How to optimize your application to fully exploit the functionality of your POWER system.
 

@@ -9,7 +9,7 @@ categories:
 [Chandler Wilkerson](https://www.linkedin.com/profile/view?id=13493892&authType=NAME_SEARCH&authToken=jXYu&locale=en_US&srchid=32272301421439110454&srchindex=1&srchtotal=2&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A32272301421439110454%2CVSRPtargetId%3A13493892%2CVSRPcmpt%3Aprimary),
 Rice University
 
-### Objective
+## Objective
 
 To describe the challenges and lessons learned while installing the IBM Power Ready Platform for Genomic Workflow
 Acceleration on new IBM POWER8 hardware.

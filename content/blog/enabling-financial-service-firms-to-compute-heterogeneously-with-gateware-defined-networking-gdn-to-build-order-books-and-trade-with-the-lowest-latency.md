@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract and Objectives
+## Abstract and Objectives
 
 Stock, futures, and option exchanges; market makers; hedge funds; and traders require real-time  knowledge of the best
 bid and ask prices for the instruments that they trade. By monitoring live market data feeds and computing an order book

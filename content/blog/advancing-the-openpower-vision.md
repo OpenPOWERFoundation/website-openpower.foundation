@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 It’s been nearly a year since the public launch of OpenPower and the community of technology leaders that make up our
 community have made significant progress towards our original goals. While growth of the membership is a critical

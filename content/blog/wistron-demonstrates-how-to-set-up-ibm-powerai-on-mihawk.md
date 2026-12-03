@@ -95,7 +95,7 @@ Users can focus more on their application developments with no need to worry abo
 If you would like to know more information, please contact us at [mike\_liao@wistron.com](mailto:mike_liao@wistron.com)
 or [phoebe\_li@wistron.com](mailto:phoebe_li@wistron.com).
 
-#### **About Wistron**
+## **About Wistron**
 
 ![](images/Summit-China-5.jpg)As a long-standing partner with IBM, Wistron utilizes more than 10 years PowerPC design
 and manufacture experience to offer robust services across diverse technical platforms. Wistron provides tailored,

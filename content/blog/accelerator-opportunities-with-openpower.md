@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 The OpenPower architecture provides unique capabilities which will enable highly effective and differentiated
 acceleration solutions.   The OpenPower Accelerator Workgroup is chartered to develop both hardware the software

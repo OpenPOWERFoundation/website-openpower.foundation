@@ -41,7 +41,7 @@ fellow attendees. If you’re interested in joining ways to do so are detailed b
 
 Look forward to staying in touch!
 
-# **Call-in Details etc.**
+## **Call-in Details etc.**
 
 The calls will occur every week on Tuesdays 2200h UTC and will last 30-45 minutes. The first call will be **Thursday 26
 March** and will continue until further notice, there is a public calendar you can follow for updates

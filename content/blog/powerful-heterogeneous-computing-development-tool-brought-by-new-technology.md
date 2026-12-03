@@ -94,7 +94,7 @@ heard about the CAPI Heterogeneous Computing Contest. After a deep understanding
 framework, we noticed that CAPI can be easily combined with our existing H.265/HEVC video encoder in the lab and can
 help improve the performance of the video encoding solution, so we decided to participate in it.
 
-#### **CAPI experiences**
+### **CAPI experiences**
 
 At the beginning of October last year, we started the related work of the competition. In just two weeks, we completed
 functional simulation on CAPI. Such rapid development speed is beyond our imagination, mainly due to the ease of use of

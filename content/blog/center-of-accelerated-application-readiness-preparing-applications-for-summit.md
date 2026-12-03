@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 The hybrid CPU-GPU architecture is one of the main tracks for dealing with the power limitations imposed on high
 performance computing systems. It is expected that large leadership computing facilities will, for the foreseeable

@@ -34,7 +34,7 @@ joining this initiative we have significantly expanded our base of technology pr
 performance networking and storage expertise, technology and innovation ability to OpenPOWER, allowing us to capitalize
 on emerging workloads."
 
-### QLogic Gen 5 Fibre Channel Adapters: Greater Security, Reliability and Scalability
+## QLogic Gen 5 Fibre Channel Adapters: Greater Security, Reliability and Scalability
 
 QLogic Gen 5 Fibre Channel adapters are designed to tackle high bandwidth, I/O-intensive applications, such as
 virtualization, streaming media, online transaction processing, big data analytics and data warehousing where

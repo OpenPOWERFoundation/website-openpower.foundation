@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objectives
+## Presentation Objectives
 
 Invited to participate in OpenPOWER Foundation, TYAN developed the OpenPOWER reference board following the spirit of
 innovation and collaboration that defines the OpenPOWER architecture. In addition, TYAN contribute the associate

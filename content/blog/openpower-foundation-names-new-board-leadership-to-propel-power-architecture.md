@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-### John Zannos of Canonical elected Chair; Calista Redmond of IBM elected President
+## John Zannos of Canonical elected Chair; Calista Redmond of IBM elected President
 
 **PISCATAWAY, NJ, Jan. 5, 2016** – The OpenPOWER Foundation today announced the election of John Zannos, Canonical,
 Chair, and Calista Redmond, IBM, President of the OpenPOWER Foundation Board of Directors, effective January 1, 2016.

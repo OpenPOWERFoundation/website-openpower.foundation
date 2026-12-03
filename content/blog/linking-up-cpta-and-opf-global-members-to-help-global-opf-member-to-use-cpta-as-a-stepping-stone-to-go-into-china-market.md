@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Speaker
+## Speaker
 
 Mr. Zhu Ya Dong, Chairman of PowerCore, China, Platinum Member of OpenPOWER Foundation
 

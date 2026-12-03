@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objective
+## Presentation Objective
 
 Provide information on the integration the nVidia Tesla GPU with IBM’s POWER8 processor and details on how to develop on
 this platform using nVidia’s software stack and the POWER8 compilers.

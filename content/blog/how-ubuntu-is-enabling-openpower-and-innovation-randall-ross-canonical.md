@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objective
+## Objective
 
 Geared towards a business audience that has some understanding of POWER and cloud technology, and would like to gain a
 better understanding of how their combination can provide advantages for tough business challenges.

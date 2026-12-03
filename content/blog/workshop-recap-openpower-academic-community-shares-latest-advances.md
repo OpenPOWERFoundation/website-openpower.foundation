@@ -55,14 +55,14 @@ science and scientific computing.
 ![group](images/group.jpg)As we begin the New Year I look forward to seeing OpenPOWER ADG members continue to shape and
 apply OpenPOWER technology to push the boundaries of computing ever further, together.
 
-# Learn More
+## Learn More
 
 - Download presentations from the 1st Annual OpenPOWER ADG Workshop at SC15 in Austin
   [here](https://ibm.app.box.com/s/mauxelpxrnflbck4i3351co0wc6ijsyp).
 - Read about the
   [OpenPOWER ADG’s **India** Summit 2015 held in Bangalore, India](https://www.linkedin.com/pulse/openpower-adg-summit-india-ganesan-narayanasamy-6084023981264949250?trk=prof-post).
 
-# Join Us
+## Join Us
 
 - If interested in joining the OpenPOWER Academic Discussion Group, please
   [email Ganesan Narayanasamy](mailto:ganesana@in.ibm.com)
