@@ -103,8 +103,6 @@ module.exports = {
     // emits directory-traversal order, and POSIX leaves readdir ordering
     // unspecified. Costs ~0.03ms — the scan itself is minutes.
     const key = (entry) => (typeof entry === "string" ? entry : entry.url);
-    return urls
-      .concat([`${base}/404.html`])
-      .sort((a, b) => key(a).localeCompare(key(b)));
+    return urls.concat([`${base}/404.html`]).sort((a, b) => key(a).localeCompare(key(b)));
   })(),
 };
