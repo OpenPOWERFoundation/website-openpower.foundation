@@ -107,7 +107,7 @@ To learn more about how we protect the privacy of the personal information in yo
 ## Indemnification ##
 
 You agree to defend, indemnify and hold harmless the OpenPOWER Foundation, Website administrators and operators, agents, vendors or
-suppliers from and against any and all claims, damages, costs and expenses, including reasonable attorneys' fees,
+suppliers from and against any and all claims, damages, costs and expenses, including reasonable attorneys&rsquo; fees,
 arising from or related to your use or misuse of the Website, including, without limitation, your violation of
 these Terms and Conditions, the infringement by you, or any other subscriber or user of your account,
 of any intellectual property right or other right of any person or entity.  
