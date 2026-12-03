@@ -4,3 +4,7 @@ node_modules/
 themes/
 hugo_stats.json
 package-lock.json
+
+# Uses Markdown definition lists (a term, then ": definition"), which Prettier
+# does not understand and would flatten into paragraphs.
+content/policy/logo.md
