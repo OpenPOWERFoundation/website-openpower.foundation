@@ -16,6 +16,8 @@ tags:
   - "innovation"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Jeff A. Stuecheli, Power Systems Architect, IBM Cognitive Systems_
 
 Earlier this week, another validation of the OpenPOWER Foundation’s model of collaborative innovation was announced when

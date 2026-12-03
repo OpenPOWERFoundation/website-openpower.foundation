@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems_
 
 I am pleased to announce that several major deep learning frameworks are **[now available](http://ibm.co/1YpWn5h)** on

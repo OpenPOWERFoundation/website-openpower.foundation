@@ -10,6 +10,8 @@ tags:
   - "j-lynn"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 This year’s
 [OpenPOWER Summit North America](https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/) will be
 jam-packed with ground breaking announcements and technical presentations given by innovators from around the globe. We

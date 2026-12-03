@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 ## ![openpower_treasurehunt_banner](images/OpenPower_TreasureHunt_Banner.png)
 
 ### Calling all Treasure Hunters

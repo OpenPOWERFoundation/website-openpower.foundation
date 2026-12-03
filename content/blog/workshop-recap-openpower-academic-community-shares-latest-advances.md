@@ -14,7 +14,7 @@ Before SC15 would kick off on November 15th, about 40 of the 170+ members of the
 gathered in Austin to discuss OpenPOWER technologies for High Performance Computing (HPC) and High Performance Data
 Analytics applications. Ready to share and discuss their work in emerging workload optimization for OpenPOWER, members
 of the OpenPOWER Academic Discussion Group (ADG) took an opportunity to network, share knowledge and explore commercial
-collaboration opportunities at the ADG’s first annual meeting. 
+collaboration opportunities at the ADG’s first annual meeting.
 [Presentations from the meeting](https://ibm.app.box.com/s/mauxelpxrnflbck4i3351co0wc6ijsyp) are available for download.
 
 Participants included representatives \*from

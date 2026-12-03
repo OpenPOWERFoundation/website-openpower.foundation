@@ -8,6 +8,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 ## Summit to take place Oct. 3-4, 2018 in Amsterdam
 
 _August 29, 2018 06:30 ET_ | **Source:** OpenPOWER Foundation

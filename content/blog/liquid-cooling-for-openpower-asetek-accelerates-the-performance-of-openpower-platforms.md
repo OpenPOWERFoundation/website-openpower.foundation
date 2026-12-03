@@ -12,6 +12,8 @@ tags:
   - "liquid-cooling"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Larry Vertal, Data Center Marketing, Asetek_
 
 [![Asetek Liquid Cooler for POWER8](/images/APLC-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/08/APLC.jpg)[Asetek](http://asetek.com/ "Asetek Liquid Cooling")®

@@ -10,6 +10,8 @@ date: 2024-01-25
 draft: false
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 ## OpenROAD and OpenPOWER - Microwatt core for low-power ASIC applications
 
 ### OpenPOWER for Energy-efficient applications

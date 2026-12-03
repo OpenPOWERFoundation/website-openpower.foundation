@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Mike Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM_
 
 Cognitive Applications have transformed the face of computing and how humans interact with computers. Some examples are

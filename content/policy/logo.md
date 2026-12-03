@@ -4,6 +4,8 @@ date: 2022-08-01
 draft: false
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 The OpenPOWER Marks and logos may only be used by OpenPOWER management and marketing committee in accordance with these
 Guidelines. The Core Marks and logos listed here may be used for promoting events, contests, industry activities and any
 external and internal materials of the OpenPOWER Foundation.: {{< image
