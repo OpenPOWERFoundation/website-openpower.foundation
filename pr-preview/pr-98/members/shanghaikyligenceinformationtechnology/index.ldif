@@ -1,0 +1,6 @@
+dn: cn=shanghaikyligenceinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaikyligenceinformationtechnology
+description: Shanghai Kyligence Information Technology Co., Ltd.
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

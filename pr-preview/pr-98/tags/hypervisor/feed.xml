@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hypervisor on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/hypervisor/</link><description>Recent content in Hypervisor on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 28 Oct 2024 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/hypervisor/feed.xml" rel="self" type="application/rss+xml"/><item><title>PowerVM on POWER Architecture Reference</title><link>/website-openpower.foundation/pr-preview/pr-98/specifications/papr/</link><pubDate>Mon, 28 Oct 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/specifications/papr/</guid><description>&lt;h2 id="power-architecture-platform-requirements"&gt;Power Architecture Platform Requirements.&lt;/h2&gt;
+&lt;p&gt;The purpose of this document is to detail a stable platform architecture to be used by:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Platforms defined by the POWER ISA Specification that desire to be compatible with operating systems that run on the
+PowerVM Hypervisor.&lt;/li&gt;
+&lt;li&gt;Operating systems that desire to be compatible with running on the PowerVM Hypervisor.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This architecture specification provides a comprehensive computer system platform-to-software interface definition. It
+documents minimum system requirements, enabling the development and porting of software to a range of compatible
+industry-standard computer systems from workstations through servers based on the PowerISA.&lt;/p&gt;
+&lt;p&gt;This document is maintained by IBM and is made available through the OpenPOWER Foundation to support the work of the
+OpenPOWER Foundation and open source communities in supporting the POWER platform. Comments, questions, and suggestions
+can be submitted through the OpenPOWER Foundation Request Tracker.&lt;/p&gt;</description></item></channel></rss>

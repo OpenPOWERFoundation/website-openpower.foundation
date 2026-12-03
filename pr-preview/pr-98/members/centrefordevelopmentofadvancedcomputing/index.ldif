@@ -1,0 +1,6 @@
+dn: cn=centrefordevelopmentofadvancedcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: centrefordevelopmentofadvancedcomputing
+description: Centre for Development of Advanced Computing
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

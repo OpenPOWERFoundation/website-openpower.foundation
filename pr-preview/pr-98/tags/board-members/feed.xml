@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Board-Members on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/board-members/</link><description>Recent content in Board-Members on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 05 Jan 2016 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/board-members/feed.xml" rel="self" type="application/rss+xml"/><item><title>Continuing the Datacenter Revolution</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/continuing-the-datacenter-revolution/</link><pubDate>Tue, 05 Jan 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/continuing-the-datacenter-revolution/</guid><description>&lt;p&gt;&lt;em&gt;By John Zannos and Calista Redmond&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/OPF-logo.jpg" alt="OPF logo"&gt;Dear Fellow Innovators,&lt;/p&gt;
+&lt;p&gt;As the newly elected Chair and President of the OpenPOWER Foundation, we would like to take this opportunity to share
+our vision as we embark on a busy 2016.  Additionally, we want to make sure our fellow members &amp;ndash; all 175 of us and
+growing &amp;ndash; are aware of the many opportunities we have to contribute to our vibrant and growing organization.&lt;/p&gt;
+&lt;h2 id="our-vision"&gt;Our Vision&lt;/h2&gt;
+&lt;p&gt;First, the vision.  Through an active group of leading technologists, OpenPOWER in its first two formative years built a
+strong technical foundation &amp;ndash; developing the literal bedrock of hardware and software building blocks required to
+enable end users to take advantage of POWER&amp;rsquo;s open architecture.  With several jointly developed OpenPOWER-based servers
+already in market, a &lt;a href="http://developers.openpowerfoundation.org/"&gt;growing network&lt;/a&gt; of physical and cloud-based test
+servers and a wide range of other &lt;a href="https://openpowerfoundation.org/technical/technical-resources/"&gt;resources and tools&lt;/a&gt;
+now available to developers around the world, we have a strong technical base.  We are now moving into our next phase:
+scaling the OpenPOWER ecosystem.  How will we do this?  With an unwavering commitment to optimize as many workloads on
+the POWER architecture as possible.&lt;/p&gt;
+&lt;p&gt;It is in this vein that we have identified our top three priorities for 2016:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Tackle system bottlenecks&lt;/strong&gt; through collaboration on memory bandwidth, acceleration, and interconnect advances.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Grow workloads&lt;/strong&gt; &lt;strong&gt;and software community&lt;/strong&gt; optimizing on OpenPOWER.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Further OpenPOWER’s validation through adoption&lt;/strong&gt; conveyed via member and end user testimonials, benchmarking, and
+industry influencer reports.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;As employees of Canonical and IBM, and active participants in OpenPOWER activities stemming back to the early days, we
+share a deep commitment to open ecosystems as a driver for meaningful innovation.  Combining Canonical&amp;rsquo;s leadership with
+growing software applications on the POWER architecture with IBM&amp;rsquo;s base commitment to open development on top of the
+POWER architecture at all levels of the stack, we stand ready to help lead an even more rapid expansion of the OpenPOWER
+ecosystem in 2016.  This commitment, however, extends well beyond Canonical and IBM to across the entire
+&lt;a href="https://openpowerfoundation.org/about-us/board-of-directors/"&gt;Board leadership&lt;/a&gt;, which continues to reflect the
+diversity of our membership.  Two of the original founders of OpenPOWER &amp;ndash; our outgoing chair Gordon MacKean of Google
+and president Brad McCredie with IBM &amp;ndash; will remain close and serve as non-voting Board Advisors, providing guidance on
+a wide range of technical and strategic activities as needed. To read Gordon MacKean&amp;rsquo;s perspective on OpenPOWER&amp;rsquo;s
+growth, we encourage you to read his
+&lt;a href="https://plus.google.com/112847999124594649509/posts/PDcmTZzsHDg"&gt;personal Google+ post&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;In driving OpenPOWER’s vision forward, we are fortunate to have at our disposal not just our formal leadership team, but
+a deep bench of talent throughout the entire organization – you – literally dozens of the world&amp;rsquo;s leading technologists
+representing all levels of the technology stack across the globe. With your support behind us as, we&amp;rsquo;re sure the odds
+are stacked in our favor and we can&amp;rsquo;t wait to get started.&lt;/p&gt;
+&lt;h2 id="get-involved"&gt;Get Involved&lt;/h2&gt;
+&lt;p&gt;So, now that you&amp;rsquo;ve heard our vision for 2016, how can you get involved?&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/10/OpenPOWER_Summit2016_logo_950.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/images/OpenPOWER_Summit2016_logo_950.jpg" alt="OpenPOWER_Summit2016_logo_950"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Make the most out of the 2016 OpenPOWER Summit&lt;/strong&gt; – Register to attend, exhibit, submit a poster or present at this
+year’s North American OpenPOWER Summit in San Jose April 5-7. And, think about what OpenPOWER-related news you can
+reveal at the show.  We are expecting 200+ press and analysts to attend, so this an opportunity for Members to get
+some attention.  Be on the lookout for a “Call for News” email soon.  Click
+&lt;a href="https://openpowerfoundation.org/openpower-summit-2016/"&gt;here&lt;/a&gt; to register and get more details.  Specific questions
+can be directed to the Summit Steering Committee at
+&lt;a href="mailto:opfs2016sg@openpowerfoundation.org"&gt;opfs2016sg@openpowerfoundation.org&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Contribute your technical expertise&lt;/strong&gt; – Share your technical abilities and drive innovation with fellow technology
+industry leaders through any of the established
+&lt;a href="https://openpowerfoundation.org/technical/working-groups/"&gt;Technical Work Groups&lt;/a&gt;. Contact Technical Steering
+Committee Chair Jeff Brown at &lt;a href="mailto:jeffdb@us.ibm.com"&gt;jeffdb@us.ibm.com&lt;/a&gt; to learn more or to join a work group.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Shape market perceptions&lt;/strong&gt; – Share your marketing expertise and excitement for the OpenPOWER Foundation by joining
+the marketing committee. Email the marketing committee at
+&lt;a href="mailto:mktg@openpowerfoundation.org"&gt;mktg@openpowerfoundation.org&lt;/a&gt; to join the committee or learn more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Join the Academic Discussion Group&lt;/strong&gt; – Participate in webinars, workshops, contests, and collaboration activities.
+Email Ganesan Narayanasamy at &lt;a href="mailto:ganesana@in.ibm.com"&gt;ganesana@in.ibm.com&lt;/a&gt; to join the group or learn more.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Link up with geographic interests&lt;/strong&gt; – European member organizer is Amanda Quartly at
+&lt;a href="mailto:mandie_quartly@uk.ibm.com"&gt;mandie_quartly@uk.ibm.com&lt;/a&gt;. The Asia Pacific member organizer is Calista Redmond
+at &lt;a href="mailto:credmond@us.ibm.com"&gt;credmond@us.ibm.com&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tap into technical resources&lt;/strong&gt; – Use and build on the technical resources, cloud environments, and loaner systems
+available. Review what &lt;a href="https://openpowerfoundation.org/technical/technical-resources/"&gt;technical resources and tools&lt;/a&gt;
+are now available and the &lt;a href="http://developers.openpowerfoundation.org/"&gt;growing network&lt;/a&gt; of physical and cloud-based
+test servers available worldwide.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Engage OpenPOWER in industry events and forums&lt;/strong&gt; – Contact Joni Sterlacci at
+&lt;a href="mailto:j.sterlacci@ieee.org"&gt;j.sterlacci@ieee.org&lt;/a&gt; if you know of an event which may be appropriate for OpenPOWER to
+have an official presence.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Share your stories&lt;/strong&gt; – Send your end-user success stories, benchmarks, and product announcements to OpenPOWER
+marketing committee member Greg Phillips at &lt;a href="mailto:gregphillips@us.ibm.com"&gt;gregphillips@us.ibm.com&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Write a blog&lt;/strong&gt; – Submit a blog to be published on the
+&lt;a href="https://openpowerfoundation.org/newsevents/#category-blogs"&gt;OpenPOWER Foundation blog&lt;/a&gt; detailing how you&amp;rsquo;re
+innovating with OpenPOWER. Send details to OpenPOWER Foundation blog editor Sam Ponedal at
+&lt;a href="mailto:sponeda@us.ibm.com"&gt;sponeda@us.ibm.com&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Join the online discussion&lt;/strong&gt; – Follow and join the OpenPOWER social conversations on
+&lt;a href="https://twitter.com/openpowerorg"&gt;Twitter&lt;/a&gt;, &lt;a href="https://www.facebook.com/openpower"&gt;Facebook&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/groups/7460635"&gt;LinkedIn&lt;/a&gt; and
+&lt;a href="https://plus.google.com/117658335406766324024/posts"&gt;Google+&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;And, finally, please do not hesitate to reach out to either of us personally to discuss anything OpenPOWER-related at
+any time.  Seriously.  We’d love to hear from you!&lt;/p&gt;
+&lt;p&gt;Yours in collaboration,&lt;/p&gt;
+&lt;p&gt;John Zannos                                                     Calista Redmond OpenPOWER
+Chair                                           OpenPOWER President
+&lt;a href="mailto:john.zannos@canonical.com"&gt;john.zannos@canonical.com&lt;/a&gt;                             
+&lt;a href="mailto:credmond@us.ibm.com"&gt;credmond@us.ibm.com&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

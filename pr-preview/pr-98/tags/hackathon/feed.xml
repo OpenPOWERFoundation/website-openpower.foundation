@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hackathon on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/hackathon/</link><description>Recent content in Hackathon on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 09 Dec 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/hackathon/feed.xml" rel="self" type="application/rss+xml"/><item><title>OPF Announces Winners of Microwatt CPU Hackathon</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/opf-announces-winners-microwatt-hackathon/</link><pubDate>Tue, 09 Dec 2025 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/opf-announces-winners-microwatt-hackathon/</guid><description>&lt;p&gt;&lt;strong&gt;By &lt;a href="https://openpowerfoundation.org"&gt;OPF,&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is pleased to announce the winners of the
+&lt;a href="https://chipfoundry.io/challenges/microwatt"&gt;Microwatt Design Challenge&lt;/a&gt;, in collaboration with
+&lt;a href="https://chipfoundry.io/"&gt;ChipFoundry&lt;/a&gt;. The challenge was open to a broad range of participants including hardware
+engineers, students, researchers, and developers within the OpenPOWER ecosystem.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation, in collaboration with ChipFoundry organized the &amp;ldquo;Microwatt Momentum&amp;rdquo; hackathon with the intent
+to accelerate development of the OpenPOWER Microwatt-core with fully open source tooling. More than 300 teams registered
+for the hackathon, and the majority submitted design proposals. The proposals covered a wide range of possible
+enhancements and applications for the Microwatt core, ranging from additions and accelerators to improve security, to
+sensor applications to computational accelerators for AI, various embedded applications at the edge, and tooling
+enhancements. The hackathon selected 3 winning designs.&lt;/p&gt;
+&lt;p&gt;The first winning design comes from &lt;a href="https://www.linkedin.com/in/eleftherios-batzolis/"&gt;Eleftherios Batzolis&lt;/a&gt;, an AI
+hardware researcher at the WESIS Lab, Department Computer Science, Democritus University of Thrace, Greece. The design,
+titled &lt;a href="https://github.com/Lefteris-B/microwatt_design_challenge"&gt;“MicroWatt-LX SoC Generator”&lt;/a&gt;, is an extensible,
+open-source framework for generating parameterizable SoCs based on the Microwatt POWER CPU and LiteX ecosystem. The
+second winning design comes from a team at
+&lt;a href="https://www.linkedin.com/school/nitk-surathkal/"&gt;National Institute of Technology Karnataka&lt;/a&gt;, which included
+&lt;a href="http://www.linkedin.com/in/kushalcr"&gt;Kushal&lt;/a&gt;, &lt;a href="https://www.linkedin.com/in/adithya-a-b48131301/"&gt;Aditya A&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/in/adhitya-santhanam-7a34aa28a?utm_source=share&amp;amp;utm_campaign=share_via&amp;amp;utm_content=profile&amp;amp;utm_medium=android_app"&gt;Adhitya S&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/search/results/all/?heroEntityKey=urn%3Ali%3Aorganization%3A14416972&amp;amp;keywords=IRIS%2C%20NITK&amp;amp;origin=ENTITY_SEARCH_HOME_HISTORY&amp;amp;sid=QDH"&gt;IRIS_NITK&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/in/ahan-p-shetty-329620258/"&gt;Ahan&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/in/syed-abubaker-bin-junaid-83526b23a/"&gt;Syed Abubakr&lt;/a&gt;. The design titled
+&lt;a href="https://github.com/blue67chillout/Microwatt-Based-MInimalx-Debugger.git"&gt;“Minimal Hardware-Debugger with Microwatt”&lt;/a&gt;,
+is a project that implements an on-chip hardware debugging platform built around the Microwatt SoC.&lt;/p&gt;
+&lt;p&gt;The third winning design comes from a team at &lt;a href="https://www.linkedin.com/company/vipsengineering/"&gt;VIPS-TC&lt;/a&gt;, including
+&lt;a href="https://www.linkedin.com/in/dr-anand-kumar-singh-2ab988179"&gt;Dr. Anand Kumar Singh&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/in/s-m33r/"&gt;Sameer Srivastava&lt;/a&gt;, &lt;a href="https://www.linkedin.com/in/ketan-2204a4344/"&gt;Ketan&lt;/a&gt;,
+&lt;a href="https://www.linkedin.com/in/shikha-520bb9322"&gt;Shikha&lt;/a&gt;, &lt;a href="https://www.linkedin.com/in/ira-tyagi-2b4a3333b/"&gt;Ira Tyagi&lt;/a&gt;.
+The design, &lt;a href="https://github.com/s-m33r/chipfoundry_fpga_test"&gt;“FPGA Fabric Integration with Microwatt”&lt;/a&gt;, this project
+integrates an FPGA Fabric generated using the OpenFPGA Framework with the Microwatt CPU.&lt;/p&gt;
+&lt;p&gt;Designs were chosen by a panel of industry experts, using criteria such as design completeness, prompt documentation (if
+AI was used), code quality, verification coverage, and design technical merit. The winning designs will be fabricated by
+ChipFoundry and delivered to their respective design teams in the form of packaged parts and evaluation boards.&lt;/p&gt;
+&lt;p&gt;&amp;ldquo;The Microwatt Design Challenge submissions are a testament to the comprehensive, high-performance open-source tools now
+at the community&amp;rsquo;s fingertips for the OpenPOWER ISA and Microwatt Core,&amp;rdquo; said
+&lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, Executive Director, OpenPOWER Foundation. &amp;ldquo;In collaboration
+with ChipFoundry, we&amp;rsquo;ve created an open design flow that will allow our community to innovate at high velocity and
+deliver novel and impactful open designs. We are absolutely thrilled to welcome these three winning designs into the
+OpenPOWER ecosystem.&amp;rdquo;&lt;/p&gt;
+&lt;p&gt;For more detail on the event and the winning designs, please visit the
+&lt;a href="https://chipfoundry.io/challenges/microwatt"&gt;Microwatt Hackathon webpage&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

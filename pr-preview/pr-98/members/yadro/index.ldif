@@ -1,0 +1,6 @@
+dn: cn=yadro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: yadro
+description: YADRO
+level: platinum
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

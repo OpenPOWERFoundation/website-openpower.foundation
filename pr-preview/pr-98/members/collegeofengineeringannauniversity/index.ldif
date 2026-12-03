@@ -1,0 +1,6 @@
+dn: cn=collegeofengineeringannauniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: collegeofengineeringannauniversity
+description: College of Engineering Anna University
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

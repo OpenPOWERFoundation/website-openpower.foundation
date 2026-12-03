@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Oak-Ridge-National-Laboratory on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/oak-ridge-national-laboratory/</link><description>Recent content in Oak-Ridge-National-Laboratory on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 09 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/oak-ridge-national-laboratory/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Members Bring Research and Insight to NVIDIA GTC 2021</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</link><pubDate>Fri, 09 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</guid><description>&lt;p&gt;&lt;em&gt;By&lt;/em&gt; &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;&lt;em&gt;Ganesan Narayanasamy&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Leader, OpenPOWER Academic Discussion
+Group and IBM POWER enablement&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Academic and research organizations have always been leaders in pushing the boundaries of science and technology, and
+work closely with companies to solve some of the world’s biggest challenges. As the leader of the OpenPOWER Academic
+Discussion Group, I believe working with academics and research centers to develop and adopt POWER/OpenPOWER Systems is
+a key to growing our ecosystem.&lt;/p&gt;
+&lt;p&gt;Summits and conferences throughout the year provide an opportunity for technology leaders to discuss the latest advances
+in technology and better understand remarkable pieces of hardware. One of the conferences I look forward to each year is
+NVIDIA’s GTC - taking place April 12-16, 2021.&lt;/p&gt;
+&lt;p&gt;NVIDIA’s GTC brings together a global community of developers, researchers, engineers, and innovators to experience
+global innovation and collaboration. The event delivers the latest breakthroughs in AI, HPC, accelerated data science,
+healthcare, graphics, government and more. It’s ranked by some as the #1 AI Conference and this year&amp;rsquo;s registration is
+FREE for the virtual event.&lt;/p&gt;
+&lt;p&gt;If you’re attending GTC 2021, below are a handful of sessions you’ll be interested in from OpenPOWER Foundation members
+IBM, Oak Ridge National Laboratory, CINECA and Ohio State University.&lt;/p&gt;
+&lt;p&gt;If there&amp;rsquo;s a GTC session not included here that you think would be valuable to the OpenPOWER community, we want to know
+about it! Share them with us on Twitter at &lt;a href="https://twitter.com/openpowerorg"&gt;@openpowerorg&lt;/a&gt; and
+&lt;a href="https://twitter.com/GanesanBlue"&gt;@ganesanblue&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Aerodynamic Flow Control Simulations with Many GPUs on the Summit Supercomputer&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S3123&lt;/li&gt;
+&lt;li&gt;Nicholson Koukpaizan, Postdoctoral Research Associate, Oak Ridge National Laboratory&lt;/li&gt;
+&lt;li&gt;A GPU-accelerated computational fluid dynamics (CFD) solver was used for aerodynamic flow control simulations on the
+Summit supercomputer at Oak Ridge Leadership Computing Facility. The GPU implementation of the FORTRAN 90 code relies
+on OpenACC directives to offload work to the GPU and message-passing interface (MPI) for multi-core/multi-device
+parallelism, taking advantage of the CUDA-aware MPI capability. We&amp;rsquo;ll address implementation details, as well as
+performance results and optimization. Finally, we&amp;rsquo;ll present new scientific results obtained by leveraging the GPUs
+for the control of aerodynamic flow separation using fluidic oscillators (actuators that generate spatially
+oscillating jets without any moving part). We&amp;rsquo;ll add a few details pertaining to CFD and aerodynamic flow control to
+make the talk accessible to people who are not necessarily familiar with these domains.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Fluid Dynamic Simulations of Euplectella aspergillum Sponge&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID E31218&lt;/li&gt;
+&lt;li&gt;Giorgio Amati, Senior HPC engineering, CINECA&lt;/li&gt;
+&lt;li&gt;We present our experience in simulating the flow around a silica-based sponge, the &amp;ldquo;Euplectella Aspergillum,&amp;rdquo; using a
+TOP500 machine equipped with NVIDIA GPUs. A Lattice Boltzmann Method (LBM)-based code was used to explore fluid
+dynamical features of this complex structure. We&amp;rsquo;ll present some physical results, together with details of code
+implementations and performance figures (up to about 4,000 V100 GPU) for our MPI+OpenACC LBM code.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Accelerating GPU-Enabled HPC and Data Science Applications with On-the-Fly Compression&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31664&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University&lt;/li&gt;
+&lt;li&gt;We&amp;rsquo;ll discuss the effectiveness of using high-performance GPU-based compression algorithms to improve large message
+transfers for GPU-resident data in MPI libraries. We&amp;rsquo;ll discuss the performance bottleneck of transferring large
+GPU-resident data, which is due to the relatively low throughput of the commodity networks (such as Ethernet and
+InfiniBand). We&amp;rsquo;ll provide an overview of the proposed on-the-fly message compression schemes in CUDA-Aware MPI
+libraries, like MVAPICH2-GDR, to reduce communication volume. We&amp;rsquo;ll highlight the challenges of integrating
+compression algorithms into MPI libraries and discuss optimization strategies. We&amp;rsquo;ll use the popular OSU
+micro-benchmark suite and representative applications from HPC and data science to demonstrate the efficiency of the
+proposed solutions. The experimental evaluations show that we can gain up to 37% improvement in execution time of
+AWP-ODC and 2.86x improvement in Dask throughput.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Introducing Cloud-Native Supercomputing: Bare-Metal, Secured Supercomputing Architecture&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S32021&lt;/li&gt;
+&lt;li&gt;Gilad Shainer, SVP Marketing, Networking, NVIDIA, Dhabaleswar K (DK) Panda, Professor and University Distinguished
+Scholar, Ohio State University and Paul Calleja, Director, Research Computing Services, University Of Cambridge&lt;/li&gt;
+&lt;li&gt;High performance computing and artificial intelligence supercomputers have evolved to be the primary data processing
+engines for wide commercial use, hosting a variety of users and applications. While providing the highest possible
+performance, supercomputers must also offer multi-tenancy security. Therefore they need to be designed as cloud-native
+supercomputing platforms. The key element that enables this architecture transition is the data processing unit (DPU).
+DPU is a fully integrated data-center-on-a-chip platform that can manage the data center infrastructure instead of the
+host processor, enabling security and orchestration of the supercomputer. This architecture enables supercomputing
+platforms to deliver optimal bare-metal performance, while natively supporting multi-node tenant isolation. We&amp;rsquo;ll
+introduce the new supercomputing architecture, and include first applications performance results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Optimizing Communication on GPU-Based HPC Systems for Dask and cuML Using MVAPICH2-GDR&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31627&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University and Aamir Shafi,
+Research Scientist, Ohio State University&lt;/li&gt;
+&lt;li&gt;Dask and cuML are important components of the NVIDIA RAPIDS framework capable of executing in the Multi-Node Multi-GPU
+setting on a cluster of GPUs connected with an RDMA-capable interconnect like InfiniBand. The MVAPICH2-GDR library is
+a high-performance implementation of the MPI standard for programming such systems. We&amp;rsquo;ll present our approach to
+architecting MVAPICH2-GDR-based communication backends for Dask and cuML. The backend for Dask exploits mpi4py over
+MVAPICH2-GDR and supports communication using asynchronous I/O communication co-routines. We&amp;rsquo;ll present performance
+evaluation results from multiple HPC clusters (OSU cluster with v100 GPUs, TACC’s Frontera with 32 NVIDIA Quadro RTX
+5000 GPUs, and SDSC’s Comet with 32 NVIDIA P100 GPUs) and demonstrate the efficiency of MPI-based backends using
+micro-benchmark results and applications like sum of cuPy array with transpose, cuDF merge, K-Means, Nearest
+Neighbors, Random Forest, and tSVD.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;High Performance Scalable Distributed Deep Learning with MVAPICH2-GDR&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31646&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University and Hari Subramoni,
+Research Scientist, Ohio State University&lt;/li&gt;
+&lt;li&gt;We&amp;rsquo;ll highlight recent advances in AI and HPC technologies to improve the performance of deep neural network training
+(DNN) on NVIDIA GPUs. We&amp;rsquo;ll discuss many exciting challenges and opportunities for HPC and AI researchers.
+Traditionally, DL frameworks have utilized a single GPU to accelerate the performance of DNN training/inference.
+However, approaches to parallelize training are being actively explored. Several DL frameworks, such as TensorFlow,
+have emerged that offer ease-of-use and flexibility to train complex DNNs. We&amp;rsquo;ll will provide an overview of
+interesting trends in DL frameworks from an architectural/performance standpoint, and evaluate new high-level
+distributed frameworks like DeepSpeed and Horovod. We&amp;rsquo;ll highlight new challenges for message-passing interface
+runtimes to efficiently support DNN training, and will discuss different parallelization strategies for distributed
+training. Finally, we scale DNN training for very-large pathology images using model-parallelism to 1,024 NVIDIA V100
+GPUs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;300 Years In the Making: IBM is Solving Big Problems by Revitalizing Old Methods with New Technology&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID SS33244&lt;/li&gt;
+&lt;li&gt;Matt Drahzal, Worldwide Business Development - Cognitive Systems, IBM Systems&lt;/li&gt;
+&lt;li&gt;In the 1700s, Thomas Bayes created a now widely-known and relatively simple method for finding the probability of one
+event happening. Nearly 300 years later, NVIDIA GPUs made it possible to apply this theorem to the exploding field of
+high-performance computing. In this session, Matt Drahzal will share how IBM and NVIDIA collaborated to create an
+appliance for HPC clusters that will make workloads run faster and generate better results. Application areas that are
+already seeing strong results from the IBM Bayesian Optimization Accelerator include automotive, aerospace, electronic
+design and oil &amp;amp; gas.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To the Edge with the Mayflower Autonomous Ship&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33194&lt;/li&gt;
+&lt;li&gt;Andy Stanford-Clark, Chief Technology Officer, IBM UK/Ireland&lt;/li&gt;
+&lt;li&gt;Learn how the Mayflower Autonomous Ship (MAS) will self-navigate across oceans, run operations 24/7, and collect and
+analyze large amounts of real-time data on climate and ocean health with its AI Captain powered by IBM Automation. The
+MAS is led by the marine research organization, ProMare, with IBM acting as both lead technology partner and lead
+scientific partner for the project. To enable accelerated discovery that wasn&amp;rsquo;t possible before, the MAS will run AI &amp;amp;
+Automation workloads on NVIDIA Jetson AGX Xavier Edge devices. MAS represents a new class of efficient, crewless, and
+solar-powered ships, which combines new and time-tested automation technologies.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Working Together: Four things a data scientist should demand from enterprise IT&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33231&lt;/li&gt;
+&lt;li&gt;Douglas O&amp;rsquo;Flaherty, Program Director, IBM Storage&lt;/li&gt;
+&lt;li&gt;As data science matures in an organization, there are new demands on the data science teams that are often unfamiliar.
+Rather than seeing the need to work with enterprise IT as an inhibitor to innovation, the data science teams should be
+asking the enterprise IT teams to actively apply their expertise to support the data science mission. Enhancements in
+storage, intelligent data management, and hybrid cloud make it easier to scale data science productivity and
+collaboration - if you know what to ask for. In this session, you will hear from IBM&amp;rsquo;s leader in enterprise data
+science, Steve Eliuk, as he describes the scale and the challenges of building their enterprise data science
+environment. And, how they are leveraging IBM&amp;rsquo;s tools and platforms to manage that growth.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;IBM + NVIDIA for Accelerated, High-Performing and Secure ADAS/AV Development&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33232&lt;/li&gt;
+&lt;li&gt;Frank Kraemer, IBM Systems Architect&lt;/li&gt;
+&lt;li&gt;The automobile is one of the most technically sophisticated and connected platforms on the planet. Building advanced
+driver assistance systems (ADAS) and autonomous vehicles (AV) combines miles and miles of data, consumer behavior, and
+simulation together. Simple access to data for deep learning AI, development, and system testing is required. These
+requirements create a growing need for hybrid cloud data management. To become industry leaders, ADAS/AV developers
+need a high-performance, accelerated, scalable information architecture which will help them deliver insights faster.
+NVIDIA and IBM Storage have been working together for many years to develop reference architectures, to deliver
+accelerated, high-performing, scalable and secure end to end AI infrastructure for ADAS/AV.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.nvidia.com/en-us/gtc/"&gt;Click here to learn more and register for GTC 2021!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER in 2020: a year in review</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-in-2020-a-year-in-review/</link><pubDate>Mon, 21 Dec 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-in-2020-a-year-in-review/</guid><description>&lt;p&gt;&lt;strong&gt;James Kulina, executive director, OpenPOWER Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Can you believe it’s already the end of year, as we’re getting ready to close out the year and wave goodbye to 2020?
+It’s certainly hard for me to believe that it’s only been six months since I
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/"&gt;joined the OpenPOWER Foundation&lt;/a&gt;
+as executive director.&lt;/p&gt;
+&lt;p&gt;It has been a one-of-a-kind year for all of us - and yet, despite it all we’ve managed to accomplish great things as an
+open source community. The title of Linux Foundation’s annual report summarizes it nicely:
+&lt;a href="https://www.linuxfoundation.org/blog/2020/12/download-the-2020-linux-foundation-annual-report/"&gt;advancing open collaboration amid the challenges of a lifetime&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;When I reflect back on 2020, there are three things that stick out to me. I’ll remember 2020 as the year that POWER
+technology was used for the most noble purposes, the year of the community coming together, and the year in which we
+made strides to develop a fully open ecosystem surrounding the POWER ISA.&lt;/p&gt;
+&lt;h2 id="power-used-for-good"&gt;POWER used for good&lt;/h2&gt;
+&lt;p&gt;I was inspired to see all the different ways POWER technology contributed to a healthier world. When the coronavirus
+spread across the world,
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-members-help-combat-covid-19/"&gt;OpenPOWER members jumped into action&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Scientists from Lawrence Livermore National Laboratory and Oak Ridge National Laboratory worked on research to help
+understand the outbreak and develop treatments.&lt;/li&gt;
+&lt;li&gt;Members such as CINECA, Barcelona Supercomputing Center and Jülich Supercomputing Centre participated in the
+Exscalate4CoV program to help study the coronavirus and identify solutions to more quickly address pandemic
+situations.&lt;/li&gt;
+&lt;li&gt;IBM helped to launch the COVID-19 High Performance Computing Consortium with the White House Office of Science and
+Technology Policy and the U.S. Department of Energy.&lt;/li&gt;
+&lt;li&gt;Other members, like Nimbix and NVIDIA, provided complementary resources to others working at the forefront of
+coronavirus research efforts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It shouldn’t come as a surprise that OpenPOWER members and technology are vital to important research efforts - it’s
+quite common. In fact, just this year
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-members-help-combat-covid-19/"&gt;we shared details on research projects&lt;/a&gt;
+that took place at Oak Ridge National Laboratory in areas like nuclear waste remediation, fusion energy, climate change,
+cancer research and pharmacology.&lt;/p&gt;
+&lt;p&gt;I can’t wait to see how OpenPOWER members help solve new challenges in 2021.&lt;/p&gt;
+&lt;h2 id="a-fully-open-ecosystem"&gt;A fully open ecosystem&lt;/h2&gt;
+&lt;p&gt;In 2020, we continued to develop a fully open source ecosystem and built on top of the recently
+&lt;a href="https://newsroom.ibm.com/2019-08-21-IBM-Demonstrates-Commitment-to-Open-Hardware-Movement"&gt;open sourced POWER ISA&lt;/a&gt;. New
+contributions made this year included:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I POWER processor core&lt;/a&gt;,
+a multi-threaded core designed for high streaming throughput&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/"&gt;A2O POWER processor core&lt;/a&gt;,
+for enhanced single-thread performance&lt;/li&gt;
+&lt;li&gt;Open Cognitive Environment (Open-CE), based on IBM’s PowerAI to improve consumability of AI and deep learning
+frameworks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In addition to these open source contributions, other advances were made this year to help OpenPOWER developers and
+members create new technologies on Power. Antmicro joined the OpenPOWER Foundation this year, and announced support for
+the POWER ISA in Renode, its multi-architecture simulator for software and hardware co-development.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/welcome-antmicro-to-the-openpower-foundation/"&gt;Antmicro’s Michael Gielda shared with us&lt;/a&gt;
+that, “when the POWER ISA became open source, given our strong belief in a vendor-neutral, multi-solution ecosystem that
+is needed to make open hardware a reality, it was only a matter of time for us to join OpenPOWER.”&lt;/p&gt;
+&lt;p&gt;Enabling developers to test applications based on the POWER ISA was an important step in growing the OpenPOWER
+footprint, so we’re thrilled to have Antmicro’s support and collaboration.&lt;/p&gt;
+&lt;h2 id="community-momentum"&gt;Community momentum&lt;/h2&gt;
+&lt;p&gt;Despite a challenging environment this year, our community found new ways to connect and collaborate. This year’s
+OpenPOWER Summit was a virtual event for the first time, and it was the most highly attended event we’ve held to date.&lt;/p&gt;
+&lt;p&gt;We also launched our OpenPOWER Foundation Slack channel, which has been instrumental in allowing organic collaboration
+and discussion between members of our community. Anyone interested in learning more about OpenPOWER can
+&lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;quickly and easily join the channel.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Last but not least, we kicked off important collaborations with other Linux Foundation projects this year. Bridging the
+gap between various Linux Foundation communities across AI, Cloud Native, Edge, Networking and more will help us develop
+new applications for POWER technology.&lt;/p&gt;
+&lt;p&gt;As 2020 comes to a close and we begin looking forward to the year ahead, I’m excited to continue building momentum for
+the OpenPOWER ecosystem. One of my biggest priorities for 2021 is making OpenPOWER more accessible to a wider audience.
+We have a number of initiatives in the pipeline that will help us achieve that goal - so stay tuned.&lt;/p&gt;
+&lt;p&gt;What about you - what stands out to you most about open source hardware and software from 2020? And what’s your biggest
+priority heading into the new year? Let me know in the comments below!&lt;/p&gt;</description></item><item><title>Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Arghya Kusum Das&lt;/a&gt;, Ph.D., Asst. Professor, UW-Platteville&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
+work closely with hardware system designers to improve the quality of the institute’s research and teaching.&lt;/p&gt;
+&lt;p&gt;Recently, I have engaged with the OpenPOWER community to improve research efforts and also to help build collaborative
+education platforms.&lt;/p&gt;
+&lt;h2 id="accelerating-research-on-power"&gt;&lt;strong&gt;Accelerating Research on POWER&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;As a collaborative academic partner with the OpenPOWER Foundation, I have participated and led sessions at various
+OpenPOWER Academic workshops. These workshops gave me an opportunity to learn about various features around OpenPOWER
+and also provided great networking opportunities with many research organizations and customers.&lt;/p&gt;
+&lt;p&gt;As part of this, I submitted a research proposal to &lt;a href="https://www.ornl.gov/"&gt;Oak Ridge National Laboratory&lt;/a&gt; for
+allocation in the Summit supercomputing cluster to accelerate my research. With this allocation, I focus on accurate, de
+novo assembly and binning of metagenomic sequences, which can become quite complex with multiple genomes in mixed
+sequence reads. The computation process is also challenged by the huge volume of the datasets.&lt;/p&gt;
+&lt;p&gt;Our assembly pipeline involves two major steps. First, a de Bruijn graph-based de novo assembly and second, binning the
+whole genomes to operational taxonomic units utilizing deep learning techniques. In conjunction with large data sets,
+these deep learning technologies and scientific methods for big data genome analysis demand more compute cycles per
+processor than ever before. Extreme I/O performance is also required.&lt;/p&gt;
+&lt;p&gt;The final goal of this project is to accurately assemble terabyte-scale metagenomic leveraging IBM Power9 technology
+along with Nvidia GPU and NVLink.&lt;/p&gt;
+&lt;h2 id="building-a-collaborative-future"&gt;&lt;strong&gt;Building a Collaborative Future&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;One of our collaborative visions is to spread the HPC education to meet the worldwide need for experts in corresponding
+fields. As a part of this vision, I recognized the importance of online education and started working on a pilot project
+to develop an innovative, online course curriculum for these cutting-edge domains of technology.&lt;/p&gt;
+&lt;p&gt;To further facilitate these visions, I’m also working on developing a collaborative, online education platform where
+students can receive lectures and deepen their theoretical knowledge, but also get hands-on experience in cutting edge
+infrastructure.&lt;/p&gt;
+&lt;p&gt;I’m interested in collaboration with bright minds including faculties, students and professionals to materialize this
+online education goal.&lt;/p&gt;
+&lt;h2 id="future-workshops-and-hackathons"&gt;&lt;strong&gt;Future Workshops and Hackathons&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;As a part of this collaborative initiative, I plan to organize big data workshops and hackathons, which will provide a
+forum for disseminating the latest research, as well as provide a platform for students to get hands-on learning and
+engage in practical discussion about big data and AI-based technologies.&lt;/p&gt;
+&lt;p&gt;The first of these planned events is the OpenPOWER Big Data and AI workshop taking place on April 7th, 2020. Attendees
+will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
+industry research, and other initiatives.&lt;/p&gt;
+&lt;p&gt;You can register for the workshop &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Can’t wait to see you there!&lt;/p&gt;</description></item><item><title>Oak Ridge Leadership Computing Facility Enables Breakthrough Science</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</link><pubDate>Thu, 02 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</guid><description>&lt;p&gt;By: &lt;a href="https://www.olcf.ornl.gov/directory/staff-member/jack-wells/"&gt;Jack Wells&lt;/a&gt;, Director of Science, Oak Ridge National
+Laboratory National Center for Computational Sciences&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://www.olcf.ornl.gov/about-olcf/"&gt;Oak Ridge Leadership Computing Facility&lt;/a&gt; was established at Oak Ridge
+National Laboratory over &lt;a href="https://www.youtube.com/watch?v=CDfANp9ZE9k"&gt;25 years ago&lt;/a&gt;. We set out on a mission to
+accelerate scientific discovery and engineering progress by providing world-leading computational performance and
+advanced data infrastructure.&lt;/p&gt;
+&lt;p&gt;One key to our success in this mission has been our partnership with the OpenPOWER Foundation. Collaboration between
+industry leaders including IBM Power Systems, Nvidia, Mellanox and more enabled the creation of
+&lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt;, the world’s most powerful supercomputer since June 2018.&lt;/p&gt;
+&lt;p&gt;As director of science for the Oak Ridge Leadership Computing Facility, it’s been a joy to oversee the scientific
+outcomes of our user program, many of which are using groundbreaking artificial intelligence and deep learning
+technologies, and have incredible potential to improve the world as we know it. Don’t just take my word for it; learn
+more about four research projects that have each been conducted on Summit below.&lt;/p&gt;
+&lt;h2 id="olcf-systems-enable-breakthrough-sciencedeep-learning-expands-study-of-nuclear-waste-remediation"&gt;&lt;img src="images/OLCF-image.jpg" alt="OLCF Systems Enable Breakthrough Science"&gt;&lt;strong&gt;Deep Learning Expands Study of Nuclear Waste Remediation&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A team from Lawrence Berkeley National Laboratory, Pacific Northwest National Laboratory and NVIDIA has achieved exaflop
+performance on Summit with a deep learning application used to model subsurface flow in the study of nuclear waste
+remediation. This work demonstrates the promise of physics-informed generative adversarial networks (GANs) for analyzing
+complex, large-scale science problems.&lt;/p&gt;
+&lt;p&gt;Results from the study were presented at SC19.
+&lt;a href="https://cs.lbl.gov/news-media/news/2019/deep-learning-expands-study-of-nuclear-waste-remediation-2/"&gt;Learn more about the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="artificial-intelligence-approach-points-to-bright-future-for-fusion-energy"&gt;&lt;strong&gt;Artificial Intelligence Approach Points to Bright Future for Fusion Energy&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A team of researchers led by &lt;a href="https://plasma.princeton.edu/people/william-m-tang"&gt;Bill Tang&lt;/a&gt; of the Princeton Plasma
+Physics Laboratory and Princeton University tested their Fusion Recurrent Neural Network (FRNN) code on Titan and
+Summit. Using neural networks, FRNN identifies patterns in plasma behavior to quickly and accurately predict disruptions
+in fusion reactors.&lt;/p&gt;
+&lt;p&gt;According to Tang, “with powerful predictive capabilities, we can move from disruption prediction to control, which is
+the holy grail in fusion. It’s just like in medicine - the earlier you can diagnose a problem, the better chance you
+have of solving it.”
+&lt;a href="https://www.olcf.ornl.gov/2019/07/22/artificial-intelligence-approach-points-to-bright-future-for-fusion-energy/"&gt;Learn more about this project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="ai-for-plant-breeding-in-an-ever-changing-climate"&gt;&lt;strong&gt;AI for Plant Breeding in an Ever-changing Climate&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.ornl.gov/staff-profile/daniel-jacobson"&gt;Dan Jacobson&lt;/a&gt;, a research and development staff member in the
+Biosciences Division at Oak Ridge National Laboratory and his team is currently working on numerous projects that form
+an integrated roadmap for the future of AI in plant breeding and bioenergy. They recently developed a new genomic
+selection algorithm driven by explainable AI and expanded to a global scale the climate and environmental information
+that can be used in the Combinatorial Metrics, or CoMet, code.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.olcf.ornl.gov/2019/11/13/ai-for-plant-breeding-in-an-ever-changing-climate/"&gt;You can find a Q&amp;amp;A with Jacobson on the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="in-the-fight-against-cancer-ornl-and-stony-brook-cancer-center-enlist-and-advanced-neural-network"&gt;&lt;strong&gt;In the Fight Against Cancer, ORNL and Stony Brook Cancer Center Enlist and Advanced Neural Network&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Using the MENNDL code on Summit, an ORNL team has created a multi-objective neural network that can speed up cancer
+pathology research by using neural networks that can quickly and accurately analyze biopsy slide images on a scale that
+microscope-equipped pathologists could never completely tackle.&lt;/p&gt;
+&lt;p&gt;According to &lt;a href="https://www.cs.stonybrook.edu/people/faculty/JoelSaltz"&gt;Joel Saltz&lt;/a&gt;, chair of the Department of Biomedical
+Informatics and associate director of the Stony Brook Cancer Center, “tumors are a little like stealth aircraft - they
+manage to actively confuse the patient’s immune system in order to not be recognized and killed.”
+&lt;a href="https://www.olcf.ornl.gov/2019/12/16/in-the-fight-against-cancer-ornl-and-stony-brook-cancer-center-enlist-an-advanced-neural-network/"&gt;Read more about the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="first-md-simulation-trajectories-transformed-into-images-recognized-by-deep-learning-technology"&gt;First MD Simulation Trajectories Transformed into Images Recognized by Deep Learning Technology&lt;/h2&gt;
+&lt;p&gt;A team led by &lt;a href="https://physiology.med.cornell.edu/people/harel-weinstein-d-sc/"&gt;Harel Weinstein&lt;/a&gt;, D.Sc. took 3D visual
+representations of molecular dynamics data and transformed them into 2D picture-like representations and then trained a
+convolutional neural network to analyze and predict the class labels of the drugs or ligands that bind to two specific
+serotonin and dopamine receptors in humans with near-perfect accuracy.&lt;/p&gt;
+&lt;p&gt;The study builds a framework for the efficient computational analysis of MD big data collected for the purpose of
+understanding ligand-specific GPCR activity.
+&lt;a href="https://www.olcf.ornl.gov/2020/02/21/machine-learning-for-better-drug-design/"&gt;Read more on the study here.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Which of these five projects do you believe contains the most significant potential to impact the world? I would love
+to hear your perspective in the comments section below!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;**Note: Post updated to include final project, which was completed in February 2020.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Turbulence Simulations and Fine Grained Asynchronism for Pseudo-Spectral Codes</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</link><pubDate>Mon, 01 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, senior technical computing solution and
+client care manager, IBM&lt;/p&gt;
+&lt;p&gt;Continuing our series of posts coming out of the
+&lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;3&lt;/a&gt;&lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;rd&lt;/a&gt;
+&lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;OpenPOWER Academic Discussion Group Workshop&lt;/a&gt;,
+Kiran Ravikumar, a PhD student at the Georgia Institute of Technology spoke about fine grained asynchronism for
+pseudo-spectral codes and how it applies to turbulence.&lt;/p&gt;
+&lt;p&gt;Ravikumar discussed how turbulence is found everywhere in nature and engineering and covered the importance of
+performing huge turbulence simulations to better understand the fundamental physics in turbulent flows under conditions
+with disorderly fluctuations arising over a wide range of scales.&lt;/p&gt;
+&lt;p&gt;To do this effectively, Ravikumar emphasized the value of using &lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt;,
+&lt;a href="https://www.top500.org/news/us-regains-top500-crown-with-summit-supercomputer-sierra-grabs-number-three-spot/"&gt;the most powerful supercomputer in the world&lt;/a&gt;.
+With Summit, his team can benefit from 512 GB host memory per node and 16 GB GPU memory per GPU. This is a huge factor
+of difference between amount of memory on GPU and amount of memory on CPU. He also covered how Summit will allow for
+both faster copies and communication. Essentially, they’ll be able to run massive problem sizes with fewer nodes than
+any other machine.&lt;/p&gt;
+&lt;p&gt;Ravikumar detailed the successful development of a highly scalable GPU-accelerated algorithm for turbulence and 3DFFT
+exploiting unique features of Summit. He also emphasized the CUDA Fortran implementation that increases GPU speed by
+four at smaller problem sizes, with belief that it will hold up to larger problems using Summit.&lt;/p&gt;
+&lt;p&gt;Ravikumar and his team are excited by the potential for performing turbulence simulations at unprecdented resolution on
+Summit.&lt;/p&gt;
+&lt;p&gt;View Ravikumar’s full session &lt;a href="https://www.youtube.com/watch?v=_TlyHtqwc_4"&gt;video&lt;/a&gt; and
+&lt;a href="https://www.slideshare.net/ganesannarayanasamy/fine-grained-asynchronism-for-pseudospectral-codes-with-application-to-turbulence?ref=https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;slides&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

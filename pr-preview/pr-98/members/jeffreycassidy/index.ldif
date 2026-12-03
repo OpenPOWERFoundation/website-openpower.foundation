@@ -1,0 +1,6 @@
+dn: cn=jeffreycassidy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jeffreycassidy
+description: Jeffrey Cassidy
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

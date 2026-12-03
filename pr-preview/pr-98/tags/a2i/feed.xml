@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>A2i on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/a2i/</link><description>Recent content in A2i on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 21 Dec 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/a2i/feed.xml" rel="self" type="application/rss+xml"/><item><title>A Deep Dive into A2I and A2O</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/a-deep-dive-into-a2i-and-a2o/</link><pubDate>Mon, 21 Dec 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/a-deep-dive-into-a2i-and-a2o/</guid><description>&lt;p&gt;&lt;strong&gt;By &lt;a href="https://www.linkedin.com/in/abhishek-jadhav-60b30060/"&gt;Abhishek Jadhav,&lt;/a&gt; Lead Open Hardware Developer Community
+(India) and Freelance Tech Journalist&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;After the opening of the
+&lt;a href="https://newsroom.ibm.com/2019-08-21-IBM-Demonstrates-Commitment-to-Open-Hardware-Movement"&gt;POWER instruction set architecture (ISA)&lt;/a&gt;
+last August, there have been many developments from IBM and its community.&lt;/p&gt;
+&lt;p&gt;Some major contributions include OpenPOWER’s A2I and A2O POWER processor core.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation, which is under the umbrella of the Linux Foundation, works on the advocacy of POWER
+Instruction Set Architecture and its usage in the industry.&lt;/p&gt;
+&lt;h2 id="what-is-a2i-the-core"&gt;&lt;strong&gt;What is A2I the core?&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/A2_BGQ.pdf"&gt;A2I core&lt;/a&gt; was created as a high-frequency
+four-threaded design, optimized for throughput and targeted for 3 GHz in 45nm technology. It was created to provide high
+streaming throughput, balancing performance and power.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt=""&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;“With a strong foundation of the open POWER ISA and now the A2I core, the open source hardware movement is poised to
+accelerate faster than ever,” said James Kulina, Executive Director, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;A2I was developed as a processor for customization and embedded use in system-on-chip (SoC) devices, however, it&amp;rsquo;s not
+limited to that— it can be seen in supercomputers with appropriate accelerators. There is a diverse range of
+applications associated with the core including streaming, network processing, data analysis.&lt;/p&gt;
+&lt;p&gt;We have an &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; and contributors across India
+working on A2I in multiple use cases. where there has been an increasing contribution from the open source community.&lt;/p&gt;
+&lt;p&gt;If you want a headstart on A2I core, check out this short
+&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt; on how to get started.&lt;/p&gt;
+&lt;h2 id="the-launch-of-a2o"&gt;&lt;strong&gt;The launch of A2O&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A couple of months after the A2I core’s release at
+&lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;OpenPOWER Summit 2020&lt;/a&gt;, the OpenPOWER Foundation
+announced the A2O POWER processor core, an out-of-order follow-up to the A2I core. The A2O processor core is now
+open-source as a POWER ISA core for embedded use in SoC designs. The A2O offers better single-threaded performance,
+supports PowerISA 2.07, and has a modular design.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;Potential A2O POWER processor core applications include artificial intelligence, autonomous driving, and secure
+computing.&lt;/p&gt;
+&lt;p&gt;If you want to get started with A2O POWER processor core, watch this short
+&lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The A2O reference manual is available &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Join the &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; to engage in exciting projects
+on A2I and A2O processor core.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Source: All the images were taken from the&lt;/em&gt; &lt;a href="https://github.com/openpower-cores/a2i/tree/master/rel/doc"&gt;&lt;em&gt;Github Repo&lt;/em&gt;&lt;/a&gt;
+&lt;em&gt;and&lt;/em&gt;
+&lt;a href="https://openpowerna2020.sched.com/event/eOyb/ibm-open-sources-the-a2o-core-bill-flynn-ibm"&gt;&lt;em&gt;OpenPOWER Summit North America 2020&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Introduces IBM Hardware and Software Contributions at OpenPOWER Summit 2020</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</link><pubDate>Tue, 15 Sep 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</guid><description>&lt;p&gt;Today at &lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;OpenPOWER Summit 2020&lt;/a&gt;, OpenPOWER
+Foundation announced two key technologies contributed by IBM to the open source community.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A2O POWER processor core, an out-of-order follow-up to the A2I core, and associated FPGA environment&lt;/li&gt;
+&lt;li&gt;Open Cognitive Environment (Open-CE), based on IBM’s PowerAI to enable improved consumability of AI and deep learning
+frameworks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The contributions follow the open sourcing of the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;POWER ISA and associated reference designs in August 2019&lt;/a&gt;
+and the
+&lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I POWER processor core in June 2020&lt;/a&gt;.
+They represent IBM’s continued commitment to fostering innovation around the POWER architecture from the OpenPOWER
+ecosystem.&lt;/p&gt;
+&lt;h2 id="a2o-open-sourced-for-enhanced-single-thread-performance"&gt;A2O open sourced for enhanced single-thread performance&lt;/h2&gt;
+&lt;p&gt;The A2O core is an out-of-order, multi-threaded, 64-bit POWER ISA core that was developed as a processor for
+customization and embedded use in system-on-chip (SoC) devices. It’s most suitable for single thread performance
+optimization. A follow-up to its parent high-streaming throughput A2I predecessor, it maintains the same modular design
+approach and fabric structure. The Auxiliary Execution Unit (AXU) is tightly-coupled to the core, enabling many
+possibilities for special-purpose designs for new markets tackling the challenges of modern workloads.&lt;/p&gt;
+&lt;p&gt;Speaking of the A2O at OpenPOWER Summit 2020, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;,
+President of the OpenPOWER Foundation and Director of POWER Open Hardware Business Development at IBM, said, “I’m
+excited to announce the opening of the out-of-order A2O core design. A2O provides enhanced single-thread performance and
+is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
+Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
+&lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
+designed to make foundational AI and deep learning frameworks, libraries and tools like TensorFlow and PyTorch more
+accessible. Open-CE is a source-to-image project that provides a pre-integrated, multi-architectural set of recipes,
+build scripts, predefined kubernetes-native continuous integration pipeline code and cutting edge models for building a
+complete environment of packages and container images for AI development.&lt;/p&gt;
+&lt;p&gt;OpenPOWER member Oregon State University (OSU) also announced an intent to build and offer community binaries related to
+each tagged release of Open-CE in an effort to grow participation in the project and in the open source AI community as
+a whole. Community binaries will be offered through an easily consumable conda channel for multiple architectures,
+including powerpc little endian, both with and without NVIDIA CUDA support.&lt;/p&gt;
+&lt;p&gt;OSU has a longstanding commitment to support open source software. At the &lt;a href="https://osuosl.org/"&gt;OSU Open Source Lab&lt;/a&gt;,
+for example, researchers develop AI-based tools to answer scientific questions and challenges. Many of the research
+groups leverage multiple architectures to complete their work, and multi-architecture tools like PowerAI allow them to
+focus on research rather than software. Open sourcing this resource will make it more accessible and enable it to move
+at the pace of the research community which is critical to its continued success.&lt;/p&gt;
+&lt;p&gt;“We leverage PowerAI for all of our main AI tools across different architectures. These packages are optimized to take
+advantage of architecture-specific capabilities other generalized package sets cannot provide,” said
+&lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;, Assistant Director for Biocomputing
+at the Center for Genome Research and Biocomputing at Oregon State University. “We see a huge benefit in making this a
+community-managed resource under the new name Open-CE.”&lt;/p&gt;
+&lt;p&gt;Open-CE is available on GitHub at:
+&lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__github.com_open-2Dce&amp;amp;d=DwMFaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=5jc3gglf8uSAp74sMS-Yqw&amp;amp;m=KJweb9zWnaGInS4oMj5-BfBtCTXIPVv2-SrMcjpr60E&amp;amp;s=QPdWYqu8f2Rk52JUfMsJHycpMUbHAe2OMg4n7IfDeqc&amp;amp;e="&gt;https://github.com/open-ce&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="allan-cantle-shares-the-omi-advantage-as-new-opencapi-technical-director"&gt;Allan Cantle Shares the OMI Advantage as New OpenCAPI Technical Director&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/allan-cantle-666405/"&gt;Allan Cantle&lt;/a&gt;, CEO of Nallasway and recently appointed Technical
+Director and Board Advisor of &lt;a href="https://opencapi.org/"&gt;OpenCAPI Consortium&lt;/a&gt; also spoke at OpenPOWER Summit 2020. Cantle
+previously held positions as CTO of the ISI group within Molex and CEO and Founder of Nallatech. He also has experience
+with OpenPOWER Foundation as a member of the Board of Directors and Chair of the OpenPOWER Accelerator workgroup from
+2016 - 2018.&lt;/p&gt;
+&lt;p&gt;“OpenCAPI is a clear leader with its ultra low latency implementation together with the complimentary Open Memory
+Interface (OMI),” said Cantle during his keynote at OpenPOWER Summit 2020. “OMI provides best in class memory bandwidth,
+together with depth, at the lowest possible cost when compared directly with native DDR4 DIMM and HBM Memories.&amp;quot;&lt;/p&gt;
+&lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
+116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
+OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
+architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
+contributions, as well as other developments in the OpenPOWER ecosystem,
+&lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Welcome Antmicro to the OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/welcome-antmicro-to-the-openpower-foundation/</link><pubDate>Tue, 21 Jul 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/welcome-antmicro-to-the-openpower-foundation/</guid><description>&lt;p&gt;By: James Kulina Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;This May,
+&lt;a href="https://antmicro.com/blog/2020/05/microwatt-power-isa-in-renode/"&gt;Antmicro announced support for the POWER ISA in Renode&lt;/a&gt;,
+its open source, multi-architecture, heterogeneous multi-core capable simulator for software development and
+software-hardware co-development.&lt;/p&gt;
+&lt;p&gt;It’s an exciting development, as developers can now test applications based on the POWER ISA before running them on
+actual hardware. It’s an important step in achieving the vision of the OpenPOWER Foundation - to make POWER the easiest
+architecture on which to go from an idea to a silicon chip.&lt;/p&gt;
+&lt;p&gt;I recently caught up with &lt;a href="https://www.linkedin.com/in/mgielda/?originalSubdomain=pl"&gt;Michael Gielda&lt;/a&gt;, VP of business
+development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
+in general.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Can you tell us more about &lt;a href="https://antmicro.com/"&gt;Antmicro&lt;/a&gt; and what your company does?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Of course! Antmicro is a software-driven tech company developing modern computing solutions for our customers based on
+open source platforms and paradigms. We provide engineering services and strategic guidance across a broad range of open
+source hardware and software solutions that we actively create and contribute to, to meet the needs of clients who are
+looking for world-class, future-proof, modular and scalable systems.&lt;/p&gt;
+&lt;p&gt;Our work often involves building heterogeneous Cloud-to-Edge AI and vision processing systems, custom FPGA solutions,
+FPGA &amp;amp; ASIC development tooling etc. The broad range of open source technologies that Antmicro develops includes open
+source containerization, virtualization, device management, robotics, networking and AI libraries, operating systems,
+parsers, simulators, synthesis, place and route tools and more.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What inspired Antmicro to join the OpenPOWER Foundation?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We believe that the entire processing technology stack can benefit from becoming open source, and open ISAs are just a
+logical consequence of open source software and hardware that came before them.&lt;/p&gt;
+&lt;p&gt;In early 2010 we were one of the few companies using OpenRISC commercially, and then when RISC-V came along, we quickly
+became a Platinum Founding member and one of the first companies building real solutions using the architecture. CHIPS
+Alliance, where we also play a very active role, takes the vision of open silicon from “just” the ISA and cores to
+entire chips and related workflows, and when the POWER ISA became open source, given our strong belief in a
+vendor-neutral, multi-solution ecosystem that is needed to make open hardware a reality, it was only a matter of time
+for us to join OpenPOWER.&lt;/p&gt;
+&lt;p&gt;The immediate stimulus for joining was related to our work in the FPGA softcore space and implementing support for the
+POWER ISA and Microwatt in Renode - our open source simulation framework for software and hardware co-development. We
+strongly believe that POWER has a role to play in the server space and other use cases, and providing open source
+implementations like
+&lt;a href="https://openpowerfoundation.org/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/"&gt;Microwatt&lt;/a&gt;
+and more recently
+&lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I&lt;/a&gt;
+are incredibly important for driving a collaborative ecosystem.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What do you hope to contribute and gain as a member?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Our aims and ambitions are aligned with the efforts of RISC-V International, CHIPS Alliance and OpenPOWER Foundation to
+create an open hardware ecosystem with robust tools and workflows for software-driven chips development. We hope to be
+able to leverage our work with RISC-V and CHIPS to bring the SoC generators, FPGA IP, simulation, open source FPGA and
+ASIC design tools to the POWER space, and at the same time find partners and customers who want to build complete
+solutions on the POWER ISA and could use our open source software and hardware expertise and the broad pool of open
+source platforms that we develop and contribute to.&lt;/p&gt;
+&lt;p&gt;We believe the OpenPOWER Foundation will be a key player in building an open source future of server platforms, which
+are a key element of our open source cloud-to-edge AI vision; we’re happy to be part of the group that will make it
+happen.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Can you tell us about your most recent announcement related to the Renode framework?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Renode is our open source simulation framework that speeds up embedded and IoT systems development and hardware /
+software co-development with its testing, CI and debugging functionalities. It has lately reached an important milestone
+with the 1.9 release which, among other things, comes with POWER ISA and Microwatt support. Thus, POWER has become the
+2nd major open architecture in Renode’s portfolio after RISC-V - a development that confirms Renode as a truly
+multi-architecture simulator.&lt;/p&gt;
+&lt;p&gt;The new release also brings a range of improvements all across the board, including better co-simulation capabilities,
+packaging, new platforms for both Arm, RISC-V and the afore-mentioned POWER, as well as some new and exciting use cases
+such as testing and benchmarking MCU-oriented machine learning software in a recent collaboration with Google’s
+TensorFlow Lite team.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;What are your views on the future of open source architecture?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We envision the future of the open source architecture domain as more collaborative, software-driven and vibrant, where
+many parties work together to create state-of-the-art chips using well-established, reusable components, chiplets and
+interconnects. It’s a future in which multiple architectures coexist in a modular environment that is driven by openness
+and software-powered innovation.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Is there a trend that you are most excited about in open hardware?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;The development that we find especially compelling is the emergence of open tooling and new methodologies that allow
+hardware developers to employ a software-based approach to programming silicon. The resulting simplification of FPGA and
+ASIC development flows is attracting people from various backgrounds into the ecosystem, which they enrich with their
+contributions, lowering the entry point and establishing exciting collaborations in the process.&lt;/p&gt;
+&lt;p&gt;The ability to co-design hardware and software side by side has profound implications for AI-oriented hardware, where
+algorithmic advances are made rapidly and can often change the requirements for compute platforms in unexpected ways.
+The coming together of the hardware and software domains is an extremely exciting trend that will open a lot of
+opportunities. Since the establishment of Antmicro we have always supported and worked towards that trend.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Make a prediction - what will the state of open source hardware look like in 5-10 years?&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We think that the collaboration enabled by open source will be the dominant driver for innovation in hardware design in
+the coming decade. An ecosystem of advanced open source EDA tooling targeting IPs written in multiple HDLs (and/or
+mixture thereof - Chisel, SystemVerilog, VHDL should all ‘just work’), together with collaboratively developed open
+source ISAs, IP frameworks and productivity tools, will make it easier than ever to create a dedicated ASIC design
+without spending billions in R&amp;amp;D.&lt;/p&gt;
+&lt;p&gt;More flexible chips will be built through collaborations between many parties using chiplet technologies as well as fast
+and open interconnect standards like AIB. Programs such as Google’s open source shuttle program for the first open
+source SkyWater PDK will mean that more talent, including teams with a software background, can engage in building
+hardware, to the benefit of the latter.&lt;/p&gt;
+&lt;p&gt;Through availability of open source tools and interoperability standards, complexity will be reduced by breaking systems
+apart into components. This model will help to solve issues more effectively by tackling them independently and
+collaboratively.&lt;/p&gt;</description></item></channel></rss>

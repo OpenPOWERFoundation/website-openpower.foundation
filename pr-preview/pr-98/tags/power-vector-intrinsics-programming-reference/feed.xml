@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power-Vector-Intrinsics-Programming-Reference on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/power-vector-intrinsics-programming-reference/</link><description>Recent content in Power-Vector-Intrinsics-Programming-Reference on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 03 Apr 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/power-vector-intrinsics-programming-reference/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER announces public review of Power Vector Intrinsics Programming Reference</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-announces-public-review-of-power-vector-intrinsics-programming-reference/</link><pubDate>Fri, 03 Apr 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-announces-public-review-of-power-vector-intrinsics-programming-reference/</guid><description>&lt;p&gt;&lt;em&gt;By&lt;/em&gt; &lt;a href="https://www.linkedin.com/in/williamschmidtphd/"&gt;&lt;em&gt;Bill Schmidt&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Ph.D., Toolchain Architect for Linux on Power,
+IBM&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation System Software Work Group is happy to announce that the public review of the
+&lt;a href="https://openpowerfoundation.org/?resource_lib=power-vector-intrinsic-programming-reference-review-draft"&gt;Power Vector Intrinsics Programming Reference&lt;/a&gt;
+(PVIPR) is now open!&lt;/p&gt;
+&lt;p&gt;The new PVIPR document provides developers with resources for effectively programming Power Instruction Set
+Architecture’s vector instructions. This document provides background on the vector architecture and the application
+binary interface (ABI), describes Power’s unique bi-endian vector programming model, discusses best practices for vector
+programming, and contains a complete reference for each vector intrinsic function available for Power ISA 2.7 and 3.0.&lt;/p&gt;
+&lt;p&gt;This information is also useful for compiler developers who want to be compliant with existing compilers for Power. To
+this end, PVIPR provides sample implementations of each vector intrinsic function.&lt;/p&gt;
+&lt;p&gt;Historically, some of this information is also available in the
+&lt;a href="https://openpowerfoundation.org/?resource_lib=64-bit-elf-v2-abi-specification-power-architecture"&gt;64b ELFv2 ABI Specification&lt;/a&gt;.
+Since the vector intrinsics are not truly part of the ABI, we moved the information into a new, expanded document, and
+improved its utility as a quality reference document. Future versions of the ELFv2 ABI specification will remove the
+now-redundant information and point to this document instead.&lt;/p&gt;
+&lt;p&gt;Comments and questions about this document can always be submitted to the public mailing list for this document at
+&lt;a href="mailto:syssw-programming-guides@mailinglist.openpowerfoundation.org"&gt;syssw-programming-guides@mailinglist.openpowerfoundation.org&lt;/a&gt;.
+Comments during this review period will help us complete version 1.0.0.&lt;/p&gt;
+&lt;p&gt;The commenting period for the Power Vector Intrinsic Programming Reference closes on May 15, 2020. In order for this
+document to be as useful as possible to the OpenPOWER community, we need your input! Thank you in advance for your
+support.&lt;/p&gt;</description></item></channel></rss>

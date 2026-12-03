@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Supercomputer on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/supercomputer/</link><description>Recent content in Supercomputer on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 27 Mar 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/supercomputer/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Members Help Combat COVID-19</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-members-help-combat-covid-19/</link><pubDate>Fri, 27 Mar 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-members-help-combat-covid-19/</guid><description>&lt;p&gt;Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;First, the thoughts of all involved in OpenPOWER and the Foundation are with the broader community and their families in
+these trying and uncertain times. Please stay safe out there.&lt;/p&gt;
+&lt;p&gt;As the Executive Director of the OpenPOWER Foundation, I have had the pleasure for years of working with folks across
+the globe making technological advances throughout the ecosystem. We as an organization have never felt so proud to be
+part of the computing community as we are at this moment.&lt;/p&gt;
+&lt;p&gt;Companies and individuals, including OpenPOWER members, are stepping up to help the world fight COVID-19, partnering
+with governments and nonprofit organizations to make a difference.&lt;/p&gt;
+&lt;p&gt;Below are just some of many inspiring examples of how OpenPOWER Foundation members are collaborating together in a time
+of need. We’d love to learn more about other examples - please share anything we’ve missed in this recap in the comments
+below or on Twitter at &lt;a href="https://twitter.com/hughhalf"&gt;@hughhalf&lt;/a&gt; or &lt;a href="https://twitter.com/OpenPOWERorg"&gt;@openpowerorg&lt;/a&gt;.
+We&amp;rsquo;re of course also happy to continue this conversation in one of our upcoming
+&lt;a href="https://openpowerfoundation.org/openpower-virtual-coffee-calls/"&gt;Virtual Coffee Calls&lt;/a&gt;, which we’ll be using to
+connect, learn from each other and stay in touch.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;IBM&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;In collaboration with the White House Office of Science and Technology Policy and the U.S. Department of Energy and many
+others,
+&lt;a href="https://newsroom.ibm.com/IBM-helps-bring-supercomputers-into-the-global-fight-against-COVID-19?utm_medium=OSocial&amp;amp;utm_source=Twitter&amp;amp;utm_content=000033TP&amp;amp;cm_mmc=OSocial_Twitter-_-IBM&amp;#43;Master&amp;#43;Brand_Communications-_-WW_WW&amp;amp;cm_mmca1=000033TP&amp;amp;social_post=3217656146&amp;amp;linkId=84819600"&gt;IBM is helping launch the COVID-19 High Performance Computing Consortium&lt;/a&gt;,
+which will bring forth an unprecedented amount of computing power—16 systems with more than 330 petaflops, 775,000 CPU
+cores, 34,000 GPUs, and counting — to help researchers everywhere better understand COVID-19, its treatments and
+potential cures.&lt;/p&gt;
+&lt;p&gt;Two critically important applications of this supercomputing capacity could include new potential therapies as well as a
+possible vaccine and developing predictive models to assess how the disease is progressing. The consortium will
+collaborate on reviewing proposals from researchers worldwide, making supercomputing resources available to projects
+that can make the most immediate impact, and providing technical assistance to researchers utilizing the systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Oak Ridge National Laboratory&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Researchers at Oak Ridge National Laboratory have used Summit, the world’s most powerful supercomputer, to
+&lt;a href="https://www.ornl.gov/news/early-research-existing-drug-compounds-supercomputing-could-combat-coronavirus"&gt;identify 77 small-molecule drug compounds&lt;/a&gt;
+that could warrant further study in the fight against the COVID-19 outbreak. More than
+&lt;a href="https://onezero.medium.com/the-worlds-most-powerful-supercomputer-has-entered-the-fight-against-coronavirus-3e98c4d67459"&gt;8,000 compounds were simulated&lt;/a&gt;
+to screen for those behind the main “spike” protein of the coronavirus.&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/IRtBKUeAly4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;p&gt;Oak Ridge is also a leading member of the COVID-19 High Performance Computing Consortium, contributing 200 petaflops and
+4608 POWER9 nodes to the cause.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Lawrence Livermore National Laboratory&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Lawrence Livermore National Laboratory scientists are combining artificial intelligence, bioinformatics and
+supercomputing to help
+&lt;a href="https://www.llnl.gov/news/lab-antibody-anti-viral-research-aids-covid-19-response"&gt;discover candidates for new antibodies and pharmaceutical drugs&lt;/a&gt;
+to combat COVID-19.&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/XyfaP05mup4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;p&gt;Lawrence Livermore - home to Sierra, the POWER-based second-most powerful supercomputer in the world - is also a member
+of the COVID-19 High Performance Computing Consortium, helping to contribute 31.7 petaflops and 7,001 nodes in
+partnership with Los Alamos National Laboratory and Sandia National Laboratories.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Nimbix&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Nimbix is collaborating with others in the technology industry to support researchers and healthcare workers with the
+computational horsepower needed in their fight to stop the pandemic. You are
+&lt;a href="https://www.nimbix.net/covid-compute-research-support"&gt;welcome to apply&lt;/a&gt; for complimentary compute resources from
+Nimbix if you’re a problem solver at the forefront of COVID-19 discovery efforts.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;NVIDIA&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://blogs.nvidia.com/blog/2020/03/19/coronavirus-research-parabricks/"&gt;NVIDIA is providing a free 90-day license to Parabricks&lt;/a&gt;
+to any researcher in the worldwide effort to fight the coronavirus. Parabricks uses GPUs to accelerate the analysis of
+sequence data by as much as 50x. Given the unprecedented spread of the virus, the acceleration of sequencing time could
+have an enormous positive impact. &lt;a href="https://www.nvidia.com/en-us/docs/nvidia-parabricks-researchers/"&gt;Please apply&lt;/a&gt; to
+access NVIDIA Parabricks.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Exscalate4CoV (E4C)&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;OpenPOWER Foundation members &lt;a href="https://www.cineca.it/en"&gt;CINECA&lt;/a&gt;, &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt;
+and &lt;a href="https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html"&gt;Jülich Supercomputing Centre&lt;/a&gt; are each participating in
+the Italian-based E4C consortium working on research projects to better and more quickly face
+&lt;a href="https://www.hpcwire.com/off-the-wire/exscalate4cov-awarded-e3m-eu-call-to-combat-coronavirus/"&gt;pandemic situations such as coronavirus&lt;/a&gt;.
+All three will perform molecular dynamics simulations of viral proteins.&lt;/p&gt;</description></item><item><title>Department of Energy Awards $425 Million for Next Generation Supercomputing Technologies</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/department-of-energy-awards-425-million-for-next-generation-supercomputing-technologies/</link><pubDate>Thu, 20 Nov 2014 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/department-of-energy-awards-425-million-for-next-generation-supercomputing-technologies/</guid><description>&lt;p&gt;WASHINGTON — U.S. Secretary of Energy Ernest Moniz today announced two new High Performance Computing (HPC) awards to
+put the nation on a fast-track to next generation exascale computing, which will help to advance U.S. leadership in
+scientific research and promote America’s economic and national security.&lt;/p&gt;
+&lt;p&gt;Secretary Moniz announced $325 million to build two state-of-the-art supercomputers at the Department of Energy’s Oak
+Ridge and Lawrence Livermore National Laboratories.  The joint Collaboration of Oak Ridge, Argonne, and Lawrence
+Livermore (CORAL) was established in early 2014 to leverage supercomputing investments, streamline procurement processes
+and reduce costs to develop supercomputers that will be five to seven times more powerful when fully deployed than
+today’s fastest systems in the U.S. In addition, Secretary Moniz also announced approximately $100 million to further
+develop extreme scale supercomputing technologies as part of a research and development program titled FastForward 2.&lt;/p&gt;
+&lt;p&gt;“High-performance computing is an essential component of the science and technology portfolio required to maintain U.S.
+competitiveness and ensure our economic and national security,” Secretary Moniz said. “DOE and its National Labs have
+always been at the forefront of HPC and we expect that critical supercomputing investments like CORAL and FastForward 2
+will again lead to transformational advancements in basic science, national defense, environmental and energy research
+that rely on simulations of complex physical systems and analysis of massive amounts of data.”&lt;/p&gt;
+&lt;p&gt;Both CORAL awards leverage the IBM Power Architecture, NVIDIA’s Volta GPU and Mellanox’s Interconnected technologies to
+advance key research initiatives for national nuclear deterrence, technology advancement and scientific discovery. Oak
+Ridge National Laboratory’s (ORNL’s) new system, Summit, is expected to provide at least five times the performance of
+ORNL’s current leadership system, Titan. Lawrence Livermore National Laboratory’s (LLNL’s) new supercomputer, Sierra, is
+expected to be at least seven times more powerful than LLNL’s current machine, Sequoia. Argonne National Laboratory will
+announce its CORAL award at a later time.&lt;/p&gt;
+&lt;p&gt;The second announcement today, FastForward 2, seeks to develop critical technologies needed to deliver next-generation
+capabilities that will enable affordable and energy-efficient advanced extreme scale computing research and development
+for the next decade.  The joint project between DOE Office of Science and National Nuclear Security Administration
+(NNSA) will be led by computing industry leaders AMD, Cray, IBM, Intel and NVIDIA.&lt;/p&gt;
+&lt;p&gt;In an era of increasing global competition in high-performance computing, advancing the Department of Energy’s computing
+capabilities is key to sustaining the innovation edge in science and technology that underpins U.S. national and
+economic security while driving down the energy and costs of computing. The overall goal of both CORAL and FastForward 2
+is to establish the foundation for the development of exascale computing systems that would be 20-40 times faster than
+today’s leading supercomputers.&lt;/p&gt;
+&lt;p&gt;For more information on CORAL, please click on the following fact
+sheet &lt;a href="http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral"&gt;HERE&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

@@ -1,0 +1,6 @@
+dn: cn=maxplancksociety-garchingcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: maxplancksociety-garchingcomputingcenter
+description: Max Planck Society - Garching Computing Center
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

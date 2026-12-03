@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Hyper-Sh on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/tags/hyper-sh/</link><description>Recent content in Hyper-Sh on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 01 Jun 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/tags/hyper-sh/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Executive Director Seeks to Accelerate Ecosystem Growth</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/</link><pubDate>Mon, 01 Jun 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/</guid><description>&lt;p&gt;By James Kulina, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7535&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;300&amp;rdquo;]&lt;img src="images/JamesKulina_Bio_Photo-300x225.jpg" alt="James Kulina"&gt;
+“It’s my goal to make OpenPOWER one of the easiest platforms to go from an idea to a silicon chip.”&lt;br /&gt;
+- James Kulina, Executive Director, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;Hey everyone - I’m a new face here, but I’m very excited to finally say “hello” and formally introduce myself.&lt;/p&gt;
+&lt;p&gt;First, I want to thank
+&lt;a href="https://openpowerfoundation.org/new-executive-director-selected-to-lead-openpower-foundation/"&gt;my predecessor, Hugh Blemings&lt;/a&gt;.
+Hugh, the OpenPOWER Foundation is one of the most open and high-performance architecture and ecosystems in the industry
+today, and in no small part as a result of your commitment. On behalf of our members, thank you for your leadership.
+We’re lucky to have you continue on as an advisor to our board of directors!&lt;/p&gt;
+&lt;p&gt;I’ve worked in open source infrastructure software throughout my career. Most recently, I was COO at Hyper.sh, an open
+source software startup focused on secure container technology. We co-developed and launched the
+&lt;a href="https://www.openstack.org/news/view/365/kata-containers-project-launches-to-build-secure-container-infrastructure"&gt;Kata Containers&lt;/a&gt;
+project, one of the industry’s first hypervisor-based container runtimes, as well as contributors to other open source
+projects including Kubernetes, Docker, and Open Containers Initiative before a successful exit.&lt;/p&gt;
+&lt;p&gt;Prior to that, I worked in product management focusing on OpenStack at Paris-based startup eNovance and Red Hat (which
+&lt;a href="https://www.redhat.com/en/about/press-releases/red-hat-acquire-enovance-leader-openstack-integration-services"&gt;acquired eNovance&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;I believe the success of open source software has paved the way and set the stage for open source hardware. As Executive
+Director, our mission of growing an open sustainable ecosystem for the POWER Architecture and its associated
+technologies remains more important than ever.&lt;/p&gt;
+&lt;p&gt;The open-sourcing of the POWER ISA last August was a seminal moment for the Foundation. My objective is to build
+momentum on that achievement and to accelerate the development of a more complete ecosystem and supply chain around the
+POWER ISA. It’s my goal to make OpenPOWER one of the easiest platforms to go from an idea to a silicon chip.&lt;/p&gt;
+&lt;p&gt;You’ll continue to hear updates from me here on the OpenPOWER blog, but you can also find me on
+&lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;LinkedIn&lt;/a&gt; and &lt;a href="https://twitter.com/jameskulina"&gt;Twitter&lt;/a&gt;. We’re also opening
+up our OpenPOWER Foundation Slack workspace, and I’d love for all members and followers to join us there. Slack will
+become a forum for OpenPOWER advocates to connect and collaborate with each other. Please
+&lt;a href="https://openpowerfoundation.org/get-involved/slack-workspace/"&gt;submit this form&lt;/a&gt; to receive an invite, and feel free to
+ask any questions you have for me in the &lt;em&gt;#Social-James Kulina AMA channel.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>New Executive Director Selected to Lead OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-98/blog/new-executive-director-selected-to-lead-openpower-foundation/</link><pubDate>Thu, 30 Apr 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-98/blog/new-executive-director-selected-to-lead-openpower-foundation/</guid><description>&lt;p&gt;[caption id=&amp;ldquo;attachment_5638&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-98/images/Hugh-1-150x150.jpg" alt=""&gt; &amp;ldquo;It’s been an honour and
+joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation.&amp;rdquo; - Hugh Blemings[/caption]&lt;/p&gt;
+&lt;p&gt;I had the good fortune to join the OpenPOWER Foundation as Executive Director in late 2017. Over the ensuing 2.5 years
+I’ve worked with some fantastic people both within our Membership and of course the broader OpenPOWER Ecosystem. Some of
+these folk are new to me, others ones I’ve known through the broader open technical commons for over 20 years.&lt;/p&gt;
+&lt;p&gt;I’ve also been privileged to be a part of the team that has brought about some of the most significant steps in the
+OpenPOWER journey, not least of which the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;opening of the POWER ISA&lt;/a&gt; in
+August 2019.&lt;/p&gt;
+&lt;p&gt;Over the last few months I have found it more difficult to do justice to the ED role. The root causes are personal in
+nature and thankfully transient and now fully behind me. These challenges provided an opportunity to reflect, and I
+determined that a change is in order.  This coupled with the appearance of a fantastic potential successor made the
+correct decision clear.&lt;/p&gt;
+&lt;p&gt;Accordingly I will step down as Executive Director of the OpenPOWER Foundation on 1 June 2020. I indicated to the Board
+my desire to ensure as seamless a transition as possible and am delighted to be able to stay on as an Advisor to the
+Board after the transition concludes.&lt;/p&gt;
+&lt;p&gt;While I have not identified a specific next step personally, I can say this: I will be staying in the Open Source space,
+I will &lt;em&gt;not&lt;/em&gt; be undertaking a role that conflicts with the OpenPOWER mission and that I intend returning to
+people/engineering team management which is where my heart lies.&lt;/p&gt;
+&lt;p&gt;Anyways, enough about me! :)&lt;/p&gt;
+&lt;p&gt;I am delighted to advise that my successor is New York-based &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;.
+James was most recently Chief Operating Officer at Hyper.sh and comes from a background in open source enterprise
+software and hardware and has been interested in OpenPOWER for many years.&lt;/p&gt;
+&lt;p&gt;He is uniquely well placed, having extensive experience in both startup and enterprise settings, to guide OpenPOWER and
+the OpenPOWER Foundation through the many exciting opportunities before us and also happens to be a super nice chap!
+James will be reaching out shortly in a follow on blog post to introduce himself further.&lt;/p&gt;
+&lt;p&gt;It’s been an honour and joy to have been part of the OpenPOWER ecosystem as ED of the Foundation. We have a bright
+future to look forward to, and I look forward to continuing to be involved for many years to come as a member of the
+community.&lt;/p&gt;
+&lt;p&gt;In closing I wish all of you personally and professionally the very best.&lt;/p&gt;
+&lt;p&gt;-Hugh&lt;/p&gt;</description></item></channel></rss>
