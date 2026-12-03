@@ -64,6 +64,6 @@ visit [www.openpowerfoundation.org](http://cts.businesswire.com/ct/CT?id=smartl
 
 [![](https://mms.businesswire.com/bwapps/mediaserver/CopyApprovalViewMedia?token=1109464809&key=EZO8Xv8_pRzsAgUUzO8hfqzjphthuYnJhxLIuqXhFYka "http://www.openpowerfoundation.org")](http://www.openpowerfoundation.org/)
 
-## Contacts
+## Contact details
 
 **Media:** OpenPOWER Foundation Joni Sterlacci, 732-562-5464

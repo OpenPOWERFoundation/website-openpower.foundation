@@ -59,8 +59,8 @@ Xilinx is the world's leading provider of All Programmable FPGAs, SoCs and 3D IC
 coupled with a next-generation design environment and IP to serve a broad range of customer needs, from programmable
 logic to programmable systems integration. For more information, visit [www.xilinx.com](http://www.xilinx.com/).
 
-#1518 #AAB852 © Copyright 2015 Xilinx, Inc. Xilinx, the Xilinx logo, Artix, ISE, Kintex, Spartan, Virtex, Vivado, Zynq,
-and other designated brands included herein are trademarks of Xilinx in the United States and other countries. All other
-trademarks are the property of their respective owners.
+\#1518 \#AAB852 © Copyright 2015 Xilinx, Inc. Xilinx, the Xilinx logo, Artix, ISE, Kintex, Spartan, Virtex, Vivado,
+Zynq, and other designated brands included herein are trademarks of Xilinx in the United States and other countries. All
+other trademarks are the property of their respective owners.
 
 **Xilinx** Silvia E. Gianelli (408) 626-4328 [silvia.gianelli@xilinx.com](mailto:silvia.gianelli@xilinx.com)

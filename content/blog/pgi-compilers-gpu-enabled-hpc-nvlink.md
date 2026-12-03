@@ -51,16 +51,16 @@ originally developed by AWE in the UK:
 IF(predict)THEN 74 75 !$ACC KERNELS 76     DO k=y\_min,y\_max 77       DO j=x\_min,x\_max 78 79         left\_flux=
 (xarea(j  ,k  )\*(xvel0(j  ,k  )+xvel0(j  ,k+1) & 80                                     +xvel0(j  ,k  )+xvel0(j
 ,k+1)))\*0.25\_8\*dt\*0.5 81         right\_flux= (xarea(j+1,k  )\*(xvel0(j+1,k  )+xvel0(j+1,k+1) &
-82                                     +xvel0(j+1,k  )+xvel0(j+1,k+1)))\*0.25\_8\*dt\*0.5 83     bottom\_flux=(yarea(j 
-,k  )\*(yvel0(j  ,k  )+yvel0(j+1,k  ) & 84                                     +yvel0(j  ,k )+yvel0(j+1,k 
+82                                     +xvel0(j+1,k  )+xvel0(j+1,k+1)))\*0.25\_8\*dt\*0.5 83     bottom\_flux=(yarea(j
+,k  )\*(yvel0(j  ,k  )+yvel0(j+1,k  ) & 84                                     +yvel0(j  ,k )+yvel0(j+1,k
 )))\*0.25\_8\*dt\*0.5 85         top\_flux=   (yarea(j  ,k+1)\*(yvel0(j  ,k+1)+yvel0(j+1,k+1) &
 86                                     +yvel0(j  ,k+1)+yvel0(j+1,k+1)))\*0.25\_8\*dt\*0.5 87
 total\_flux=right\_flux-left\_flux+top\_flux-bottom\_flux 88 89
 volume\_change(j,k)=volume(j,k)/(volume(j,k)+total\_flux) 90 91
 min\_cell\_volume=MIN(volume(j,k)+right\_flux-left\_flux+top\_flux-bottom\_flux & 92
-,volume(j,k)+right\_flux-left\_flux                      & 93 ,volume(j,k)+top\_flux-bottom\_flux) 94 95        
+,volume(j,k)+right\_flux-left\_flux                      & 93 ,volume(j,k)+top\_flux-bottom\_flux) 94 95
 recip\_volume=1.0/volume(j,k) 96 97 energy\_change=(pressure(j,k)/density0(j,k)+viscosity(j,k)/density0(j,k))\*  
-           total\_flux\*recip\_volume 98 99         energy1(j,k)=energy0(j,k)-energy\_chang 10 101        
+           total\_flux\*recip\_volume 98 99         energy1(j,k)=energy0(j,k)-energy\_chang 10 101
 density1(j,k)=density0(j,k)\*volume\_change(j,k 10 103       ENDD 104     ENDD 105 !$ACC END KERNELS 106 ...
 
 Compiling the code above targeting a Tesla GPU on a Linux/OpenPOWER IBM Minsky system with the PGI OpenACC Fortran

@@ -59,5 +59,5 @@ _**Bharath K. Padmaraju**_ _Undergraduate Computational Scientist_ _Oregon State
 _**Christopher M. Sullivan**_ _Assistant Director for Biocomputing_ _Center for Genome Research and Biocomputing_
 _Oregon State University_
 
-_**Damon Lesmeister**_ _Research Wildlife Biologist and Team Leader _ _U.S. Forest Service and _ _Pacific Northwest
+_**Damon Lesmeister**_ _Research Wildlife Biologist and Team Leader_ _U.S. Forest Service and_ _Pacific Northwest
 Research Station Wildlife Ecology Team_

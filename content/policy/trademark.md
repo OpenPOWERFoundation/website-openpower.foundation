@@ -39,7 +39,7 @@ OpenPOWER Mark, you must comply with the following procedure for obtaining OpenP
   If you desire to obtain a license to use additional Marks or to use the Marks previously licensed for additional
   purposes, you must submit another License Request.
 
-2. **Scope of License and Trademark License Agreement**
+2\. **Scope of License and Trademark License Agreement**
 
 By approving your use of a Mark, OpenPOWER grants you a limited, non-exclusive, non- sub-licensable, non-transferable,
 non-assignable, revocable, royalty-free license to use the Marks listed in the Application Approval Statement for the
@@ -48,7 +48,7 @@ Agreement, available from <admin@openpowerfoundation.org>. Your use of the appro
 with the Trademark License Agreement and these Guidelines. Your failure to adhere to the Trademark License Agreement and
 these Guidelines may result in termination of your right to use the approved Marks.
 
-3. **OpenPOWER Core Marks**
+3\. **OpenPOWER Core Marks**
 
 - **List of Core Marks**. The following marks are referred to herein as the “**Core Marks**”:
   - The following word marks (the “Core Word Marks”):
@@ -62,7 +62,7 @@ these Guidelines may result in termination of your right to use the approved Mar
     sponsored by you that support the mission of OpenPOWER and which have been approved by OpenPOWER as indicated in the
     Application Approval Statement.
 
-4. **OpenPOWER READY Marks**.
+4\. **OpenPOWER READY Marks**.
 
 **List of Ready Marks**. The following marks are referred to herein as the “READY Marks”:
 
@@ -78,7 +78,7 @@ developers to indicate that a product has been shown/demonstrated to meet a mini
 interoperable with other OpenPOWER Ready products. OpenPOWER Ready Definitions and Criteria are listed here: OpenPOWER
 Ready Criteria Document.
 
-5. **Proper Usage of OpenPOWER Marks in General**
+5\. **Proper Usage of OpenPOWER Marks in General**
 
 - **Typeface and Capitalization**. Unless using a stylized version of the OpenPOWER Marks (in which case you have to use
   the identical version provided), always use the marks in bolded format and either use (a) all uppercase letters or (b)
@@ -104,7 +104,7 @@ trademarks of OpenPOWER Foundation. All rights reserved. Unauthorized use is str
 Logo marks may be identified by the word portion of the mark, followed by the words “Design mark” (for example,
 “OPENPOWER Design mark”).
 
-6. **Prohibited Uses of OpenPOWER Marks in General**
+6\. **Prohibited Uses of OpenPOWER Marks in General**
 
 In addition to the prohibited uses set forth elsewhere in these Guidelines, OpenPOWER does not permit you to use any
 OpenPOWER Mark in the following ways:
@@ -141,7 +141,7 @@ discretion, the Foundation determines that the given person or entity is at that
 The Foundation is not, however, under any duty to police compliance with these Guidelines, except as provided under the
 law.
 
-7. **Trademark Symbols in General**
+7\. **Trademark Symbols in General**
 
 You must always use OpenPOWER Marks together with the symbol that denotes the appropriate status of the mark in the
 relevant jurisdiction, when applicable. For example, in the United States, a mark registered with the U.S. Patent and
@@ -171,7 +171,7 @@ doubt. Furthermore, the following rules apply:
 Remember, if you are only referring to the Foundation in word form (such as, for example, to state “We are a member of
 OpenPOWER Foundation”), that is corporate name usage and no special marking or permission is required.
 
-8. **Repeated References**
+8\. **Repeated References**
 
 For repeated references to OpenPOWER Marks in a continuous document (such as a press release), use the appropriate
 notice symbol with any use of any particular Mark in the title of the document and with the first use of any particular
@@ -183,7 +183,7 @@ Subsequent use of any particular Mark on the same “page” does not require fu
 
 In all other contexts, use the appropriate notice with each and every use of the OpenPOWER Marks.
 
-9. **Use as an Adjective**
+9\. **Use as an Adjective**
 
 Always use the Word Marks as an adjective followed by a noun. For example, the OpenPOWER® Mark should always be followed
 by a noun such as “specification,” “technology,” “architecture,” or “protocol.”
@@ -200,7 +200,7 @@ Never use the Word Marks as verbs or stand-alone nouns, or in the possessive or 
 “OpenPOWER® provides a remote controller the power to modify the behavior of network devices.” Rather, the Word Marks
 should each be followed by a noun, as described above.
 
-10. **Manner of Use of OpenPOWER Logos**
+10\. **Manner of Use of OpenPOWER Logos**
 
 - **Use of Digital Artwork File; No Modifications**. OpenPOWER will provide authorized users with graphic samples for
   use in reproducing the OpenPOWER Logos. You must use the OpenPOWER Logos exactly as they are shown in the OpenPOWER
@@ -223,7 +223,7 @@ should each be followed by a noun, as described above.
   words, graphics, photos, slogans, numbers, design features, or symbols.
 - For more Information. Use the Contact Us form on our website for more information on the OpenPOWER Ready mark.
 
-11. **Organization Name Usage**
+11\. **Organization Name Usage**
 
 “OpenPOWER” is not only a trademark used to identify OpenPOWER’s products and services; it also serve to denote our
 trade organization itself. When making a reference to the Foundation, do not use any trademark symbols because corporate
@@ -231,7 +231,7 @@ names in word form, used in any manner or in any context, are not considered tra
 “OpenPOWER” or “OpenPOWER Foundation” as a reference to the organization, “OpenPOWER” or “OpenPOWER Foundation” may be
 used as a noun or in the possessive form and no trademark symbol should be included.
 
-12. **Website Links**
+12\. **Website Links**
 
 You may place a link to the OpenPOWER website on your website if the link is not a prominent feature of the site or used
 in any way to confuse or mislead consumers, or to imply sponsorship or endorsement by the OpenPOWER Foundation of your
@@ -239,7 +239,7 @@ organization. You may refer to the OpenPOWER organization name in a plain text f
 follows the rules provided in these Guidelines, and provided that you include appropriate wording such as “This way to
 openpowerfoundation.org.”
 
-13. **Questions**
+13\. **Questions**
 
 These Guidelines provide guidance for the use of OpenPOWER Marks in the most common circumstances. However, rules or
 requirements may vary from country to country and use to use. Merely because a particular use is not addressed in these

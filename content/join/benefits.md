@@ -24,9 +24,9 @@ the OpenPOWER community and its proliferation within the industry.
 | Member logo featured on the website                       | name only                              | {{<v>}}   | {{<v>}}  | {{<v>}} | {{<v>}} | {{<v>}}   |
 | Member logo featured on the website homepage              | {{<x>}}                                | {{<x>}}   | {{<x>}}  | {{<x>}} | {{<x>}} | {{<v>}}   |
 | Member name inclusion in Press Releases                   | {{<x>}}                                | {{<x>}}   | {{<x>}}  | 1/year  | 2/year  | 4/year    |
-| Final Approval of New Projects                            | <span>Board membership required</span> |
-| Final Approval and Voting of IP and Specifications        | <span>Board membership required</span> |
-| Manage the Future Direction of the Organization           | <span>Board membership required</span> |
+| Final Approval of New Projects                            | <span>Board membership required</span> |           |          |         |         |           |
+| Final Approval and Voting of IP and Specifications        | <span>Board membership required</span> |           |          |         |         |           |
+| Manage the Future Direction of the Organization           | <span>Board membership required</span> |           |          |         |         |           |
 
 <span style="font-size: 10px;">
 The information in this chart is subject to change by OpenPOWER Foundation without notice.

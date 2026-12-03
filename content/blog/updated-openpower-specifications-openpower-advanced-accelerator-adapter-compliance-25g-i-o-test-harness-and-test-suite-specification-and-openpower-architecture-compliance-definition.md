@@ -19,7 +19,8 @@ non-members alike who are interested in OpenPOWER.
 
 This document completed its public review and was approved for publish as a final Work Group Specification.
 
-2. [OpenPOWER Architecture Compliance Definition](https://openpowerfoundation.org/?resource_lib=openpower-architecture-compliance-definition-review-draft)
+2\.
+[OpenPOWER Architecture Compliance Definition](https://openpowerfoundation.org/?resource_lib=openpower-architecture-compliance-definition-review-draft)
 
 The Compliance Work Group updated the 2016 document with current information including input OpenPOWER Specifications
 from other OpenPOWER Work Groups and overview of Compliance Test Harness and Test Suite specifications. This document

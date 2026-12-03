@@ -9,7 +9,7 @@ date: 2024-03-06
 draft: false
 ---
 
-```
+```text {linenos=false}
 Time: 1:00pm – 5:45pm
 Location: Seattle Convention Center | Summit
 Registration Cost: $15
