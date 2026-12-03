@@ -66,7 +66,7 @@ computing.
 If you want to get started with A2O POWER processor core, watch this short
 [tutorial](https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md).
 
-The A2O reference manual is available [here](https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf).
+The [A2O reference manual](https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf) is available.
 
 Join the [Open Hardware Developer Community](https://www.linkedin.com/groups/12431698/) to engage in exciting projects
 on A2I and A2O processor core.

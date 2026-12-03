@@ -30,7 +30,8 @@ After an introduction to the OpenPOWER platform, partners and researchers across
 using IBM POWER to support genomics programs, image analytics and more.
 [Professor Arghya Kusum Das](https://www.linkedin.com/in/arghya-kusum-das-567a4761/) from the University of Wisconsin at
 Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see
-the white paper [here](https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf)).
+the
+[LSU-IBM POWER8 genome benchmark white paper](https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf)).
 
 ![A session at the IEM Kolkata OpenPOWER workshop](images/Kolkata-2-1024x576.jpg)
 

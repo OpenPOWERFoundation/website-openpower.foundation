@@ -72,8 +72,8 @@ To build coreboot image, follow the steps below:
 
 After image is built you can exit the container, either with `exit` or Ctrl+D. To flash it to your platform:
 
-0. Make sure you're running System Package v2.00, if not, get it from
-   [here](https://wiki.raptorcs.com/wiki/Talos_II/Firmware) and
+0. Make sure you're running System Package v2.00, if not, get it from the
+   [Talos II firmware page](https://wiki.raptorcs.com/wiki/Talos_II/Firmware) and
    [update/downgrade](https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware). Start the
    platform once so SEEPROM is also updated, then power off.
 
@@ -243,8 +243,8 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn't support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-[here](https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md).
+preliminary results can be found in
+[3mdeb's user perspective notes](https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md).
 
 Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot

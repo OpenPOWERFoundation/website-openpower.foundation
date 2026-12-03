@@ -79,10 +79,11 @@ significant features of IBM Power systems based on POWER8, according to the repo
    very high bandwidth to memory and system I/O.
 3. High performance processor: POWER8 is capable of clock speeds around 4.15GHz, with a Thermal Design Power (TDP) in
    the neighborhood of 250 watts.
-4. Excellent RAS: Many studies (e.g., [here](http://public.dhe.ibm.com/common/ssi/ecm/en/pol03161usen/POL03161USEN.PDF)
-   and [here](http://www.ibm.com/systems/power/solutions/assets/bigdata-analytics.html)) across a range of enterprises
-   have indicated that IBM Power Systems perform better than x86 systems in Reliability, Availability and Serviceability
-   (RAS), performance, TCO, security and overall satisfaction.
+4. Excellent RAS: Many studies (e.g.,
+   [IBM paper POL03161USEN](http://public.dhe.ibm.com/common/ssi/ecm/en/pol03161usen/POL03161USEN.PDF) and
+   [IBM Power Systems big data analytics](http://www.ibm.com/systems/power/solutions/assets/bigdata-analytics.html))
+   across a range of enterprises have indicated that IBM Power Systems perform better than x86 systems in Reliability,
+   Availability and Serviceability (RAS), performance, TCO, security and overall satisfaction.
 
 5. Coherent Accelerator Processor Interface (CAPI): CAPI, a direct link into the CPU, allows peripherals and
    coprocessors to communicate directly with the CPU, substantially bypassing operating system and driver overheads. IBM

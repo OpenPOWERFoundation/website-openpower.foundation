@@ -15,8 +15,9 @@ that can easily jumpstart the process.
 
 [Wistron POWER9 Mihawk](https://openpowerfoundation.org/?resource_lib=wistron-corp-p93d2-2p-mihawk) supports PCIe Gen4,
 which has twice the bandwidth of PCIe Gen3, and up to 10 PCIe slots, which is more flexible for users to install various
-devices such as GPU or FPGA for AI/ML/DL purposes. Please see
-[here](https://openpowerfoundation.org/?resource_lib=wistron-corp-p93d2-2p-mihawk) for more system information.
+devices such as GPU or FPGA for AI/ML/DL purposes. Please see the
+[Wistron P93D2-2P Mihawk resource page](https://openpowerfoundation.org/?resource_lib=wistron-corp-p93d2-2p-mihawk) for
+more system information.
 
 IBM has vast experience and a wide technology presence in the AI domain. PowerAI is the key product and is designed for
 enterprises to start using AI technology more easily. IBM also delivers PowerAI in Docker, which reaps the benefits of
@@ -34,16 +35,17 @@ are:
 - Docker-CE : 18.06.1~ce~3.0~ubuntu
 - NVIDIA Docker : 2.0
 
-For NVIDIA components, the CUDA package can be found in
-[here](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=ppc64le&target_distro=Ubuntu&target_version=1804&target_type=deblocal),
-cuDNN is [here](https://developer.nvidia.com/rdp/cudnn-download) and NCCL is
-[here](https://developer.nvidia.com/nccl/nccl-download). These NVIDIA components are delivered via conda channel and do
-not need to be downloaded and installed manually. The driver can be downloaded
-[here](https://www.nvidia.com/Download/index.aspx?lang=en-us).
+For NVIDIA components, the CUDA package can be found on the
+[CUDA downloads page](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=ppc64le&target_distro=Ubuntu&target_version=1804&target_type=deblocal),
+cuDNN on the [cuDNN download page](https://developer.nvidia.com/rdp/cudnn-download) and NCCL on the
+[NCCL download page](https://developer.nvidia.com/nccl/nccl-download). These NVIDIA components are delivered via conda
+channel and do not need to be downloaded and installed manually. The driver can be downloaded from the
+[NVIDIA driver downloads page](https://www.nvidia.com/Download/index.aspx?lang=en-us).
 
-The Conda package can be found in [here](https://repo.anaconda.com/archive/). Using Anaconda2 or Anaconda3 is
-acceptable. [IBM’s website](https://www.ibm.com/support/knowledgecenter/SS5SF7_1.6.0/navigation/pai_setupAnaconda.html)
-shows more details about how to install and set up Anaconda on PowerPC system. And we installed
+The Conda package can be found in the [Anaconda installer archive](https://repo.anaconda.com/archive/). Using Anaconda2
+or Anaconda3 is acceptable.
+[IBM’s website](https://www.ibm.com/support/knowledgecenter/SS5SF7_1.6.0/navigation/pai_setupAnaconda.html) shows more
+details about how to install and set up Anaconda on PowerPC system. And we installed
 “Anaconda3-2019.03-Linux-ppc64le.sh” for this demonstration.
 
 To install Docker-CE, here is a [website](https://docs.docker.com/install/linux/docker-ce/ubuntu/) that describes more
@@ -63,8 +65,9 @@ So we need to specify the version to install Docker-CE as the command below:
 
 <table><tbody><tr><td width="553">$ <strong>sudo apt install docker-ce=18.06.1~ce~3-0~ubuntu containerd.io</strong></td></tr></tbody></table>
 
-For NVIDIA Docker 2.0, the repository configuration can be found [here](https://nvidia.github.io/nvidia-docker/). And
-then install nvidia-docker2 and reload the Docker daemon configuration using the following commands:
+For NVIDIA Docker 2.0, the repository configuration can be found on the
+[nvidia-docker repository page](https://nvidia.github.io/nvidia-docker/). And then install nvidia-docker2 and reload the
+Docker daemon configuration using the following commands:
 
 <table><tbody><tr><td width="553">$ <strong>sudo apt install nvidia-docker2</strong><div></div>$ <strong>sudo pkill -SIGHUP dockerd</strong></td></tr></tbody></table>
 

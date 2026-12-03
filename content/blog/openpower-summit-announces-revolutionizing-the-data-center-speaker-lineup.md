@@ -33,9 +33,9 @@ Member presentations will be delivered by IBM, Rackspace, Google, NVIDIA, Mellan
 NEC, PGI, Brocade, Bluebee, StackVelocity, E4 Computer Engineering, STFC Daresbury Laboratory, Xilinx, Nallatech, Jülich
 Supercomputing Centre, Algo-Logic Systems, Tsinghua University, LSU, Lund University, Semptian and more. Additional
 presentations will take place in the OpenPOWER exhibitor pavilion theater, where attendees will also have access to
-member technology demonstrations. The current list of presenters and abstracts can be found
-[here](https://openpowerfoundation.org/openpower-summit-2016/), and additional speakers will be revealed in the coming
-weeks.
+member technology demonstrations. The current list of presenters and abstracts can be found on the
+[OpenPOWER Summit 2016 page](https://openpowerfoundation.org/openpower-summit-2016/), and additional speakers will be
+revealed in the coming weeks.
 
 Following the success of the
 [inaugural 2015 Summit](https://openpowerfoundation.org/press-releases/openpower-summit-showcases-altera-fpga-acceleration-technology/),

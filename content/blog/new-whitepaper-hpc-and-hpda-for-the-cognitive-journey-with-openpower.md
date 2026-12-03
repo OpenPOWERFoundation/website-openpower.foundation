@@ -25,7 +25,7 @@ multiple industries, we highlight the need for clients to evaluate systems based
 workflows and show how adopting high-value offerings from the OpenPOWER Foundation featuring data-centric design can
 help lower costs and accelerate time-to-insight on your journey to becoming a Cognitive business.
 
-Read the Executive Summary and download the full version [here](http://ibm.co/29wENZQ).
+Read the Executive Summary and [download the full version of the whitepaper](http://ibm.co/29wENZQ).
 
 ---
 

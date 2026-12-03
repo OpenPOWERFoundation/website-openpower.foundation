@@ -21,7 +21,8 @@ These chips offer massive parallelism at very low power consumption. By building
 parallelism we can achieve acceleration factors of 30 to 100+ times the equivalent software version. We have built many
 diverse applications in biometrics, DNA familial search, data security, petascale indexing, and others. At Interconnect
 2016 I’ll be highlighting two applications – massive graph network analytics and fuzzy logic based text/data analysis.
-More details on some of the DRC applications can be found at [here](http://drccomputer.com/solutions.html).
+More details on some of the DRC applications can be found on the
+[DRC solutions page](http://drccomputer.com/solutions.html).
 
 <https://www.youtube.com/watch?v=DZZuur8LXOY>
 

@@ -65,6 +65,6 @@ The first of these planned events is the OpenPOWER Big Data and AI workshop taki
 will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
 industry research, and other initiatives.
 
-You can register for the workshop [**here**](https://www.uwplatt.edu/big-data-ai).
+You can [**register for the workshop**](https://www.uwplatt.edu/big-data-ai).
 
 Can’t wait to see you there!
