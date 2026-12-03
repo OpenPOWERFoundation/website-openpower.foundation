@@ -41,7 +41,9 @@
 </main>
 <section class="teaser__section pt-0 pb-3 pb-lg-5">
 <div class="container">
-	<h2 class="teaser__title text-lg-center">{{ .Param "sections.title" }}</h2>
+	{{ with .Param "sections.title" }}
+	<h2 class="teaser__title text-lg-center">{{ . }}</h2>
+	{{ end }}
 	<div class="row text-center">
 	{{ range .Param "sections.section" }}
 		<article class="post__article col-md-4">
@@ -71,7 +73,9 @@
 </section>
 <section class="teaser__section py-4 py-lg-5 my-lg-5">
 <div class="container">
-	<h2 class="teaser__title text-center">{{ .Param "sections.section-supporters.title" }}</h2>
+	{{ with .Param "sections.section-supporters.title" }}
+	<h2 class="teaser__title text-center">{{ . }}</h2>
+	{{ end }}
 	<div class="row justify-content-center">
 	{{ range where .Site.RegularPages "Section" "members" }}
 		{{ $level := .Param "level" }}

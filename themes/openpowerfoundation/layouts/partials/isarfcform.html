@@ -11,25 +11,25 @@ var formname = "form.isarfcForm";
 		<input type="hidden" name="custom_fields" value="Name:name,CompanyName:company,Member:member,RequestType:requesttype,Confidential:confidential" />
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="text" class="form-control" name="name" id="name" placeholder="Your First and Last Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
+				<input aria-label="Your First and Last Name" type="text" class="form-control" name="name" id="name" placeholder="Your First and Last Name" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="text" class="form-control" name="company" id="company" placeholder="Your Company" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
+				<input aria-label="Your Company" type="text" class="form-control" name="company" id="company" placeholder="Your Company" data-rule="minlen:4" data-msg="Please enter at least 4 characters" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="email" class="form-control" name="email" id="email" placeholder="Your Email Address" data-rule="email" data-msg="Please enter a valid email address" />
+				<input aria-label="Your Email Address" type="email" class="form-control" name="email" id="email" placeholder="Your Email Address" data-rule="email" data-msg="Please enter a valid email address" />
 				<div class="validation"></div>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input name="member" id="member" class="member-value" placeholder="Are you an OpenPOWER Foundation Member" value="">
+				<input aria-label="Are you an OpenPOWER Foundation Member" name="member" id="member" class="member-value" placeholder="Are you an OpenPOWER Foundation Member" value="">
 				<ul class="member-list">
 				{{ range sort (where .Site.RegularPages "Section" "members") "Title" }}
 						<li>{{ .Title }}</li>
@@ -39,21 +39,21 @@ var formname = "form.isarfcForm";
 		</div>
 		<div class="form-row text-center">
 			<div class="form-group col-lg-4">
-				<input type="radio" class="mr-2" id="requesttype" name="requesttype" value="Minor Correction">Minor Correction<br>
+				<input type="radio" class="mr-2" id="requesttype-minor" name="requesttype" value="Minor Correction"><label for="requesttype-minor" class="mb-0">Minor Correction</label><br>
 				<span class="comment">For minor changes, please send a diff or a git am patch file.</span>
 			</div>
 			<div class="form-group col-lg-4">
-				<input type="radio" class="mr-2" id="requesttype" name="requesttype" value="Formal Proposal">Formal Proposal<br>
+				<input type="radio" class="mr-2" id="requesttype-formal" name="requesttype" value="Formal Proposal"><label for="requesttype-formal" class="mb-0">Formal Proposal</label><br>
 				<span class="comment">Please send your proposal including a summary and some use cases.</span>
 			</div>
 			<div class="form-group col-lg-4">
-				<input type="radio" class="mr-2" id="requestype" name="requesttype" value="Detailed RFC">Detailed RFC<br>
+				<input type="radio" class="mr-2" id="requesttype-rfc" name="requesttype" value="Detailed RFC"><label for="requesttype-rfc" class="mb-0">Detailed RFC</label><br>
 				<span class="comment">Please send the patch/diff files and the change document, including a short presentation why this is relevant.</span>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<input type="checkbox" class="mr-2" id="confidential" name="confidential" value="confidential">Confidential RFC<br>
+				<input type="checkbox" class="mr-2" id="confidential" name="confidential" value="confidential"><label for="confidential" class="mb-0">Confidential RFC</label><br>
 				<span class="comment">A "Confidential RFC" is only available for OpenPOWER Foundation Members,
 				please make sure to select your member company.
 				This Confidential RFC will only be made available to ISA TWG members and kept confidential in accordance
@@ -62,13 +62,13 @@ var formname = "form.isarfcForm";
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				RFC File upload : <input type="file" name="rfcfile" id="rfcfile" class="file" placeholder="Add your RFC file"><br>
+				RFC File upload : <input aria-label="Add your RFC file" type="file" name="rfcfile" id="rfcfile" class="file" placeholder="Add your RFC file"><br>
 				<span class="comment">Acceptable file formats : text, PDF, LaTeX, patch, diff, tar, zip, xz, bz2, gz</span>
 			</div>
 		</div>
 		<div class="form-row">
 			<div class="form-group col-lg-12">
-				<textarea class="form-control" name="message" rows="5" data-msg="Please write any additonal message to the ISA TWG" placeholder="Message"></textarea>
+				<textarea aria-label="Message" class="form-control" name="message" rows="5" data-msg="Please write any additonal message to the ISA TWG" placeholder="Message"></textarea>
 				<div class="validation"></div>
 			</div>
 		</div>

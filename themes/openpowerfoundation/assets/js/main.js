@@ -39,7 +39,7 @@ jQuery(document).ready(function($) {
       'id': ''
     });
     $('body').append($mobile_nav);
-    $('.navigation .header__contact-col').append('<button class="ml-3" type="button" id="mobile-nav-toggle"><i class="fa fa-bars"></i></button>');
+    $('.navigation .header__contact-col').append('<button class="ml-3" type="button" id="mobile-nav-toggle" aria-label="Toggle navigation" aria-controls="mobile-nav" aria-expanded="false"><i class="fa fa-bars" aria-hidden="true"></i></button>');
     $('body').prepend('<div id="mobile-body-overly"></div>');
     $('<i class="fa fa-chevron-down"></i>').insertAfter('#mobile-nav .menu-has-children > a');
 
@@ -54,6 +54,7 @@ jQuery(document).ready(function($) {
       $('#mobile-nav').slideToggle(600);
       $('body').toggleClass('mobile-nav-active');
       $('#mobile-nav-toggle i').toggleClass('fa-times fa-bars');
+      $('#mobile-nav-toggle').attr('aria-expanded', $('body').hasClass('mobile-nav-active'));
       $('#mobile-body-overly').toggle();
     });
 
@@ -63,6 +64,7 @@ jQuery(document).ready(function($) {
         if ($('body').hasClass('mobile-nav-active')) {
           $('body').removeClass('mobile-nav-active');
           $('#mobile-nav-toggle i').toggleClass('fa-times fa-bars');
+          $('#mobile-nav-toggle').attr('aria-expanded', 'false');
           $('#mobile-body-overly').fadeOut();
         }
       }
@@ -98,6 +100,7 @@ jQuery(document).ready(function($) {
         if ($('body').hasClass('mobile-nav-active')) {
           $('body').removeClass('mobile-nav-active');
           $('#mobile-nav-toggle i').toggleClass('fa-times fa-bars');
+          $('#mobile-nav-toggle').attr('aria-expanded', 'false');
           $('#mobile-body-overly').fadeOut();
         }
         return false;

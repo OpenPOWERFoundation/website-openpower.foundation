@@ -47,7 +47,8 @@
 		}
 	}
 }
-#membersingle {
+#membersingle,
+.membersingle {
 	padding-top: 3.75rem;
 }
 
@@ -159,7 +160,7 @@
 }
 
 section#steeringcomittee {
-	#person {
+	.steering-person {
 		#person-header {
 			position: absolute;
 		}
@@ -181,8 +182,9 @@ section#steeringcomittee {
 	padding-top: 6.25rem;
 	padding-bottom: 2.75rem;
 	font-size: 18px;
-	#hubprovider {
+	.hubprovider {
 		display: flex;
+		padding-top: 3.75rem;
 		min-height: 100px;
 		a {
 			text-decoration: underline;
@@ -194,7 +196,7 @@ section#steeringcomittee {
 			color: #000;
 		}
 	}
-	#hubprovider:hover {
+	.hubprovider:hover {
 		color: $white;
 		background-color: $primary;
 		a {
@@ -207,8 +209,9 @@ section#steeringcomittee {
 }
 #hubprovider {
 	padding-top: 3.75rem;
-	#hubprovider {
+	.hubprovider {
 		display: flex;
+		padding-top: 3.75rem;
 		align-items: center;
 		min-height: 100px;
 		a {
@@ -266,7 +269,8 @@ section#steeringcomittee {
 	}
 }
 
-#specifications {
+#specifications,
+.specifications {
 	padding-top: 3.75rem;
 }
 #specifications-single {
@@ -301,6 +305,20 @@ section#steeringcomittee {
 		font-size: 1rem;
 	}
 	.tags {
-		color: #888888;
+		color: #666666;
+	}
+}
+
+// Bootstrap 4.0.0's blue (#007bff) page links and current-page marker are
+// 3.98:1 against white, under the 4.5:1 AA ratio, so use a dark grey for the
+// links and the theme's own blue for the marker.
+.pagination {
+	.page-link {
+		color: #495057;
+	}
+	.page-item.active .page-link {
+		background-color: #2566f4;
+		border-color: #2566f4;
+		color: #ffffff;
 	}
 }
