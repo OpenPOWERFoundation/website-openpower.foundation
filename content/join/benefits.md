@@ -7,6 +7,8 @@ draft: false
 Anyone may participate in OpenPOWER. Membership levels are designed for those who are investing in growing and enhancing
 the OpenPOWER community and its proliferation within the industry.
 
+<!-- markdownlint-disable MD056 -->
+
 | OpenPOWER Foundation Membership Matrix                    | Individual                | Associate | Academic | Silver  | Gold    | Platinum  |
 | --------------------------------------------------------- | ------------------------- | --------- | -------- | ------- | ------- | --------- |
 | Working Group Participation                               | {{<v>}}                   | {{<v>}}   | {{<v>}}  | {{<v>}} | {{<v>}} | {{<v>}}   |
@@ -24,9 +26,11 @@ the OpenPOWER community and its proliferation within the industry.
 | Member logo featured on the website                       | name only                 | {{<v>}}   | {{<v>}}  | {{<v>}} | {{<v>}} | {{<v>}}   |
 | Member logo featured on the website homepage              | {{<x>}}                   | {{<x>}}   | {{<x>}}  | {{<x>}} | {{<x>}} | {{<v>}}   |
 | Member name inclusion in Press Releases                   | {{<x>}}                   | {{<x>}}   | {{<x>}}  | 1/year  | 2/year  | 4/year    |
-| Final Approval of New Projects                            | Board membership required |           |          |         |         |           |
-| Final Approval and Voting of IP and Specifications        | Board membership required |           |          |         |         |           |
-| Manage the Future Direction of the Organization           | Board membership required |           |          |         |         |           |
+| Final Approval of New Projects                            | Board membership required |
+| Final Approval and Voting of IP and Specifications        | Board membership required |
+| Manage the Future Direction of the Organization           | Board membership required |
+
+<!-- markdownlint-enable MD056 -->
 
 The information in this chart is subject to change by OpenPOWER Foundation without notice. The Bylaws of OpenPOWER
 Foundation set forth the terms of membership and shall take precedence over any other information regarding membership.
