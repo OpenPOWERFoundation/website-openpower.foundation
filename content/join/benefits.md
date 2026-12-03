@@ -30,5 +30,6 @@ the OpenPOWER community and its proliferation within the industry.
 
 <span style="font-size: 10px;">
 The information in this chart is subject to change by OpenPOWER Foundation without notice.
-The Bylaws of OpenPOWER Foundation set forth the terms of membership and shall take precedence over any other information regarding membership.  
+The Bylaws of OpenPOWER Foundation set forth the terms of membership and shall take precedence over any other
+information regarding membership.  
 </span>

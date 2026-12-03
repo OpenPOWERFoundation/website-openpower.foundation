@@ -29,7 +29,8 @@ on OpenPOWER. In a statement, Xilinx wrote:
 > center applications such as artificial intelligence and data analytics.”_
 
 \[caption id="attachment\_4795" align="aligncenter"
-width="625"\][![OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the PCIe interface, Gen4, on OpenPOWER.](/images/IBM-_-XILINX-1024x477.png)](https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM-_-XILINX.png)
+width="625"\][![OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the
+PCIe interface, Gen4, on OpenPOWER.](/images/IBM-_-XILINX-1024x477.png)](https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM-_-XILINX.png)
 OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the PCIe interface,
 Gen4, on OpenPOWER.\[/caption\]
 

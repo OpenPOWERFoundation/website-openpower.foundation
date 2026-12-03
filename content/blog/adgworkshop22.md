@@ -16,7 +16,9 @@ This group has run several workshops worldwide enabling students, professors and
 hybrid cloud, and big data solutions.  
 The ADG group hosted its 8th workshop at the SC22 conference in Dallas on Nov 12th 2022.
 
-{{< image src="blog/adgworkshop22-image1.jpg" alt="Attendees seated at round tables in a hotel ballroom during the ADG workshop" >}}
+{{< image
+  src="blog/adgworkshop22-image1.jpg"
+  alt="Attendees seated at round tables in a hotel ballroom during the ADG workshop" >}}
 
 During a packed one day event, presenters from academia and industry examined progress and opportunities to leverage
 OpenPOWER technology.  
@@ -26,7 +28,9 @@ The event also provided a platform for commercial OpenPOWER members to explore o
 members. Workshop conveners included Prof Dr Sameer Shende (Research Professor and Performance Lab Director at
 University of Oregon), Ganesan Narayanasamy (OpenPOWER Academia BoF Chair).
 
-{{< image src="blog/adgworkshop22-image2.jpg" alt="Workshop attendees watching a presentation on a screen at the front of the room" >}}
+{{< image
+  src="blog/adgworkshop22-image2.jpg"
+  alt="Workshop attendees watching a presentation on a screen at the front of the room" >}}
 
 Representatives from IBM, University of Oregon, Virginia Tech, Oregon State University, UT Dallas, Werner Enterprises,
 Ohio State University, Object Automation System Solutions, NJIT, Intel, X-Scale Solutions, TU-DELFT, University of
@@ -47,7 +51,9 @@ open platform. As summarized by Dr Sameer Shende, “_Member companies are enabl
 system platforms for optimization and innovation for their business needs. These innovations include development of
 custom systems and processor for special super computers, or advanced hardware technology exploitation._”
 
-{{< image src="blog/adgworkshop22-image3.jpg" alt="Group photo of the workshop participants standing at the front of the room" >}}
+{{< image
+  src="blog/adgworkshop22-image3.jpg"
+  alt="Group photo of the workshop participants standing at the front of the room" >}}
 
 According to the participants, the workshop showcased ADG and several participants interest in the rapidly expanding
 OpenPOWER ecosystem and their intention to play a visible role.

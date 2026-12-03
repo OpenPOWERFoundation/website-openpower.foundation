@@ -25,4 +25,5 @@ This paper describes how to port various pre-built application binaries used in 
 execute the BWAKIT pipeline successfully.
 In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.  
 
-_Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center._
+_Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical
+and Research Center._

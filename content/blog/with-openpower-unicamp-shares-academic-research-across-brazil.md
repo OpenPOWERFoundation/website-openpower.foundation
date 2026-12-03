@@ -47,7 +47,8 @@ aiming to focus our research and development even more on the open-sourced Power
 Right now, our team consists of six people, all dedicated to advancing research on OpenPOWER.
 
 \[caption id="attachment\_3938" align="aligncenter"
-width="625"\]![From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio Lorenzetti](images/unicamp-team-1024x768.jpg)
+width="625"\]![From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio
+Lorenzetti](images/unicamp-team-1024x768.jpg)
 From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio
 Lorenzetti\[/caption\]
 

@@ -20,5 +20,6 @@ This documentation describes the flow and steps to enable a new PCIe FPGA card t
 and to support SNAP developing framework.
 If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
 this documentation will guide you on how to enable it.
-Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support
+package (BSP) and
 walk through the working flow to enable SNAP.  

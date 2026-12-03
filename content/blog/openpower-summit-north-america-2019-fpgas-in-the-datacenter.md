@@ -32,5 +32,14 @@ Watch the entire session below.
 Interested in hearing more from Steve? Check out our interview with him on the impact of the open sourcing of the POWER
 ISA on the community and Nimbix specifically.
 
-<blockquote class="twitter-tweet"><p dir="ltr" lang="en">Hear <a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw">@Nimbix</a> CEO <a href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw">@stevemhebert</a>'s thoughts on <a href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw">@IBMPowerSystems</a>' latest contributions to the <a href="https://twitter.com/hashtag/opensource?src=hash&amp;ref_src=twsrc%5Etfw">#opensource</a> community and how they're set to transform the industry. <a href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;ref_src=twsrc%5Etfw">#OpenPOWERSummit</a></p>— OpenPOWER Foundation (@OpenPOWERorg) <a href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw">August 27, 2019</a></blockquote>
+<blockquote class="twitter-tweet">
+  <p dir="ltr" lang="en">Hear <a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw">@Nimbix</a> CEO <a
+    href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw">@stevemhebert</a>'s thoughts on <a
+    href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw">@IBMPowerSystems</a>' latest contributions to the <a
+    href="https://twitter.com/hashtag/opensource?src=hash&amp;ref_src=twsrc%5Etfw">#opensource</a> community and how
+    they're set to transform the industry. <a
+    href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;ref_src=twsrc%5Etfw">#OpenPOWERSummit</a></p>—
+    OpenPOWER Foundation (@OpenPOWERorg) <a
+    href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw">August 27, 2019</a>
+</blockquote>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

@@ -38,11 +38,15 @@ The figures below show the OpenROAD flow using
 
 #### OpenROAD High-level Flow
 
-{{< image src="blog/openroad_image1.png" alt="Flowchart of the OpenROAD flow: Verilog, libraries and constraints go through logic synthesis, floorplanning, placement and optimization, CTS and optimization, global and detail routing and layout finishing to produce the GDSII final layout" >}}
+{{< image
+  src="blog/openroad_image1.png"
+  alt="Flowchart of the OpenROAD flow: Verilog, libraries and constraints go through logic synthesis, floorplanning, placement and optimization, CTS and optimization, global and detail routing and layout finishing to produce the GDSII final layout" >}}
 
 #### OpenROAD Flow Scripts - A detailed Physical Implementation Flow
 
-{{< image src="blog/openroad_image2.png" alt="Detailed diagram of the OpenROAD flow scripts steps from RTL to GDSII, grouped into synthesis, floorplan, placement, CTS, routing and finish" >}}
+{{< image
+  src="blog/openroad_image2.png"
+  alt="Detailed diagram of the OpenROAD flow scripts steps from RTL to GDSII, grouped into synthesis, floorplan, placement, CTS, routing and finish" >}}
 
 ### Design Methodology
 
@@ -72,7 +76,9 @@ Microwatt has 6 macros that were placed using the automatic macro placement in O
 - Microwatt_FP_DFFRFile
 - Multiply_add_64x64
 
-{{< image src="blog/openroad_image3.png" alt="Floorplan of the Microwatt design with the macro cells placed in the die" >}}
+{{< image
+  src="blog/openroad_image3.png"
+  alt="Floorplan of the Microwatt design with the macro cells placed in the die" >}}
 
 macro placement
 
@@ -107,7 +113,9 @@ Figure: Placement Optimization by Resizer
 ORFS automatically synthesizes clock trees to meet timing constraints and inserts buffers as needed to balance skew on
 high fanout nets. Filler cells are also added to meet manufacturing density requirements.
 
-{{< image src="blog/openroad_image7.png" alt="Layout view of the design with clock buffers and routing in red and green" >}}
+{{< image
+  src="blog/openroad_image7.png"
+  alt="Layout view of the design with clock buffers and routing in red and green" >}}
 
 {{< image src="blog/openroad_image8.png" alt="Clock tree plot with arrival times from 0 to 5 ns" >}}
 Figure: ext_clk Clock Tree Viewer
@@ -134,7 +142,9 @@ Figure: Hold Timing Path
 
 ##### Routing
 
-{{< image src="blog/openroad_image12.png" alt="Routing congestion heat map of the design, from low (green) to high (red)" >}}
+{{< image
+  src="blog/openroad_image12.png"
+  alt="Routing congestion heat map of the design, from low (green) to high (red)" >}}
 Figure: Routing Congestion View
 
 {{< image src="blog/openroad_image13.png" alt="Layout after detail routing" >}}

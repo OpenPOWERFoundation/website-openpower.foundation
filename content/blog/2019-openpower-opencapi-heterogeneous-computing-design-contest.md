@@ -123,7 +123,32 @@ Computing）是指使用一种以上处理器的系统。这种多核心的系�
 
 本次竞赛分初赛和复赛两个阶段。初赛采用网上评审方式，复赛采用公开项目答辩的评审方式。 赛程安排如下：
 
-<table><tbody><tr><td width="88">赛程</td><td width="205">时间</td><td width="293">内容</td></tr><tr><td rowspan="3" width="88">初赛</td><td width="205">9/24-10/25</td><td width="293">初赛方案设计及提交</td></tr><tr><td width="205">10/26-11/06</td><td width="293">初赛专家评审</td></tr><tr><td width="205">11/07</td><td width="293">公布复赛入围的10支团队的名单</td></tr><tr><td rowspan="3" width="88">复赛</td><td width="205">11/08-03/06/2020</td><td width="293">复赛作品开发及提交</td></tr><tr><td width="205">03/07/2020-03/14/2020</td><td width="293">复赛专家评审</td></tr><tr><td width="205">03/18/2020</td><td width="293">复赛答辩及颁奖典礼</td></tr></tbody></table>
+<table><tbody>
+  <tr>
+    <td width="88">赛程</td>
+    <td width="205">时间</td>
+    <td width="293">内容</td></tr>
+  <tr>
+    <td rowspan="3" width="88">初赛</td>
+    <td width="205">9/24-10/25</td>
+    <td width="293">初赛方案设计及提交</td></tr>
+  <tr>
+    <td width="205">10/26-11/06</td>
+    <td width="293">初赛专家评审</td></tr>
+  <tr>
+    <td width="205">11/07</td>
+    <td width="293">公布复赛入围的10支团队的名单</td></tr>
+  <tr>
+    <td rowspan="3" width="88">复赛</td>
+    <td width="205">11/08-03/06/2020</td>
+    <td width="293">复赛作品开发及提交</td></tr>
+  <tr>
+    <td width="205">03/07/2020-03/14/2020</td>
+    <td width="293">复赛专家评审</td></tr>
+  <tr>
+    <td width="205">03/18/2020</td>
+    <td width="293">复赛答辩及颁奖典礼</td></tr>
+</tbody></table>
 
 **初赛：**参赛队选择可被加速的应用场景，构思系统设计。提出具有创新想法的设计方案。
 

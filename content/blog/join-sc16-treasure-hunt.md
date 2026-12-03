@@ -72,6 +72,9 @@ See what the possibilities are by reading about the new [PowerAI Deep Learning 
 
 ## That's it, you did it! Complete the Google Form below, including your shipping information. Once we verify your answers, we'll let you know your a winner and send your t-shirt! Please allow 5-10 business days for processing and shipping
 
-{{< iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfOgjDMhP3CSU0Aw-nvBqO5nuZ6Z8WHAJpDNE7AUuYCzN3wMw/viewform?entry.2005620554&entry.1045781291&entry.1065046570&entry.1166974658&entry.887918652&entry.1220690866&entry.1848903924&entry.95663645&entry.1426568257&entry.1175409360&entry.56159036=Yes,+please+keep+me+informed.&entry.1194854011=Yes,+I+want+to+join+the+Revolution!embedded=true" width="760" height="500">}}
+{{< iframe
+  src="https://docs.google.com/forms/d/e/1FAIpQLSfOgjDMhP3CSU0Aw-nvBqO5nuZ6Z8WHAJpDNE7AUuYCzN3wMw/viewform?entry.2005620554&entry.1045781291&entry.1065046570&entry.1166974658&entry.887918652&entry.1220690866&entry.1848903924&entry.95663645&entry.1426568257&entry.1175409360&entry.56159036=Yes,+please+keep+me+informed.&entry.1194854011=Yes,+I+want+to+join+the+Revolution!embedded=true"
+  width="760"
+  height="500" >}}
 
 ### Share your Treasure Hunt progress with the hashtag #HexMarksTheSpot

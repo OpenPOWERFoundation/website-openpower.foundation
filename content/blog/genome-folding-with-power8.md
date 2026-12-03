@@ -17,7 +17,8 @@ arranged in the nucleus of a cell in three dimensions, with extraordinary precis
 easily as a piece of paper.
 
 \[caption id="attachment\_2151" align="aligncenter"
-width="625"\][![An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an extraordinarly long contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.](images/Artist_Interpretation_4_Credit_MaryEllenScherl-1021x1024.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/11/Artist_Interpretation_4_Credit_MaryEllenScherl.jpg)
+width="625"\][![An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an
+extraordinarly long contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.](images/Artist_Interpretation_4_Credit_MaryEllenScherl-1021x1024.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/11/Artist_Interpretation_4_Credit_MaryEllenScherl.jpg)
 An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an extraordinarly long
 contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.\[/caption\]
 

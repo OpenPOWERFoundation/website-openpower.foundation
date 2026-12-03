@@ -69,7 +69,11 @@ For NVIDIA Docker 2.0, the repository configuration can be found on the
 [nvidia-docker repository page](https://nvidia.github.io/nvidia-docker/). And then install nvidia-docker2 and reload the
 Docker daemon configuration using the following commands:
 
-<table><tbody><tr><td width="553">$ <strong>sudo apt install nvidia-docker2</strong><div></div>$ <strong>sudo pkill -SIGHUP dockerd</strong></td></tr></tbody></table>
+<table><tbody>
+  <tr>
+    <td width="553">$ <strong>sudo apt install nvidia-docker2</strong><div></div>$ <strong>sudo pkill -SIGHUP
+      dockerd</strong></td></tr>
+</tbody></table>
 
 After the requirements are installed successfully, we can start to download a PowerAI docker image. Here we download the
 latest version with all frameworks installed as an example.
@@ -82,11 +86,21 @@ _Figure 2: Screenshot of PowerAI image downloaded complete_
 
 To start the PowerAI container:
 
-<table><tbody><tr><td width="553">$ <strong>docker run --runtime=nvidia --env LICENSE=yes --env -t -i ibmcom/powerai:1.6.0-all-ubuntu18.04-py3-ppc64le_cloud /bin/bash</strong><div></div>(Note: Use <strong>--runtime=nvidia</strong> to make sure a docker image that can use NVIDIA GPU modules and NVIDIA software packages from local host.)</td></tr></tbody></table>
+<table><tbody>
+  <tr>
+    <td width="553">$ <strong>docker run --runtime=nvidia --env LICENSE=yes --env -t -i
+      ibmcom/powerai:1.6.0-all-ubuntu18.04-py3-ppc64le_cloud /bin/bash</strong><div></div>(Note: Use
+      <strong>--runtime=nvidia</strong> to make sure a docker image that can use NVIDIA GPU modules and NVIDIA software
+      packages from local host.)</td></tr>
+</tbody></table>
 
 Or
 
-<table><tbody><tr><td width="553">$ <strong>nvidia-docker run --env LICENSE=yes --env ACTIVATE=all -t -i ibmcom/powerai:1.6.0-all-ubuntu18.04-py3-ppc64le_cloud /bin/bash</strong></td></tr></tbody></table>
+<table><tbody>
+  <tr>
+    <td width="553">$ <strong>nvidia-docker run --env LICENSE=yes --env ACTIVATE=all -t -i
+      ibmcom/powerai:1.6.0-all-ubuntu18.04-py3-ppc64le_cloud /bin/bash</strong></td></tr>
+</tbody></table>
 
 _Figure 3: Screenshot of some frameworks in PowerAI_
 

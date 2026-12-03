@@ -52,7 +52,9 @@ these Guidelines may result in termination of your right to use the approved Mar
 
 - **List of Core Marks**. The following marks are referred to herein as the “**Core Marks**”:
   - The following word marks (the “Core Word Marks”):
-    {{< image src="policy/coretrademarks.png" alt="The core word marks OPENPOWER and OpenPOWER with the registered trademark symbol" >}}
+    {{< image
+      src="policy/coretrademarks.png"
+      alt="The core word marks OPENPOWER and OpenPOWER with the registered trademark symbol" >}}
   - The following logo (the “Core Logo”):
     {{< image src="policy/corelogos.png" alt="The OpenPOWER core logos: the color logo and the white-on-black logo" >}}
 - **Permitted Uses of Core Marks**. The Core Marks listed above may be used for the following purposes:

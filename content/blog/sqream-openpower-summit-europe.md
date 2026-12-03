@@ -32,7 +32,13 @@ devices, like IBM POWER9 and NVIDIA Tesla GPU accelerators, can handle data sign
 solutions. This ability, coupled with improved I/O through clever software techniques, can not only reduce latency for
 the AI/ML/DL pipeline, but also operate at much larger scales.
 
-<blockquote class="twitter-tweet" data-lang="en"><p dir="ltr" lang="en">Love this quote from the <a href="https://twitter.com/SQreamTech?ref_src=twsrc%5Etfw">@SQreamTech</a> session at the <a href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;ref_src=twsrc%5Etfw">#OpenPOWERSummit</a>: "IBM call it NVlink, we called it the missing link" ?</p>— Mandie Quartly (@mandieq) <a href="https://twitter.com/mandieq/status/1047814273437765633?ref_src=twsrc%5Etfw">October 4, 2018</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="en">
+  <p dir="ltr" lang="en">Love this quote from the <a
+    href="https://twitter.com/SQreamTech?ref_src=twsrc%5Etfw">@SQreamTech</a> session at the <a
+    href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;ref_src=twsrc%5Etfw">#OpenPOWERSummit</a>: "IBM call
+    it NVlink, we called it the missing link" ?</p>— Mandie Quartly (@mandieq) <a
+    href="https://twitter.com/mandieq/status/1047814273437765633?ref_src=twsrc%5Etfw">October 4, 2018</a>
+</blockquote>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 During the presentation, I introduced
@@ -42,7 +48,18 @@ performance improvements of up to 150% versus GPU-equipped x86 servers, with red
 solution provides users with a super-charged combination of IBM’s powerful processor and SQream’s DB data warehouse for
 unparalleled speed, performance and scale, while enabling significantly improved analytics.
 
-<blockquote class="twitter-tweet" data-lang="en"><p dir="ltr" lang="en">SQream DB screams on Power systems by <a href="https://twitter.com/SQreamTech?ref_src=twsrc%5Etfw">@SQreamTech</a> on <a href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw">@IBMPowerSystems</a> for <a href="https://twitter.com/hashtag/data?src=hash&amp;ref_src=twsrc%5Etfw">#data</a> <a href="https://twitter.com/hashtag/analytics?src=hash&amp;ref_src=twsrc%5Etfw">#analytics</a> and warehousing applications using <a href="https://twitter.com/NVIDIADC?ref_src=twsrc%5Etfw">@NVIDIADC</a> <a href="https://twitter.com/hashtag/GPUs?src=hash&amp;ref_src=twsrc%5Etfw">#GPUs</a> <a href="https://t.co/ySGUj2ylbz">https://t.co/ySGUj2ylbz</a> <a href="https://t.co/HIVPaBKhxB">pic.twitter.com/HIVPaBKhxB</a></p>— Sumit Gupta (@SumitGup) <a href="https://twitter.com/SumitGup/status/1047916323584585729?ref_src=twsrc%5Etfw">October 4, 2018</a></blockquote>
+<blockquote class="twitter-tweet" data-lang="en">
+  <p dir="ltr" lang="en">SQream DB screams on Power systems by <a
+    href="https://twitter.com/SQreamTech?ref_src=twsrc%5Etfw">@SQreamTech</a> on <a
+    href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw">@IBMPowerSystems</a> for <a
+    href="https://twitter.com/hashtag/data?src=hash&amp;ref_src=twsrc%5Etfw">#data</a> <a
+    href="https://twitter.com/hashtag/analytics?src=hash&amp;ref_src=twsrc%5Etfw">#analytics</a> and warehousing
+    applications using <a href="https://twitter.com/NVIDIADC?ref_src=twsrc%5Etfw">@NVIDIADC</a> <a
+    href="https://twitter.com/hashtag/GPUs?src=hash&amp;ref_src=twsrc%5Etfw">#GPUs</a> <a
+    href="https://t.co/ySGUj2ylbz">https://t.co/ySGUj2ylbz</a> <a
+    href="https://t.co/HIVPaBKhxB">pic.twitter.com/HIVPaBKhxB</a></p>— Sumit Gupta (@SumitGup) <a
+    href="https://twitter.com/SumitGup/status/1047916323584585729?ref_src=twsrc%5Etfw">October 4, 2018</a>
+</blockquote>
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
 OpenPOWER Summit Europe is a very high quality event, and I highly recommend it for companies already on POWER9 as well
