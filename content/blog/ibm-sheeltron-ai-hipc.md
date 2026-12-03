@@ -12,8 +12,6 @@ Limited
 
 [![](images/HiPC-1.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-1.png)
 
- 
-
 [HiPC 2018](https://hipc.org/) – the 25th edition of the IEEE International Conference on High Performance Computing,
 Data and Analytics – was held in December, 2018 in India. The conference served as a forum for researchers from around
 the world to present work, and to highlight high performance computing activities in Asia. The meeting focused on all

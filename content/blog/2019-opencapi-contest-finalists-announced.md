@@ -6,8 +6,8 @@ categories:
   - "blogs"
 ---
 
-From the OpenPOWER Foundation team in China, the ten finalists for this year's OpenCAPI contest have been announced. 
-The full text of the announcement is shown below, or an
+From the OpenPOWER Foundation team in China, the ten finalists for this year's OpenCAPI contest have been announced. The
+full text of the announcement is shown below, or an
 [English translation is available if you prefer](https://openpowerfoundation.org/wp-content/uploads/2020/02/2019-OpenCAPI-Contest-Semifinal-list-annoucement-EN.pdf).
 
 Congratulations to all the finalists from everyone at OpenPOWER!

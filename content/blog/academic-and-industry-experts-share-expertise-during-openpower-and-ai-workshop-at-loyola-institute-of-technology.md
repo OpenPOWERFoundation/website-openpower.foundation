@@ -40,6 +40,4 @@ life, and what steps are needed to move AI out of the lab and into mainstream bu
 The OpenPOWER and AI Workshop provided opportunities for young students to initiate their own AI-related projects and
 collaborations.
 
- 
-
 ![](images/loyola-2-300x225.jpg)

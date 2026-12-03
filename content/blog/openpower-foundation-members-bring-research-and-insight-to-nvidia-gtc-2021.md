@@ -167,6 +167,4 @@ about it! Share them with us on Twitter at [@openpowerorg](https://twitter.com/o
   NVIDIA and IBM Storage have been working together for many years to develop reference architectures, to deliver
   accelerated, high-performing, scalable and secure end to end AI infrastructure for ADAS/AV.
 
- 
-
 [Click here to learn more and register for GTC 2021!](https://www.nvidia.com/en-us/gtc/)

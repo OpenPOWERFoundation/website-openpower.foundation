@@ -16,7 +16,7 @@ including AIX, Cognitive, Linux on Power, Power Systems Storage and SDI.
 
 TechU Rome 2018 event offered unique initiatives that attracted many technical persons during the week, including a
 PowerAI Meetup that discussed AI deep learning, a PowerAI Discussion Group on OpenPOWER hardware as well as a PowerAI
-Lounge where presentations on IBM OpenPower Systems Interact with DEMO's and other IBM and BP experts. 
+Lounge where presentations on IBM OpenPower Systems Interact with DEMO's and other IBM and BP experts.
 
 TechU Rome 2018 was a great opportunity to watch an IBM BluePrint for Deep Learning in Edge device and how PowerAI
 models can be successfully used on small, accelerated devices by embedding GPUs such as NVIDIA Jetson TX2..

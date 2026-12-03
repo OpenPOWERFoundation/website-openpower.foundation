@@ -42,41 +42,11 @@ A quick look at the outlook (Figure 1) and key features:
 \[caption id="attachment\_6900" align="alignleft" width="985"\]![](images/Figure-1-H3.png) Figure 1. Outlook of Falcon
 II\[/caption\]
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
 To demonstrate the performance of PCIe Gen4, we are using a PCIe 4.0 NVMe SSD as the PCIe device to install in the
 Falcon II and connect it to Power9 (IBM Power Systems LC922). Please refer to Figure 2 for the architecture.
 
 \[caption id="attachment\_6901" align="alignleft" width="939"\]![](images/Figure-2-H3.png) Figure 2. Connecting Power9
 to the Falcon II, and Assign SSD to Power9\[/caption\]
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 
 Check the link speed of Power9 and PCIe Gen 4 NVMe SSD on Ubuntu 1804 (Figure 3). It shows “Speed 16GT/s, Width x16” at
 Power9 root complex port; and “Speed 16GT/s, Width x 4” at PCIe Gen4 NVMe SSD.

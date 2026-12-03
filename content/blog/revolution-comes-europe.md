@@ -34,15 +34,9 @@ OpenPOWER Developer Challenge. And to top it all off, attendance is free!
 
 # For more details visit the official OpenPOWER Summit Europe page here: [https://openpowerfoundation.org/openpower-summit-europe/](https://openpowerfoundation.org/openpower-summit-europe/).
 
- 
-
 # Register for free on our Eventbrite: [http://bit.ly/2bd3dai](http://bit.ly/2bd3dai).
 
- 
-
 # For sponsorship opportunities, fill out the Sponsor Application: [https://goo.gl/forms/ceb24f6yZC2HjuEP2](https://goo.gl/forms/ceb24f6yZC2HjuEP2).
-
- 
 
 The OpenPOWER Foundation is pleased to be working with the OpenStack Summit. As we market these events together we
 recommend that you purchase a Full Pass or the Keynote and Markeplace Pass to be able to attend the OpenStack Summit.

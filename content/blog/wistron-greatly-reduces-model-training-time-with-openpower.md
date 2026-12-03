@@ -38,35 +38,9 @@ able to serve four users training model at the same time.
 
 ![](images/wistron-4.jpg)
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
 Figure 2. Power8 Polaris Plus
 
 ![](images/wistron-5.jpg)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 
 According to VCC’s data, their original equipment—one GTX 1080 GPU installed on an x86 workstation—required
 approximately one month to train a big model with enough accuracy for commercial purposes. After using the OpenPOWER

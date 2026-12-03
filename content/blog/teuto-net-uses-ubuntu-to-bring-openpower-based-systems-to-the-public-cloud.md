@@ -44,8 +44,6 @@ giving people choice and access to the best technology. Now, with OpenPOWER, we 
 
 ---
 
- 
-
 _![randall.002](images/randall.002-150x150.png)About Randall Ross_
 
 _Randall Ross is an Ubuntu Community Manager with Canonical. He is passionate about all things POWER and works to help

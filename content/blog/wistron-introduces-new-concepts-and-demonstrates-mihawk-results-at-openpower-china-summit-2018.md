@@ -32,7 +32,7 @@ PCIe lanes using the P9 LaGrange processor, MiHawk can install up to twenty-four
 80GB/s on optimal IO bandwidth. For the Turbo configuration, we also made a customized riser card for NVIDIA SXM2 V100,
 which supports NVLink that has 3X+ speed up from the PCIe version. The riser can also support up to four NVMe U.2
 drives. With the customized riser card and the NVMe HBA, Mihawk can install up to two NVIDIA SXM2 V100 and up to sixteen
-NVMe U.2 drives. 
+NVMe U.2 drives.
 
 \[caption id="attachment\_6072" align="aligncenter" width="413"\]![](images/Summir-China-2.png) Wistron POWER9 server:
 MiHawk\[/caption\]

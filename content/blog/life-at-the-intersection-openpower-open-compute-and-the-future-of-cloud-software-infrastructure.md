@@ -16,7 +16,7 @@ categories:
 
 ### Abstract
 
-Open hardware has the potential to disrupt the datacenter and the world of software development in very positive ways. 
+Open hardware has the potential to disrupt the datacenter and the world of software development in very positive ways.
 OpenPOWER takes that potential a few steps further, both in the core system, and with technologies like CAPI.  These
 innovations raise the possibility of performance and efficiency improvements to a magnitude not seen for a long time.
 

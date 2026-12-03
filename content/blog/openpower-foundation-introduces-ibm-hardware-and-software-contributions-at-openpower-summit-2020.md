@@ -106,8 +106,6 @@ OMI - in production today - make it a clear choice for the industry.
 
 ![](images/The-OMI-Advantage-1-1024x576.png)
 
- 
-
 OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
 contributions, as well as other developments in the OpenPOWER ecosystem,

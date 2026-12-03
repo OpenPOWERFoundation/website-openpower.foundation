@@ -30,4 +30,3 @@ The goal of this project to provide well crafted implementations of useful vecto
   For example vector SIMD implementation for ASCII ``__isalpha``, etc.
   Another example full ``__int128`` implementations of Count Leading Zeros, Population Count, and Multiply.
 - Provide optimized run-time libraries for quadword integer multiply and multi-quadword integer multiply and add.
-

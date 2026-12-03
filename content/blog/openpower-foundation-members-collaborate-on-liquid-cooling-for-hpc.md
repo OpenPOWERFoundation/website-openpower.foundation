@@ -25,6 +25,4 @@ Computing Singapore’s liquid cooling system has several applications including
 - Air-flow management
 - Sensor detections for water leakage sending out alerts and notifications
 
- 
-
 What’s up next for Open Compute Singapore? Check them out at this year’s [SC Asia 2019.](https://www.sc-asia.org/)

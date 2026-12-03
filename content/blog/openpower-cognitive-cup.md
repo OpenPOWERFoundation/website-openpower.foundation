@@ -42,8 +42,8 @@ The Cognitive Cup has three categories, varying in difficulty, to give newcomers
 cognitive applications or experienced developers the opportunity to showcase their advanced skills. The three categories
 are:
 
-- **ArtNet****:** Develop an application that recognizes artworks, styles, periods, artists, and artistic techniques. 
-  By defining a network and training it with existing artwork, create an application that speaks to the inner art
+- **ArtNet****:** Develop an application that recognizes artworks, styles, periods, artists, and artistic techniques. By
+  defining a network and training it with existing artwork, create an application that speaks to the inner art
   connoisseur in you! We invite you to use your own imagination on what a cognitive application can do when meeting the
   world of Art. To get started, check out the [WikiArt](http://www.wikiart.org/) database.
 - **TuneNet****:** Application development is a difficult undertaking, and TuneNet is an invitation to develop assistive

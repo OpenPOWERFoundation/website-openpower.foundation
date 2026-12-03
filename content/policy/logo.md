@@ -20,6 +20,5 @@ The OpenPOWER official colors are used for the OpenPOWER management and marketin
 
 **OpenPOWER Visualizations**
 
-OpenPOWER official Visualizations usage of official colors, fonts and designs in presentations, media and other external materials of the OpenPOWER Foundation. 
+OpenPOWER official Visualizations usage of official colors, fonts and designs in presentations, media and other external materials of the OpenPOWER Foundation.
 : {{< image src="policy/opf_usage_guidelines_5.png" alt="Examples of the logo on graphic materials and on a presentation slide" >}}
-

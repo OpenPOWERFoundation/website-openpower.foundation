@@ -36,12 +36,12 @@ heterogeneous computing is the main direction of improving computing power.
 
 Participants in the OpenCAPI heterogeneous computing design competition can achieve insight by utilizing and optimizing
 the most advanced technology available through OpenPOWER architecture. This competition will provide an opportunity to
-create breakthrough technologies and for enterprise and research workloads. 
+create breakthrough technologies and for enterprise and research workloads.
 
 ## Contest Rules
 
 The contest will begin on July 6th with submissions due by Nov. 23rd.   The winner will be announced publically at the
-OpenPOWER China Summit 2018 in December in Beijing.  Announcement date yet to be determined 
+OpenPOWER China Summit 2018 in December in Beijing.  Announcement date yet to be determined
 
 In preliminaries, participants will submit a solution proposal of a FPGA accelerator based on CAPI/OpenCAPI technology
 on OpenPOWER systems. The accelerator can serve any workload that requires high computing power or big data transaction

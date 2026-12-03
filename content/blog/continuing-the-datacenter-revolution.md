@@ -103,5 +103,4 @@ Yours in collaboration,
 
 John Zannos                                                     Calista Redmond OpenPOWER
 Chair                                           OpenPOWER President
-[john.zannos@canonical.com](mailto:john.zannos@canonical.com)                             
-[credmond@us.ibm.com](mailto:credmond@us.ibm.com)
+[john.zannos@canonical.com](mailto:john.zannos@canonical.com) [credmond@us.ibm.com](mailto:credmond@us.ibm.com)

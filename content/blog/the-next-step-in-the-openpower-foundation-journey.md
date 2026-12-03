@@ -52,8 +52,6 @@ on POWER through its mature ISA and software ecosystem will be nearly limitless.
 
 https://www.youtube.com/watch?v=v95CNTCCim0
 
- 
-
 ## **The Impact of an Open POWER ISA and Open Source Designs**
 
 We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily
@@ -86,8 +84,6 @@ We’ve already heard incredibly positive feedback on today's announcements from
   initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman
   of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, [Yadro](https://yadro.com/)
 
- 
-
 - "Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
   market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage,
   datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as
@@ -95,8 +91,6 @@ We’ve already heard incredibly positive feedback on today's announcements from
   the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We
   congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps." - John Hu, General
   Manager, [Inspur Power Systems](https://www.inspursystems.com/)
-
- 
 
 - "At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
   POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but
@@ -106,16 +100,12 @@ We’ve already heard incredibly positive feedback on today's announcements from
   systems and Raptor Computing Systems' commitment to owner control.” - Timothy Pearson, CTO,
   [Raptor Computing Systems](https://www.raptorcs.com/)
 
- 
-
 - “At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
   improve the quality and efficiency of the software developed on this platform. The tools developed at the University
   of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the
   performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software
   ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory,
   [University of Oregon](https://www.uoregon.edu/)
-
- 
 
 - “Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
   one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of
@@ -126,14 +116,10 @@ We’ve already heard incredibly positive feedback on today's announcements from
   considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise
   Business Group, [Wistron](https://www.wistron.com/CMS/ChangeLanguage/3)
 
- 
-
 - "Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
   [hybrid memory systems](https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/). As advocates
   for open hardware standards we're pleased to see the POWER ISA opened up, a positive step for the overall ecosystem
   and industry." - Gary Bronner, Senior Vice President of [Rambus Labs](https://www.rambus.com/)
-
- 
 
 - “SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
   first commercially supported distributions on the architecture. As a long-time participant in open technical
@@ -142,16 +128,12 @@ We’ve already heard incredibly positive feedback on today's announcements from
   of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards
   and Open Source, [SUSE](https://www.suse.com/index-b/)
 
- 
-
 - “We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
   architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product
   development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing
   architectures. In particular Molex & BittWare are looking forward to potentially leveraging the new OMI, Open Memory
   Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO,
   [Molex ISI Group](https://www.molex.com/molex/home)
-
- 
 
 - “SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
   excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data
@@ -164,16 +146,12 @@ We’ve already heard incredibly positive feedback on today's announcements from
   and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice
   President, Worldwide Sales and Marketing, [SmartDV Technologies](http://www.smart-dv.com/)
 
- 
-
 - "T&VS are a leading global provider of test and verification services that help companies deliver world-class hardware
   and software products that are reliable, safe and secure. To meet the challenges of today's complex systems, the
   industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the
   opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the
   latest methodologies, we are ready to support the emerging open hardware development landscape." - Dr. Mike Bartley,
   Founder and CEO of [T&VS](https://www.testandverification.com/)
-
- 
 
 Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant
 juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or

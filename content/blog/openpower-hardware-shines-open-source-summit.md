@@ -53,7 +53,7 @@ black-box management engines running on the CPU either...
 If you'd like to hear more about what's happening across the OpenPOWER ecosystem, our
 [OpenPOWER Summit Europe](https://openpowerfoundation.org/summit-2018-10-eu/) takes place next month in Amsterdam. With
 a theme of “Open the Future,” it will feature a bunch of technical sessions, an exhibition of solutions from our members
-and some industry changing announcements too! 
+and some industry changing announcements too!
 
 P.S. Oh and the two days before our event, check out the
 [Open Compute Summit](https://www.opencompute.org/summit/regional-summit-2018) in the same conference centre

@@ -59,14 +59,6 @@ _Figure 1: List available versions of Docker-CE_
 
 ![](images/Figure-1.png)
 
- 
-
- 
-
- 
-
- 
-
 So we need to specify the version to install Docker-CE as the command below:
 
 <table><tbody><tr><td width="553">$ <strong>sudo apt install docker-ce=18.06.1~ce~3-0~ubuntu containerd.io</strong></td></tr></tbody></table>
@@ -85,36 +77,6 @@ _Figure 2: Screenshot of PowerAI image downloaded complete_
 
 ![](/images/Figure-2.png)
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
 To start the PowerAI container:
 
 <table><tbody><tr><td width="553">$ <strong>docker run --runtime=nvidia --env LICENSE=yes --env -t -i ibmcom/powerai:1.6.0-all-ubuntu18.04-py3-ppc64le_cloud /bin/bash</strong><div></div>(Note: Use <strong>--runtime=nvidia</strong> to make sure a docker image that can use NVIDIA GPU modules and NVIDIA software packages from local host.)</td></tr></tbody></table>
@@ -126,18 +88,6 @@ Or
 _Figure 3: Screenshot of some frameworks in PowerAI_
 
 ![](/images/Figure-3.png)
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 
 With the IBM PowerAI solution, we can easily set up a development environment for AI applications on our P9 Mihawk.
 Users can focus more on their application developments with no need to worry about software dependency problems.

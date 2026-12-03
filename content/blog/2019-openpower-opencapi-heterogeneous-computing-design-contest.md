@@ -55,21 +55,13 @@ information on the contest from our OpenPOWER ecosystem friends in China below. 
 2019 OpenPOWER +
 OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中国承办，浪潮商用机器有限公司协办，多家OpenPOWER基金会成员支持，旨在鼓励大学和科研机构了解和实践异构计算，利用OpenPOWER系统上FPGA异构计算的先进技术，开拓视野、积极创新、加速推动科技创新实际应用。
 
- 
-
 参赛者将有机会与OpenPOWER基金会多家会员合作，在先进的OpenPOWER系统平台上实践开发，感受专业领域的开发环境和方法学，并获得企业导师一对一技术指导。获奖学生除了获取奖金之外，还有机会成为IBM的实习生以及工作优先录取的机会！
 
- 
-
 另外OpenPOWER基金会也欢迎高校加入成为学术/协会成员（无入会费用，详见：[https://openpowerfoundation.org/membership/levels/](https://openpowerfoundation.org/membership/levels/)）。
-
- 
 
 **长按扫码报名及提交您的初赛方案**
 
 （报名及方案提交开放时间：2019.9.24-2019.10.25）
-
- 
 
 ## 大赛主体单位
 
@@ -131,13 +123,7 @@ Computing）是指使用一种以上处理器的系统。这种多核心的系�
 
 本次竞赛分初赛和复赛两个阶段。初赛采用网上评审方式，复赛采用公开项目答辩的评审方式。 赛程安排如下：
 
- 
-
 <table><tbody><tr><td width="88">赛程</td><td width="205">时间</td><td width="293">内容</td></tr><tr><td rowspan="3" width="88">初赛</td><td width="205">9/24-10/25</td><td width="293">初赛方案设计及提交</td></tr><tr><td width="205">10/26-11/06</td><td width="293">初赛专家评审</td></tr><tr><td width="205">11/07</td><td width="293">公布复赛入围的10支团队的名单</td></tr><tr><td rowspan="3" width="88">复赛</td><td width="205">11/08-03/06/2020</td><td width="293">复赛作品开发及提交</td></tr><tr><td width="205">03/07/2020-03/14/2020</td><td width="293">复赛专家评审</td></tr><tr><td width="205">03/18/2020</td><td width="293">复赛答辩及颁奖典礼</td></tr></tbody></table>
-
- 
-
- 
 
 **初赛：**参赛队选择可被加速的应用场景，构思系统设计。提出具有创新想法的设计方案。
 
@@ -150,12 +136,8 @@ IBM资深专家指导参赛团队结合研究领域，选择应用场景。各�
 
 **复赛：**参赛队和IBM资深专家一起审阅系统设计，并进入具体开发阶段。
 
- 
-
 - 开发环境为主办单位和合作单位提供，包括OpenPOWER服务器和支持CAPI接口的FPGA板卡搭建的远程环境。主要工作包括软件/硬件开发、调试、记录和分析测试结果。
 - 具体开发过程中，企业导师一对一辅导，协助参赛者把设计实现成原型。复赛作品要求以论文形式提交原型开发报告和分析测试结果。
-
- 
 
 详细的提交内容以及方式，将在后续的竞赛过程中发布，以大赛主办方发布的最新内容为准。
 
@@ -175,21 +157,13 @@ Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现�
 
 OpenCAPI是独立的标准化组织（[www.opencapi.org](http://www.opencapi.org)），它将新一代CAPI技术规范开放出来，致力于推动高速硬件接口设计全面进入带内存一致性的时代，顺应异构计算的潮流，并为之提供了坚实的技术支撑。OpenCAPI首先在Power9发布，搭载Power9和OpenPOWER9服务器，但它的设计特性并没有绑定在Power架构上，完全可以嵌入其它种类的处理器架构。
 
- 
-
 **Power Systems和OpenPOWER**
-
- 
 
 在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power
 Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。
 
- 
-
 2013年IBM开放Power服务器架构，成立OpenPOWER基金会(https://openpowerfoundation.org/)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于
 Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。
-
- 
 
 2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express
 4.0、新一代NVIDIA

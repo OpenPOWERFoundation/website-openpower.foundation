@@ -22,4 +22,3 @@ _The combination of POWER8 CPUs & NVIDIA Tesla accelerators is amazing.
 It is the highest performance we have ever seen in individual cores,
 and the close integration with accelerators is outstanding for heterogeneous parallelization.
 Thanks to the little endian chip and standard CUDA environment it took us less than 24 hours to port and accelerate GROMACS._
-

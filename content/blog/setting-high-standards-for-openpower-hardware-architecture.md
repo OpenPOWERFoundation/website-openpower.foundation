@@ -5,8 +5,6 @@ categories:
   - "blogs"
 ---
 
- 
-
 [![33601413](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/12/33601413.jpg)By Michael
 Gschwind, Chief Architect & Senior Manager, Power System Architecture, IBM
 

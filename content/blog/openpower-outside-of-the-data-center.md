@@ -28,7 +28,7 @@ The
 [Talos mainboard](https://www.crowdsupply.com/raptor-computing-systems/talos-secure-workstation#features-specifications)
 hosts a single socketed POWER8 processor and two Centaur DDR3 memory buffers on a standard ATX mainboard.  It includes
 significant I/O and memory expansion capabilities, including 8 DDR3 ECC memory slots and 7 PCIe slots (56 total PCIe
-3.0-capable lanes!), along with the wide variety of on-board peripherals expected in a workstation class mainboard. 
+3.0-capable lanes!), along with the wide variety of on-board peripherals expected in a workstation class mainboard.
 Unlike existing OpenPOWER machines, Raptor Engineering has gone one step further and is using reprogrammable logic
 devices (FPGAs) that have an open toolchain available, making Talos™ completely self-hosting! If you need to modify any
 aspect of the Talos™ firmware or reprogrammable logic, you can completely recompile and resynthesize the firmware using

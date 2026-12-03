@@ -72,10 +72,6 @@ See what the possibilities are by reading about the new [PowerAI Deep Learning 
 
 # That's it, you did it! Complete the Google Form below, including your shipping information. Once we verify your answers, we'll let you know your a winner and send your t-shirt! Please allow 5-10 business days for processing and shipping.
 
- 
-
 <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfOgjDMhP3CSU0Aw-nvBqO5nuZ6Z8WHAJpDNE7AUuYCzN3wMw/viewform?entry.2005620554&amp;entry.1045781291&amp;entry.1065046570&amp;entry.1166974658&amp;entry.887918652&amp;entry.1220690866&amp;entry.1848903924&amp;entry.95663645&amp;entry.1426568257&amp;entry.1175409360&amp;entry.56159036=Yes,+please+keep+me+informed.&amp;entry.1194854011=Yes,+I+want+to+join+the+Revolution!embedded=true" width="760" height="500" frameborder="0" marginwidth="0" marginheight="0">Loading...</iframe>
-
- 
 
 ## Share your Treasure Hunt progress with the hashtag #HexMarksTheSpot!
