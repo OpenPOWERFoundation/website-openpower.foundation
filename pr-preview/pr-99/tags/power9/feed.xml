@@ -512,7 +512,8 @@ TCO over 10 million dollars&lt;/li&gt;
 &lt;li&gt;Support 4 standard PCIe x16 slots, providing 100Gb RDMA high speed network&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -767,7 +768,8 @@ The POWER9 processor supports direct-attach memory.
 It supports a maximum symmetric multiprocessing (SMP) size of two sockets and is targeted for scale-out workloads.
 This user’s manual describes the POWER9 processor and provides information about the registers, facilities, initialization,
 and use of the POWER9 processor.
-This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/xl-compilers-power9/</guid><description>&lt;p&gt;&lt;em&gt;This blog post was originally
+This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/xl-compilers-power9/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;This blog post was originally
 &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en"&gt;published by IBM here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The March 2018 OpenPOWER Summit in Las Vegas featured
 &amp;ldquo;&lt;a href="https://openpowerfoundation.org/summit-2018-03-us-agenda/"&gt;15 porting and tuning tools in 30 minutes&lt;/a&gt;&amp;rdquo;, where IBM&amp;rsquo;s
