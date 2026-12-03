@@ -5,4 +5,4 @@ date: 2022-07-15
 draft: false
 ---
 
-* Organizations and Individuals may complete the [membership application](/join/).
+- Organizations and Individuals may complete the [membership application](/join/).

@@ -26,8 +26,8 @@ systemlimits:
     provides: [Virtual Machine]
     addons: [none]
 gpunote:
-  GPU systems run NVIDIA's last ppc64le driver, from CUDA 12.4, so choose CentOS Stream 9 or Ubuntu 22.04 or 24.04
-  and tell us which release in the message below.
+  GPU systems run NVIDIA's last ppc64le driver, from CUDA 12.4, so choose CentOS Stream 9 or Ubuntu 22.04 or 24.04 and
+  tell us which release in the message below.
 sponsors:
   - mellanox
   - oracle
@@ -38,8 +38,8 @@ vmsizes:
   memory: [4 GB, 6 GB, 8 GB, 12 GB, 16 GB, 24 GB, 32 GB, 48 GB, 64 GB, 96 GB, 128 GB]
   disk: [40 GB, 60 GB, 80 GB, 100 GB, 200 GB, 300 GB, 400 GB, 500 GB]
   disknote:
-    POWER10 root disks use local NVMe storage. POWER9 VMs can use either local NVMe or SSD-backed Ceph storage, so
-    tell us if you have a preference in the message below.
+    POWER10 root disks use local NVMe storage. POWER9 VMs can use either local NVMe or SSD-backed Ceph storage, so tell
+    us if you have a preference in the message below.
   # Asked only for a VM with a GPU addon, since bare metal gets every GPU in
   # the machine
   gpus: ["1", "2"]
@@ -55,8 +55,7 @@ operatingsystems:
     - Rocky Linux
     - Ubuntu
     - Other
-  note:
-    We install the latest stable release for ppc64le unless you ask for a specific version in the message below.
+  note: We install the latest stable release for ppc64le unless you ask for a specific version in the message below.
 weight: -9000
 date: 2022-08-24
 draft: false

@@ -7,10 +7,13 @@ aliases:
 intro:
   subtitle: Welcome to the era of Open Computing!
   intro:
-    - The OpenPOWER Foundation is a non-profit organization supporting the free and open RISC instruction set architecture and extensions. We enable open community collaboration, technology advancements in the OpenPOWER ecosystem, and visibility of OpenPOWER successes.
-    - Join us and see how open technical collaboration along with the support of many OpenPOWER programs can help drive your business forward.
+    - The OpenPOWER Foundation is a non-profit organization supporting the free and open RISC instruction set
+      architecture and extensions. We enable open community collaboration, technology advancements in the OpenPOWER
+      ecosystem, and visibility of OpenPOWER successes.
+    - Join us and see how open technical collaboration along with the support of many OpenPOWER programs can help drive
+      your business forward.
   teaser:
-     title: Why Join?
+    title: Why Join?
   options:
     - Accelerate technical development of your own POWER based products
     - Contribute technical resource, best practices, and code to help guide and influence OpenPOWER deliverables
@@ -20,16 +23,16 @@ intro:
 become-member:
   title: Become a Member
   options:
-   - title: Individual membership
-     text: as Personal Individual member
-     cta_url: 'https://enrollment.lfx.linuxfoundation.org/?individual&project=openpowerfoundation'
-     cta_text: Join as an Individual Member
-     image: individualmembers.jpg
-   - title: Legal Entity membership
-     text: Corporate and Associate/Academic member
-     cta_url: 'https://enrollment.lfx.linuxfoundation.org/?project=openpowerfoundation'
-     cta_text: Join as a Corporate or Associate/Academic Member
-     image:  corporatemembers.jpg
+    - title: Individual membership
+      text: as Personal Individual member
+      cta_url: "https://enrollment.lfx.linuxfoundation.org/?individual&project=openpowerfoundation"
+      cta_text: Join as an Individual Member
+      image: individualmembers.jpg
+    - title: Legal Entity membership
+      text: Corporate and Associate/Academic member
+      cta_url: "https://enrollment.lfx.linuxfoundation.org/?project=openpowerfoundation"
+      cta_text: Join as a Corporate or Associate/Academic Member
+      image: corporatemembers.jpg
 date: 2022-01-03
 draft: false
 ---

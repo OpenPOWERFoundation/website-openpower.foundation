@@ -8,4 +8,5 @@ date: 2021-03-02
 draft: false
 ---
 
-IBM, International Business Machines, the company that started the POWER architecture and a core member of the OpenPOWER foundation.
+IBM, International Business Machines, the company that started the POWER architecture and a core member of the OpenPOWER
+foundation.

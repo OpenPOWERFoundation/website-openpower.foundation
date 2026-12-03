@@ -12,7 +12,5 @@ date: 2016-04-05
 draft: false
 ---
 
-The IBM NIC 10Gb Ethernet FCoE card is based upon the Emulex® PCIe Gen3 4-port,
-dual 10Gb FCoE and dual 1GbE SR&RJ4 – SR and Cu.
-This adapter uses Emulex Engine™ XE201 in NIC+ FCoE converged NIC mode
-
+The IBM NIC 10Gb Ethernet FCoE card is based upon the Emulex® PCIe Gen3 4-port, dual 10Gb FCoE and dual 1GbE SR&RJ4 – SR
+and Cu. This adapter uses Emulex Engine™ XE201 in NIC+ FCoE converged NIC mode

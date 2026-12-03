@@ -1,17 +1,24 @@
 ---
 title: "TYAN’s OpenPOWER Customer Reference System Now Available"
 date: "2014-10-08"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "tyan"
 ---
 
 _Innovative, Collaborative and Open_
 
-Open resources, management flexibility, and hardware customization are becoming more important to IT experts across various industries. To meet the emerging needs of evolving IT worlds, TYAN is honored to present its Palmetto System, the TYAN GN70-BP010. As the first commercialized customer reference system provided from an official member from the OpenPOWER ecosystem, the TYAN GN70-BP710 is based POWER 8 Architecture and follows the OpenPOWER Foundation’s design concept.
+Open resources, management flexibility, and hardware customization are becoming more important to IT experts across
+various industries. To meet the emerging needs of evolving IT worlds, TYAN is honored to present its Palmetto System,
+the TYAN GN70-BP010. As the first commercialized customer reference system provided from an official member from the
+OpenPOWER ecosystem, the TYAN GN70-BP710 is based POWER 8 Architecture and follows the OpenPOWER Foundation’s design
+concept.
 
-The TYAN GN70-BP010 is a customer reference system which allows end users to deploy software based on the OpenPOWER architecture tailored to their individual requirements. It provides another opportunity for users to run their applications in a way of cost effective and flexible way. It is an innovative and collaborative hardware solution for IT experts who are looking for a more open, flexible, customized, and intelligent IT deployment.
+The TYAN GN70-BP010 is a customer reference system which allows end users to deploy software based on the OpenPOWER
+architecture tailored to their individual requirements. It provides another opportunity for users to run their
+applications in a way of cost effective and flexible way. It is an innovative and collaborative hardware solution for IT
+experts who are looking for a more open, flexible, customized, and intelligent IT deployment.
 
 **_TYAN GN70-BP010 Product Feature:_**
 
@@ -63,4 +70,5 @@ l   Rear I/O
 
 l   AST2400  iBMC w/iKVM (IPMI v2.0 compliant)
 
-For more Information or product availability to order, please contact: [lydia.tsai@mic.com.tw](mailto:lydia.tsai@mic.com.tw)
+For more Information or product availability to order, please contact:
+[lydia.tsai@mic.com.tw](mailto:lydia.tsai@mic.com.tw)

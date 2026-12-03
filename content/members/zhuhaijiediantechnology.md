@@ -1,5 +1,5 @@
 ---
-title: Zhuhai Jiedian Technology 
+title: Zhuhai Jiedian Technology
 #image:
 country: China
 #link:

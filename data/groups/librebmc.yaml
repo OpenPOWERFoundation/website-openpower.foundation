@@ -3,7 +3,6 @@ members:
   - ibm
   - oregonstateuniversity
   - vantosh
-nextmeeting :
+nextmeeting:
   date: 2023-03-09
   time: 16:00
-

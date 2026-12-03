@@ -13,5 +13,3 @@ draft: false
 ---
 
 This is the QLogic Corperation Quad-port Enhanced Gen 5 (16Gbps) Fibre Channel Adapter, low profile, PCIe® 3.0 x8
-
-

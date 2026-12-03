@@ -1,6 +1,6 @@
 ---
 title: YiHe Cloud Beijing Technology Co. Ltd.
-#image: 
+#image:
 country: China
 #link:
 level: silver

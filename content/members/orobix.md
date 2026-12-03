@@ -2,7 +2,7 @@
 title: Orobix
 image: orobix.png
 country: Italy
-link: https://orobix.com/ 
+link: https://orobix.com/
 level: silver
 joined: 2019
 cancelled: 2024-12-31

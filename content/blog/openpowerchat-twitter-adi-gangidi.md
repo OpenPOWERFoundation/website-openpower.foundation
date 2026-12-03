@@ -1,9 +1,9 @@
 ---
 title: "Join #OpenPOWERChat on Twitter with Adi Gangidi"
 date: "2018-07-09"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "featured"
 ---
 
@@ -19,6 +19,8 @@ Here are some of details you should know:
 
 The conversation will begin at 4 p.m. ET, so please drop in and answer as many questions as you can.
 
-Our chat will focus on the [Google and Rackspace collaboration on Zaius / Barreleye G2](https://openpowerfoundation.org/blogs/barreleye-g2-zaius-motherboard-openpower-summit/) that was showcased at the OpenPOWER Summit 2018.
+Our chat will focus on the
+[Google and Rackspace collaboration on Zaius / Barreleye G2](https://openpowerfoundation.org/blogs/barreleye-g2-zaius-motherboard-openpower-summit/) that
+was showcased at the OpenPOWER Summit 2018.
 
 We look forward to chatting with you on Twitter on July 12!

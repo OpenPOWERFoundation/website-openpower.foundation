@@ -1,9 +1,7 @@
 ---
 title: "AMI Joins OpenPOWER"
 date: "2015-06-03"
-categories: 
+categories:
   - "press-releases"
   - "blogs"
 ---
-
-

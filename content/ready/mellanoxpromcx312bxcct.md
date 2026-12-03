@@ -9,5 +9,5 @@ tags:
 draft: false
 ---
 
-The Mellanox Technologies ConnectX®-3 ProMCX312B-XCCT is a ConnectX®-3 Pro EN network interface card,
-10GbE, dual-port SFP+, PCIe3.0 x8 8GT/s, tall bracket, RoHS R6.
+The Mellanox Technologies ConnectX®-3 ProMCX312B-XCCT is a ConnectX®-3 Pro EN network interface card, 10GbE, dual-port
+SFP+, PCIe3.0 x8 8GT/s, tall bracket, RoHS R6.

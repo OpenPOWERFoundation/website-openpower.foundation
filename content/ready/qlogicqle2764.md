@@ -13,5 +13,3 @@ draft: false
 ---
 
 This is the QLogic® Corperation Quad-port Gen 6 (32Gbps) Fibre Channel Adapter, full height profile, PCIe® 3.0 x16
-
-

@@ -10,8 +10,8 @@ date: 2017-06-29
 draft: false
 ---
 
-The Broadcom MegaRAID 9361-16i is an sixteen port internal 12Gb dual core ROC-based SAS solution for data center, cloud, and
-performance applications using up to 128 SAS or SATA devices
+The Broadcom MegaRAID 9361-16i is an sixteen port internal 12Gb dual core ROC-based SAS solution for data center, cloud,
+and performance applications using up to 128 SAS or SATA devices
 
 - Connect up to 240 SATA or SAS drives with sixteen internal 12Gb/s SATA and SAS ports
 - Fit into rack-mounted servers with low-profile form factor and side-mounted SAS connectors

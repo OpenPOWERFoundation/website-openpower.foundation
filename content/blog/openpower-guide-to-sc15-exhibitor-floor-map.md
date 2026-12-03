@@ -1,9 +1,9 @@
 ---
 title: "OpenPOWER's Guide to SC15: Exhibitor Floor Map"
 date: "2015-11-14"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "sc15"
 ---
 

@@ -4,7 +4,7 @@ versions:
     description: Initial draft based on input from OPIO and DEVPLAT Workgroup
   - number: "0.2"
     date: 2015-12-08
-    description:  Added more details on intent and process
+    description: Added more details on intent and process
   - number: "0.3"
     date: 2016-01-15
     description: Added SW, CAPI, IO chapter

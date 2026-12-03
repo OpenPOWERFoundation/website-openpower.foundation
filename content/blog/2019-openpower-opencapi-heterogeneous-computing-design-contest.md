@@ -1,16 +1,18 @@
 ---
 title: "2019 OpenPOWER + OpenCAPI Heterogeneous Computing Design Contest"
 date: "2019-09-24"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "openpower"
   - "openpower-foundation"
   - "opencapi"
   - "opencapi-contest"
 ---
 
-After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest, we're excited to see its return in 2019! Groups from research institutions or universities in China are welcome to apply. You can find more information on the contest from our OpenPOWER ecosystem friends in China below. Good luck to all of the participants!
+After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest, we're excited to see
+its return in 2019! Groups from research institutions or universities in China are welcome to apply. You can find more
+information on the contest from our OpenPOWER ecosystem friends in China below. Good luck to all of the participants!
 
 ![](images/KV-English-1024x556.jpg)
 
@@ -50,7 +52,8 @@ After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computin
 
 ## 大赛介绍
 
-2019 OpenPOWER + OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中国承办，浪潮商用机器有限公司协办，多家OpenPOWER基金会成员支持，旨在鼓励大学和科研机构了解和实践异构计算，利用OpenPOWER系统上FPGA异构计算的先进技术，开拓视野、积极创新、加速推动科技创新实际应用。
+2019 OpenPOWER +
+OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中国承办，浪潮商用机器有限公司协办，多家OpenPOWER基金会成员支持，旨在鼓励大学和科研机构了解和实践异构计算，利用OpenPOWER系统上FPGA异构计算的先进技术，开拓视野、积极创新、加速推动科技创新实际应用。
 
  
 
@@ -96,7 +99,8 @@ Alpha Data
 
 ## 竞赛背景
 
-异构计算（Heterogeneous Computing）是指使用一种以上处理器的系统。这种多核心的系统不仅通过增加处理器内核提升性能，还纳入专门的处理能力，例如GPU或FPGA来应对特定的任务。
+异构计算（Heterogeneous
+Computing）是指使用一种以上处理器的系统。这种多核心的系统不仅通过增加处理器内核提升性能，还纳入专门的处理能力，例如GPU或FPGA来应对特定的任务。
 
 近年来，随着硅芯片逼近物理和经济成本上的极限，摩尔定律已趋近失效。但与之相对的却是，互联网的蓬勃发展、信息量爆炸式增长以及AI技术研究和应用普及，都对计算能力的要求变的更高。而异构计算，将关注点不仅局限在CPU性能的提升，而是打破CPU和外围设备间数据传输的瓶颈，让更多的硬件设备参与计算，如用专用硬件完成密集计算或者外设管理等，从而显著提高系统性能。毫无疑问，异构计算是提高计算力的主流方向。
 
@@ -144,8 +148,6 @@ Alpha Data
 
 IBM资深专家指导参赛团队结合研究领域，选择应用场景。各团队构思系统设计，进行可行性分析，划分算法流程，软硬件分配，估算带宽，计算密度和效率。在这一阶段，只需以书面报告形式提交方案构想，即提交架构设计和性能预测分析报告。
 
- 
-
 **复赛：**参赛队和IBM资深专家一起审阅系统设计，并进入具体开发阶段。
 
  
@@ -161,12 +163,14 @@ IBM资深专家指导参赛团队结合研究领域，选择应用场景。各�
 
 **CAPI和OpenCAPI**
 
-CAPI的全称是Coherent Acceleration Processor Interface，它是允许外部设备（I/O Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现场可编程门阵列硬件，它有令人惊叹的并行处理能力并完全可以自由定制，但它连在系统中时，仍然是个外部设备。它要参与到异构计算中，和CPU协同工作，不能共享内存怎么行呢？从技术上看，用CAPI接口连接FPGA作为异构计算平台有以下好处：
+CAPI的全称是Coherent Acceleration Processor Interface，它是允许外部设备（I/O
+Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现场可编程门阵列硬件，它有令人惊叹的并行处理能力并完全可以自由定制，但它连在系统中时，仍然是个外部设备。它要参与到异构计算中，和CPU协同工作，不能共享内存怎么行呢？从技术上看，用CAPI接口连接FPGA作为异构计算平台有以下好处：
 
 - 它是带一致性的加速接口，FPGA可以直接像CPU一样直接访问内存。避免软硬件协同设计中的地址转换操作，大大简化编程思路，进而降低研发开销，缩短开发周期。
 - 主机端程序完全工作在用户态，无须编写PCIE设备驱动程序。
 - FPGA作为I/O设备，和主机通讯的延时更短。
-- 在FPGA处理能力增加的场景下，带宽瓶颈日益凸显。它是业内最领先的PCIE Gen4 (16Gbps) 和OpenCAPI (25Gbps) 通道，妥妥的大带宽！
+- 在FPGA处理能力增加的场景下，带宽瓶颈日益凸显。它是业内最领先的PCIE Gen4 (16Gbps) 和OpenCAPI
+  (25Gbps) 通道，妥妥的大带宽！
 - OpenCAPI还支持I/O通道的内存扩展，由此探索存储级内存（SCM）对大数据应用的加速。
 
 OpenCAPI是独立的标准化组织（[www.opencapi.org](http://www.opencapi.org)），它将新一代CAPI技术规范开放出来，致力于推动高速硬件接口设计全面进入带内存一致性的时代，顺应异构计算的潮流，并为之提供了坚实的技术支撑。OpenCAPI首先在Power9发布，搭载Power9和OpenPOWER9服务器，但它的设计特性并没有绑定在Power架构上，完全可以嵌入其它种类的处理器架构。
@@ -177,12 +181,16 @@ OpenCAPI是独立的标准化组织（[www.opencapi.org](http://www.opencapi.org
 
  
 
-在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。
+在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power
+Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。
 
  
 
-2013年IBM开放Power服务器架构，成立OpenPOWER基金会(https://openpowerfoundation.org/)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于 Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。
+2013年IBM开放Power服务器架构，成立OpenPOWER基金会(https://openpowerfoundation.org/)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于
+Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。
 
  
 
-2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express 4.0、新一代NVIDIA NVLink及OpenCAPI的处理器，基于该处理器的系统可以大幅提升Chainer、TensorFlow及Caffe等各大人工智能框架的性能，并加速Kinetica等数据库。提供超越过往所有设计的高速信号总线带宽。如此一来，数据科学家能够实现以更快的速度构建包括科研范畴的深度学习洞察、实时欺诈检测和信用风险分析等范围的应用。POWER9是美国能源部Summit及Sierra超级计算机的核心，这两台超级计算机是当今世界上性能最强的数据密集型超级计算机。
+2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express
+4.0、新一代NVIDIA
+NVLink及OpenCAPI的处理器，基于该处理器的系统可以大幅提升Chainer、TensorFlow及Caffe等各大人工智能框架的性能，并加速Kinetica等数据库。提供超越过往所有设计的高速信号总线带宽。如此一来，数据科学家能够实现以更快的速度构建包括科研范畴的深度学习洞察、实时欺诈检测和信用风险分析等范围的应用。POWER9是美国能源部Summit及Sierra超级计算机的核心，这两台超级计算机是当今世界上性能最强的数据密集型超级计算机。

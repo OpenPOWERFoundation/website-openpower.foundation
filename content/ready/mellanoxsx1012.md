@@ -11,5 +11,5 @@ date: 2016-05-26
 draft: false
 ---
 
-The Mellanox Technologies Ltd Ethernet SX Series Switch SX1012 is a SwitchX®-2 based 10GbE/40GbE,
-1U Open Ethernet Switch with MLNX-OS, with 12 QSFP+ ports.
+The Mellanox Technologies Ltd Ethernet SX Series Switch SX1012 is a SwitchX®-2 based 10GbE/40GbE, 1U Open Ethernet
+Switch with MLNX-OS, with 12 QSFP+ ports.

@@ -2,7 +2,6 @@ members:
   - allancantle
   - ibm
   - vantosh
-nextmeeting :
+nextmeeting:
   date: 2022-10-24
   time: 15:00
-

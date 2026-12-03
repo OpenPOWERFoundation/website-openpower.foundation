@@ -1,5 +1,5 @@
 ---
-title: 'Memory SIG'
+title: "Memory SIG"
 wgtype: sig
 image: thumb-1.jpg
 chair:

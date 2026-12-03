@@ -15,12 +15,11 @@ Location: Seattle Convention Center | Summit
 Registration Cost: $15
 ```
 
+This half day program will Introduce the audience to the many aspects of open source hardware and software development,
+and how it is helping the industry to accelerate beyond what Moore’s law has predicted.
 
-This half day program will Introduce the audience to the many aspects of open source hardware and software development, and how it is helping the industry to accelerate beyond what Moore’s law has predicted.  
-
-
-Talks will cover numerous aspects of hardware / software development and provide motivation to learn more about the challenges of open hardware and software design together.  
-
+Talks will cover numerous aspects of hardware / software development and provide motivation to learn more about the
+challenges of open hardware and software design together.
 
 Agenda:
 
@@ -34,4 +33,3 @@ Agenda:
 - Caliptra: open source Root of Trust
 - Getting “Ware” You Need to Go – Managing OpenPOWER Hardware with Software (Part 1)
 - Getting “Ware” You Need to Go – AI Software on OpenPOWER Hardware (Part 2)
-

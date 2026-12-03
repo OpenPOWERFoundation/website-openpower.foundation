@@ -1,5 +1,5 @@
 ---
-title: 'PowerPi SIG'
+title: "PowerPi SIG"
 wgtype: sig
 image: thumb-1.jpg
 chair:
