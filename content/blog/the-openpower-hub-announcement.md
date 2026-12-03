@@ -32,7 +32,7 @@ draft: false
         data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-L.png"
         height="87" style="display: block; margin-left: auto; margin-right: auto;">
         <h3 style="padding-left: 40px; text-align: center;">
-          <strong><span style="font-family: 'times new roman', times;">Center for Quantitative Life Sciences</span></strong>
+          <strong>Center for Quantitative Life Sciences</strong>
         </h3>
       </td>
       <td>

@@ -44,150 +44,98 @@ Congratulations to all the finalists from everyone at OpenPOWER!
   <col width="267"> </colgroup><tbody>
   <tr valign="top">
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">团队</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">团队</span></p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">学校</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">学校</span></p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">方案名称</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">方案名称</span></p></td>
   </tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="color: #000000;"><span style="font-family: Times, serif;"><span
-        style="font-size: small;">Baymax</span></span></span></p></td>
+      <p align="left">Baymax</p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">复旦大学</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">复旦大学</span></p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI</span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">的视频去雾与动态目标识别系统</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI<span
+        lang="zh-CN">的视频去雾与动态目标识别系统</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">蔡小帮</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">蔡小帮</span></p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">深圳大学</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">深圳大学</span></p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">面向嵌入式存储</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">LDPC </span></span><span lang="zh-CN"><span
-        style="font-family: DengXian;"><span style="font-size: small;">算法的硬件加速</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">面向嵌入式存储</span>LDPC <span lang="zh-CN">算法的硬件加速</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">黄菜黄</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">黄菜黄</span></p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">复旦大学</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">复旦大学</span></p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">视频风格实时迁移的异构系统</span></span></span></span></span>
+      <p align="left"><span lang="zh-CN">视频风格实时迁移的异构系统</span>
         </p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">华科二队</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">华科二队</span></p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">华中科技大学</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">华中科技大学</span></p>
         </td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span
-        style="font-size: small;">基于图像结构相似度的烟雾浓度视频测量</span></span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于图像结构相似度的烟雾浓度视频测量</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="color: #000000;"><span style="font-family: Times, serif;"><span
-        style="font-size: small;">HKUST</span></span></span></p></td>
+      <p align="left">HKUST</p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">香港科技大学，中山大学</span></span></span></span></span>
+      <p align="left"><span lang="zh-CN">香港科技大学，中山大学</span>
         </p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI</span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span style="font-size: small;">平台的</span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">Mean Shift Tracking</span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">算法实现</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI<span
+        lang="zh-CN">平台的</span>Mean Shift Tracking<span
+        lang="zh-CN">算法实现</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="color: #000000;"><span style="font-family: Times, serif;"><span
-        style="font-size: small;">KCCT</span></span></span></p></td>
+      <p align="left">KCCT</p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">华中科技大学</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">华中科技大学</span></p>
         </td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI </span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span style="font-size: small;">接口的</span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">MetaPruning </span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">神经网络剪枝算法加速</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI <span
+        lang="zh-CN">接口的</span>MetaPruning <span
+        lang="zh-CN">神经网络剪枝算法加速</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="color: #000000;"><span style="font-family: Times, serif;"><span
-        style="font-size: small;">SDUers</span></span></span></p></td>
+      <p align="left">SDUers</p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">山东大学</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">山东大学</span></p></td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI</span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">的全景拼接加速设计</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI<span
+        lang="zh-CN">的全景拼接加速设计</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="color: #000000;"><span style="font-family: Times, serif;"><span
-        style="font-size: small;">shadow is the light</span></span></span></p></td>
+      <p align="left">shadow is the light</p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">西安交通大学</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">西安交通大学</span></p>
         </td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI </span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">的高性能混合加密系统</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI <span
+        lang="zh-CN">的高性能混合加密系统</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">我们有个响亮的名字</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">我们有个响亮的名字</span></p>
         </td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">西安交通大学</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">西安交通大学</span></p>
         </td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">OpenCAPI</span></span><span
-        lang="zh-CN"><span style="font-family: DengXian;"><span
-        style="font-size: small;">的变压器绕组变形在线监测系统</span></span></span></span></p></td></tr>
+      <p align="left"><span lang="zh-CN">基于</span>OpenCAPI<span
+        lang="zh-CN">的变压器绕组变形在线监测系统</span></p></td></tr>
   <tr>
     <td width="79">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">迎风踏浪</span></span></span></span></span></p></td>
+      <p align="left"><span lang="zh-CN">迎风踏浪</span></p></td>
     <td width="157">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">西安交通大学</span></span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">西安交通大学</span></p>
         </td>
     <td width="267">
-      <p align="left"><span style="font-family: 等线;"><span lang="zh-CN"><span style="color: #000000;"><span
-        style="font-family: DengXian;"><span style="font-size: small;">基于</span></span></span></span><span
-        style="font-family: Times, serif;"><span style="font-size: small;">RLWE</span></span><span lang="zh-CN"><span
-        style="font-family: DengXian;"><span style="font-size: small;">的同态密码加速器设计与实现</span></span></span></span></p>
+      <p align="left"><span lang="zh-CN">基于</span>RLWE<span lang="zh-CN">的同态密码加速器设计与实现</span></p>
         </td></tr>
 </tbody></table>
 
