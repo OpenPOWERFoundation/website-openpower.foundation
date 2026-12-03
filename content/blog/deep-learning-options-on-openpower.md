@@ -10,6 +10,8 @@ tags:
   - "cognitive"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems_
 
 ![open key new 5](/images/open-key-new-5.jpg)

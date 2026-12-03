@@ -5,6 +5,8 @@ categories:
   - "blogs"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 By Terri Virnig, Vice President of Power Ecosystem and Strategy, IBM Systems
 
 It is hard to believe that this semester’s

@@ -6,6 +6,8 @@ categories:
   - "blogs"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 PMC Collaborates with Industry Leaders on OpenPOWER Advanced Server, Networking, Storage and Acceleration Technology
 
 SUNNYVALE, Calif.--(BUSINESS WIRE)--Dec. 17, 2014-- PMC-Sierra, Inc. (PMC®) (Nasdaq:PMCS), the semiconductor and

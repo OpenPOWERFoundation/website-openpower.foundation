@@ -8,6 +8,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 ## **Inspur Power Systems and Yadro Join OpenPOWER Foundation as Platinum Members**
 
 PISCATAWAY, N.J.--(BUSINESS WIRE)--The OpenPOWER Foundation announced today two new Platinum-level

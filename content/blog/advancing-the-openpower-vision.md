@@ -5,6 +5,8 @@ categories:
   - "blogs"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 ## Abstract
 
 It’s been nearly a year since the public launch of OpenPower and the community of technology leaders that make up our

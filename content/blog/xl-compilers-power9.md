@@ -12,6 +12,8 @@ tags:
   - "openpower-summit-2018"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _This blog post was originally
 [published by IBM here](https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en)._
 

@@ -15,6 +15,8 @@ tags:
   - "oxford-cancer-biomarkers"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _\*This article was originally published by David Spurway on LinkedIn.\*_
 
 David Spurway, IBM Power Systems CTO, UK & Ireland, IBM
