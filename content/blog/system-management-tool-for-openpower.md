@@ -52,7 +52,7 @@ solution also demonstrates a complete story that how we enable OpenPOWER nodes i
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf">}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf)
 

@@ -110,7 +110,7 @@ Power8 microarchitecture with two fully symmetric vector execution units.
 
 ## Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind1_OPF2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind1_OPF2015_IBM_031315_final.pdf">}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind1_OPF2015_IBM_031315_final.pdf)
 

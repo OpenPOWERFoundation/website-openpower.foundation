@@ -23,7 +23,7 @@ SQL, BlueMix SQLDB / Analytics Warehouse  and Optim Data Studio [schiefer@ca.ib
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Meraji_OPFS2015_IBM_031715.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Meraji_OPFS2015_IBM_031715.pdf">}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Meraji_OPFS2015_IBM_031715.pdf)
 

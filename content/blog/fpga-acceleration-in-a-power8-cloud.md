@@ -37,7 +37,7 @@ into cloud. Organization: IBM China Research Lab (CRL)
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf">}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf)
 

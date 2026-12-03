@@ -1,0 +1,34 @@
+{{- /*
+  Embeds a PDF, YouTube video, SlideShare deck or other page in an iframe, so posts don't carry raw HTML.
+
+  Parameters: src (required); title, width, height, style and scrolling, each with a default
+  chosen from the kind of src. Videos and slide decks also allow fullscreen.
+*/ -}}
+{{- $src := .Get "src" -}}
+{{- $title := "Embedded content" -}}
+{{- $width := "100%" -}}
+{{- $height := "450" -}}
+{{- $style := "" -}}
+{{- $scrolling := "" -}}
+{{- $fullscreen := false -}}
+{{- if in $src "youtube.com" -}}
+  {{- $title = "YouTube video" -}}
+  {{- $width = "560" -}}
+  {{- $height = "315" -}}
+  {{- $fullscreen = true -}}
+{{- else if in $src "slideshare.net" -}}
+  {{- $title = "SlideShare presentation" -}}
+  {{- $width = "595" -}}
+  {{- $height = "485" -}}
+  {{- $style = "border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" -}}
+  {{- $scrolling = "no" -}}
+  {{- $fullscreen = true -}}
+{{- else if in $src "docs.google.com" -}}
+  {{- $title = "Google form" -}}
+{{- else if strings.HasSuffix (lower (index (split $src "?") 0)) ".pdf" -}}
+  {{- $title = "Presentation slides (PDF)" -}}
+{{- end -}}
+<iframe src="{{ $src | safeURL }}" title="{{ .Get "title" | default $title }}" width="{{ .Get "width" | default $width }}" height="{{ .Get "height" | default $height }}" frameborder="0"
+  {{- with .Get "style" | default $style }} style="{{ . | safeCSS }}"{{ end }}
+  {{- with .Get "scrolling" | default $scrolling }} scrolling="{{ . }}"{{ end }}
+  {{- if $fullscreen }} allowfullscreen{{ end }}></iframe>

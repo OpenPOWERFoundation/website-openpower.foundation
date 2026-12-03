@@ -83,4 +83,4 @@ great strides in computing. Thank you for being a part of the movement with us!
 
 Please view my full session from OpenPOWER Summit Europe 2019 below.
 
-<iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe src="https://www.youtube.com/embed/ufBtrGJVF6g">}}

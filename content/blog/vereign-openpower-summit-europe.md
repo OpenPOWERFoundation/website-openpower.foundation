@@ -20,7 +20,7 @@ platform that is not under the control of a single vendor. In short: email is pa
 personal communication. But it has also become rife with malware, with more than 92% of all cyber attacks conducted via
 email, including identity theft and business email compromise.
 
-<iframe src="https://www.youtube.com/embed/zyu1jvLJSis" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe src="https://www.youtube.com/embed/zyu1jvLJSis">}}
 
 Vereign offers the solution: a global self-sovereign identity and personal data under user control. Verified identity,
 message authenticity and privacy make email not only the largest, but also the most social communication network.

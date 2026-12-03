@@ -29,7 +29,7 @@ We shared materials and code with the faculty and researchers after the interact
 develop their knowledge and skills. Rich technology training sessions like this one offer the opportunity for faculties
 to learn more about the OpenPOWER stack!
 
-<iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/4vHc7s504hiuzx" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe src="//www.slideshare.net/slideshow/embed_code/key/4vHc7s504hiuzx">}}
 
 **[Power Software Development with Apache Spark](//www.slideshare.net/OpenPOWERorg/power-software-development-with-apache-spark "Power Software Development with Apache Spark")**
 from **[OpenPOWERorg](https://www.slideshare.net/OpenPOWERorg)**

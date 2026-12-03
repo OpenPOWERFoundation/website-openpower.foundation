@@ -36,7 +36,7 @@ Engineer,  Chair of the OpenPOWER Foundation Technical Steering Committee) _\- 
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Randall-Ross_OPFS2015_Canonical_031715.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Randall-Ross_OPFS2015_Canonical_031715.pdf">}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Randall-Ross_OPFS2015_Canonical_031715.pdf)
 

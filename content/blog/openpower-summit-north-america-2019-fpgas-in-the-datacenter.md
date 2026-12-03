@@ -27,7 +27,7 @@ learning and big data processing.
 
 Watch the entire session below.
 
-<iframe src="https://www.youtube.com/embed/_7vq1sY_K_s" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe src="https://www.youtube.com/embed/_7vq1sY_K_s">}}
 
 Interested in hearing more from Steve? Check out our interview with him on the impact of the open sourcing of the POWER
 ISA on the community and Nimbix specifically.
