@@ -1,0 +1,6 @@
+dn: cn=dmicollege,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: dmicollege
+description: DMI College of Engineering
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

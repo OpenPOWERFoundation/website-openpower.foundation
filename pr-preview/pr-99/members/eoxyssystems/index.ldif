@@ -1,0 +1,6 @@
+dn: cn=eoxyssystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eoxyssystems
+description: Eoxys Systems
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

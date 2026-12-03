@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Workgroup Overview on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/</link><description>Recent content in Workgroup Overview on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 03 Jan 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/groups/feed.xml" rel="self" type="application/rss+xml"/><item><title>AI SIG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/ai/</link><pubDate>Mon, 15 Jan 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/ai/</guid><description/></item><item><title>HUB SIG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/hub/</link><pubDate>Fri, 03 Jun 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/hub/</guid><description>&lt;p&gt;The HUB SIG is a workgroup whose purpose is to enable the process of porting to OpenPOWER, this SIG will enable the
+porting, conversion, and testing of open source on OpenPOWER.&lt;/p&gt;
+&lt;p&gt;This SIG will provide resources for these efforts by levering Providers to enable open source to gain access to
+OpenPOWER resources for the purpose of porting, converting, and maintaining open source resources to be enabled on
+OpenPOWER.&lt;/p&gt;
+&lt;p&gt;The HUB SIG will create processes, documentation, code and how-to guides to assist in OpenPOWER enablement. In addition
+to these documents, the HUB SIG will provide resources that enable the porting, conversion and maintance throught
+Providers that have resources available to assist open source in this effort.&lt;/p&gt;
+&lt;p&gt;The purpose of the HUB SIG is to be a central place where a public open source project can reach out to for help. It is
+up to the HUB SIG to assist these projects in their endavour to OpenPOWER.&lt;/p&gt;
+&lt;p&gt;The scope of the HUB SIG is the creation of a central place for OpenPOWER porting. The SIG will do this by providing
+documentation, code, and resources to enable the porting, converting, and maintaining of open source on OpenPOWER.&lt;/p&gt;
+&lt;p&gt;The HUB SIG will create documentation on how to enable open source on OpenPOWER. It will do this in a way to enable all
+features, and options available on OpenPOWER. This documentataion will be made publically available and be distributed
+within several open source communities.&lt;/p&gt;
+&lt;p&gt;In addition the HUB SIG will be a workgroup that evangalises the adoption of OpenPOWER through technical documentation
+and resource availability.&lt;/p&gt;</description></item><item><title>Accelerator TWG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/accelerator/</link><pubDate>Mon, 14 Mar 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/accelerator/</guid><description>&lt;p&gt;The Accelerator Technical Working Group will be a persistent, standing group that focuses on memory acceleration,
+application acceleration and low level accelerator details.&lt;br /&gt;
+It will work with other open standards such as the Open Compute Project (OCP), OpenCAPI Consortium, Compute Express Link
+(CXL) and others to define POWER implementations of those standards.&lt;/p&gt;
+&lt;p&gt;Current activities include collaborating with the OCP HPC SubProject on the creations of a Power10 and Xilinx VP1802
+HPCM Modules, that both support OMI and OpenCAPI.&lt;br /&gt;
+The objective is to create a Summit like supercomputer with a very large memory capacity and bandwidth.&lt;br /&gt;
+It will get Power10 into an open community and help work to be done on Power10 with OMI, OpenCAPI using the HPCM module.&lt;/p&gt;</description></item><item><title>System Software TWG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/systemsoftware/</link><pubDate>Tue, 08 Mar 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/systemsoftware/</guid><description>&lt;p&gt;The OpenPOWER System Software Technical Workgroup is the workgroup that governs over the POWER firmware, software and
+its specifications.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER System Software TWG will process proposals, Requests for Change (RFCs), review them, and publish approved
+additions to the POWER software specifications.&lt;/p&gt;
+&lt;p&gt;The System Software TWG will :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Process RFCs from both OpenPOWER Foundation members and non-members&lt;/li&gt;
+&lt;li&gt;Review and accept new specifications and their updates including the process of publication&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Academic BoF</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/academic/</link><pubDate>Fri, 04 Feb 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/academic/</guid><description>&lt;p&gt;Academic Bird-of-a-Feathers Discussion Working Group comprises a broad range of academic institutions with strong
+competence in providing and operating OpenPOWER Cores to HPC / AI / Cloud applications along with Computing facilities.&lt;/p&gt;
+&lt;p&gt;This group has been developing research partnership across universities in support of OpenPOWER SoC curriculum, AI/HPC
+based Curriculum, Technology Workshops and Several solution developmens. Universities are encouraged to sign up for
+OpenPower Foundation Academic membership free of charge. We have nearly 200+ universities and academics across the world
+to participate in our academic group engage in opportunities for project collaboration, curriculum development,
+infrastructure skills, research and development activities.&lt;/p&gt;</description></item><item><title>Hardware Architecture TWG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/hardwarearchitecture/</link><pubDate>Sat, 25 Sep 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/hardwarearchitecture/</guid><description>&lt;p&gt;This Technical Working Group provides a forum for working group members to propose, discuss, and approve modifications
+to the OpenPOWER System Hardware Architecture Specifications. The scope of modifications will be focused on the needs of
+the OpenPOWER ecosystem.&lt;/p&gt;</description></item><item><title>Instruction Set Architecture TWG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/isa/</link><pubDate>Sat, 21 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/isa/</guid><description>&lt;p&gt;The OpenPOWER ISA Technical Workgroup is the workgroup that governs over the POWER ISA specifications.&lt;/p&gt;
+&lt;p&gt;The POWER ISA TWG will solicit proposals, Requests for Change (RFCs), review them, and publish approved additions to the
+POWER ISA specification.&lt;br /&gt;
+Groups of proposals will be collected and published as a versioned specification on schedules determined by the WG.&lt;/p&gt;
+&lt;p&gt;The ISA WG will :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;solicit RFCs from both OpenPOWER Foundation members and non-members&lt;/li&gt;
+&lt;li&gt;create a process by which RFCs are submitted, evaluated, and approved.&lt;/li&gt;
+&lt;li&gt;The process will include the following concepts:
+&lt;ul&gt;
+&lt;li&gt;The ISA WG will determine whether Contributions are Compatible.&lt;/li&gt;
+&lt;li&gt;IBM will provide feedback on the availability of Architectural Resources and may assign provisional Architectural
+Resources if available. If a Contribution is ultimately approved, IBM will commit specific Architectural Resources
+to the Contribution if appropriate resources are available.&lt;/li&gt;
+&lt;li&gt;The ISA WG will ensure that public RFCs are submitted with a Contribution/Feedback License per the IPR Policy.
+provide public feedback on all public RFCs&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Provide a maintainer for the POWER ISA specification source for the purpose of ensuring that updates to the document
+source are consistent with approved Contributions.&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>LibreBMC SIG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/librebmc/</link><pubDate>Sat, 12 Jun 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/librebmc/</guid><description>&lt;p&gt;The LibreBMC SIG is a project workgroup whose purpose is to design an open source Baseboard Management Controller (BMC)
+based oncompatible with the Open Compute Project (OCP) DC-SCM specification.&lt;/p&gt;
+&lt;p&gt;The goal of the SIG is to design the adapter, based on the POWER ISA processor core, and all required interfaces and
+controls using open source tools in order to contribute to their growth and usability.&lt;/p&gt;
+&lt;p&gt;The purpose of LibreBMC is to create a fully open source BMC design which will enhance the security of server management
+control by being fully open and created with fully open source tooling. The use of an FPGA adds flexibility and security
+as well.&lt;/p&gt;
+&lt;p&gt;The requirement of a POWER ISA core will drive the design and open release of a new or improved POWER soft-core.&lt;/p&gt;
+&lt;p&gt;The scope of the LibreBMC SIG is the creation of a BMC adapter. The scope will include an adapter design with an FPGA
+controller. The FPGA will consist of a POWER ISA core(s) that can run the OpenBMC stack (including LSB) and manage the
+interface between system-management software and platform hardware. The FPGA will also have all controls and interfaces
+required of a typical BMC.&lt;/p&gt;
+&lt;p&gt;The LibreBMC adapter will be compatible with the OCP DC-SCM specification. Any changes to the OCP DC-SCM specification
+is outside the scope of this workgroup and will be handled through OCP.&lt;/p&gt;
+&lt;p&gt;The adapter should meet the requirements to manage a variety of server architectures, including but not limited to
+POWER, ARM, and x86 based systems.&lt;br /&gt;
+Any changes to system reference designs or specifications to use the adapter are outside the scope of this workgroup.&lt;/p&gt;
+&lt;p&gt;The scope of the workgroup will require the use of Linux, OpenBMC, open source tools, interfaces, and components. Any
+modifications of these are outside the scope of the workgroup and will be handled through their respective bodies.&lt;/p&gt;</description></item><item><title>Compliance TWG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/compliance/</link><pubDate>Mon, 15 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/compliance/</guid><description>&lt;p&gt;The OpenPOWER Compliance Work Group will define OpenPOWER key interfaces that need to be compliant in a standard
+specification of compliance and define how to measure and document compliance pre-silicon and post-silicon.&lt;/p&gt;
+&lt;p&gt;Subcommittees for each set of related key interfaces will be formed to address reference test harnesses and reference
+test suites. This will allow for focused effort by the experts and interested members of the related key interfaces. The
+importance of this Work Group is to be able to maintain software and hardware interoperability through following the
+compliance specifications.&lt;/p&gt;
+&lt;p&gt;One of the basic documents of the Compliance Work Group is the OpenPOWER Architecture Compliance Definition Work Group
+Specification. The purpose of this document is to give a consistent approach to compliance under the guidance of the
+Compliance Work Group. The current version of the document is based on the POWER8™ systems and the POWER9™ systems and
+the Compliance Specifications that had been developed as of July 8, 2019. It is expected that the document be updated
+this year by the Compliance Work Group to include the additional compliance specifications that have been developed
+since 2019.&lt;/p&gt;
+&lt;p&gt;You are welcome to join the Compliance Work Group if you are an OpenPOWER Foundation member and are interested in
+participating in updating and developing Compliance documents.&lt;/p&gt;</description></item><item><title>Memory SIG</title><link>/website-openpower.foundation/pr-preview/pr-99/groups/memory/</link><pubDate>Mon, 15 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/groups/memory/</guid><description/></item></channel></rss>

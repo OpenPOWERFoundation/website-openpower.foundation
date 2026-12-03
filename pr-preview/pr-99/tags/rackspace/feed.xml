@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Rackspace on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/rackspace/</link><description>Recent content in Rackspace on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 14 May 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/rackspace/feed.xml" rel="self" type="application/rss+xml"/><item><title>Barreleye G2 and Zaius Motherboard Samples Showcased at the OpenPOWER Summit</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/barreleye-g2-zaius-motherboard-openpower-summit/</link><pubDate>Mon, 14 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/barreleye-g2-zaius-motherboard-openpower-summit/</guid><description>&lt;p&gt;By Adi Gangidi&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5438&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;267&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/barreleye.jpg"&gt;&lt;img src="images/barreleye-267x300.jpg" alt="Barreleye G2 Accelerator server"&gt;&lt;/a&gt;
+Barreleye G2 Accelerator server[/caption]&lt;/p&gt;
+&lt;p&gt;Rackspace showcased brand new Zaius PVT motherboard samples and Barreleye G2 servers at
+the &lt;a href="https://opfus2018.sched.com/event/E36g/accelerators-development-update-zaius-barreleye-g2"&gt;OpenPOWER Summit&lt;/a&gt;, demonstrating
+industry leading capabilities.&lt;/p&gt;
+&lt;h2 id="collaboration-between-google-and-rackspace"&gt;&lt;strong&gt;Collaboration between Google and Rackspace&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;The Zaius/Barreleye G2 OpenPOWER platform was
+originally &lt;a href="https://blog.rackspace.com/first-look-zaius-server-platform-google-rackspace-collaboration"&gt;announced&lt;/a&gt; at
+the OpenPOWER Summit in 2016 as a collaborative effort between Google and Rackspace. Since then, we have made steady
+progress on the development of this platform. We’ve navigated through engineering validation and test (EVT), design
+validation and test (DVT) and made various optimizations to the design resulting in refined solution.&lt;/p&gt;
+&lt;p&gt;We continue to &lt;a href="https://blog.rackspace.com/zaius-barreleye-g2-server-development-update-2"&gt;qualify&lt;/a&gt; various
+OpenCAPI/NVLink 2.0 adapters and play with frameworks
+(&lt;a href="https://github.com/open-power/snap"&gt;SNAP&lt;/a&gt;/&lt;a href="https://www.ibm.com/us-en/marketplace/deep-learning-platform"&gt;PowerAI&lt;/a&gt;)
+that enable easy adoption of these adapters.&lt;/p&gt;
+&lt;h2 id="zaius-motherboard"&gt;&lt;strong&gt;Zaius motherboard&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Our Zaius motherboard has just entered the production validation and test stage, which reflects our confidence in this
+design and our continued effort to bring OpenCAPI/NVLink 2.0/PCIe Gen4 accelerators to datacenters via this server
+housing IBM Power9 processors.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5439&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/PVT.png"&gt;&lt;img src="images/PVT-1024x651.png" alt="PVT Zaius Motherboard"&gt;&lt;/a&gt;
+PVT Zaius Motherboard[/caption]&lt;/p&gt;
+&lt;h2 id="cpu-gpu-nvlink-20-interposer-board"&gt;&lt;strong&gt;CPU-GPU NVLink 2.0 Interposer Board&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Also at the OpenPOWER Summit, Rackspace displayed our unique, disaggregated implementation of CPU-GPU NVLink 2.0
+interposer board. This board is ideal for artificial intelligence and deep learning applications.&lt;/p&gt;
+&lt;p&gt;Further, when combined with PCIe Gen4, we believe the Interposer Board will provide reference in the server industry for
+solving two bottlenecks:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;The slow CPU-GPU link&lt;/li&gt;
+&lt;li&gt;Slow server-to-server network speed&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Both bottlenecks are commonplace today in PCIe Gen3 servers.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5440&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/SlimSAS.jpg"&gt;&lt;img src="images/SlimSAS-1024x445.jpg" alt="SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card"&gt;&lt;/a&gt;
+SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card[/caption]&lt;/p&gt;
+&lt;p&gt;Conference attendees also saw first-in-industry technology demos from Rackspace, including a demo of the world’s first
+production-ready PCIe Gen4 NVM Express System. You can read about
+&lt;a href="https://openpowerfoundation.org/blogs/openpower-pcie/"&gt;that PCIe Gen4 NVM Express demo&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Rackspace expects to do limited access customer betas later this year, based on Barreleye G2 Accelerator servers.&lt;/p&gt;
+&lt;p&gt;Customers interested in participating, please reach out by emailing
+&lt;a href="mailto:hardware-engineering@lists.rackspace.com"&gt;hardware-engineering@lists.rackspace.com&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>How OpenPOWER Members Created the World’s First Production-ready PCIe Gen4 NVM Express System</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-pcie/</link><pubDate>Wed, 21 Mar 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-pcie/</guid><description>&lt;h2 id="what-is-nvm-express-nvme"&gt;What is NVM Express (NVMe)?&lt;/h2&gt;
+&lt;p&gt;NVMe is a new and increasingly popular protocol for interfacing with Solid State Drives (SSDs) in enterprise,
+data-center and HPC markets. NVMe has a broad eco-system that is capable of running on OpenPOWER systems.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;How it works:&lt;/strong&gt; NVMe uses PCIe to connect the CPU to the SSDs. Eideticom deployed its NVMe-based accelerator, NoLoad™
+product on top of Xilinx’s FPGA technology on a production ready FPGA acceleration card. The acceleration card ran
+inside a production ready OpenPOWER server from Rackspace, thus creating the world’s first PCIe Gen4 NVM Express
+production ready system.&lt;/p&gt;
+&lt;p&gt;IBM’s POWER9 is the first production CPU with PCIe Gen4 IO. Because of this, the data bandwidth is nearly doubled
+compared to the PCIe Gen3.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;“We are excited to incorporate Eideticom’s storage acceleration and PCIe Gen4 technology in our Barreleye G2 server,”
+said Adi Gangidi, system design engineer at Rackspace. “Accelerator IP enablers like Eideticom are helping drive the
+widespread data center adoption of a new and unmatched class of IO.”&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;h2 id="what-openpower-members-collaborated-on-this-project"&gt;What OpenPOWER members collaborated on this project?&lt;/h2&gt;
+&lt;p&gt;Eideticom, IBM, Rackspace and Xilinx worked together to create the world’s first PCI Gen4 NVM Express production ready
+system. This collaboration enabled a new generation of storage performance for the OpenPOWER eco-system based on open
+standards at PCIe Gen4 speeds.&lt;/p&gt;
+&lt;blockquote&gt;
+&lt;p&gt;&lt;em&gt;“The OpenPOWER Foundation has been aggressively adopting PCIe Gen4 because we see the need for faster storage,
+network and compute” said Bryan Talik, President of the OpenPOWER Foundation “OpenPOWER has already demonstrated PCIe
+Gen4 support with IBM, Mellanox, and Xilinx and we are delighted that Eideticom can now offer fast storage and compute
+via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
+&lt;/blockquote&gt;
+&lt;p&gt;Click here for more information on the
+&lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Eideticom-1024x479.png" alt="Rackspace Barreleye G2 server: IBM POWER9 linked over PCIe Gen4 NVMe to an Eideticom NoLoad card with a Xilinx UltraScale&amp;#43; FPGA"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Executive Director Has a History of Tinkering with Technology</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-executive-director-hugh-blemings/</link><pubDate>Tue, 14 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-executive-director-hugh-blemings/</guid><description>&lt;p&gt;Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5108&amp;rdquo; align=&amp;ldquo;alignright&amp;rdquo;
+width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/11/HughBlemings-20170424.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/HughBlemings-20170424-150x150.jpg" alt="Hugh Blemings, Executive Director, OpenPOWER Foundation"&gt;&lt;/a&gt;
+&amp;ldquo;It&amp;rsquo;s fair to say that POWER has been in my blood in one way or another for nearly 20 years.&amp;rdquo; - Hugh Blemings, Executive
+Director, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;It’s fair to say that POWER has been in my blood in one way or another for nearly 20 years.&lt;/p&gt;
+&lt;p&gt;I grew up as pretty much the stereotypical “geek.” When I was eight years old, I took a clock apart, put it back
+together. I was inspired by and never fully recovered from this first experience tinkering with technology.&lt;/p&gt;
+&lt;p&gt;My career has taken a number of twists and turns:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;I began working in electronics and software design for a local electronics firm, which exposed me to various processor
+architectures and gave me a good sense of basic, low-level coding.&lt;/li&gt;
+&lt;li&gt;I got into Linux and began playing with Linux on PowerPC hardware.&lt;/li&gt;
+&lt;li&gt;While at IBM, I managed the OzLabs team that did the upstream Linux kernel port for POWER4 (this group continues doing
+amazing work to this day, including support for each new POWER chip).&lt;/li&gt;
+&lt;li&gt;At Rackspace, I was fortunate to be peripherally involved in the Barrelleye project – the company’s vision for a more
+powerful cloud. I was heartened by the excellent benchmark results we saw with real world workloads.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;I’m excited that the latest development in my career has led me to join the OpenPOWER Foundation as its Executive
+Director. When the foundation was developed, I was inspired to see so many key members come together to support POWER
+technology. These members each play an important role in making this technology as open and widely used as possible –
+all while retaining the architectural superiority.&lt;/p&gt;
+&lt;p&gt;Across the OpenPOWER Foundation membership, there is amazing work being done. From software and hardware to interconnect
+and cloud technologies, I’m constantly inspired by how POWER is being used.&lt;/p&gt;
+&lt;p&gt;As Executive Director of the foundation, I intend to shine a brighter light on this work by our members. I also plan to
+&lt;a href="https://openpowerfoundation.org/blogs/meet-new-openpower-chair/"&gt;make it easier for developers to experience POWER technology&lt;/a&gt;,
+a goal I share with OpenPOWER Foundation’s chairperson Robbie Williamson. By allowing more developers to run their code
+on POWER – perhaps even remotely – the OpenPOWER Foundation will continue to grow.&lt;/p&gt;
+&lt;p&gt;I’m looking forward to meeting and speaking with as many OpenPOWER Foundation members as possible in the coming weeks
+and months. Please find me on &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;LinkedIn&lt;/a&gt; or
+&lt;a href="https://twitter.com/hughhalf"&gt;Twitter&lt;/a&gt;, and don’t hesitate to say hello!&lt;/p&gt;</description></item><item><title>OpenPOWER and Open Compute Open the Data Center</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-open-compute-data-center/</link><pubDate>Wed, 08 Mar 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-open-compute-data-center/</guid><description>&lt;p&gt;&lt;em&gt;By Bryan Talik, President, OpenPOWER Foundation&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/open-compute-summit.jpg" alt="Open Compute Summit 2017"&gt;&lt;/p&gt;
+&lt;p&gt;The old adage “birds of a feather flock together” often proves true, and the members of the OpenPOWER Foundation are a
+testament to that wisdom. In fact, members of the OpenPOWER Foundation are coming together at the
+&lt;a href="http://www.opencompute.org/ocp-u.s.-summit-2017/"&gt;2017 U.S. Open Compute Summit&lt;/a&gt; in Santa Clara, CA on March 8 to
+celebrate openness.&lt;/p&gt;
+&lt;h2 id="living-and-breathing-open-values"&gt;Living and Breathing Open Values&lt;/h2&gt;
+&lt;p&gt;To say that OpenPOWER and its members embrace open collaboration would be an understatement, and at Open Compute Summit
+our members are living by that value.&lt;/p&gt;
+&lt;p&gt;Andy Walsh, &lt;a href="https://www.xilinx.com/"&gt;Xilinx&lt;/a&gt; Director of Strategic Market Development and OpenPOWER Foundation Board
+member explains, “We very much support open standards and the broad innovation they foster. Open Compute and OpenPOWER
+are catalysts in enabling new data center capabilities in computing, storage, and networking.”  &lt;/p&gt;
+&lt;p&gt;“Open standards and communities lead to rapid innovation,” says Adam Smith, CEO of
+&lt;a href="http://www.alpha-data.com/"&gt;Alpha Data&lt;/a&gt;.  “We are proud to support the latest advances of OpenPOWER accelerator
+technology featuring Xilinx FPGAs. Alpha Data’s production-ready FPGA accelerator boards provide leading edge
+development platforms for the highest performance solutions, significantly reducing the development time required to
+accelerate applications using FPGAs.”&lt;/p&gt;
+&lt;p&gt;Some members even see collaboration as they key to satisfying the performance demands that the computing market craves.&lt;/p&gt;
+&lt;p&gt;“The computing industry is at an inflection point between conventional processing and specialized processing,”
+&lt;a href="http://blog.rackspace.com/the-latest-zaius-barreleye-g2-open-compute-openpower-server/"&gt;said Aaron Sullivan, distinguished engineer at Rackspace&lt;/a&gt;.
+“To satisfy this shift in our industry, Rackspace and Google announced an OCP-OpenPOWER server platform last year,
+codenamed Zaius and Barreleye G2. At the OCP Summit, both companies are putting on the first public display of Zaius and
+Barreleye G2, marking a radical step forward for OCP and our industry. This server platform will advance the
+performance, bandwidth and power consumption demands for emerging applications that leverage machine learning, cognitive
+systems, real-time analytics and big data platforms. We look forward to our continued work alongside Google, OpenPOWER,
+OpenCAPI, and other Zaius project members, sharing the benefits with contributors and consumers across the world.”&lt;/p&gt;
+&lt;h2 id="get-hands-on-with-openpower-at-booth-c10"&gt;Get Hands on with OpenPOWER at Booth C10&lt;/h2&gt;
+&lt;p&gt;To showcase all of the great Open Compute Project collaborations our members are designing, developing, and producing
+we’ll have our own booth for the second year in a row! Come join us at booth C10 at the Santa Clara Convention center to
+see the latest demonstrations:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Prototypes of the product
+&lt;a href="https://blog.rackspace.com/first-look-zaius-server-platform-google-rackspace-collaboration"&gt;codenamed Zaius&lt;/a&gt;, the
+Open Compute POWER9server platform designed by Google and Rackspace in collaboration with ODM partner Ingrasys
+Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
+specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
+create a starting point for your own server design.&lt;/li&gt;
+&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification.&lt;/li&gt;
+&lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
+features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
+and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
+&lt;li&gt;Wistron and E4 Computing will showcase their
+&lt;a href="http://cms-en.e4company.com//media/36581/pr_e4ce_wistron_ocpsummit_march8.pdf"&gt;newly announced OCP-form factor POWER8 server&lt;/a&gt;.
+Featuring two POWER8 processors, four NVIDIA Tesla P100 GPUs with the NVLink interconnect, and liquid cooling, the new
+platform represents an ideal OCP-compliant HPC system.&lt;/li&gt;
+&lt;li&gt;In collaboration with many partners – IBM, Xilinx, and Alpha Data will have a line-up of several FPGA adaptors
+designed for POWER8 and POWER9.  Featuring PCIe Gen3 CAPI1.0 for POWER8, PCIe Gen4 CAPI2.0 and 25G/s CAPI3.0 for
+POWER9, these new FPGAs bring acceleration to a whole new level.  OpenPOWER member engineers will be on-hand to
+provide information regarding the CAPI SNAP developer and programming framework as well as OpenCAPI.&lt;/li&gt;
+&lt;li&gt;IBM will showcase their work performed at
+&lt;a href="https://code.facebook.com/posts/1155412364497262/facebook-opens-lab-to-others-to-validate-infrastructure-software/"&gt;Facebook&amp;rsquo;s Disaggregate Lab&lt;/a&gt;
+— where they tested Leopard and Knox with IBM&amp;rsquo;s Spectrum Scale software. This demonstrates the flexibility of using
+high performance open hardware with software-defined storage.&lt;/li&gt;
+&lt;li&gt;Additionally, IBM has previously tested POWER8-based OCP and OpenPOWER Barreleye servers with IBM&amp;rsquo;s Spectrum Scale
+software, a full-featured global parallel file system with roots in High Performance Computing and now widely adopted
+in commercial enterprises across all industries for data management at petabyte scale. This work will also be shown at
+our booth.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It is very exciting to see how the ecosystem is coming together to revolutionize the datacenter, and Open Compute Summit
+is a great opportunity to network and build collaborative relationships with other open-minded organizations.&lt;/p&gt;
+&lt;p&gt;Hope to see you at the Summit and booth C10!&lt;/p&gt;</description></item><item><title>Rackspace, OpenPOWER &amp; Open Compute: Full Speed Ahead with Barreleye</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-open-compute-rackspace-barreleye/</link><pubDate>Tue, 06 Oct 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-open-compute-rackspace-barreleye/</guid><description>&lt;p&gt;&lt;em&gt;By Aaron Sullivan, Senior Director and Distinguished Engineer, Rackspace&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;In an open community, with great partners, it’s amazing how fast things get
+done.&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/barreleye-fish.jpg" alt="barreleye fish"&gt;&lt;/p&gt;
+&lt;p&gt;At the end of 2014, Rackspace announced its affiliation with &lt;a href="https://openpowerfoundation.org"&gt;OpenPOWER&lt;/a&gt;. At that time,
+we shared our intention to build an OpenPOWER server that cut across four major open source community initiatives
+(OpenStack, Open Compute, OpenPOWER, and, of course, Linux).&lt;/p&gt;
+&lt;p&gt;This past spring, at the Open Compute and OpenPOWER annual summits, Rackspace offered up our vision for a more powerful
+cloud, and shared our “Barreleye” server concept design. (We chose to name it after the barreleye fish because as you
+can see from the photo above, the fish &lt;a href="https://en.wikipedia.org/wiki/Barreleye"&gt;has a transparent head&lt;/a&gt;. Get it? It’s
+open!)&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2039&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Barreleye_26-1024x754.jpg" alt="Barreleye_26"&gt;
+Alpha release of Barreleye server package; lid removed, drive tray extended.[/caption]&lt;/p&gt;
+&lt;p&gt;Since then, we’ve worked closely with our partners — &lt;a href="http://www.avagotech.com"&gt;Avago&lt;/a&gt;, &lt;a href="http://www.ibm.com"&gt;IBM&lt;/a&gt;,
+&lt;a href="http://www.mellanox.com"&gt;Mellanox&lt;/a&gt;, &lt;a href="http://pmcs.com"&gt;PMC&lt;/a&gt;, &lt;a href="http://www.samsung.com"&gt;Samsung&lt;/a&gt; — to make that concept a
+reality. The first Barreleye servers came online in July, in China. In August, we shipped engineering samples to our San
+Antonio lab and to our development partners.&lt;/p&gt;
+&lt;p&gt;Two weeks ago, we showed Barreleye off in its first public forum: a Rackspace-hosted Open Compute engineering workshop.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2041&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/OCP-Workshop-1024x768.jpeg" alt="OCP Workshop"&gt;
+Attendees at last month’s engineering workshop check out the Barreleye, the world’s first Open Compute server with an
+OpenPOWER chip.[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2042&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Barreleye_08-1024x683.jpg" alt="Barreleye_08"&gt; L to
+R, bottom and top views of “Turismo” 10-core/80 hardware thread OpenPOWER processor.[/caption]&lt;/p&gt;
+&lt;p&gt;Our next batch of samples will arrive in November, with more systems going to more partners shortly thereafter. We hope
+to submit a draft of Barreleye’s Open Compute specification before year-end, and aim to put Barreleye in our datacenters
+for OpenStack services early next year. Check out some close-ups, below:&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2050&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Barreleye_07-1024x683.jpg" alt="Barreleye_07"&gt;
+Barreleye portable “lunchbox” power supply; enables benchtop testing for those without an open rack.[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2047&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Barreleye_03-1024x683.jpg" alt="Barreleye_03"&gt;
+Barreleye hot-swappable drive tray with 15 SSDs installed.[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2044&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;625&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/Barreleye_10-879x1024.jpg" alt="Barreleye_10"&gt;
+Alpha release of Barreleye motherboard (top) and customizable IO board (bottom).[/caption]&lt;/p&gt;
+&lt;p&gt;Barreleye has the capacity for phenomenal virtual machine, container, and bare metal compute services. Further out on
+the horizon, we’re looking forward to Barreleye’s successor on the next generation of OpenPOWER chips, and
+CAPI-optimized services.&lt;/p&gt;
+&lt;p&gt;Speaking of CAPI, the &lt;a href="https://openpowerfoundation.org/"&gt;OpenPOWER Foundation&lt;/a&gt; blog is running a series on CAPI,
+which enables solution architects to improve system-level performance. IBM’s Sumit Gupta writes
+about &lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;accelerating business applications with CAPI&lt;/a&gt;,
+while Brad Brech weighs in on the benefits of
+&lt;a href="https://openpowerfoundation.org/blogs/capi-and-flash-for-larger-faster-nosql-and-analytics/"&gt;using CAPI with Flash&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;It’s been an incredible journey thus far. Here are some observations we’ve made along the way:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Turns out bugs in open source firmware — even complicated bugs that span many elements — tend to get fixed much
+faster. The code and functions are not hidden, meaning everyone can get involved.&lt;/li&gt;
+&lt;li&gt;BIOS features. Once you’ve worked with &lt;a href="https://github.com/open-power/"&gt;OpenPOWER’s BIOS&lt;/a&gt;, you’ll want it on every
+server.&lt;/li&gt;
+&lt;li&gt;Even in its first year, &lt;a href="https://github.com/facebook/openbmc"&gt;OpenBMC&lt;/a&gt; is showing great potential. Are you in DevOps?
+Want more control? You’ll get it with OpenBMC. Keep an eye on it.&lt;/li&gt;
+&lt;li&gt;Linux distribution, device driver and adapter firmware support continue to expand. At this rate, it will not be long
+before mainstream server adapter products are as easy to plug into OpenPOWER as any other server.&lt;/li&gt;
+&lt;li&gt;People are skeptical until they see it, touch it, log into it. Once they do, they’re pretty excited with Barreleye’s
+very impressive specs, including:
+&lt;ul&gt;
+&lt;li&gt;The memory bandwidth — around 200 GiB/sec&lt;/li&gt;
+&lt;li&gt;The clock speed — 3.1 – 3.7 GHz, turbo between 3.6 – 4.1&lt;/li&gt;
+&lt;li&gt;The cache — more than 200 MiB&lt;/li&gt;
+&lt;li&gt;The CPU threads — 128 – 192, utilities like “top” and “nmon” show a CPU for every thread. Even on large displays,
+they run right off the edge of the screen.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;When we announced
+&lt;a href="http://blog.rackspace.com/openpower-opening-the-stack-all-the-way-down/"&gt;our participation in OpenPOWER&lt;/a&gt; last year, we
+said, “We want our systems open, all the way down. This is a big step in that direction.”&lt;/p&gt;
+&lt;p&gt;Many big steps already taken. More big steps to go. All towards a more open future. We get there faster, together.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/images/sullivan_aaron_03-150x150.jpg" alt="sullivan_aaron_03"&gt;About Aaron Sullivan&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Aaron Sullivan is a Senior Director and Distinguished Engineer at Rackspace, focused on infrastructure strategy.&lt;/p&gt;
+&lt;p&gt;Aaron joined Rackspace&amp;rsquo;s Product Development organization in late 2008, in an engineering role, focused on servers,
+storage, and operating systems. He moved to Rackspace’s Supply Chain/Business Operations organization in 2010, mostly
+focused on next generation storage and datacenters. He became a Principal Engineer during 2011 and a Director in 2012,
+supporting a variety of initiatives, including the development and launch of Rackspace’s first Open Compute platforms.
+He recently advanced to the role of Senior Director and Distinguished Engineer. These days, he spends most of his time
+working on next generation server technology, designing infrastructure for Rackspace’s Product and Practice Areas, and
+supporting the growth and capabilities of Rackspace’s Global Infrastructure Engineering team. He also frequently
+represents Rackspace as a public speaker, writer, and commentator.&lt;/p&gt;
+&lt;p&gt;He was involved with Open Compute since its start at Rackspace. He became formally involved in late 2012. He is
+Rackspace’s lead for OCP initiatives and platform designs. Aaron is serving his second term as an OCP Incubation
+Committee member, and sponsors the Certification &amp;amp; Interoperability (C&amp;amp;I) project workgroup. He supported the C&amp;amp;I
+workgroup as they built and submitted their first test specifications. He has also spent some time working with the OCP
+Foundation on licensing and other strategic initiatives.&lt;/p&gt;
+&lt;p&gt;Aaron previously spent time at GE, SBC, and AT&amp;amp;T. Over the last 17 years, he’s touched more technology than he cares to
+talk about. When he’s not working, he enjoys reading science and history, spending time with his wife and children, and
+a little solitude.&lt;/p&gt;</description></item></channel></rss>

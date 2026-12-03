@@ -1,0 +1,6 @@
+dn: cn=shanghaihongpuinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaihongpuinformationtechnology
+description: Shanghai Hongpu Information Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

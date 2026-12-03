@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Accelerator on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/accelerator/</link><description>Recent content in Accelerator on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 05 Nov 2018 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/accelerator/feed.xml" rel="self" type="application/rss+xml"/><item><title>Advanced Accelerator Adapter 25Gbps I/O Compliance Specification</title><link>/website-openpower.foundation/pr-preview/pr-99/compliance/advancedacceleratoradapter/</link><pubDate>Mon, 05 Nov 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/compliance/advancedacceleratoradapter/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Advanced Accelerator Adapter Compliance 25Gbps I/O Test Harness and Test Suite
+specification is to provide the test suite requirements to demonstrate OpenPOWER Advanced Accelerator Adapter 25G I/O
+compliance for POWER9™ systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the following specification : OpenPOWER Advanced Accelerator Adapter
+Electro-Mechanical Specification which describes electro-mechanical specification for advanced accelerator adapters
+within the OpenPOWER ecosystem supported by IBM POWER9.&lt;/p&gt;
+&lt;p&gt;There are two accelerator approaches for the 25Gbit/sec interface and the compliance for each approach is defined in
+this document. The first approach is a Mezzanine Adapter Card which is attached to the system planar via two connectors.
+The Mezzanine Adapter Card for OpenPOWER systems based on the POWER9 processor attaches to the 25Gbit/sec interface
+native to the POWER9 and plugs into the mezzanine card connectors.&lt;/p&gt;
+&lt;p&gt;The second approach is a Cabled Interface Extension to an adapter card. It uses a PCIe card as an example but the cabled
+extension does not require the adapter card be PCIe. POWER9 platforms support the optional cabling of the 25Gbit/sec
+Advanced Accelerator Interface to the advanced accelerator adapter in a riser card plugged into a PCIe slot in the same
+system. In addition, the adapter could be located in different drawer of the rack.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
+questions, etc. can be submitted to the public mailing list for this document at
+&lt;a href="mailto:openpower-25gio-thts@mailinglist.openpowerfoundation.org"&gt;openpower-25gio-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Advanced Accelerator Adapter Electro-Mechanical Specification</title><link>/website-openpower.foundation/pr-preview/pr-99/specifications/advancedacceleratoradapter/</link><pubDate>Wed, 17 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/specifications/advancedacceleratoradapter/</guid><description>&lt;p&gt;The Advanced Accelerator Adapter Electro-Mechanical Specification defines an electro-mechanical specification for
+advanced accelerator adapters within the OpenPOWER eco-system supported by IBM® POWER9™. POWER9 modules present a 25Gbps
+interface organized into groups of 8 bit-lanes. Innovation within the community is encouraged for systems that support
+accelerated computing and the accelerator adapters needed to make heterogeneous / accelerated computing solutions
+available to the market.&lt;/p&gt;
+&lt;p&gt;This specification defines two accelerator approaches. The first approach is a mezzanine card attached to the system
+planar via two connectors. This approach is defined in Part I: Mezzanine Adapter Card.&lt;/p&gt;
+&lt;p&gt;The second approach is via cable and is defined in Cabled Interface Extension. While the accelerator card form factor is
+not defined in this specification Part II : Cabled Interface Extension assumes a PCIe® card for illustration.&lt;/p&gt;
+&lt;p&gt;The electrical characteristics of the 25Gbps channel are defined in Part III: 25 Gbit/sec Electrical Channel.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Workgroup Specification work product owned by the 25G IO Interoperability Workgroup
+and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+It was created using the Document Development Guide version 1.1.0. Comments, questions, etc. can be submitted to the
+public mailing list for this document at &lt;a href="mailto:25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org"&gt;25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>PSL / AFU Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-99/specifications/pslafuinterface/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/specifications/pslafuinterface/</guid><description>&lt;p&gt;A CAPI based accelerator interfaces to the POWER system through a logic unit called the Power Service Layer (PSL). The
+Accelerator Function Unit (AFU) contains the logic that implements the unique acceleration function.&lt;/p&gt;
+&lt;p&gt;The POWER Service Layer to Accelerator Functional Unit (PSL / AFU) interface communicates to the acceleration logic
+running on the FPGA. Through this interface, the PSL offers services to the AFU. The services offered are cache-line
+oriented and allow the AFU to make buffering versus throughput trade-offs.&lt;/p&gt;
+&lt;p&gt;The interface to the AFU is composed of six independent interfaces :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AFU Command Interface is the interface through which the AFU sends service requests to the PSL.&lt;/li&gt;
+&lt;li&gt;AFU Buffer Interface is the interface through which the PSL moves data to and from the AFU.&lt;/li&gt;
+&lt;li&gt;PSL Response Interface is the interface through which the PSL reports status about service requests.&lt;/li&gt;
+&lt;li&gt;AFU MMIO Interface is the interface through which software reads and writes can access registers within the AFU.&lt;/li&gt;
+&lt;li&gt;AFU Control Interface allows the PSL job management functions to control the state of the AFU.&lt;/li&gt;
+&lt;li&gt;AFU DMA Interface allows the AFU to send native PCIe Writes and Reads and to receive Read Completion data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together these interfaces allow software to control the AFU state and allow the AFU to access data in the system.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Accelerator Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. It was
+created using the Master Template Guide version 1.0.0. Comments, questions, etc. can be submitted to the public mailing
+list for this document at &lt;a href="mailto:aclwg-afu_psl@mailinglist.openpowerfoundation.org"&gt;aclwg-afu_psl@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

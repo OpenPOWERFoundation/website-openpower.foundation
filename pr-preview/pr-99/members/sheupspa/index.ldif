@@ -1,0 +1,6 @@
+dn: cn=sheupspa,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: sheupspa
+description: SME Up Spa
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Acceleratorfunctionalunit on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/acceleratorfunctionalunit/</link><description>Recent content in Acceleratorfunctionalunit on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 15 Mar 2016 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/acceleratorfunctionalunit/feed.xml" rel="self" type="application/rss+xml"/><item><title>PSL / AFU Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-99/specifications/pslafuinterface/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/specifications/pslafuinterface/</guid><description>&lt;p&gt;A CAPI based accelerator interfaces to the POWER system through a logic unit called the Power Service Layer (PSL). The
+Accelerator Function Unit (AFU) contains the logic that implements the unique acceleration function.&lt;/p&gt;
+&lt;p&gt;The POWER Service Layer to Accelerator Functional Unit (PSL / AFU) interface communicates to the acceleration logic
+running on the FPGA. Through this interface, the PSL offers services to the AFU. The services offered are cache-line
+oriented and allow the AFU to make buffering versus throughput trade-offs.&lt;/p&gt;
+&lt;p&gt;The interface to the AFU is composed of six independent interfaces :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AFU Command Interface is the interface through which the AFU sends service requests to the PSL.&lt;/li&gt;
+&lt;li&gt;AFU Buffer Interface is the interface through which the PSL moves data to and from the AFU.&lt;/li&gt;
+&lt;li&gt;PSL Response Interface is the interface through which the PSL reports status about service requests.&lt;/li&gt;
+&lt;li&gt;AFU MMIO Interface is the interface through which software reads and writes can access registers within the AFU.&lt;/li&gt;
+&lt;li&gt;AFU Control Interface allows the PSL job management functions to control the state of the AFU.&lt;/li&gt;
+&lt;li&gt;AFU DMA Interface allows the AFU to send native PCIe Writes and Reads and to receive Read Completion data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together these interfaces allow software to control the AFU state and allow the AFU to access data in the system.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Accelerator Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. It was
+created using the Master Template Guide version 1.0.0. Comments, questions, etc. can be submitted to the public mailing
+list for this document at &lt;a href="mailto:aclwg-afu_psl@mailinglist.openpowerfoundation.org"&gt;aclwg-afu_psl@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

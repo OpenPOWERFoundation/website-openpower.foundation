@@ -1,0 +1,6 @@
+dn: cn=robertgendron,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: robertgendron
+description: Robert Gendron
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

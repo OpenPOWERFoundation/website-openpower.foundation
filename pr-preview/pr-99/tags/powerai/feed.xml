@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Powerai on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/powerai/</link><description>Recent content in Powerai on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 15 Sep 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/powerai/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Introduces IBM Hardware and Software Contributions at OpenPOWER Summit 2020</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</link><pubDate>Tue, 15 Sep 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/</guid><description>&lt;p&gt;Today at &lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;OpenPOWER Summit 2020&lt;/a&gt;, OpenPOWER
+Foundation announced two key technologies contributed by IBM to the open source community.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;A2O POWER processor core, an out-of-order follow-up to the A2I core, and associated FPGA environment&lt;/li&gt;
+&lt;li&gt;Open Cognitive Environment (Open-CE), based on IBM’s PowerAI to enable improved consumability of AI and deep learning
+frameworks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The contributions follow the open sourcing of the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;POWER ISA and associated reference designs in August 2019&lt;/a&gt;
+and the
+&lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I POWER processor core in June 2020&lt;/a&gt;.
+They represent IBM’s continued commitment to fostering innovation around the POWER architecture from the OpenPOWER
+ecosystem.&lt;/p&gt;
+&lt;h2 id="a2o-open-sourced-for-enhanced-single-thread-performance"&gt;A2O open sourced for enhanced single-thread performance&lt;/h2&gt;
+&lt;p&gt;The A2O core is an out-of-order, multi-threaded, 64-bit POWER ISA core that was developed as a processor for
+customization and embedded use in system-on-chip (SoC) devices. It’s most suitable for single thread performance
+optimization. A follow-up to its parent high-streaming throughput A2I predecessor, it maintains the same modular design
+approach and fabric structure. The Auxiliary Execution Unit (AXU) is tightly-coupled to the core, enabling many
+possibilities for special-purpose designs for new markets tackling the challenges of modern workloads.&lt;/p&gt;
+&lt;p&gt;Speaking of the A2O at OpenPOWER Summit 2020, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;,
+President of the OpenPOWER Foundation and Director of POWER Open Hardware Business Development at IBM, said, “I’m
+excited to announce the opening of the out-of-order A2O core design. A2O provides enhanced single-thread performance and
+is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
+Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt="A2O POWER processor core design"&gt;&lt;/p&gt;
+&lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
+&lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
+designed to make foundational AI and deep learning frameworks, libraries and tools like TensorFlow and PyTorch more
+accessible. Open-CE is a source-to-image project that provides a pre-integrated, multi-architectural set of recipes,
+build scripts, predefined kubernetes-native continuous integration pipeline code and cutting edge models for building a
+complete environment of packages and container images for AI development.&lt;/p&gt;
+&lt;p&gt;OpenPOWER member Oregon State University (OSU) also announced an intent to build and offer community binaries related to
+each tagged release of Open-CE in an effort to grow participation in the project and in the open source AI community as
+a whole. Community binaries will be offered through an easily consumable conda channel for multiple architectures,
+including powerpc little endian, both with and without NVIDIA CUDA support.&lt;/p&gt;
+&lt;p&gt;OSU has a longstanding commitment to support open source software. At the &lt;a href="https://osuosl.org/"&gt;OSU Open Source Lab&lt;/a&gt;,
+for example, researchers develop AI-based tools to answer scientific questions and challenges. Many of the research
+groups leverage multiple architectures to complete their work, and multi-architecture tools like PowerAI allow them to
+focus on research rather than software. Open sourcing this resource will make it more accessible and enable it to move
+at the pace of the research community which is critical to its continued success.&lt;/p&gt;
+&lt;p&gt;“We leverage PowerAI for all of our main AI tools across different architectures. These packages are optimized to take
+advantage of architecture-specific capabilities other generalized package sets cannot provide,” said
+&lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;, Assistant Director for Biocomputing
+at the Center for Genome Research and Biocomputing at Oregon State University. “We see a huge benefit in making this a
+community-managed resource under the new name Open-CE.”&lt;/p&gt;
+&lt;p&gt;Open-CE is available on GitHub at:
+&lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__github.com_open-2Dce&amp;amp;d=DwMFaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=5jc3gglf8uSAp74sMS-Yqw&amp;amp;m=KJweb9zWnaGInS4oMj5-BfBtCTXIPVv2-SrMcjpr60E&amp;amp;s=QPdWYqu8f2Rk52JUfMsJHycpMUbHAe2OMg4n7IfDeqc&amp;amp;e="&gt;https://github.com/open-ce&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="allan-cantle-shares-the-omi-advantage-as-new-opencapi-technical-director"&gt;Allan Cantle Shares the OMI Advantage as New OpenCAPI Technical Director&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/allan-cantle-666405/"&gt;Allan Cantle&lt;/a&gt;, CEO of Nallasway and recently appointed Technical
+Director and Board Advisor of &lt;a href="https://opencapi.org/"&gt;OpenCAPI Consortium&lt;/a&gt; also spoke at OpenPOWER Summit 2020. Cantle
+previously held positions as CTO of the ISI group within Molex and CEO and Founder of Nallatech. He also has experience
+with OpenPOWER Foundation as a member of the Board of Directors and Chair of the OpenPOWER Accelerator workgroup from
+2016 - 2018.&lt;/p&gt;
+&lt;p&gt;“OpenCAPI is a clear leader with its ultra low latency implementation together with the complimentary Open Memory
+Interface (OMI),” said Cantle during his keynote at OpenPOWER Summit 2020. “OMI provides best in class memory bandwidth,
+together with depth, at the lowest possible cost when compared directly with native DDR4 DIMM and HBM Memories.&amp;quot;&lt;/p&gt;
+&lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
+116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
+OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt="The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency"&gt;&lt;/p&gt;
+&lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
+architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
+contributions, as well as other developments in the OpenPOWER ecosystem,
+&lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI is the most buzz-worthy technology today,
+with &lt;a href="https://www.techworld.com/picture-gallery/tech-innovation/weirdest-uses-of-ai-strange-uses-of-ai-3677707/"&gt;applications ranging&lt;/a&gt; from
+creating TV news anchors to creating new perfumes. At IBM, we have been focused on this topic for a long time. In 1959,
+we &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/ibm700series/impacts/"&gt;demonstrated a computer winning at checkers&lt;/a&gt;,
+which was a milestone in AI. The company then
+built &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/deepblue/"&gt;Deep Blue&lt;/a&gt; in 1997, a machine that beat the world
+chess champion. More recently, IBM released &lt;a href="https://www.ibm.com/watson"&gt;Watson&lt;/a&gt; - you may have heard of it
+playing &lt;a href="https://www.youtube.com/watch?v=P18EdAKuC1U"&gt;Jeopardy&lt;/a&gt; or &lt;a href="https://www.ibm.com/watson-advertising/news/introducing-the-new-weather-channel-app"&gt;powering The Weather App&lt;/a&gt;.
+IBM continues to push the boundaries of AI
+with &lt;a href="https://www.research.ibm.com/artificial-intelligence/project-debater/"&gt;Project Debater&lt;/a&gt;, which is the first AI
+system that can debate with humans on complex topics.&lt;/p&gt;
+&lt;p&gt;In fact, after seeing the Watson Grand Challenge in 2011, Google expressed interest in using POWER for their own
+projects,
+and &lt;a href="https://www-03.ibm.com/press/us/en/pressrelease/41684.wss"&gt;the OpenPOWER Foundation was born&lt;/a&gt;. &lt;a href="https://openpowerfoundation.org/"&gt;The Foundation&lt;/a&gt; is
+built around principles of partnership and collaboration, and enables individuals and companies alike to leverage POWER
+technology for their applications.&lt;/p&gt;
+&lt;p&gt;One of our key goals at IBM is to lower the bar of entry to deploying AI. And as the CTO of IBM Power Systems for the UK
+and Ireland, I’ve witnessed the impact that POWER can have on ecosystems. A few years ago, I decided to try to deploy an
+AI application on POWER myself. I took inspiration from an OpenPOWER Foundation blog
+post, &lt;a href="https://openpowerfoundation.org/deep-learning-goes-to-the-dogs/"&gt;Deep Learning Goes to the Dogs&lt;/a&gt;, and decided to
+recreate their model to classify different dog breeds on my own IBM Power Systems server.&lt;/p&gt;
+&lt;p&gt;I began by using the Stanford Dogs data set, which contains images of 120 breeds of dogs from around the world, and IBM
+Watson Machine Learning Community Edition (IBM WML CE, formerly known as PowerAI). IBM WML CE was created to simplify
+the aggregation of hundreds of open source packages necessary to build a single deep learning framework. I used it to
+make my dog classification work.&lt;/p&gt;
+&lt;p&gt;The only problem was that it didn’t work in &lt;strong&gt;all cases&lt;/strong&gt;. While my model was good enough to identify dogs in photos
+that I took of my children at Crufts, it kept tripping up on classifying dachshunds, a favourite of my daughter :&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQGzuDG7BBC4bA/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=V6S5ToENlBXAG9ptru4masv27EHdOIKPslIFd_x3HXU" alt="The model didn’t know how to classify dachshunds, before Elizabeth fixed it!"&gt;&lt;/p&gt;
+&lt;p&gt;The problem here is that the dachshund was not included in the original 120-breed data set. My model didn’t know what a
+dachshund was. In order for it to recognise a dachshund, I needed to upload and label dozens of photos of dachshunds,
+usually in a specific format, which is a lot of work.&lt;/p&gt;
+&lt;p&gt;Enter my daughter Elizabeth.&lt;/p&gt;
+&lt;p&gt;Elizabeth is a big fan of dogs, and was happy to lend her expertise for the benefit of my project.&lt;/p&gt;
+&lt;p&gt;PowerAI Vision makes it easy for someone like my daughter, a subject matter expert, to come in and do this work, instead
+of requiring it be done by a data scientist. It’s the key to democratising artificial intelligence.&lt;/p&gt;
+&lt;p&gt;My daughter channelled her passion for and knowledge of dogs and whipped my model into shape in no time.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQHncaW380qn5g/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=j96X3kOiprgqaKhWFPia7IIgQYJ3vunxHa251roE7W8" alt="After my daughter trained the model to recognize dachshunds, using PowerAI Vision."&gt;&lt;/p&gt;
+&lt;p&gt;“Okay, David,” you might be thinking. “Dogs are a fun topic, but let’s get serious. Why is classifying dachshunds so
+important to you?”&lt;/p&gt;
+&lt;p&gt;Well, the truth is that through the OpenPOWER Foundation and tools like PowerAI, artificial intelligence models can be
+built for any number of applications.&lt;/p&gt;
+&lt;p&gt;In fact, this &lt;strong&gt;exact same&lt;/strong&gt; technology is being used in the UK to detect cancers. Predicting which patients with stage
+II colorectal cancer will suffer a recurrence after surgery is difficult. However, many are routinely prescribed
+chemotherapy, even though it may cause severe side effects. In some patients these can be
+fatal. &lt;a href="https://oxfordbio.com/"&gt;Oxford Cancer Biomarkers&lt;/a&gt; (OCB) was established in 2012 to discover and develop
+biomarkers (a quantifiable biological parameter that provides insight into a patient’s clinical state) to advance
+personalized medicine within oncology, focusing on colorectal cancer and its treatments. On a personal note, my father
+was successfully treated for this cancer. OCB &lt;a href="https://meridianit.co.uk/ocb-case-study/"&gt;partnered&lt;/a&gt; with IBM and the IBM
+Business Partner Meridian to apply PowerAI Vision (using Power Systems AC922 servers, which pair POWER9 CPUs and NVIDIA
+Tesla V100 with NVLink GPUs) to identify novel diagnostic biomarkers in tumor microenvironments, with the potential to
+enhance early diagnosis and treatment decisions.&lt;/p&gt;
+&lt;p&gt;My daughter can use her expertise to help classify dog breeds - and now there’s no limit to how you can use your own
+expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>Exploring the Fundamentals of OpenPOWER, POWER9 and PowerAI at the University of Reims</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/exploring-the-fundamentals-of-openpower-power9-and-powerai-at-the-university-of-reims/</link><pubDate>Tue, 25 Jun 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/exploring-the-fundamentals-of-openpower-power9-and-powerai-at-the-university-of-reims/</guid><description>&lt;p&gt;By Professor Michaël Krajecki, Université de Reims Champagne-Ardenne&lt;/p&gt;
+&lt;p&gt;Last month, the University of Reims hosted a workshop introducing the fundamentals of the OpenPOWER Foundation, POWER9
+and PowerAI. Students and faculty from the University were joined by experts from
+&lt;a href="https://www.ibm.com/it-infrastructure/power"&gt;IBM POWER Systems&lt;/a&gt;,
+&lt;a href="https://www.avnet.com/wps/portal/ebv/"&gt;EBV Elektronik&lt;/a&gt; and the &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt;
+for a great session!&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Reims.png" alt="OpenPOWER, POWER9 and PowerAI workshop at the University of Reims"&gt;&lt;/p&gt;
+&lt;p&gt;Multiple topics relating to POWER9, deep learning and PowerAI were discussed.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/thibaud-besson-3476b42b"&gt;Thibaud Besson&lt;/a&gt;, IBM Power Systems: &lt;strong&gt;Fundamentals of OpenPOWER
+Foundation, POWER9 and PowerAI&lt;/strong&gt;: Besson discussed why POWER9 is the most state-of-the-art computing architecture
+developed with AI workloads in mind. He also showcased PowerAI, the software side of the solution, explaining its
+ease of use and straightforward installation that reduces time to market for implementors.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/franck-maul-76bba74"&gt;Franck Maul&lt;/a&gt;, EBV Elektronik: &lt;strong&gt;On Xilinx Offerings&lt;/strong&gt;: Maul
+presented Xilinx products that are going to revolutionize the AI market in the near future, explaining why Xilinx’s
+offering is the best fit for customers in the current market. He also showed off Xilinx FPGAs, emphasizing their
+perfect fit with IBM AC922 servers.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.linkedin.com/in/guillaume-houzeaux-0079b02/?originalSubdomain=es"&gt;Dr. Guillaume Houzeauk&lt;/a&gt;, The
+Barcelona Supercomputing Center: &lt;strong&gt;How Fluid Dynamics Can Be Implemented on POWER9 and AC922 Servers&lt;/strong&gt;: In one of
+the day’s more technical sessions, BSC examined how a major Spanish car manufacturer has implemented Fluid Dynamics
+in a cluster of AC922 servers to improve automotive design and to reduce product cost and cycle time.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;Ander Ochoa Gilo, IBM: &lt;strong&gt;Distributed Deep Learning and Large Model Support&lt;/strong&gt;: Ochoa Gilo dove into the benefits of
+deep learning, showing not only how we can overcommit the memory of the GPUs both in Caffe and Tensorflow, but also
+how to implement it. Using live examples, Ochoa Gilo explained how deep learning is accelerated through AC922
+servers, allowing users to select images with up to 10x more resolution vs x86 alternatives.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;He also demonstrated another useful feature of PowerAI, distributed deep learning, which allows a model to be trained on
+two servers using RDMA connectivity between the memory of the AC922 servers, reducing training time. Finally, Ochoa Gilo
+showcased the SnapML framework, which allows non-deep learning models to be accelerated by the GPUs, reducing the
+training time by 4X. He ran live examples that demonstrated its effectiveness right out of the box – some researchers in
+the room were so impressed by the framework that they implemented it in their clusters before the demonstration ended!&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://fr.linkedin.com/in/thibaud-besson-3476b42b"&gt;Thibaud Besson&lt;/a&gt;, IBM POWER Systems: &lt;strong&gt;PowerAI Vision, CAPI and
+OpenCAPI Interface to FPGA on POWER&lt;/strong&gt;: Thibaud Besson returned to explain why PowerAI Vision is a fundamental
+solution for companies that cannot afford to hire the world’s best data scientists. In a live example, he created a
+dataset from scratch, ran a training and then put it into production. The dataset was able to be monetized in
+minutes, offering the usefulness of the model to any software that can make an API REST call.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To wrap up, Besson explained the usefulness of being an open architecture, diving into CAPI and OpenCAPI and the
+benefits of using it in I/O intensive workloads.&lt;/p&gt;
+&lt;p&gt;AI is a key topic of interest for the University of Reims and its partners as further projects out of the University
+explore AI in agriculture and viticulture. As such, participants learned more about OpenPOWER and AI, and speakers in
+return were able to better understand the needs of our local researchers. All in all, the workshop was well-received and
+highly engaging. Thank you to everyone who participated!&lt;/p&gt;</description></item></channel></rss>

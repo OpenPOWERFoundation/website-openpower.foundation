@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Artificial-Intelligence on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/artificial-intelligence/</link><description>Recent content in Artificial-Intelligence on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 13 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/artificial-intelligence/feed.xml" rel="self" type="application/rss+xml"/><item><title>Open Cognitive Environment (Open-CE) - A valuable tool for AI researchers</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/open-cognitive-environment-open-ce-a-valuable-tool-for-ai-researchers/</link><pubDate>Tue, 13 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/open-cognitive-environment-open-ce-a-valuable-tool-for-ai-researchers/</guid><description>&lt;p&gt;&lt;em&gt;&lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;,  Assistant director for
+biocomputing, Oregon State University - Center for Genome Research and Biocomputing&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The world has been changed by the usage of artificial intelligence (AI) to quickly understand data as it relates to our
+environments. These AI workloads are enabled by machine learning (ML) and deep learning (DL) frameworks allowing insight
+into how information can be learned by computers to find solutions and answer questions.&lt;/p&gt;
+&lt;p&gt;Many times, these ML/DL frameworks, such as TensorFlow can be very difficult to install with GPU capability for
+individual users and system administrators. Because technologies such as general purpose GPU (GPGPU) require these
+frameworks to be compiled correctly to enable the hardware not having easy access to pre-compiled versions limits the
+use of these technologies. Computational researchers are constantly fighting the need to use new tools and enable them
+versus using the tools to answer scientific questions.&lt;/p&gt;
+&lt;p&gt;Most researchers would rather spend time answering questions over installing or updating software packages that enable
+the hardware they use. We found that if research groups are enabled to manage these tools with little impact to their
+time or effort they are more likely to use them.&lt;/p&gt;
+&lt;p&gt;Recently, Open Cognitive Environment (Open-CE) was established as a new community-driven set of ML/DL tools, enabling
+some of the best hardware with low-activation energy for users. Open-CE was built using IBM Watson Machine Learning
+Community Edition (WML CE) and OpenPOWER. This new version has a similar set of tools but can now be controlled and
+managed by the community that uses and needs the resource. It might include developers who want full control of all the
+versions of the tools and users who want just compiled binaries.&lt;/p&gt;
+&lt;p&gt;The Open-CE community is working to provide both. The main Open-CE GitHub page
+(&lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__github.com_open-2Dce&amp;amp;d=DwQGaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=KY5tQXPrNPSAVrQ7uWWl45bQdYBqAOAEJsYQUaNVkFE&amp;amp;m=tFfM7Mfny39y2iyNqL7UXhvIof2Toii0S3FssQF4l8A&amp;amp;s=XvTyRMwUZFVMtqNNuXgtdL3jPEPrcSY4hA-rBkmmIZc&amp;amp;e="&gt;https://github.com/open-ce&lt;/a&gt;)
+focusses on providing feedstock to developers, and groups, such as Open Source Lab (OSL). The Center for Genome Research
+and Biocomputing (CGRB) at the Oregon State University  provides precompiled Conda packages
+(&lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__osuosl.org_services_powerdev_opence&amp;amp;d=DwQGaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=KY5tQXPrNPSAVrQ7uWWl45bQdYBqAOAEJsYQUaNVkFE&amp;amp;m=tFfM7Mfny39y2iyNqL7UXhvIof2Toii0S3FssQF4l8A&amp;amp;s=SMOHfQZhjTEiZ-9NZoOr6n5I4zI0hF3SpOQB6n-_A-o&amp;amp;e="&gt;https://osuosl.org/services/powerdev/opence&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;Open-CE is valuable to researchers because it provides the latest and greatest AI package and framework
+versions pre-integrated in an easy-to-consume and use Conda environment. Cutting edge research requires cutting edge
+tools and has recently been proven by a recent paper publication around passive monitoring of animals in the forest
+titled, &amp;ldquo;&lt;em&gt;Workflow and convolutional neural network for automated identification of animal sounds&lt;/em&gt;&amp;rdquo;
+(&lt;a href="https://urldefense.proofpoint.com/v2/url?u=https-3A__doi.org_10.1016_j.ecolind.2021.107419&amp;amp;d=DwMGaQ&amp;amp;c=jf_iaSHvJObTbx-siA1ZOg&amp;amp;r=KY5tQXPrNPSAVrQ7uWWl45bQdYBqAOAEJsYQUaNVkFE&amp;amp;m=tFfM7Mfny39y2iyNqL7UXhvIof2Toii0S3FssQF4l8A&amp;amp;s=cTto2KQzjTh6MFEqXbxgMTcwF4XR2anJEw_Onb5ULts&amp;amp;e="&gt;https://doi.org/10.1016/j.ecolind.2021.107419&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;Lesmeister lab in the US Forest Service along with the Levi Lab and CGRB at Oregon State University have found using the
+OpenPOWER hardware for both segmentation and classification of data increased the throughput allowing them to change the
+scope of work. Initially, this work was focused on passive monitoring of the norther spotted owl population. However,
+with increased throughput, we were now able to start looking through the same data to monitor more species.&lt;/p&gt;
+&lt;p&gt;Figure 1 (which is a screen capture from the paper) shows the ability to monitor different species. The important part
+of this forward progress within this research is the ability of the computational scientist processing the data having
+control over the tools (including the optimized ML/DL workflows) needed to accomplish this work.&lt;/p&gt;
+&lt;p&gt;Open-CE has enabled this capability and reduced management of technologies, while providing cutting edge tools for
+research like this. We plan to start looking at how to bring this processing closer to the edge like phones and portable
+devices where the data is collected. Having Open-CE to be accessible on these edge devices can help maintain continuity
+and increase usage.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Picture1.png" alt="Figure 1, from the paper: the workflow monitoring several species"&gt;&lt;/p&gt;</description></item><item><title>Oak Ridge Leadership Computing Facility Enables Breakthrough Science</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</link><pubDate>Thu, 02 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</guid><description>&lt;p&gt;By: &lt;a href="https://www.olcf.ornl.gov/directory/staff-member/jack-wells/"&gt;Jack Wells&lt;/a&gt;, Director of Science, Oak Ridge National
+Laboratory National Center for Computational Sciences&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://www.olcf.ornl.gov/about-olcf/"&gt;Oak Ridge Leadership Computing Facility&lt;/a&gt; was established at Oak Ridge
+National Laboratory over &lt;a href="https://www.youtube.com/watch?v=CDfANp9ZE9k"&gt;25 years ago&lt;/a&gt;. We set out on a mission to
+accelerate scientific discovery and engineering progress by providing world-leading computational performance and
+advanced data infrastructure.&lt;/p&gt;
+&lt;p&gt;One key to our success in this mission has been our partnership with the OpenPOWER Foundation. Collaboration between
+industry leaders including IBM Power Systems, Nvidia, Mellanox and more enabled the creation of
+&lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt;, the world’s most powerful supercomputer since June 2018.&lt;/p&gt;
+&lt;p&gt;As director of science for the Oak Ridge Leadership Computing Facility, it’s been a joy to oversee the scientific
+outcomes of our user program, many of which are using groundbreaking artificial intelligence and deep learning
+technologies, and have incredible potential to improve the world as we know it. Don’t just take my word for it; learn
+more about four research projects that have each been conducted on Summit below.&lt;/p&gt;
+&lt;h2 id="olcf-systems-enable-breakthrough-sciencedeep-learning-expands-study-of-nuclear-waste-remediation"&gt;&lt;img src="images/OLCF-image.jpg" alt="OLCF Systems Enable Breakthrough Science"&gt;&lt;strong&gt;Deep Learning Expands Study of Nuclear Waste Remediation&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A team from Lawrence Berkeley National Laboratory, Pacific Northwest National Laboratory and NVIDIA has achieved exaflop
+performance on Summit with a deep learning application used to model subsurface flow in the study of nuclear waste
+remediation. This work demonstrates the promise of physics-informed generative adversarial networks (GANs) for analyzing
+complex, large-scale science problems.&lt;/p&gt;
+&lt;p&gt;Results from the study were presented at SC19.
+&lt;a href="https://cs.lbl.gov/news-media/news/2019/deep-learning-expands-study-of-nuclear-waste-remediation-2/"&gt;Learn more about the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="artificial-intelligence-approach-points-to-bright-future-for-fusion-energy"&gt;&lt;strong&gt;Artificial Intelligence Approach Points to Bright Future for Fusion Energy&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;A team of researchers led by &lt;a href="https://plasma.princeton.edu/people/william-m-tang"&gt;Bill Tang&lt;/a&gt; of the Princeton Plasma
+Physics Laboratory and Princeton University tested their Fusion Recurrent Neural Network (FRNN) code on Titan and
+Summit. Using neural networks, FRNN identifies patterns in plasma behavior to quickly and accurately predict disruptions
+in fusion reactors.&lt;/p&gt;
+&lt;p&gt;According to Tang, “with powerful predictive capabilities, we can move from disruption prediction to control, which is
+the holy grail in fusion. It’s just like in medicine - the earlier you can diagnose a problem, the better chance you
+have of solving it.”
+&lt;a href="https://www.olcf.ornl.gov/2019/07/22/artificial-intelligence-approach-points-to-bright-future-for-fusion-energy/"&gt;Learn more about this project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="ai-for-plant-breeding-in-an-ever-changing-climate"&gt;&lt;strong&gt;AI for Plant Breeding in an Ever-changing Climate&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://www.ornl.gov/staff-profile/daniel-jacobson"&gt;Dan Jacobson&lt;/a&gt;, a research and development staff member in the
+Biosciences Division at Oak Ridge National Laboratory and his team is currently working on numerous projects that form
+an integrated roadmap for the future of AI in plant breeding and bioenergy. They recently developed a new genomic
+selection algorithm driven by explainable AI and expanded to a global scale the climate and environmental information
+that can be used in the Combinatorial Metrics, or CoMet, code.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.olcf.ornl.gov/2019/11/13/ai-for-plant-breeding-in-an-ever-changing-climate/"&gt;You can find a Q&amp;amp;A with Jacobson on the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="in-the-fight-against-cancer-ornl-and-stony-brook-cancer-center-enlist-and-advanced-neural-network"&gt;&lt;strong&gt;In the Fight Against Cancer, ORNL and Stony Brook Cancer Center Enlist and Advanced Neural Network&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Using the MENNDL code on Summit, an ORNL team has created a multi-objective neural network that can speed up cancer
+pathology research by using neural networks that can quickly and accurately analyze biopsy slide images on a scale that
+microscope-equipped pathologists could never completely tackle.&lt;/p&gt;
+&lt;p&gt;According to &lt;a href="https://www.cs.stonybrook.edu/people/faculty/JoelSaltz"&gt;Joel Saltz&lt;/a&gt;, chair of the Department of Biomedical
+Informatics and associate director of the Stony Brook Cancer Center, “tumors are a little like stealth aircraft - they
+manage to actively confuse the patient’s immune system in order to not be recognized and killed.”
+&lt;a href="https://www.olcf.ornl.gov/2019/12/16/in-the-fight-against-cancer-ornl-and-stony-brook-cancer-center-enlist-an-advanced-neural-network/"&gt;Read more about the project here&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="first-md-simulation-trajectories-transformed-into-images-recognized-by-deep-learning-technology"&gt;First MD Simulation Trajectories Transformed into Images Recognized by Deep Learning Technology&lt;/h2&gt;
+&lt;p&gt;A team led by &lt;a href="https://physiology.med.cornell.edu/people/harel-weinstein-d-sc/"&gt;Harel Weinstein&lt;/a&gt;, D.Sc. took 3D visual
+representations of molecular dynamics data and transformed them into 2D picture-like representations and then trained a
+convolutional neural network to analyze and predict the class labels of the drugs or ligands that bind to two specific
+serotonin and dopamine receptors in humans with near-perfect accuracy.&lt;/p&gt;
+&lt;p&gt;The study builds a framework for the efficient computational analysis of MD big data collected for the purpose of
+understanding ligand-specific GPCR activity.
+&lt;a href="https://www.olcf.ornl.gov/2020/02/21/machine-learning-for-better-drug-design/"&gt;Read more on the study here.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Which of these five projects do you believe contains the most significant potential to impact the world? I would love
+to hear your perspective in the comments section below!&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;**Note: Post updated to include final project, which was completed in February 2020.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
+&lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
+&lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
+closely with hardware vendors to test different configurations. Many of these configurations push the limits of
+processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
+of working with NVIDIA general-purpose computing on graphics processing unit (GPGPU) technologies, we realized a
+difference around architecture such as SXM2, NVLink and PCI interconnections, and PPC64LE and x86. Changing these
+architecture interactions helps remove data congestion through the bus when interacting with GPGPU technologies. For
+example, SXM2 with NVLink on the PPC64LE system can use system memory with GPGPU hardware where SXM2 with NVLink on x86
+provides GPGPU to GPGPU throughput but no access to system memory.&lt;/p&gt;
+&lt;p&gt;Through extensive testing using the same GPGPU located in different systems with different hardware architectures, while
+processing, we found a set of pathways that can reduce time and change the scope of work. Working with Tech Data and
+other hardware vendors, we are able to provide a set of AI demos for users who want to test how GPGPU technologies
+interact across different systems. The demo runs real algorithms used for research on real systems in real time. For
+example users will be able to watch a recently published tool used to identify owls in the forest from sound
+(&lt;a href="https://doi.org/10.1002/rse2.125"&gt;https://doi.org/10.1002/rse2.125&lt;/a&gt;) run classification of over 100,000 images on two
+different architectures at the same time. This research generally produces hundreds of terabytes of data per season to
+process so finding the best architecture for pushing data through the GPGPU was important. During each demo users are
+provided different information about how the systems are performing like GPU load, GPU memory usage and GPU throughput.
+There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
+a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
+&lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI is the most buzz-worthy technology today,
+with &lt;a href="https://www.techworld.com/picture-gallery/tech-innovation/weirdest-uses-of-ai-strange-uses-of-ai-3677707/"&gt;applications ranging&lt;/a&gt; from
+creating TV news anchors to creating new perfumes. At IBM, we have been focused on this topic for a long time. In 1959,
+we &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/ibm700series/impacts/"&gt;demonstrated a computer winning at checkers&lt;/a&gt;,
+which was a milestone in AI. The company then
+built &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/deepblue/"&gt;Deep Blue&lt;/a&gt; in 1997, a machine that beat the world
+chess champion. More recently, IBM released &lt;a href="https://www.ibm.com/watson"&gt;Watson&lt;/a&gt; - you may have heard of it
+playing &lt;a href="https://www.youtube.com/watch?v=P18EdAKuC1U"&gt;Jeopardy&lt;/a&gt; or &lt;a href="https://www.ibm.com/watson-advertising/news/introducing-the-new-weather-channel-app"&gt;powering The Weather App&lt;/a&gt;.
+IBM continues to push the boundaries of AI
+with &lt;a href="https://www.research.ibm.com/artificial-intelligence/project-debater/"&gt;Project Debater&lt;/a&gt;, which is the first AI
+system that can debate with humans on complex topics.&lt;/p&gt;
+&lt;p&gt;In fact, after seeing the Watson Grand Challenge in 2011, Google expressed interest in using POWER for their own
+projects,
+and &lt;a href="https://www-03.ibm.com/press/us/en/pressrelease/41684.wss"&gt;the OpenPOWER Foundation was born&lt;/a&gt;. &lt;a href="https://openpowerfoundation.org/"&gt;The Foundation&lt;/a&gt; is
+built around principles of partnership and collaboration, and enables individuals and companies alike to leverage POWER
+technology for their applications.&lt;/p&gt;
+&lt;p&gt;One of our key goals at IBM is to lower the bar of entry to deploying AI. And as the CTO of IBM Power Systems for the UK
+and Ireland, I’ve witnessed the impact that POWER can have on ecosystems. A few years ago, I decided to try to deploy an
+AI application on POWER myself. I took inspiration from an OpenPOWER Foundation blog
+post, &lt;a href="https://openpowerfoundation.org/deep-learning-goes-to-the-dogs/"&gt;Deep Learning Goes to the Dogs&lt;/a&gt;, and decided to
+recreate their model to classify different dog breeds on my own IBM Power Systems server.&lt;/p&gt;
+&lt;p&gt;I began by using the Stanford Dogs data set, which contains images of 120 breeds of dogs from around the world, and IBM
+Watson Machine Learning Community Edition (IBM WML CE, formerly known as PowerAI). IBM WML CE was created to simplify
+the aggregation of hundreds of open source packages necessary to build a single deep learning framework. I used it to
+make my dog classification work.&lt;/p&gt;
+&lt;p&gt;The only problem was that it didn’t work in &lt;strong&gt;all cases&lt;/strong&gt;. While my model was good enough to identify dogs in photos
+that I took of my children at Crufts, it kept tripping up on classifying dachshunds, a favourite of my daughter :&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQGzuDG7BBC4bA/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=V6S5ToENlBXAG9ptru4masv27EHdOIKPslIFd_x3HXU" alt="The model didn’t know how to classify dachshunds, before Elizabeth fixed it!"&gt;&lt;/p&gt;
+&lt;p&gt;The problem here is that the dachshund was not included in the original 120-breed data set. My model didn’t know what a
+dachshund was. In order for it to recognise a dachshund, I needed to upload and label dozens of photos of dachshunds,
+usually in a specific format, which is a lot of work.&lt;/p&gt;
+&lt;p&gt;Enter my daughter Elizabeth.&lt;/p&gt;
+&lt;p&gt;Elizabeth is a big fan of dogs, and was happy to lend her expertise for the benefit of my project.&lt;/p&gt;
+&lt;p&gt;PowerAI Vision makes it easy for someone like my daughter, a subject matter expert, to come in and do this work, instead
+of requiring it be done by a data scientist. It’s the key to democratising artificial intelligence.&lt;/p&gt;
+&lt;p&gt;My daughter channelled her passion for and knowledge of dogs and whipped my model into shape in no time.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQHncaW380qn5g/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=j96X3kOiprgqaKhWFPia7IIgQYJ3vunxHa251roE7W8" alt="After my daughter trained the model to recognize dachshunds, using PowerAI Vision."&gt;&lt;/p&gt;
+&lt;p&gt;“Okay, David,” you might be thinking. “Dogs are a fun topic, but let’s get serious. Why is classifying dachshunds so
+important to you?”&lt;/p&gt;
+&lt;p&gt;Well, the truth is that through the OpenPOWER Foundation and tools like PowerAI, artificial intelligence models can be
+built for any number of applications.&lt;/p&gt;
+&lt;p&gt;In fact, this &lt;strong&gt;exact same&lt;/strong&gt; technology is being used in the UK to detect cancers. Predicting which patients with stage
+II colorectal cancer will suffer a recurrence after surgery is difficult. However, many are routinely prescribed
+chemotherapy, even though it may cause severe side effects. In some patients these can be
+fatal. &lt;a href="https://oxfordbio.com/"&gt;Oxford Cancer Biomarkers&lt;/a&gt; (OCB) was established in 2012 to discover and develop
+biomarkers (a quantifiable biological parameter that provides insight into a patient’s clinical state) to advance
+personalized medicine within oncology, focusing on colorectal cancer and its treatments. On a personal note, my father
+was successfully treated for this cancer. OCB &lt;a href="https://meridianit.co.uk/ocb-case-study/"&gt;partnered&lt;/a&gt; with IBM and the IBM
+Business Partner Meridian to apply PowerAI Vision (using Power Systems AC922 servers, which pair POWER9 CPUs and NVIDIA
+Tesla V100 with NVLink GPUs) to identify novel diagnostic biomarkers in tumor microenvironments, with the potential to
+enhance early diagnosis and treatment decisions.&lt;/p&gt;
+&lt;p&gt;My daughter can use her expertise to help classify dog breeds - and now there’s no limit to how you can use your own
+expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>Skymind: Machine Learning from Notebooks to Production</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/skymind-machine-learning-notebooks-production/</link><pubDate>Fri, 15 Dec 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/skymind-machine-learning-notebooks-production/</guid><description>&lt;p&gt;By Adam Gibson, Founder and Chief Technology Officer, Skymind&lt;/p&gt;
+&lt;p&gt;The world of artificial intelligence is developing at an ever-increasing pace.&lt;/p&gt;
+&lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
+advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
+build and deploy neural networks at a large scale.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
+AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
+monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the
+easy deployment of TensorFlow and other deep learning frameworks into production environments. We’re also the company
+behind &lt;a href="https://deeplearning4j.org/"&gt;deeplearning4j&lt;/a&gt;, an open-source, distributed, deep learning library for the Java
+Virtual Machine (JVM).&lt;/p&gt;
+&lt;p&gt;Our current focus is to scale our product portfolio on top of SKIL, allowing enterprises to put AI to use and reap its
+benefits without worrying about deployment within specific verticals, like financial services, health care and robotics.&lt;/p&gt;
+&lt;h2 id="skymind-and-openpower-foundation"&gt;&lt;strong&gt;Skymind and OpenPOWER Foundation&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;We decided to join the OpenPOWER Foundation to press innovation in hardware and AI. Joining the group will enable us to
+provide more powerful AI solutions and allow the production use of tools like NVLink. Deploying AI solutions on Spark
+and on Power will help us advance even further.&lt;/p&gt;
+&lt;p&gt;To learn more about Skymind, visit our &lt;a href="https://skymind.ai/"&gt;website&lt;/a&gt; or follow us on
+&lt;a href="https://twitter.com/deeplearning4j"&gt;Twitter&lt;/a&gt;, &lt;a href="https://www.facebook.com/deeplearning4j/"&gt;Facebook&lt;/a&gt; and
+&lt;a href="https://www.linkedin.com/company/skymind-io/"&gt;LinkedIn&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo;
+width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt;
+&amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson,
+Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of
+high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
+&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL,
+and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop
+Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor
+project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the
+first port of Ubuntu working on POWER.&lt;/p&gt;
+&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance
+that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to
+developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
+&lt;h2 id="software-and-hardware"&gt;&lt;strong&gt;Software and Hardware&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;If you only have hardware at your fingertips, you’re missing out on the full stack of options.&lt;/p&gt;
+&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community
+at the ecosystem level in software, and I want to build that up and support developers in the software space to attract
+and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
+&lt;h2 id="on-ai-and-machine-learning"&gt;&lt;strong&gt;On AI and Machine Learning&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these
+technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations
+to get more power from the same amount of space. For instance, four POWER machines can generate the same results as
+10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
+&lt;h2 id="the-power-ecosystem"&gt;&lt;strong&gt;The POWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make
+developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
+&lt;p&gt;Once you realize what you can get out of power, it’s pretty bad ass.&lt;/p&gt;
+&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation.
+&lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Meet NCI Australia, the first OpenPOWER member based down under</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/nci-australia-openpower-member/</link><pubDate>Thu, 26 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/nci-australia-openpower-member/</guid><description>&lt;p&gt;&lt;a href="http://nci.org.au/"&gt;NCI Australia&lt;/a&gt; is Australia’s most highly integrated high-performance research computing
+environment, providing world-class services to government, industry, and researchers.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/NCI-building.jpg"&gt;&lt;img src="images/NCI-building-1024x683.jpg" alt="NCI Australia"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;NCI is based out the Australian National University and is home to the Southern Hemisphere’s fastest supercomputer.
+Additionally, NCI boasts its high-performance research cloud, the highest performance in Australia, the fastest file
+systems, and Australia’s largest research data repository. This is all supported by an expert team of NCI staff who are
+recognized both nationally and internationally. This team is a great addition to OpenPOWER, as NCI and OpenPOWER share
+the same goals in technological research.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;“To be the first ever Australian organization to join the OpenPOWER Foundation provides recognition of NCI’s standing,
+and represents a step toward a more heterogeneous architecture,”&lt;/em&gt; said Allan Williams, Associate Director (Services and
+Technologies), NCI.&lt;/p&gt;
+&lt;h2 id="power-architecture-for-high-powered-computing"&gt;&lt;strong&gt;Power Architecture for High-Powered Computing&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;NCI staff have been working with Australia’s scientific community to qualify a range of memory-intensive applications
+for use under IBM’s architecture. With this architecture and OpenPOWER membership, they are able research further
+innovations around computing architecture.&lt;/p&gt;
+&lt;p&gt;Additionally, NCI is the first OpenPOWER member that has been able to merge both POWER8 and x86 architectures into the
+same scheduling system. The combination of POWER8 and x86 allows for unparalleled diversity and accessibility for
+researchers accessing high-powered computing (HPC) through NCI.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/Raijin_dark3.jpg"&gt;&lt;img src="images/Raijin_dark3.jpg" alt="NCI Australia"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="the-intersection-of-ai-and-hpc"&gt;&lt;strong&gt;The Intersection of AI and HPC&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;NCI has been working to acquire various IBM Power System nodes to add to their existing HPC infrastructure. This
+includes the Raijin system, a supercomputer hybrid which features Fujitsu Primergy and Lenovo NeXtScale
+high-performance, distributed-memory cluster.&lt;/p&gt;
+&lt;p&gt;NCI researchers are currently utilizing nodes due to their capacity for memory bandwidth. The bandwidth is so
+significant that by itself, it provides a large performance advantage for some of their applications. As familiarity
+with the technology increases, IBM Power Systems nodes will present an opportunity for researchers, like those using
+NCI’s Raijin, to explore the intersection of AI and HPC across a wide range of scientific applications.&lt;/p&gt;
+&lt;p&gt;The intersection of AI and HPC are increasingly important to supercomputing, and the IBM Power Systems design presents
+to clients a single package of HPC and AI capabilities.&lt;/p&gt;
+&lt;p&gt;NCI will be able to introduce Australia’s first fully heterogeneous open architecture solution to support the needs of
+Australian researchers. The open architecture solution will include IBM Power Systems for HPC technology into its data
+center, providing increased flexibility, optimization, and efficiency.&lt;/p&gt;
+&lt;p&gt;To learn more about NCI Australia, visit &lt;a href="http://nci.org.au/"&gt;their website&lt;/a&gt; or follow them on Twitter at
+&lt;a href="https://twitter.com/NCInews"&gt;@NCInews&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

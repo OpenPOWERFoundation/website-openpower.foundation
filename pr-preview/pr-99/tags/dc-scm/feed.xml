@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Dc-Scm on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-99/tags/dc-scm/</link><description>Recent content in Dc-Scm on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 10 May 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-99/tags/dc-scm/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation announces LibreBMC, a POWER-based, fully open-source BMC</title><link>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-announces-librebmc-a-power-based-fully-open-source-bmc/</link><pubDate>Mon, 10 May 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-99/blog/openpower-foundation-announces-librebmc-a-power-based-fully-open-source-bmc/</guid><description>&lt;p&gt;Baseboard management controllers (BMCs) are a mainstay in data centers. They enable remote monitoring and access to
+servers, and they’re responsible for the rise of “lights out management.” But from a hardware perspective, there has
+been little innovation in this space for years. BMC processors are built on legacy architectures that are proprietary
+and closed.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is announcing a new workgroup to develop LibreBMC, the first ever baseboard management
+controller with completely open-source software and hardware. The processor will be based on the POWER ISA, which was
+open-sourced by
+&lt;a href="https://newsroom.ibm.com/2019-08-21-IBM-Demonstrates-Commitment-to-Open-Hardware-Movement"&gt;IBM at OpenPOWER Summit North America&lt;/a&gt;
+in August, 2019.&lt;/p&gt;
+&lt;p&gt;LibreBMC is a collaboration between OpenPOWER Foundation members Google, Antmicro, Yadro, IBM and Raptor Computing
+Systems.&lt;/p&gt;
+&lt;p&gt;“The BMC is a critical component in IT infrastructure and is way past due for open collaboration and innovation,” said
+&lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;, executive director, OpenPOWER Foundation. “Moving down the
+stack and open sourcing technology at the silicon level is the logical next step. LibreBMC will enable improved
+performance, reliability, customization, and security.”&lt;/p&gt;
+&lt;p&gt;OpenPOWER Foundation member Antmicro is developing the LibreBMC card based on
+&lt;a href="https://www.opencompute.org/documents/ocp-dc-scm-spec-rev-0-95-pdf"&gt;Open Compute Project’s DC-SCM specification&lt;/a&gt;.
+Designs are currently in process for &lt;a href="https://github.com/antmicro/ecp5-dc-scm"&gt;Lattice ECP5&lt;/a&gt; and
+&lt;a href="https://github.com/antmicro/artix-dc-scm"&gt;Xilinx Artix-7&lt;/a&gt; FPGAs.&lt;/p&gt;
+&lt;p&gt;“We are happy to be able to contribute our experience in open source hardware, software tools and IP to LibreBMC”, said
+&lt;a href="https://www.linkedin.com/in/mgielda/"&gt;Michael Gielda&lt;/a&gt;, VP Business Development at
+&lt;a href="https://www.linkedin.com/company/antmicro-ltd/"&gt;Antmicro&lt;/a&gt;. “Open and secure server solutions allow us to bring scalable
+and open flows to areas ranging from AI and software to ASIC and FPGA development, and we strongly believe that our
+customers’ server rooms will get an open source-driven innovation boost with LibreBMC.”&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.linkedin.com/in/bill-carter-3752482/"&gt;Bill Carter&lt;/a&gt;, Chief Technology Officer for the
+&lt;a href="https://www.opencompute.org/"&gt;Open Compute Project Foundation&lt;/a&gt;, said &amp;ldquo;Speaking on behalf of the OCP community, we are
+excited to see OpenPOWER adopting OCP&amp;rsquo;s DC-SCM standard for the new LibreBMC project, which aims to increase security
+and transparency of BMC controller hardware. ''&lt;/p&gt;
+&lt;p&gt;LibreBMC will be built using completely open source tooling enabled by SymbiFlow – an open source alternative to
+proprietary toolchains like Xilinx Vivado and SoC, and a completely open source SoC enabled by enabled by LiteX – an
+open source alternative to MicroBlaze and NIOS SoC ecosystems. “We originally developed LiteX for internal needs at
+&lt;a href="http://www.enjoy-digital.fr/"&gt;Enjoy-Digita&lt;/a&gt;l,” said
+&lt;a href="https://www.linkedin.com/in/florent-kermarrec-6428669b/?originalSubdomain=fr"&gt;Florent Kermarrec&lt;/a&gt;, maintainer of the
+project. “We’re glad to see it used to enable the development of new open-hardware technologies like LibreBMC.”&lt;/p&gt;
+&lt;p&gt;Once complete, LibreBMC will run software from &lt;a href="https://www.openbmc.org/"&gt;OpenBMC&lt;/a&gt;, a Linux Foundation project for open
+source BMC firmware. Representatives from OpenBMC said, “it’s great to see our open source software running on open
+source hardware.”&lt;/p&gt;
+&lt;p&gt;Visit the &lt;a href="https://openpowerfoundation.org/technical/working-groups/"&gt;OpenPOWER working groups page&lt;/a&gt; to learn more about
+LibreBMC. If you have any questions or feedback, you can also
+&lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;join our Slack workspace&lt;/a&gt;,
+or find us on &lt;a href="https://twitter.com/openpowerorg"&gt;Twitter at @openpowerorg&lt;/a&gt;!&lt;/p&gt;</description></item></channel></rss>
