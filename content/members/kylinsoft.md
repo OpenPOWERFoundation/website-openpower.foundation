@@ -1,6 +1,6 @@
 ---
 title: KylinSoft
-#image: 
+#image:
 country: China
 #link:
 level: silver

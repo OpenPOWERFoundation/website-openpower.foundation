@@ -10,5 +10,5 @@ date: 2016-11-30
 draft: false
 ---
 
-The Mellanox Technologies ConnectX®-4MCX416A-CCAT is a ConnectX®-4 EN network interface card,
-100GbE, dual-port QSFP28, PCIe3.0 x16, tall bracket, ROHS R6.
+The Mellanox Technologies ConnectX®-4MCX416A-CCAT is a ConnectX®-4 EN network interface card, 100GbE, dual-port QSFP28,
+PCIe3.0 x16, tall bracket, ROHS R6.

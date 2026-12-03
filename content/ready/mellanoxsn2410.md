@@ -10,5 +10,5 @@ date: 2016-11-08
 draft: false
 ---
 
-The Mellanox Technologies SN2410 is a Spectrum(TM) based 10GbE/100GbE 1U Open Ethernet switch with MLNX-OS,
-with 48 SFP28 ports, 8 QSFP28 ports, 2 power supplies (AC), x86 dual core, Short depth, P2C airflow, Rail Kit, RoHS6.
+The Mellanox Technologies SN2410 is a Spectrum(TM) based 10GbE/100GbE 1U Open Ethernet switch with MLNX-OS, with 48
+SFP28 ports, 8 QSFP28 ports, 2 power supplies (AC), x86 dual core, Short depth, P2C airflow, Rail Kit, RoHS6.

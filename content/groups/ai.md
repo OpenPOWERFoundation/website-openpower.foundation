@@ -1,5 +1,5 @@
 ---
-title: 'AI SIG'
+title: "AI SIG"
 wgtype: sig
 image: thumb-2.jpg
 chair:

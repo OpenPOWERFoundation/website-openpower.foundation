@@ -1,9 +1,9 @@
 ---
 title: "OpenPOWER Foundation Members to Present at SC17 Conference"
 date: "2017-11-07"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "openpower"
   - "ibm"
   - "nvidia"
@@ -17,9 +17,12 @@ tags:
   - "lawrence-livermore"
 ---
 
-SC17 takes place November 12-17, 2017. Dedicated to showcasing work in high performance computing, networking, storage and analysis by the international HPC community, this year’s event is bound to be memorable.
+SC17 takes place November 12-17, 2017. Dedicated to showcasing work in high performance computing, networking, storage
+and analysis by the international HPC community, this year’s event is bound to be memorable.
 
-OpenPOWER Foundation members including IBM, NVIDIA, Mellanox, Oak Ridge National Laboratory, Lawrence Livermore National Laboratory and Red Hat will be presenting a variety of talks, panels, research papers, tutorials, workshops, posters and Birds of a Feather sessions. Be sure to evaluate the sessions below and attend as many as possible at SC17!
+OpenPOWER Foundation members including IBM, NVIDIA, Mellanox, Oak Ridge National Laboratory, Lawrence Livermore National
+Laboratory and Red Hat will be presenting a variety of talks, panels, research papers, tutorials, workshops, posters and
+Birds of a Feather sessions. Be sure to evaluate the sessions below and attend as many as possible at SC17!
 
 ## **IBM**
 

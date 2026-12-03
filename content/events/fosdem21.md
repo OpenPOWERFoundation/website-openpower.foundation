@@ -11,4 +11,4 @@ draft: false
 
 FOSDEM 2021 is a well known Free Open Source Conference.  
 The OpenPOWER Foundation has a dedicated OpenPOWER Developer Room at FOSDEM21.  
-This event does not require any registration, just show up and enjoy the talks.  
+This event does not require any registration, just show up and enjoy the talks.

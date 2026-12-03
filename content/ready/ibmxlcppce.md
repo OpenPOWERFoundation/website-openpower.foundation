@@ -11,5 +11,4 @@ date: 2016-04-13
 draft: false
 ---
 
-The IBM XL C/C++ Community Edition compiler for C and C++ on Linux LE on Power systems.
-_Free of Charge_
+The IBM XL C/C++ Community Edition compiler for C and C++ on Linux LE on Power systems. _Free of Charge_

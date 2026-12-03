@@ -8,5 +8,5 @@ schedule: https://events19.linuxfoundation.org/events/openpower-summit-north-ame
 draft: false
 ---
 
-OpenPOWER Summit North America will feature game-changing announcements.
-Don't miss out on the opportunity to be present when the industry reaches unprecedented levels of Open.
+OpenPOWER Summit North America will feature game-changing announcements. Don't miss out on the opportunity to be present
+when the industry reaches unprecedented levels of Open.

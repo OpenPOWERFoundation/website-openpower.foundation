@@ -11,4 +11,5 @@ date: 2016-04-05
 draft: false
 ---
 
-The IBM NIC 10Gb Ethernet RDMA card is based upon the Mellanox® ConnectX-3® Pro PCIe3 2-Port 10 GbE NIC RoCE SR/SFP+ adapter.
+The IBM NIC 10Gb Ethernet RDMA card is based upon the Mellanox® ConnectX-3® Pro PCIe3 2-Port 10 GbE NIC RoCE SR/SFP+
+adapter.

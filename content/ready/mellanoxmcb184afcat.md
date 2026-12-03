@@ -11,5 +11,5 @@ date: 2021-04-05
 draft: false
 ---
 
-The Mellanox Technologies, Connect-IB® MCB194A-FCAT is a Connect-IB® Host Channel Adapter,
-dual-port QSFP, FDR 56Gb/s, PCIe3.0 x16, tall bracket, RoHS R6.
+The Mellanox Technologies, Connect-IB® MCB194A-FCAT is a Connect-IB® Host Channel Adapter, dual-port QSFP, FDR 56Gb/s,
+PCIe3.0 x16, tall bracket, RoHS R6.

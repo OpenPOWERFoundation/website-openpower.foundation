@@ -1,13 +1,15 @@
 ---
 title: "Inspur Power Systems announce the FP5468G2"
 date: "2019-11-28"
-categories: 
+categories:
   - "blogs"
 ---
 
-SC19 in Denver, Colorado saw OpenPOWER Foundation Platinum member Inspur Power Systems announcing the latest in their range of OpenPOWER Servers.
+SC19 in Denver, Colorado saw OpenPOWER Foundation Platinum member Inspur Power Systems announcing the latest in their
+range of OpenPOWER Servers.
 
-The FP5468G2 is targeted at Deep Learning and AI Cloud applications and packs an impressive set of specifications into a 4U, 19" Rack chassis;
+The FP5468G2 is targeted at Deep Learning and AI Cloud applications and packs an impressive set of specifications into a
+4U, 19" Rack chassis;
 
 - Two POWER9 processors providing up to 44 cores/176 threads
 - Four PCIe Gen 4 x16 slots
@@ -17,4 +19,5 @@ The FP5468G2 is targeted at Deep Learning and AI Cloud applications and packs an
 
 ![](/images/FP5468G2-20191119-225x300.jpg)
 
-More information is available in Inspur's [press release.](https://openpowerfoundation.org/wp-content/uploads/2019/11/IPS-FP5468G2-20191121-Final.pdf)
+More information is available in Inspur's
+[press release.](https://openpowerfoundation.org/wp-content/uploads/2019/11/IPS-FP5468G2-20191121-Final.pdf)

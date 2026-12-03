@@ -1,34 +1,55 @@
 ---
 title: "2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest - Build Your Own Super Processor"
 date: "2018-08-01"
-categories: 
+categories:
   - "press-releases"
   - "blogs"
-tags: 
+tags:
   - "featured"
 ---
 
-Organized by IBM China, IPS (Inspur Power Commercial Systems), The OpenPOWER Foundation, the OpenCAPI Consortium and Fudan University Microelectronics College, 2018 CAPI/OpenCAPI heterogeneous computing design contest begins July 6th.
+Organized by IBM China, IPS (Inspur Power Commercial Systems), The OpenPOWER Foundation, the OpenCAPI Consortium and
+Fudan University Microelectronics College, 2018 CAPI/OpenCAPI heterogeneous computing design contest begins July 6th.
 
-The objective of the contest is to encourage universities and scientific research institutions to understand the advanced technology of FPGA heterogeneous computing on the OpenPOWER system and prepare applications for technological innovation. The participants will have the opportunity to cooperate with members of the OpenPOWER Foundation, the OpenCAPI Consortium to develop  prototypes on a OpenPOWER platform while receiving technical guidance from from sponsor companies experts.
+The objective of the contest is to encourage universities and scientific research institutions to understand the
+advanced technology of FPGA heterogeneous computing on the OpenPOWER system and prepare applications for technological
+innovation. The participants will have the opportunity to cooperate with members of the OpenPOWER Foundation, the
+OpenCAPI Consortium to develop  prototypes on a OpenPOWER platform while receiving technical guidance from from sponsor
+companies experts.
 
-The contest is sponsored by OpenPOWER Foundation members Shenzhen Semptian data Limited., Mellanox Technologies, Nallatech (a Molex company) and Xilinx, Inc,
+The contest is sponsored by OpenPOWER Foundation members Shenzhen Semptian data Limited., Mellanox Technologies,
+Nallatech (a Molex company) and Xilinx, Inc,
 
 ## Background
 
-Heterogeneous Computing is a system that uses more than one processor. This multi-core system not only enhances the performance of the processor core, but also incorporates specialized processing capabilities, such as GPU or FPGA, to work on specific tasks.
+Heterogeneous Computing is a system that uses more than one processor. This multi-core system not only enhances the
+performance of the processor core, but also incorporates specialized processing capabilities, such as GPU or FPGA, to
+work on specific tasks.
 
-In recent years, as the silicon chip approaches physical and economic cost limits, Moore's law is dead.  The rapid development of the Internet, the explosive growth of information and the popularization of AI technology have highly increased the demand for computing power. Heterogeneous computing, the focus is not only limited to the improvement of CPU performance, but to break the bottleneck of data transmission between CPU and peripherals, and to allow more hardware devices to participate in computing, such as using dedicated hardware to be responsible for intensive computing or peripherals management, which can significantly improve the performance of the whole system. There is no doubt that heterogeneous computing is the main direction of improving computing power.
+In recent years, as the silicon chip approaches physical and economic cost limits, Moore's law is dead.  The rapid
+development of the Internet, the explosive growth of information and the popularization of AI technology have highly
+increased the demand for computing power. Heterogeneous computing, the focus is not only limited to the improvement of
+CPU performance, but to break the bottleneck of data transmission between CPU and peripherals, and to allow more
+hardware devices to participate in computing, such as using dedicated hardware to be responsible for intensive computing
+or peripherals management, which can significantly improve the performance of the whole system. There is no doubt that
+heterogeneous computing is the main direction of improving computing power.
 
-Participants in the OpenCAPI heterogeneous computing design competition can achieve insight by utilizing and optimizing the most advanced technology available through OpenPOWER architecture. This competition will provide an opportunity to create breakthrough technologies and for enterprise and research workloads. 
+Participants in the OpenCAPI heterogeneous computing design competition can achieve insight by utilizing and optimizing
+the most advanced technology available through OpenPOWER architecture. This competition will provide an opportunity to
+create breakthrough technologies and for enterprise and research workloads. 
 
 ## Contest Rules
 
-The contest will begin on July 6th with submissions due by Nov. 23rd.   The winner will be announced publically at the OpenPOWER China Summit 2018 in December in Beijing.  Announcement date yet to be determined 
+The contest will begin on July 6th with submissions due by Nov. 23rd.   The winner will be announced publically at the
+OpenPOWER China Summit 2018 in December in Beijing.  Announcement date yet to be determined 
 
-In preliminaries, participants will submit a solution proposal of a FPGA accelerator based on CAPI/OpenCAPI technology on OpenPOWER systems. The accelerator can serve any workload that requires high computing power or big data transaction bandwidth.  Ten winners of preliminaries will be selected and awarded funds to support them moving on to the final.
+In preliminaries, participants will submit a solution proposal of a FPGA accelerator based on CAPI/OpenCAPI technology
+on OpenPOWER systems. The accelerator can serve any workload that requires high computing power or big data transaction
+bandwidth.  Ten winners of preliminaries will be selected and awarded funds to support them moving on to the final.
 
-In final, participants will develop a prototype of their solution proposed in real development environment. Sponsors will provide them with OpenPOWER systems + CAPI/OpenCAPI enabled FPGA cards as well as technical expects that will provide coding and debugging skills for the CAPI development framework.
+In final, participants will develop a prototype of their solution proposed in real development environment. Sponsors
+will provide them with OpenPOWER systems + CAPI/OpenCAPI enabled FPGA cards as well as technical expects that will
+provide coding and debugging skills for the CAPI development framework.
 
 ## Timeline
 
@@ -36,9 +57,13 @@ In final, participants will develop a prototype of their solution proposed in re
 
 ## Audiences and Enroll
 
-College students from China universities and research institutes, who are interested in the CAPI/OpenCAPI technology are welcome to join.  They are also welcome to join the OpenPOWER Foundation at the Associate or Academic Level for free ([https://openpowerfoundation.org/membership/levels/](https://openpowerfoundation.org/membership/levels/))
+College students from China universities and research institutes, who are interested in the CAPI/OpenCAPI technology are
+welcome to join.  They are also welcome to join the OpenPOWER Foundation at the Associate or Academic Level for free
+([https://openpowerfoundation.org/membership/levels/](https://openpowerfoundation.org/membership/levels/))
 
-Click [More information](https://mp.weixin.qq.com/s?__biz=MjM5MDk3Mjk0MQ==&mid=509982703&idx=1&sn=48ee68fbdd54b1437e78a1d9c2285864&chksm=3d2dba8d0a5a339baf271ed5cedf51d8f29c097e488244623bac2d6f61121c3292fc45de56a4&scene=18&key=1d3ba184c3454c150135581fb2c6d4fd1a55a420799f8) to get to know more of the contest.
+Click
+[More information](https://mp.weixin.qq.com/s?__biz=MjM5MDk3Mjk0MQ==&mid=509982703&idx=1&sn=48ee68fbdd54b1437e78a1d9c2285864&chksm=3d2dba8d0a5a339baf271ed5cedf51d8f29c097e488244623bac2d6f61121c3292fc45de56a4&scene=18&key=1d3ba184c3454c150135581fb2c6d4fd1a55a420799f8)
+to get to know more of the contest.
 
 Click [Enroll](http://dsgapp.cn.edst.ibm.com/bps/OpenCAPI/index.html?lectureId=1&project_id=2) for enrollment
 

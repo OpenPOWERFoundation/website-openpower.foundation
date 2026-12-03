@@ -1,7 +1,7 @@
 ---
 title: Hitachi
 image: hitachi.png
-#link: 
+#link:
 level: gold
 joined: 2014
 date: 2021-03-02

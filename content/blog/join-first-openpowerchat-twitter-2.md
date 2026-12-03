@@ -1,9 +1,9 @@
 ---
 title: "Join Our first #OpenPOWERChat on Twitter"
 date: "2018-02-20"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "openpower"
   - "openpower-summit"
   - "openpower-foundation"
@@ -24,6 +24,8 @@ Here are some of details you should know:
 
 The conversation will kick off at 3 PM ET, so please drop in and answer as many or as few questions as you can.
 
-Our chat will focus on the upcoming [OpenPOWER Summit](https://openpowerfoundation.org/summit-2018-03-us/) and the innovations and collaboration that OpenPOWER members have developed for the conference.
+Our chat will focus on the upcoming [OpenPOWER Summit](https://openpowerfoundation.org/summit-2018-03-us/) and the
+innovations and collaboration that OpenPOWER members have developed for the conference.
 
-[Click here](https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0) to add this event to your calendar. We look forward to chatting with you on Twitter on March 1!
+[Click here](https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0) to add this event to your calendar.
+We look forward to chatting with you on Twitter on March 1!

@@ -15,4 +15,5 @@ date: 2017-11-10
 draft: false
 ---
 
-The world's first OpenPOWER enterprise class high-performance 4-socket server designed for data intensive applications with outstanding footprint.
+The world's first OpenPOWER enterprise class high-performance 4-socket server designed for data intensive applications
+with outstanding footprint.

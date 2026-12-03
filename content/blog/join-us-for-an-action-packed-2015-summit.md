@@ -1,7 +1,7 @@
 ---
 title: "Join Us for an Action Packed 2015 Summit"
 date: "2015-01-20"
-categories: 
+categories:
   - "blogs"
 ---
 

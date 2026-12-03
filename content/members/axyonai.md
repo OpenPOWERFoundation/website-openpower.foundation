@@ -1,6 +1,6 @@
 ---
 title: Axyon AI
-#image: 
+#image:
 country: Italy
 link: https://axyon.ai/
 level: silver

@@ -1,7 +1,7 @@
 ---
 title: "OpenPOWER Firmware Technical Training"
 date: "2015-02-16"
-categories: 
+categories:
   - "blogs"
 ---
 

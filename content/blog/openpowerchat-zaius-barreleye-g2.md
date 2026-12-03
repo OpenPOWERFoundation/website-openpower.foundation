@@ -1,13 +1,14 @@
 ---
 title: "#OpenPOWERChat Provides an update on Zaius + Barreleye G2"
 date: "2018-07-24"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "featured"
 ---
 
-Adi Gangidi, lead Rackspace engineer on the Zaius / Barreleye G2 project joined the OpenPOWER Foundation for a Twitter Chat to discuss the project’s technology, features, performance and more.
+Adi Gangidi, lead Rackspace engineer on the Zaius / Barreleye G2 project joined the OpenPOWER Foundation for a Twitter
+Chat to discuss the project’s technology, features, performance and more.
 
 Here’s a recap of the conversation.
 

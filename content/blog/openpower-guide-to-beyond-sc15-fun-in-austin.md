@@ -1,9 +1,9 @@
 ---
 title: "OpenPOWER's Guide to Beyond SC15: Fun in Austin"
 date: "2015-11-14"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "sc15"
 ---
 

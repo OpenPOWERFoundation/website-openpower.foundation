@@ -1,7 +1,7 @@
 ---
 title: "Trusted Computing Applied in OpenPOWER Linux"
 date: "2015-01-17"
-categories: 
+categories:
   - "blogs"
 ---
 
@@ -11,7 +11,10 @@ Mao Qiu Yin: Male, Teamsun, Director Zhiqiang Tian: Male, Teamsun, SW Developer
 
 ### Background
 
-The computer system security problem is more and more emphasized by the Chinese government and it has created its own security standards. OpenPOWER as a new open platform, it urgently needs to achieve China's trusted computing security standard and provides the prototype system that conforms to the specifications in order to satisfy the demands of the development of OpenPOWER ecosystem in China.
+The computer system security problem is more and more emphasized by the Chinese government and it has created its own
+security standards. OpenPOWER as a new open platform, it urgently needs to achieve China's trusted computing security
+standard and provides the prototype system that conforms to the specifications in order to satisfy the demands of the
+development of OpenPOWER ecosystem in China.
 
 ### Demonstrated Features
 
@@ -25,16 +28,20 @@ The computer system security problem is more and more emphasized by the Chinese 
 
 ### Our experience
 
-We choose Power Linux as the application OS and it is easy to port the whole trusted computing software stack to other UNIX like OS such as Power AIX.
+We choose Power Linux as the application OS and it is easy to port the whole trusted computing software stack to other
+UNIX like OS such as Power AIX.
 
 ### Benefit
 
-The prototype implementation on the open power system that abides by the security standards of China provides strong support for the comprehensive power system promotion and in the meantime it provides a powerful guarantee for the development of power ecosystem in China high security level market. It enriches the China ISV and IHV’s options range with this total solution from hardware to software.
+The prototype implementation on the open power system that abides by the security standards of China provides strong
+support for the comprehensive power system promotion and in the meantime it provides a powerful guarantee for the
+development of power ecosystem in China high security level market. It enriches the China ISV and IHV’s options range
+with this total solution from hardware to software.
 
 ### Presentation
 
 <iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf" width="100%" height="450" frameborder="0"></iframe>
 
- [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf)
+[Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf)
 
 <a href="javascript:history.back()">Back to Summit Details</a>

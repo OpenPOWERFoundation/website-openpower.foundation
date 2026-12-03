@@ -1,21 +1,49 @@
 ---
 title: "PGI OpenPOWER+Tesla Compilers Demo'ing at ISC'15"
 date: "2015-07-13"
-categories: 
+categories:
   - "blogs"
-tags: 
+tags:
   - "featured"
 ---
 
 By Patrick Brooks, PGI Product Marketing Manager
 
-Last November at Supercomputing 2014, [we announced](http://nvidianews.nvidia.com/news/pgi-high-performance-computing-compilers-coming-to-ibm-power-systems) that the PGI compilers for high-performance computing were coming to the OpenPOWER platform. These compilers will be used on the [U.S. Department of Energy CORAL systems being built by IBM](http://www-03.ibm.com/press/us/en/pressrelease/45387.wss), and will be generally available on OpenPOWER systems in 2016. PGI compilers on OpenPOWER offer a user interface, language features, programming models and optimizations identical to PGI on Linux/x86. Any HPC application you are currently running on x86+Tesla using PGI compilers will re-compile and run with few or no modifications on OpenPOWER+Tesla, making your applications portable to any HPC systems in the data center based on OpenPOWER or x86 CPUs, with or without attached NVIDIA GPU compute accelerators. [PGI presented on this in detail](https://openpowerfoundation.org/blogs/pgi-compilers-for-openpower-platforms-which-will-enable-seamless-migration-of-multi-core-and-gpu-enabled-hpc-applications-from-linuxx86-to-openpower/) at the OpenPOWER foundation summit in March.
+Last November at Supercomputing 2014,
+[we announced](http://nvidianews.nvidia.com/news/pgi-high-performance-computing-compilers-coming-to-ibm-power-systems)
+that the PGI compilers for high-performance computing were coming to the OpenPOWER platform. These compilers will be
+used on the
+[U.S. Department of Energy CORAL systems being built by IBM](http://www-03.ibm.com/press/us/en/pressrelease/45387.wss),
+and will be generally available on OpenPOWER systems in 2016. PGI compilers on OpenPOWER offer a user interface,
+language features, programming models and optimizations identical to PGI on Linux/x86. Any HPC application you are
+currently running on x86+Tesla using PGI compilers will re-compile and run with few or no modifications on
+OpenPOWER+Tesla, making your applications portable to any HPC systems in the data center based on OpenPOWER or x86 CPUs,
+with or without attached NVIDIA GPU compute accelerators.
+[PGI presented on this in detail](https://openpowerfoundation.org/blogs/pgi-compilers-for-openpower-platforms-which-will-enable-seamless-migration-of-multi-core-and-gpu-enabled-hpc-applications-from-linuxx86-to-openpower/)
+at the OpenPOWER foundation summit in March.
 
-At ISC'15 in Frankfurt, Germany July 14-17, you can get a first peak at the PGI compilers for OpenPOWER at the PGI stand (#1051) in the ISC exhibition hall. An early version of the compilers is already in use at Oak Ridge National Laboratory (ORNL), one of the two DOE sites where the IBM-developed CORAL supercomputers will be installed. For the ISC demo, the PGI Accelerator C/C++ compilers are being shown running on a remote [IBM S824L OpenPOWER Linux server](http://www-03.ibm.com/systems/power/hardware/s824l/index.html) with an attached [NVIDIA Tesla K40 GPU](http://www.nvidia.com/object/tesla-servers.html). These are pre-production PGI compilers, but all GCC 4.9 compatibility features, [OpenACC 2.0](https://developer.nvidia.com/openacc) features and interoperability with CUDA Unified Memory are enabled. The system is running [Ubuntu Linux](https://openpowerfoundation.org/blogs/how-ubuntu-is-enabling-openpower-and-innovation-randall-ross-canonical/) and NVIDIA CUDA 7.0.
+At ISC'15 in Frankfurt, Germany July 14-17, you can get a first peak at the PGI compilers for OpenPOWER at the PGI stand
+(#1051) in the ISC exhibition hall. An early version of the compilers is already in use at Oak Ridge National Laboratory
+(ORNL), one of the two DOE sites where the IBM-developed CORAL supercomputers will be installed. For the ISC demo, the
+PGI Accelerator C/C++ compilers are being shown running on a remote
+[IBM S824L OpenPOWER Linux server](http://www-03.ibm.com/systems/power/hardware/s824l/index.html) with an attached
+[NVIDIA Tesla K40 GPU](http://www.nvidia.com/object/tesla-servers.html). These are pre-production PGI compilers, but all
+GCC 4.9 compatibility features, [OpenACC 2.0](https://developer.nvidia.com/openacc) features and interoperability with
+CUDA Unified Memory are enabled. The system is running
+[Ubuntu Linux](https://openpowerfoundation.org/blogs/how-ubuntu-is-enabling-openpower-and-innovation-randall-ross-canonical/)
+and NVIDIA CUDA 7.0.
 
-These compilers are being developed for future generation, closely coupled IBM OpenPOWER CPUs and NVIDIA GPUs. To demonstrate the capabilities they already have, PGI is showing how its pgc++ compiler for OpenPOWER can build an OpenACC version of the well-known Lulesh Hydrodynamics Proxy application (mini-app). [Lulesh](https://codesign.llnl.gov/lulesh.php) was developed at the Lawrence Livermore National Laboratory (LLNL), which is the other site where the IBM-developed CORAL supercomputers will be installed.
+These compilers are being developed for future generation, closely coupled IBM OpenPOWER CPUs and NVIDIA GPUs. To
+demonstrate the capabilities they already have, PGI is showing how its pgc++ compiler for OpenPOWER can build an OpenACC
+version of the well-known Lulesh Hydrodynamics Proxy application (mini-app).
+[Lulesh](https://codesign.llnl.gov/lulesh.php) was developed at the Lawrence Livermore National Laboratory (LLNL), which
+is the other site where the IBM-developed CORAL supercomputers will be installed.
 
-Like most mini-apps, Lulesh is a relatively small code of only a few thousand lines, so it can be built and executed pretty quickly. Within those few thousand lines of code, 45 OpenACC pragmas are sprinkled in to enable parallel execution. Any C++ compiler that doesn’t implement OpenACC extensions ignores the pragmas, but with an OpenACC-enbled compiler like the one from PGI, they enable parallelization and offloading of compute intensive loops for execution on the NVIDIA K40 GPU. Here's what a section of the Lulush code with OpenACC pragmas looks like:
+Like most mini-apps, Lulesh is a relatively small code of only a few thousand lines, so it can be built and executed
+pretty quickly. Within those few thousand lines of code, 45 OpenACC pragmas are sprinkled in to enable parallel
+execution. Any C++ compiler that doesn’t implement OpenACC extensions ignores the pragmas, but with an OpenACC-enbled
+compiler like the one from PGI, they enable parallelization and offloading of compute intensive loops for execution on
+the NVIDIA K40 GPU. Here's what a section of the Lulush code with OpenACC pragmas looks like:
 
 ```
 
@@ -61,7 +89,9 @@ Like most mini-apps, Lulesh is a relatively small code of only a few thousand li
 3306
 ```
 
-The PGI compilers have a nice feature where they report back to the user whether and how loops are parallelized, and give advice on how source code might be modified to enable more or better parallelization or optimization. When the above loops are compiled, the corresponding messages emitted by the compiler look as follows:
+The PGI compilers have a nice feature where they report back to the user whether and how loops are parallelized, and
+give advice on how source code might be modified to enable more or better parallelization or optimization. When the
+above loops are compiled, the corresponding messages emitted by the compiler look as follows:
 
 ```
 
@@ -89,7 +119,13 @@ Generating copy(q\_new\[:length\])
 
 Generating Tesla code
 
-The compiler generates an executable that includes both OpenPOWER CPU code and GPU-optimized code for any loops marked with OpenACC pragmas. It is a single executable usable on any Linux/OpenPOWER system, but which will offload loops for acceleration on any such system that incorporates NVIDIA GPUs. You can see in the messages that the PGI compiler is generating copyin/copyout calls to a runtime library that moves data back and forth between CPU memory and GPU memory. However, in this case the code is compiled to take advantage of CUDA Unified Memory, and when the executable is run those calls are ignored and the system automatically moves data back and forth. When the lulesh executable is run on the IBM S824L system, the output looks as follows:
+The compiler generates an executable that includes both OpenPOWER CPU code and GPU-optimized code for any loops marked
+with OpenACC pragmas. It is a single executable usable on any Linux/OpenPOWER system, but which will offload loops for
+acceleration on any such system that incorporates NVIDIA GPUs. You can see in the messages that the PGI compiler is
+generating copyin/copyout calls to a runtime library that moves data back and forth between CPU memory and GPU memory.
+However, in this case the code is compiled to take advantage of CUDA Unified Memory, and when the executable is run
+those calls are ignored and the system automatically moves data back and forth. When the lulesh executable is run on the
+IBM S824L system, the output looks as follows:
 
 tuleta1% make run150
 
@@ -131,10 +167,16 @@ MaxRelDiff = 8.368586e-14
 
 ...
 
-If you're at ISC this week, stop by to see the demo live and give us your feedback. We're working to add full support for Fortran and all of our remaining programming model features and optimizations, and plan to show another demo of these compilers at the conference this coming November in Austin, Texas. Soon thereafter in 2016, more and more HPC programmers will be able to port their existing PGI-compiled x86 and x86+Tesla applications to OpenPOWER+Tesla systems quickly and easily, with all the same PGI features and user interface across both platforms.
+If you're at ISC this week, stop by to see the demo live and give us your feedback. We're working to add full support
+for Fortran and all of our remaining programming model features and optimizations, and plan to show another demo of
+these compilers at the conference this coming November in Austin, Texas. Soon thereafter in 2016, more and more HPC
+programmers will be able to port their existing PGI-compiled x86 and x86+Tesla applications to OpenPOWER+Tesla systems
+quickly and easily, with all the same PGI features and user interface across both platforms.
 
 We'll keep you posted on our progress.
 
 ## About Pat Brooks
 
-Patrick Brooks has been a Product Marketing Manager at PGI since 2004. Previously, he held several positions in technology marketing including product and marketing management at Intel and Micron, account management at Regis McKenna and independent consultant.
+Patrick Brooks has been a Product Marketing Manager at PGI since 2004. Previously, he held several positions in
+technology marketing including product and marketing management at Intel and Micron, account management at Regis McKenna
+and independent consultant.

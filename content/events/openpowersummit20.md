@@ -7,5 +7,3 @@ schedule: https://events.linuxfoundation.org/archive/2020/openpower-summit-north
 date: 2021-12-23
 draft: false
 ---
-
-

@@ -4,7 +4,6 @@ members:
   - oregonstateuniversity
   - stevenmunroe
   - vantosh
-nextmeeting :
+nextmeeting:
   date: 2022-04-12
   time: 18:00
-

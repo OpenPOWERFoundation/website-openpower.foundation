@@ -9,5 +9,5 @@ date: 2016-05-25
 draft: false
 ---
 
-The Mellanox Technologies SN2700 is a Spectrum(TM) based 100GbE 1U Open Ethernet switch with MLNX-OS,
-with 32 QSFP28 ports.
+The Mellanox Technologies SN2700 is a Spectrum(TM) based 100GbE 1U Open Ethernet switch with MLNX-OS, with 32 QSFP28
+ports.

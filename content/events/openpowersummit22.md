@@ -11,8 +11,6 @@ date: 2022-07-13
 draft: true
 ---
 
-The OpenPOWER Foundation will be holding the yearly Summit for 2022 on __Thursday 10 November 2022__.  
+The OpenPOWER Foundation will be holding the yearly Summit for 2022 on **Thursday 10 November 2022**.  
 The event will be held online, this virtual event is _free_, however we require you to register.  
-We are also looking for sponsors, please get in touch if you are interested.  
-
-
+We are also looking for sponsors, please get in touch if you are interested.

@@ -14,19 +14,18 @@ calendar:
   ics: webcal://discuss.openpowerfoundation.org/c/twg/accelerator/l/calendar.ics
 chat:
   slack: https://app.slack.com/client/T443QD9JA/C02GBQ657Q8
-  irc: '#openpower-accelerator on irc.libera.chat'
+  irc: "#openpower-accelerator on irc.libera.chat"
 files: https://files.openpowerfoundation.org/apps/files/?dir=/Accelerator&fileid=458
 date: 2022-03-14
 draft: false
 ---
 
-The Accelerator Technical Working Group will be a persistent, standing group that focuses on
-memory acceleration, application acceleration and low level accelerator details.  
-It will work with other open standards such as the Open Compute Project (OCP), OpenCAPI Consortium, Compute Express Link (CXL)
-and others to define POWER implementations of those standards.  
+The Accelerator Technical Working Group will be a persistent, standing group that focuses on memory acceleration,
+application acceleration and low level accelerator details.  
+It will work with other open standards such as the Open Compute Project (OCP), OpenCAPI Consortium, Compute Express Link
+(CXL) and others to define POWER implementations of those standards.
 
-Current activities include collaborating with the OCP HPC SubProject on the creations of a Power10 and Xilinx VP1802 HPCM Modules,
-that both support OMI and OpenCAPI.  
+Current activities include collaborating with the OCP HPC SubProject on the creations of a Power10 and Xilinx VP1802
+HPCM Modules, that both support OMI and OpenCAPI.  
 The objective is to create a Summit like supercomputer with a very large memory capacity and bandwidth.  
-It will get Power10 into an open community and help work to be done on Power10 with OMI, OpenCAPI using the HPCM module.  
-
+It will get Power10 into an open community and help work to be done on Power10 with OMI, OpenCAPI using the HPCM module.
