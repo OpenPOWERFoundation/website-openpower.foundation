@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 The OpenPower architecture provides unique capabilities which will enable highly effective and differentiated
 acceleration solutions.   The OpenPower Accelerator Workgroup is chartered to develop both hardware the software
@@ -34,7 +34,7 @@ several management positioning including general manager of the network processo
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Finamore-Nick_OPFS2015_Altera_031215_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Finamore-Nick_OPFS2015_Altera_031215_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Finamore-Nick_OPFS2015_Altera_031215_final.pdf)
 

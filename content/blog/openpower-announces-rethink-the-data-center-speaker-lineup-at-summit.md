@@ -9,8 +9,6 @@ categories:
 _OpenPOWER Summit to Feature Over 35 Member Presentations,_ _Exhibitor Pavillion, ISV Roundtables and Firmware Training
 Sessions_
 
- 
-
 **SAN JOSE, Calif., Feb 19, 2015 –** Today, the OpenPOWER Foundation announced a solid lineup of speakers headlining its
 inaugural [OpenPOWER Summit](https://openpowerfoundation.org/2015-summit/) at NVIDIA’s
 [GPU Technology Conference](http://www.gputechconf.com/) at the San Jose Convention Center, March 17-20.  Drawing from

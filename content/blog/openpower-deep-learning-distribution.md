@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems_
 
 I am pleased to announce that several major deep learning frameworks are **[now available](http://ibm.co/1YpWn5h)** on
@@ -67,15 +69,15 @@ Coupled with the higher performance POWER8 CPUs, the overall workflow for applic
 language processing, and computer vision that employ deep learning benefits from a massive performance leap thanks to
 data-centric system design and optimization.
 
-## [To get started with the MLDL frameworks, download the installation instructions here](http://ibm.co/1YpWn5h).
+## [To get started with the MLDL frameworks, download the installation instructions here](http://ibm.co/1YpWn5h)
 
 Contact me at [mkg@us.ibm.com](mailto:mkg@us.ibm.com) to get started with an evaluation.
 
 ---
 
-[![](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr. Michael Gschwind is
-Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development of
-hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
+[![Dr. Michael Gschwind, IBM](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr.
+Michael Gschwind is Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development
+of hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
 leader for IBM's key transformational initiatives, leading the development of the OpenPOWER Hardware Architecture as
 well as the software interfaces of the OpenPOWER Software Ecosystem. In previous assignments, he was a chief architect
 for Blue Gene, POWER8, POWER7, and Cell BE. Dr. Gschwind is a Fellow of the IEEE, an IBM Master Inventor and a Member of

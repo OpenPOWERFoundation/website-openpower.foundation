@@ -11,8 +11,9 @@ tags:
   - "hyper-sh"
 ---
 
-\[caption id="attachment\_5638" align="alignleft" width="150"\]![](/images/Hugh-1-150x150.jpg) "It’s been an honour and
-joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation." - Hugh Blemings\[/caption\]
+\[caption id="attachment\_5638" align="alignleft" width="150"\]![Hugh Blemings](/images/Hugh-1-150x150.jpg) "It’s been
+an honour and joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation." - Hugh
+Blemings\[/caption\]
 
 I had the good fortune to join the OpenPOWER Foundation as Executive Director in late 2017. Over the ensuing 2.5 years
 I’ve worked with some fantastic people both within our Membership and of course the broader OpenPOWER Ecosystem. Some of

@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Introduction to Authors
+## Introduction to Authors
 
 Bin Xu: Male, IBM STG China, advisory software engineer, PCM architect, mainly focus on High Performance Computing and
 Software Define environment.
@@ -51,7 +51,7 @@ Integration with other application in OpenPOWER environment
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Jing-Li_OPFS2015_IBM_S5700-HPC-Solution-Stack-on-OpenPOWER.pdf)
 

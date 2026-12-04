@@ -9,7 +9,7 @@ tags:
   - "blogs"
 ---
 
-### Company Expands Market Focus Using its Award-Winning FPGAs to Enable Security, Storage and Computer Acceleration
+## Company Expands Market Focus Using its Award-Winning FPGAs to Enable Security, Storage and Computer Acceleration
 
 ALISO VIEJO, Calif., Dec. 11, 2015 /[PRNewswire](http://www.prnewswire.com/)/ -- **Microsemi Corporation** (Nasdaq:
 MSCC), a leading provider of semiconductor solutions differentiated by power, security, reliability and performance,

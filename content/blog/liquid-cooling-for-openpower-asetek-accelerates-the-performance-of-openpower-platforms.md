@@ -12,6 +12,8 @@ tags:
   - "liquid-cooling"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Larry Vertal, Data Center Marketing, Asetek_
 
 [![Asetek Liquid Cooler for POWER8](/images/APLC-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/08/APLC.jpg)[Asetek](http://asetek.com/ "Asetek Liquid Cooling")®
@@ -26,7 +28,7 @@ the first public showing of a liquid cooling system for POWER8 processors. Parti
 that it enables POWER8 server nodes to utilize the highest performing overclocked Power processors without concerns for
 throttling.
 
-<iframe src="https://www.youtube.com/embed/tTSqgggGn3Q?start=143" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="tTSqgggGn3Q?start=143" >}}
 
 Given Asetek’s history in enabling [Top500 HPC sites](http://asetek.com/data-center/data-center-installations/), the
 current cutting edge performance and expected enhancements to POWER processors will likely demonstrate a need for liquid
@@ -48,7 +50,7 @@ GPUs in the server. Each pump/cold plate has sufficient pumping power to cool th
 a two or more CPU server node. Unlike centralized pumping systems which require high pressures, the pressure needed to
 operate the system is very low, making it an inherently more reliable system for OpenPOWER.
 
-<iframe src="https://www.youtube.com/embed/lBEP35H32NE" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="lBEP35H32NE" >}}
 
 Asetek looks forward to continuing its involvement in the OpenPOWER Foundation, and working with fellow members to
 provide sustained throughput and the best performance for high-density overclocked systems.

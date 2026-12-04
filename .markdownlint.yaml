@@ -2,6 +2,8 @@
 line-length:
   line_length: 120
   tables: false
+  # Some old posts have a whole sentence or paragraph as a heading, which can't be wrapped.
+  headings: false
 
 # MD033/no-inline-html : Inline HTML : https://github.com/DavidAnson/markdownlint/blob/v0.34.0/doc/md033.md
 no-inline-html: false

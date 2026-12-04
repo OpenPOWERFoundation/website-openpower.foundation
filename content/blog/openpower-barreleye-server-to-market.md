@@ -54,8 +54,6 @@ their expertise and services around the Magna 1015 platform to ensure that our j
 
 [![magna-1015-350x407](images/magna-1015-350x407.png)](http://www.markiiisys.com/blog/wp-content/uploads/2016/09/magna-1015-350x407.png)
 
- 
-
 If you might recall, Barreleye is based on the Rackspace-led OCP design that incorporates OpenPOWER technologies
 (including POWER8 processors), and was a system that Mark III
 [announced back in March at the OCP Summit](http://www.markiiisys.com/blog/2016/03/14/mark-iii-openpower-open-compute-project-premise-barreleye/)

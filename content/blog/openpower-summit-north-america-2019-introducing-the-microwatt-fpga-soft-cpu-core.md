@@ -16,7 +16,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](images/Microwatt.png)
+![OpenPOWER Summit NA 2019 title slide, August 19-20, San Diego: Keynote & Technology Demonstration, Anton Blanchard, IBM, and Joe DeLaere, Xilinx](images/Microwatt.png)
 
 The success of open source software has made the march toward open hardware that extends down to the chip level
 inevitable. With the
@@ -29,8 +29,8 @@ the Microwatt FPGA Soft CPU Core written in VHDL that was developed by
 but stolen the show.
 
 While originally intended as a proof of concept, the core has garnered global interest from the open community - with
-intrepid early adopters contributing code to extend and improve it (check out some of the code on Github,
-[here](https://github.com/antonblanchard/microwatt)).
+intrepid early adopters contributing code to extend and improve it (check out some of the code on Github, in the
+[microwatt repository](https://github.com/antonblanchard/microwatt)).
 
 So why the excitement? On the lowest level of the stack, Microwatt gives interested parties a way to play with custom
 instructions and changes to the CPU itself. As one open source developer put it to me “It’s just a _make_ away”
@@ -52,4 +52,4 @@ and other things on the open ISA too.
 
 Watch Anton’s entire session on Microwatt at the OpenPOWER Summit North America below.
 
-<iframe src="https://www.youtube.com/embed/JdMTLs7EMM0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="JdMTLs7EMM0" >}}

@@ -40,7 +40,101 @@ using the Power9 (as well as the Power8) processors.
 Below is a list of processors we have available to test and some quick numbers showing the benefits of threading on
 these machines.
 
-<table width="488"><tbody><tr><td width="108">&nbsp;</td><td colspan="2" width="127"><strong>EPYC 7601 32-Core 64 thread</strong></td><td colspan="2" width="125"><strong>Xeon E5-2620 8 core 16 thread</strong></td><td colspan="2" width="126"><strong>POWER9 20 core 40 thread</strong></td></tr><tr><td width="108">&nbsp;</td><td width="53">1200</td><td width="74">MHz</td><td width="52">3400</td><td width="73">MHz</td><td width="52">2016</td><td width="73">MHz</td></tr><tr><td width="108">&nbsp;</td><td width="53">seconds</td><td width="74"><strong>s * MHz</strong></td><td width="52">seconds</td><td width="73"><strong>s * MHz</strong></td><td width="52">seconds</td><td width="73"><strong>s * MHz</strong></td></tr><tr><td width="108"><strong>Fibonacci</strong></td><td width="53">76.4435</td><td width="74"><strong>91732.2000</strong></td><td width="52">53.8354</td><td width="73"><strong>183040.3600</strong></td><td width="52">47.7507</td><td width="73"><strong>96265.4112</strong></td></tr><tr><td width="108"><strong>Pi</strong></td><td width="53">154.2242</td><td width="74"><strong>185069.0400</strong></td><td width="52">105.5235</td><td width="73"><strong>358779.9000</strong></td><td width="52">129.1436</td><td width="73"><strong>260353.4976</strong></td></tr><tr><td width="108"><strong>Float math</strong></td><td width="53">41.2044</td><td width="74"><strong>49445.2800</strong></td><td width="52">34.5253</td><td width="73"><strong>117386.0200</strong></td><td width="52">47.7137</td><td width="73"><strong>96190.8192</strong></td></tr><tr><td width="108"><strong>Factorize 1 process</strong></td><td width="53">69.0709</td><td width="74"><strong>82885.0800</strong></td><td width="52">58.8655</td><td width="73"><strong>200142.7000</strong></td><td width="52">71.8679</td><td width="73"><strong>144885.6864</strong></td></tr><tr><td width="108"><strong>Factorize 2 process</strong></td><td width="53">71.9220</td><td width="74"><strong>86306.4000</strong></td><td width="52">48.7508</td><td width="73"><strong>165752.7200</strong></td><td width="52">52.2643</td><td width="73"><strong>105364.8288</strong></td></tr><tr><td width="108"><strong>Factorize 8 process</strong></td><td width="53">22.2354</td><td width="74"><strong>26682.4800</strong></td><td width="52">18.2673</td><td width="73"><strong>62108.8200</strong></td><td width="52">15.2357</td><td width="73"><strong>30715.1712</strong></td></tr><tr><td width="108"><strong>Factorize 16 process</strong></td><td width="53">16.4457</td><td width="74"><strong>19734.8400</strong></td><td width="52">15.1000</td><td width="73"><strong>51340.0000</strong></td><td width="52">11.3186</td><td width="73"><strong>22818.2976</strong></td></tr><tr><td width="108"><strong>Factorize 32 process</strong></td><td width="53">23.9592</td><td width="74"><strong>28751.0400</strong></td><td width="52">23.7475</td><td width="73"><strong>80741.5000</strong></td><td width="52">11.9565</td><td width="73"><strong>24104.3040</strong></td></tr><tr><td width="108"><strong>Factorize 36 process</strong></td><td width="53">24.2955</td><td width="74"><strong>29154.6000</strong></td><td width="52">25.7965</td><td width="73"><strong>87708.1000</strong></td><td width="52">11.6990</td><td width="73"><strong>23585.1840</strong></td></tr></tbody></table>
+<table width="488"><tbody>
+  <tr>
+    <td width="108">&nbsp;</td>
+    <td colspan="2" width="127"><strong>EPYC 7601 32-Core 64 thread</strong></td>
+    <td colspan="2" width="125"><strong>Xeon E5-2620 8 core 16 thread</strong></td>
+    <td colspan="2" width="126"><strong>POWER9 20 core 40 thread</strong></td></tr>
+  <tr>
+    <td width="108">&nbsp;</td>
+    <td width="53">1200</td>
+    <td width="74">MHz</td>
+    <td width="52">3400</td>
+    <td width="73">MHz</td>
+    <td width="52">2016</td>
+    <td width="73">MHz</td></tr>
+  <tr>
+    <td width="108">&nbsp;</td>
+    <td width="53">seconds</td>
+    <td width="74"><strong>s * MHz</strong></td>
+    <td width="52">seconds</td>
+    <td width="73"><strong>s * MHz</strong></td>
+    <td width="52">seconds</td>
+    <td width="73"><strong>s * MHz</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Fibonacci</strong></td>
+    <td width="53">76.4435</td>
+    <td width="74"><strong>91732.2000</strong></td>
+    <td width="52">53.8354</td>
+    <td width="73"><strong>183040.3600</strong></td>
+    <td width="52">47.7507</td>
+    <td width="73"><strong>96265.4112</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Pi</strong></td>
+    <td width="53">154.2242</td>
+    <td width="74"><strong>185069.0400</strong></td>
+    <td width="52">105.5235</td>
+    <td width="73"><strong>358779.9000</strong></td>
+    <td width="52">129.1436</td>
+    <td width="73"><strong>260353.4976</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Float math</strong></td>
+    <td width="53">41.2044</td>
+    <td width="74"><strong>49445.2800</strong></td>
+    <td width="52">34.5253</td>
+    <td width="73"><strong>117386.0200</strong></td>
+    <td width="52">47.7137</td>
+    <td width="73"><strong>96190.8192</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 1 process</strong></td>
+    <td width="53">69.0709</td>
+    <td width="74"><strong>82885.0800</strong></td>
+    <td width="52">58.8655</td>
+    <td width="73"><strong>200142.7000</strong></td>
+    <td width="52">71.8679</td>
+    <td width="73"><strong>144885.6864</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 2 process</strong></td>
+    <td width="53">71.9220</td>
+    <td width="74"><strong>86306.4000</strong></td>
+    <td width="52">48.7508</td>
+    <td width="73"><strong>165752.7200</strong></td>
+    <td width="52">52.2643</td>
+    <td width="73"><strong>105364.8288</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 8 process</strong></td>
+    <td width="53">22.2354</td>
+    <td width="74"><strong>26682.4800</strong></td>
+    <td width="52">18.2673</td>
+    <td width="73"><strong>62108.8200</strong></td>
+    <td width="52">15.2357</td>
+    <td width="73"><strong>30715.1712</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 16 process</strong></td>
+    <td width="53">16.4457</td>
+    <td width="74"><strong>19734.8400</strong></td>
+    <td width="52">15.1000</td>
+    <td width="73"><strong>51340.0000</strong></td>
+    <td width="52">11.3186</td>
+    <td width="73"><strong>22818.2976</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 32 process</strong></td>
+    <td width="53">23.9592</td>
+    <td width="74"><strong>28751.0400</strong></td>
+    <td width="52">23.7475</td>
+    <td width="73"><strong>80741.5000</strong></td>
+    <td width="52">11.9565</td>
+    <td width="73"><strong>24104.3040</strong></td></tr>
+  <tr>
+    <td width="108"><strong>Factorize 36 process</strong></td>
+    <td width="53">24.2955</td>
+    <td width="74"><strong>29154.6000</strong></td>
+    <td width="52">25.7965</td>
+    <td width="73"><strong>87708.1000</strong></td>
+    <td width="52">11.6990</td>
+    <td width="73"><strong>23585.1840</strong></td></tr>
+</tbody></table>
 
 **Table 1:** Processing time for different calculations showing the lower times for Power9 machines. The big return on
 this hardware is the threading and this table shows over 2 times faster times on Power9 as we increase threads. Many

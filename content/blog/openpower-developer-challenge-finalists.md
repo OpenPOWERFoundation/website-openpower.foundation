@@ -9,7 +9,7 @@ tags:
 
 _By Calista Redmond, President, OpenPOWER Foundation_
 
-https://youtu.be/55MtoqycQGM
+<https://youtu.be/55MtoqycQGM>
 
 Recently at [IBM Edge](https://ibmgo.com/edge2016) I had the pleasure of announcing the Finalists of the 2016
 [OpenPOWER Developer Challenge](http://openpower.devpost.com/).   From the kick-off of this global challenge in the

@@ -73,7 +73,7 @@ The intelligent and close integration enabled by CAPI with IBM POWER CPUs remove
 the I/O bus on other platforms (PCI-E). It also makes the accelerator a peer to the POWER CPU cores, allowing it to
 access the accelerator natively.  Consequently, a very small investment can help your system perform better than ever.
 
-https://www.youtube.com/watch?v=h1SE48\_aHRo
+<https://www.youtube.com/watch?v=h1SE48_aHRo>
 
 ## **Supported by the OpenPOWER Foundation Community**
 

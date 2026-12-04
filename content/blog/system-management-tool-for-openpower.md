@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Introduction to Authors
+## Introduction to Authors
 
 Song Yu: Male, IBM STG China, Development Manager Li Guang Cheng: Male, IBM STG China, xCAT Senior Architect Mao Qiu
 Yin: Male, Teamsun, Director Hu Hai Chen: Male, Teamsun, Development Manager Ma Yuan Liang: Male, Teamsun, System
@@ -52,7 +52,7 @@ solution also demonstrates a complete story that how we enable OpenPOWER nodes i
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cheng-Li-Guang_OPFS2015_IBM-NCO_031415_final.pdf)
 

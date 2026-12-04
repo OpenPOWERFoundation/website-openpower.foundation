@@ -49,11 +49,11 @@ register their information at
 [https://openpowerfoundation.org/technical/openpower-ready/](https://openpowerfoundation.org/technical/openpower-ready/)
 (bottom of the page).  These solutions have met the _OpenPOWER Ready Definition and Criteria_ at either the
 [Version 1](https://openpowerfoundation.org/?resource_lib=technicalopenpower-ready) (POWER8) or
-[Version 2](https://openpowerfoundation.org/?resource_lib=openpower-ready-definition-criteria-v2-0) (POWER9) levels. 
+[Version 2](https://openpowerfoundation.org/?resource_lib=openpower-ready-definition-criteria-v2-0) (POWER9) levels.
 There are other solutions which may not be registered, but this list serves as a good starting place.  If you are
 looking for a specific solution which is not listed, please reach out to the provider and request information from them
 directly because hearing from clients and partners directly improves their understanding of demand in the market for
-their solutions on OpenPOWER servers. 
+their solutions on OpenPOWER servers.
 
 If you are a solution provider, we would love to have your product in our list of solutions.  Directions for certifying
 applications as OpenPOWER ReadyTM can be found at the bottom of the website above.
@@ -61,13 +61,13 @@ applications as OpenPOWER ReadyTM can be found at the bottom of the website abov
 **Q:           Where can I find a list of applications for Linux on OpenPOWER?**
 
 **A:**           Besides the OpenPOWER Ready products mentioned in the previous question, the OpenPOWER Foundation does
-not maintain a list of all applications for Linux on OpenPOWER. 
+not maintain a list of all applications for Linux on OpenPOWER.
 
 For open source products, a great place to start your search is the IBM Linux on Power Developer Portal _Find packages_
 tool at
-[https://developer.ibm.com/linuxonpower/open-source-pkgs/](https://developer.ibm.com/linuxonpower/open-source-pkgs/). 
+[https://developer.ibm.com/linuxonpower/open-source-pkgs/](https://developer.ibm.com/linuxonpower/open-source-pkgs/).
 This tool currently searches multiple repositories throughout the ecosystem, with a constantly expanded list of
-locations and packages. 
+locations and packages.
 
 For applications with proprietary licenses, the software vendor remains the best starting place for this information so
 that the company can both see your interest and provide the most accurate view of the state of the software product.

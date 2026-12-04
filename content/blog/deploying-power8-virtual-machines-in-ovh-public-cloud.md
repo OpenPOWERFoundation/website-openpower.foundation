@@ -14,8 +14,6 @@ virtual machines are available in two flavors in OVH’s RunAbove cloud:
 [![image1](/images/image1-300x272.png)](https://openpowerfoundation.org/wp-content/uploads/2015/02/image1.png)
 ![image2](/images/image2-300x300.png)
 
- 
-
 POWER8 compute is offered in RunAbove as a “Lab”. [Labs](http://labs.runabove.com/index.xml) provide access to the
 latest technologies in the cloud and are not subject to Service Level Agreements (SLA). I signed up for the POWER8 lab
 and decided to share my experience and findings.
@@ -49,8 +47,6 @@ After a couple of minutes, you get the IP address and can ssh to your POWER8 vir
 
 [![image6](/images/image6.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/02/image6.jpg)
 [![image13](/images/image13.png)](https://openpowerfoundation.org/wp-content/uploads/2015/02/image13.png)
-
- 
 
 You can log in to your POWER8 virtual machine and upgrade the Linux image to the latest release available, using the
 appropriate Linux distribution commands. I was able to successfully upgrade to Ubuntu 14.10.

@@ -29,7 +29,7 @@ servers. The standard pipeline shown below consists of three steps and are defin
 below shows the pipeline currently supported by Parabricks.
 
 \[caption id="attachment\_5912" align="aligncenter"
-width="757"\][![](images/Parabricks.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Parabricks.png)
+width="757"\][![Parabricks GPU-accelerated GATK 4 secondary analysis pipeline](images/Parabricks.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Parabricks.png)
 Figure 1 - Parabricks GPU accelerated pipeline\[/caption\]
 
 ## **Power Hardware Configuration**
@@ -42,7 +42,21 @@ The IBM AC922 Server is an accelerator optimized server with support for four NV
 NVLINK 2.0 to the POWER9 CPU’s at 150GBs speed each GPU. The hardware and system software configurations are summarized
 below.
 
-<table width="621"><tbody><tr><td width="104">Server</td><td width="517"><h1>IBM AC922 (8335-GTH)</h1></td></tr><tr><td width="104">Processor</td><td width="517">40-core at 2.4 GHz (3.0 GHz turbo) IBM POWER9 NVLink 2.0 technology,<div></div>4x SMT</td></tr><tr><td width="104">Memory</td><td width="517">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 512 GB DDR4 (8 Channels) - supporting up to 2 TB of memory</td></tr><tr><td width="104">GPU</td><td width="517">4x NVIDIA V100-16GB HBM2, SMX2</td></tr></tbody></table>
+<table width="621"><tbody>
+  <tr>
+    <td width="104">Server</td>
+    <td width="517"><h1>IBM AC922 (8335-GTH)</h1></td></tr>
+  <tr>
+    <td width="104">Processor</td>
+    <td width="517">40-core at 2.4 GHz (3.0 GHz turbo) IBM POWER9 NVLink 2.0 technology,<div></div>4x SMT</td></tr>
+  <tr>
+    <td width="104">Memory</td>
+    <td width="517">·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 512 GB DDR4 (8 Channels) - supporting up to 2 TB of
+      memory</td></tr>
+  <tr>
+    <td width="104">GPU</td>
+    <td width="517">4x NVIDIA V100-16GB HBM2, SMX2</td></tr>
+</tbody></table>
 
 _Table 1 - Hardware configuration_
 
@@ -52,7 +66,11 @@ Secondary analysis of genomic data on CPUs has been known to take a long time. 3
 for running the pipeline shown before using HaplotypeCaller for variant calling. Below, the raw run times in minutes for
 the Parabricks software on a Power9 server for 3 DNA samples with different coverages including NA12878.
 
-<table width="626"><tbody><tr><td width="89">Benchmark</td><td width="68">Coverage</td><td width="74"><strong>CPU only</strong><div></div><strong>(minutes)</strong></td><td width="64">BWA-Mem</td><td width="61">Others*</td><td width="109">HaplotypeCaller</td><td width="80"><strong>Total Time</strong><div></div><strong>(minutes)</strong></td><td width="81"><strong>Speedup</strong></td></tr><tr><td width="89">S2</td><td width="68">25x</td><td width="74"><strong>2,746</strong></td><td width="64">56.8</td><td width="61">14.65</td><td width="109">13.2</td><td width="80"><strong>84.5</strong></td><td width="81"><strong>32.4</strong></td></tr><tr><td width="89">NA12878</td><td width="68">43x</td><td width="74"><strong>3125</strong></td><td width="64">62.7</td><td width="61">14.1</td><td width="109">11.5</td><td width="80"><strong>88.3</strong></td><td width="81"><strong>35.39</strong></td></tr><tr><td width="89">NIST 12878</td><td width="68">41x</td><td width="74"><strong>2993</strong></td><td width="64">61.05</td><td width="61">14.95</td><td width="109">13.71</td><td width="80"><strong>89.71</strong></td><td width="81"><strong>33.96</strong></td></tr></tbody></table>
+| Benchmark  | Coverage | **CPU only**<br>**(minutes)** | BWA-Mem | Others* | HaplotypeCaller | **Total Time**<br>**(minutes)** | **Speedup** |
+| ---------- | -------- | ----------------------------- | ------- | ------- | --------------- | ------------------------------- | ----------- |
+| S2         | 25x      | **2,746**                     | 56.8    | 14.65   | 13.2            | **84.5**                        | **32.4**    |
+| NA12878    | 43x      | **3125**                      | 62.7    | 14.1    | 11.5            | **88.3**                        | **35.39**   |
+| NIST 12878 | 41x      | **2993**                      | 61.05   | 14.95   | 13.71           | **89.71**                       | **33.96**   |
 
 _Table 2 - Others include Co-ordinate sorting, marking duplicates, bqsr and applybqsr._
 
@@ -67,7 +85,11 @@ ii) VCF after calling variants
 Parabricks generates 100% equivalent BAM as compared to the CPU only solution and has over 99.99% concordance with CPU
 vcf.
 
-<table width="626"><tbody><tr><td width="89">Benchmark</td><td width="68">Coverage</td><td width="65"><strong>BAM</strong></td><td width="73"><strong>VCF</strong></td></tr><tr><td width="89">S2</td><td width="68">25x</td><td width="65"><strong>100%</strong></td><td width="73"><strong>99.998%</strong></td></tr><tr><td width="89">NA12878</td><td width="68">43x</td><td width="65"><strong>100%</strong></td><td width="73"><strong>99.996%</strong></td></tr><tr><td width="89">NIST 12878</td><td width="68">41x</td><td width="65"><strong>100%</strong></td><td width="73"><strong>99.996%</strong></td></tr></tbody></table>
+| Benchmark  | Coverage | **BAM**  | **VCF**     |
+| ---------- | -------- | -------- | ----------- |
+| S2         | 25x      | **100%** | **99.998%** |
+| NA12878    | 43x      | **100%** | **99.996%** |
+| NIST 12878 | 41x      | **100%** | **99.996%** |
 
 _Table 3_
 

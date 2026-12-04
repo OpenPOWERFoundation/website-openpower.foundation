@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objective
+## Presentation Objective
 
 In this talk, we will gain an understanding of Data center and Cloud computing market landscape and challenges, discuss
 technology challenges that limit scaling of cloud computing that is growing at an exponential pace and wrap up with
@@ -33,7 +33,7 @@ Texas, Arlington and BSEE from University of Bombay.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RogeManoj_OPFS2015_Xilinx_031815.pdf)
 

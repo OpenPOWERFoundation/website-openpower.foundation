@@ -64,7 +64,7 @@ Once complete, LibreBMC will run software from [OpenBMC](https://www.openbmc.org
 source BMC firmware. Representatives from OpenBMC said, “it’s great to see our open source software running on open
 source hardware.”
 
-[Click here](https://openpowerfoundation.org/technical/working-groups/) to learn more about LibreBMC. If you have any
-questions or feedback, you can also
+Visit the [OpenPOWER working groups page](https://openpowerfoundation.org/technical/working-groups/) to learn more about
+LibreBMC. If you have any questions or feedback, you can also
 [join our Slack workspace](https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A),
 or find us on [Twitter at @openpowerorg](https://twitter.com/openpowerorg)!

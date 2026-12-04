@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-### Foundation Membership Surpasses 200, Members Showcase More Than 50 Innovations at Summit
+## Foundation Membership Surpasses 200, Members Showcase More Than 50 Innovations at Summit
 
 **OPENPOWER SUMMIT, San Jose, Calif. – April 6, 2016 –** The [OpenPOWER Foundation](http://www.openpowerfoundation.org)
 today revealed more than 50 new infrastructure and software innovations, spanning the entire system stack, including

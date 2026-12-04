@@ -19,8 +19,6 @@ _This article was originally published by
 [IBM on its Power Developer Portal](https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/)._
 _Oregon State University is a member of the OpenPOWER Foundation._
 
- 
-
 The [Center for Genome Research and Biocomputing](https://cgrb.oregonstate.edu/) (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process

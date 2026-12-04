@@ -15,7 +15,7 @@ tags:
 
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
-![](/images/Counting-the-Stars.png)
+![OpenPOWER Summit NA 2019 title slide: Counting the Stars, Jez Wain, Atos](/images/Counting-the-Stars.png)
 
 The European Space Agency launched the [Gaia Satellite](https://sci.esa.int/web/gaia) in 2013. The satellite contains a
 900 million-pixel camera and it takes a photograph of about 2 million stars every hour. As [Atos’](https://atos.net/en/)
@@ -32,4 +32,4 @@ classifying the different star types.
 
 Watch the full session below.
 
-<iframe src="https://www.youtube.com/embed/4xfnTc5uLUk" width="840" height="472" frameborder="0" allowfullscreen="allowfullscreen"><span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_start">﻿</span></iframe>
+{{< iframe youtube="4xfnTc5uLUk" width="840" height="472" >}}

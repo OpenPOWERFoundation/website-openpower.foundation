@@ -25,7 +25,7 @@ exclusive data centre in IITB.
 
 The facility officially [opened](https://www-03.ibm.com/press/in/en/pressrelease/50367.wss) on August 17, 2016.
 
-### **Building India’s National Supercomputing Mission through OpenPOWER Collaboration**
+## **Building India’s National Supercomputing Mission through OpenPOWER Collaboration**
 
 The National Supercomputing Mission aims to build a culture of supercomputing for solving complex R&D problems and
 designing solutions addressing various country specific requirements for scientific, strategic and societal

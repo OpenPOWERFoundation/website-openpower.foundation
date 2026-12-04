@@ -90,8 +90,8 @@ center.
 OpenPOWER members are actively pursuing innovation and all are welcome to join in moving the state of the art of
 OpenPOWER systems design forward. Learn more through the
 [OpenPOWER Intro Video](http://ctt.marketwire.com/?release=1305021&id=11509237&type=1&url=https%3a%2f%2fopenpowerfoundation.org%2fvideos%2fvideo-openpower%2f)
-and read more about OpenPOWER Ready products
-[here](http://ctt.marketwire.com/?release=1305021&id=11509240&type=1&url=https%3a%2f%2fopenpowerfoundation.org%2ftechnical%2fopenpower-ready%2f).
+and
+[read more about OpenPOWER Ready products](http://ctt.marketwire.com/?release=1305021&id=11509240&type=1&url=https%3a%2f%2fopenpowerfoundation.org%2ftechnical%2fopenpower-ready%2f).
 
 \[/vc\_column\_text\]\[vc\_column\_text css=".vc\_custom\_1538077745091{margin-top: 20px !important;}"\]
 

@@ -85,6 +85,6 @@ and OpenBMC. So bring your laptop and preferred development tools and prepare to
 
 **About the author**
 
-[![](images/IBM.png)](https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png)Sumit Gupta is Vice President,
-IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and Analytics. Sumit joined IBM two
-years ago from NVIDIA, where he led the GPU accelerator business.
+[![Sumit Gupta, Vice President, IBM Cognitive Systems](images/IBM.png)](https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png)Sumit
+Gupta is Vice President, IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and
+Analytics. Sumit joined IBM two years ago from NVIDIA, where he led the GPU accelerator business.

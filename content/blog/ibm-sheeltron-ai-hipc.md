@@ -10,9 +10,7 @@ tags:
 By [Ranganath V](https://www.linkedin.com/in/ranganath-v-b944a050/)., Vice President, Sheeltron Digital Systems Private
 Limited
 
-[![](images/HiPC-1.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-1.png)
-
- 
+[![IBM and Sheeltron Digital Systems at HiPC 2018](images/HiPC-1.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-1.png)
 
 [HiPC 2018](https://hipc.org/) – the 25th edition of the IEEE International Conference on High Performance Computing,
 Data and Analytics – was held in December, 2018 in India. The conference served as a forum for researchers from around
@@ -27,9 +25,9 @@ IBM’s cloud instance showcased artificial intelligence solutions like vehicle 
 It was a great opportunity to explain the advantages of IBM’s Power9 processor architecture with its high memory
 bandwidth, CAPI and NVLink, as well as high processor clock speeds and higher cache memory.
 
-[![](images/HiPC-2-1024x802.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-2.png)
+[![IBM AI showcase on Power9 systems at HiPC 2018](images/HiPC-2-1024x802.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-2.png)
 
 Throughout the conference, many researchers in attendance were exposed for the first time to the OpenPOWER Foundation
 and its objective to create an open ecosystem using the Power architecture.
 
-[![](images/HiPC-3.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-3.png)
+[![Researchers at the HiPC 2018 showcase](images/HiPC-3.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2019/01/HiPC-3.png)

@@ -11,7 +11,7 @@ angled\_section="no" text\_align="left"
 background\_image\_as\_pattern="without\_pattern"\]\[vc\_column\]\[vc\_column\_text
 css=".vc\_custom\_1538078932412{margin-bottom: 20px !important;}"\]
 
-# Build Your Own Super Processor
+## Build Your Own Super Processor
 
 \[/vc\_column\_text\]\[vc\_column\_text\]Organized by IBM China, IPS (Inspur Power Commercial Systems), The OpenPOWER
 Foundation, the OpenCAPI Consortium and Fudan University Microelectronics College, 2018 CAPI/OpenCAPI heterogeneous
@@ -27,7 +27,7 @@ The contest is sponsored by OpenPOWER Foundation members Shenzhen Semptian data 
 Nallatech (a Molex company) and Xilinx, Inc,\[/vc\_column\_text\]\[vc\_column\_text
 css=".vc\_custom\_1538077233210{margin-top: 20px !important;}"\]
 
-## Background
+### Background
 
 Heterogeneous Computing is a system that uses more than one processor. This multi-core system not only enhances the
 performance of the processor core, but also incorporates specialized processing capabilities, such as GPU or FPGA, to
@@ -46,7 +46,7 @@ the most advanced technology available through OpenPOWER architecture. This comp
 create breakthrough technologies and for enterprise and research workloads.\[/vc\_column\_text\]\[vc\_column\_text
 css=".vc\_custom\_1538077241426{margin-top: 20px !important;}"\]
 
-## Contest Rules
+### Contest Rules
 
 The contest will begin on July 6th with submissions due by Nov. 23rd.   The winner will be announced publically at the
 OpenPOWER China Summit 2018 in December in Beijing.  Announcement date yet to be determined
@@ -60,26 +60,26 @@ will provide them with OpenPOWER systems + CAPI/OpenCAPI enabled FPGA cards as w
 provide coding and debugging skills for the CAPI development framework.\[/vc\_column\_text\]\[vc\_column\_text
 css=".vc\_custom\_1538077250723{margin-top: 20px !important;}"\]
 
-## Timeline
+### Timeline
 
 \[/vc\_column\_text\]\[vc\_row\_inner row\_type="row" type="full\_width" text\_align="left" css\_animation=""
 css=".vc\_custom\_1538077211372{margin-top: 20px !important;background-color: #007aad !important;}"\]\[vc\_column\_inner
 width="1/5"\]\[vc\_column\_text\]
 
-### Schedule
+#### Schedule
 
 \[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner width="1/5"\]\[vc\_column\_text\]
 
-### Time
+#### Time
 
 \[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner width="3/5"\]\[vc\_column\_text\]
 
-### Content
+#### Content
 
 \[/vc\_column\_text\]\[/vc\_column\_inner\]\[/vc\_row\_inner\]\[vc\_row\_inner row\_type="row" type="full\_width"
 text\_align="left" css\_animation=""\]\[vc\_column\_inner width="1/5"\]\[vc\_column\_text\]
 
-#### Preliminary
+##### Preliminary
 
 \[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner
 width="1/5"\]\[vc\_column\_text\]7/6-8/15\[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner
@@ -97,7 +97,7 @@ width="3/5"\]\[vc\_column\_text\]Announce Top 10 for
 Final\[/vc\_column\_text\]\[/vc\_column\_inner\]\[/vc\_row\_inner\]\[vc\_row\_inner row\_type="row" type="full\_width"
 text\_align="left" css\_animation=""\]\[vc\_column\_inner width="1/5"\]\[vc\_column\_text\]
 
-#### Final
+##### Final
 
 \[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner
 width="1/5"\]\[vc\_column\_text\]8/27-11/23\[/vc\_column\_text\]\[/vc\_column\_inner\]\[vc\_column\_inner
@@ -115,7 +115,7 @@ Ceremony\[/vc\_column\_text\]\[/vc\_column\_inner\]\[/vc\_row\_inner\]\[vc\_row\
 type="full\_width" text\_align="left" css\_animation="" css=".vc\_custom\_1538077273553{margin-top: 20px
 !important;}"\]\[vc\_column\_inner\]\[vc\_column\_text\]
 
-## Audiences and Enroll
+### Audiences and Enroll
 
 College students from China universities and research institutes, who are interested in the CAPI/OpenCAPI technology are
 welcome to join.  They are also welcome to join the OpenPOWER Foundation at the Associate or Academic Level for free
@@ -131,7 +131,7 @@ css\_animation="" row\_type="row" use\_row\_as\_full\_screen\_section="no" type=
 text\_align="left" background\_image\_as\_pattern="without\_pattern" css=".vc\_custom\_1538077266597{margin-top: 20px
 !important;}" z\_index=""\]\[vc\_column\]\[vc\_column\_text\]
 
-## Messages from Organizers and Sponsors
+### Messages from Organizers and Sponsors
 
 \[/vc\_column\_text\]\[vc\_row\_inner row\_type="row" type="full\_width" text\_align="left" css\_animation=""
 css=".vc\_custom\_1538077331586{margin-top: 16px !important;}"\]\[vc\_column\_inner width="1/6"\]\[vc\_single\_image

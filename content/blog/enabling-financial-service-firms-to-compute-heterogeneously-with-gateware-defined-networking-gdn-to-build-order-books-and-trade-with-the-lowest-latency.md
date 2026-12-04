@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract and Objectives
+## Abstract and Objectives
 
 Stock, futures, and option exchanges; market makers; hedge funds; and traders require real-time  knowledge of the best
 bid and ask prices for the instruments that they trade. By monitoring live market data feeds and computing an order book
@@ -59,7 +59,7 @@ experience building datacenter switches, trading systems, and real-time data pro
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Lockwood_John-Algo-Logic_OPFS2015_031715_v4.pdf)
 

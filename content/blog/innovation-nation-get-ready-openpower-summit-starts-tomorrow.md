@@ -27,8 +27,6 @@ what you won't want to miss:
 - **Thursday – ISV Roundtable** where we'll discuss OpenPOWER at the software level, including presentations, lightning
   talks, open discussion and facilitated brainstorming.
 
- 
-
 With so much great content and a high level of engagement from our members, the OpenPOWER Summit is clearly the place
 for other interested parties to get involved and learn how they can join a global roster of innovators rethinking the
 data center.  Our work is far from over and, given our rapid membership growth, there is no slowdown in sight.  As of

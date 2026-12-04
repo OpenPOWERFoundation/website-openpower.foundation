@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objectives
+## Presentation Objectives
 
 Invited to participate in OpenPOWER Foundation, TYAN developed the OpenPOWER reference board following the spirit of
 innovation and collaboration that defines the OpenPOWER architecture. In addition, TYAN contribute the associate
@@ -31,7 +31,7 @@ Engineering Management from Stanford University.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Mu-Albert_OPFS2015_TYAN_030915.pdf)
 

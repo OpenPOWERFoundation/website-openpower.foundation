@@ -7,9 +7,9 @@ draft: false
 OpenPOWER Foundation ("OpenPOWER," "we", "our", or "us") respects your privacy and is committed to protecting it in
 accordance with this policy.  
 This policy outlines the way in which we manage any personal data obtained through the OpenPOWER Foundation websites,
-such as but not limited to openpower.foundation, www.openpowerfoundation.org (the "Website") or otherwise provided by or
-about individuals ("you", "your") in the course of you joining or receiving the services under our membership program,
-attending our events or subscribing to our mailing list (our "Services").
+such as but not limited to openpower.foundation, [www.openpowerfoundation.org](https://www.openpowerfoundation.org) (the
+"Website") or otherwise provided by or about individuals ("you", "your") in the course of you joining or receiving the
+services under our membership program, attending our events or subscribing to our mailing list (our "Services").
 
 This policy explains:
 
@@ -209,11 +209,11 @@ You can request to :
 - Rectify any incorrect or incomplete data we hold about you. It is both in our interest and yours that any personal
   data we hold about you is accurate, complete and current. If the data we hold about you is inaccurate in any way,
   please contact us to have your personal data corrected. You can update any incorrect contact information yourself by
-  contacting admin@openpowerfoundation.org.
+  contacting <admin@openpowerfoundation.org>.
 - Delete, restrict or remove the data we hold about you.
 - Transfer the data we hold about you to another party.
 - Object to any further processing of your data. You can make all such requests via email to
-  admin@openpowerfoundation.org.
+  <admin@openpowerfoundation.org>.
 
 We will endeavour to respond to your requests within one month and free of charge. Please note that in respect of all
 these rights, we reserve the right to:
@@ -243,8 +243,9 @@ cookie is a small data file that our server sends to your browser when you visit
 to distinguish you from other users of the Website and assist your use of certain aspects of the site. You can delete
 cookies at any time or you can set your browser to reject or disable cookies, however if you do this you may not be able
 to access all or parts of our site. You can obtain information about how to manage cookies by clicking "help" on your
-browser’s menu or visiting www.aboutcookies.org. Details of the cookies that we set, or are set by third parties, on our
-websites can be found in our cookie policy : https://openpowerfoundation.org/cookie-policy/
+browser’s menu or visiting [www.aboutcookies.org](https://www.aboutcookies.org). Details of the cookies that we set, or
+are set by third parties, on our websites can be found in our cookie policy :
+<https://openpowerfoundation.org/cookie-policy/>
 
 ## Third Party Links on the Website
 

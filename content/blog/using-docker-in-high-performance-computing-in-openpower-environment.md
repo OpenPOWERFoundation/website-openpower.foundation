@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Introduction to Authors
+## Introduction to Authors
 
 Min Xue Bin: Male, IBM STG China, advisory software engineer, LSF developer, mainly focus on High Performance Computing.
 Ding Zhao Hui: Male, IBM STG China, Senior LSF architect, mainly focus on LSF road map. Wang Yan Guang: Male, IBM STG
@@ -33,7 +33,7 @@ area.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Sanjabi-Sam_OPFS2015_IBM_v2-2.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Sanjabi-Sam_OPFS2015_IBM_v2-2.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sanjabi-Sam_OPFS2015_IBM_v2-2.pdf)
 

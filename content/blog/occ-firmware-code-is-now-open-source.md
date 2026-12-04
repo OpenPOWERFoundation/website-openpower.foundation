@@ -47,7 +47,7 @@ lifetime and limiting service costs.
 frequency control that maximizes system performance per watt metrics.
 
 These basic functions can be implemented, enhanced, and expanded. Additionally, completely new functions can be
-developed using the OCC open source firmware and accompanying framework. See code at https://github.com/open-power/occ
+developed using the OCC open source firmware and accompanying framework. See code at <https://github.com/open-power/occ>
 and documentation at
 [https://github.com/open-power/docs/tree/master/occ](https://github.com/open-power/docs/tree/master/occ) on GitHub for
 more information. For additional details, please reference the video at

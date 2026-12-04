@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 Learn how applications can be accelerated on IBM Power8 systems with NVIDIA® Tesla® Accelerated Computing Platform, the
 leading platform for accelerating big data analytics and scientific computing. The platform combines the world's fastest
@@ -15,7 +15,7 @@ OEMs to accelerate discovery and insight.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Ashley-John_OPFS2015_NVIDIA_031215.pdf)
 

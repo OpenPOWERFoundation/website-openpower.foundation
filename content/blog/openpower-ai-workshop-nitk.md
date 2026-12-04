@@ -10,7 +10,7 @@ tags:
 By Basavaraj Talawar, assistant professor, Computer Science and Engineering Department, National Institute of Technology
 Karnataka Surathkal
 
-[![](images/NITK-1024x758.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/12/NITK.png)
+[![OpenPOWER and AI workshop at NITK Surathkal](images/NITK-1024x758.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/12/NITK.png)
 
 We recently held a half-day session at the National Institute of Technology (NITK) on IBM’s deep learning initiatives. I
 was proud to be joined by Romeo Kienzler, chief data scientist, IBM Watson IoT and IBM Certified Senior Architect.

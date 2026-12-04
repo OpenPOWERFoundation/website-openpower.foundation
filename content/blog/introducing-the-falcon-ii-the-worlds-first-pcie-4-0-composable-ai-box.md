@@ -39,56 +39,30 @@ A quick look at the outlook (Figure 1) and key features:
 - Double Performance to Existing PCIe 3.0 Expansion Boxes
 - AI Composability
 
-\[caption id="attachment\_6900" align="alignleft" width="985"\]![](images/Figure-1-H3.png) Figure 1. Outlook of Falcon
+\[caption id="attachment\_6900" align="alignleft"
+width="985"\]![The Falcon II PCIe 4.0 composable AI box](images/Figure-1-H3.png) Figure 1. Outlook of Falcon
 II\[/caption\]
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
 
 To demonstrate the performance of PCIe Gen4, we are using a PCIe 4.0 NVMe SSD as the PCIe device to install in the
 Falcon II and connect it to Power9 (IBM Power Systems LC922). Please refer to Figure 2 for the architecture.
 
-\[caption id="attachment\_6901" align="alignleft" width="939"\]![](images/Figure-2-H3.png) Figure 2. Connecting Power9
-to the Falcon II, and Assign SSD to Power9\[/caption\]
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
+\[caption id="attachment\_6901" align="alignleft"
+width="939"\]![Diagram of a Power9 LC922 host connected to the Falcon II, with a PCIe Gen4 NVMe SSD assigned to it](images/Figure-2-H3.png)
+Figure 2. Connecting Power9 to the Falcon II, and Assign SSD to Power9\[/caption\]
 
 Check the link speed of Power9 and PCIe Gen 4 NVMe SSD on Ubuntu 1804 (Figure 3). It shows “Speed 16GT/s, Width x16” at
 Power9 root complex port; and “Speed 16GT/s, Width x 4” at PCIe Gen4 NVMe SSD.
 
-\[caption id="attachment\_6902" align="aligncenter" width="920"\]![](images/Figure-3-H3.png) Figure 3. Link Speed of P9
-and PCIe Gen4 NVMe SSD\[/caption\]
+\[caption id="attachment\_6902" align="aligncenter"
+width="920"\]![Link status showing 16 GT/s x16 at the Power9 root port and 16 GT/s x4 at the NVMe SSD](images/Figure-3-H3.png)
+Figure 3. Link Speed of P9 and PCIe Gen4 NVMe SSD\[/caption\]
 
 Use FIO for the testing benchmark. The test was run at random read 4K. We get 4680MB/s (Figure 4) which is better than
 the theoretical bandwidth of PCIe 3.0 x4 (3940MB/s).
 
-\[caption id="attachment\_6903" align="aligncenter" width="922"\]![](images/Figure-4-H3.png) Figure 4. Performance of
-PCIe Gen4 NVMe SSD at Random Read 4K\[/caption\]
+\[caption id="attachment\_6903" align="aligncenter"
+width="922"\]![FIO 4K random read on the PCIe Gen4 NVMe SSD reaches 4680 MB/s, above the 3940 MB/s limit of PCIe 3.0 x4](images/Figure-4-H3.png)
+Figure 4. Performance of PCIe Gen4 NVMe SSD at Random Read 4K\[/caption\]
 
 The Falcon II extends the expansion ability of Power9 with 16 PCIe Gen4 ready expansion slots that double the
 interconnect bandwidth of Power9 to aggregate the traffic of PCIe Gen3 devices. Once the PCIe Gen4 GPU hits the market,

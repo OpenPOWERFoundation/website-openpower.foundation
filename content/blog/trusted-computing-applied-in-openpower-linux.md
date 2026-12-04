@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Introduction to Authors
+## Introduction to Authors
 
 Mao Qiu Yin: Male, Teamsun, Director Zhiqiang Tian: Male, Teamsun, SW Developer
 
@@ -40,7 +40,7 @@ with this total solution from hardware to software.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Qiuyin-Mao_OPFS2015_Teamsun_031015_final.pdf)
 

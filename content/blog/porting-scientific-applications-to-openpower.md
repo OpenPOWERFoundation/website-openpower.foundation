@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Speaker and co-authors
+## Speaker and co-authors
 
 [Dirk Pleiter](https://www.linkedin.com/profile/view?id=316411112&authType=NAME_SEARCH&authToken=WPhM&locale=en_US&srchid=32272301421438109791&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A32272301421438109791%2CVSRPtargetId%3A316411112%2CVSRPcmpt%3Aprimary)
 (Jülich Supercomputing Centre) Andrew Adinets (JSC), Hans Böttiger (IBM), Paul Baumeister (JSC), Thorsten Hater (JSC),
@@ -41,7 +41,7 @@ as part of the Gauss Centre for Supercomputing (GCS). JSC operates supercomputer
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Dirk-Pleiter_OPFS2015_Juelich_031115_final.pdf)
 

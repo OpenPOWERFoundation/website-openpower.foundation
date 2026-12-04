@@ -21,7 +21,7 @@ their feedback with us on how the tool helped solve a problem they were facing.
 
 **User Testimony 1:**
 
-### **Compiler optimization of GCC on POWER9**
+## **Compiler optimization of GCC on POWER9**
 
 Problem: LZ4 compression in the pipeline driven by the improper instruction sequence neg-and-cntlzd-subfic on POWER8.
 Dependency on the previous instruction in the sequence resulted in many ISU rejections due to sources not readily

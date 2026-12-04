@@ -29,7 +29,7 @@ serviceability features including remote presence, CIM profiles and advanced aut
 MegaRAC SPX for POWER8 also features a high level of modularity, with the ability to easily configure and build firmware
 images by selecting features through an intuitive graphical development tool chain. These features are available in
 independently maintained packages for superior manageability of the firmware stack. You can learn more about MegaRAC SPX
-at our website dedicated to AMI remote management technology [here](http://www.megarac.com/live/embedded/megarac-spx/).
+at [our website dedicated to AMI remote management technology](http://www.megarac.com/live/embedded/megarac-spx/).
 
 ![AMI dashboard](images/AMI-dashboard.png)
 

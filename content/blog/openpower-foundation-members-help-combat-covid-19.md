@@ -51,7 +51,7 @@ that could warrant further study in the fight against the COVID-19 outbreak. Mor
 [8,000 compounds were simulated](https://onezero.medium.com/the-worlds-most-powerful-supercomputer-has-entered-the-fight-against-coronavirus-3e98c4d67459)
 to screen for those behind the main “spike” protein of the coronavirus.
 
-<iframe src="https://www.youtube.com/embed/IRtBKUeAly4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="IRtBKUeAly4" >}}
 
 Oak Ridge is also a leading member of the COVID-19 High Performance Computing Consortium, contributing 200 petaflops and
 4608 POWER9 nodes to the cause.
@@ -63,7 +63,7 @@ supercomputing to help
 [discover candidates for new antibodies and pharmaceutical drugs](https://www.llnl.gov/news/lab-antibody-anti-viral-research-aids-covid-19-response)
 to combat COVID-19.
 
-<iframe src="https://www.youtube.com/embed/XyfaP05mup4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="XyfaP05mup4" >}}
 
 Lawrence Livermore - home to Sierra, the POWER-based second-most powerful supercomputer in the world - is also a member
 of the COVID-19 High Performance Computing Consortium, helping to contribute 31.7 petaflops and 7,001 nodes in

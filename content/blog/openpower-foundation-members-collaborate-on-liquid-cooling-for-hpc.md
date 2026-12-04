@@ -8,7 +8,7 @@ categories:
 By [Ganesan Narayanasamy](https://www.linkedin.com/in/ganesannarayanasamy/), senior technical computing solution and
 client care manager, IBM
 
-![](images/singapire-300x225.jpg)
+![Open Computing Singapore](images/singapire-300x225.jpg)
 
 New to the OpenPOWER Foundation, [Open Computing Singapore](https://opencomputing.sg/) provides High Performance
 Computing (HPC) products and solutions for the power architecture. They work closely with data centers, government
@@ -24,7 +24,5 @@ Computing Singapore’s liquid cooling system has several applications including
 - Monitoring mission-critical Data Center temperatures
 - Air-flow management
 - Sensor detections for water leakage sending out alerts and notifications
-
- 
 
 What’s up next for Open Compute Singapore? Check them out at this year’s [SC Asia 2019.](https://www.sc-asia.org/)

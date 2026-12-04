@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objective
+## Presentation Objective
 
 How to optimize your application to fully exploit the functionality of your POWER system.
 
@@ -30,7 +30,7 @@ IBM
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Gao-Yaoqing-Li-Kelvin_OPFS2015_IBM_030615_final.pdf)
 

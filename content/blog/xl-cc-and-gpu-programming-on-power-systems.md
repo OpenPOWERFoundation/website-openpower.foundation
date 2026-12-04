@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation Objective
+## Presentation Objective
 
 Provide information on the integration the nVidia Tesla GPU with IBM’s POWER8 processor and details on how to develop on
 this platform using nVidia’s software stack and the POWER8 compilers.
@@ -20,7 +20,7 @@ joint presentation with nVidia and IBM will contain details of the S824L System,
 and how it interoperates with the POWER8 processor. It will also describe the nVidia software stack and how it works
 with the POWER8 compilers.
 
-### Speaker Bio:
+### Speaker Bio
 
 Kelvin Li is an Advisory Software Developer at IBM Canada Lab in the compiler development area.  He has experiences in
 Fortran, C and C++ compiler development.  His interest is in parallel programming models and languages.  He is the IBM
@@ -29,13 +29,13 @@ subcommittee.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Li-Kelvin_OPFS2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Li-Kelvin_OPFS2015_IBM_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Li-Kelvin_OPFS2015_IBM_031315_final.pdf)
 
-### Presentation
+### Presentation (Yonghua Lin)
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Lin-Yonghua_OPFS2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Lin-Yonghua_OPFS2015_IBM_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Lin-Yonghua_OPFS2015_IBM_031315_final.pdf)
 

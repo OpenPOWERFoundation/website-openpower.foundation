@@ -7,7 +7,7 @@ categories:
 
 National Center for Computational Sciences Oak Ridge National Laboratory Oak Ridge, TN, USA
 
-### Abstract
+## Abstract
 
 Hybrid CPU+GPU architectures are a response to power limitations imposed by the end in the last decade of processor
 clock-rate scaling. This limitation continues to drive supercomputer architecture designs toward massively parallel,
@@ -58,7 +58,7 @@ and engineering, nuclear and atomic physics computational science, and applied m
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/WellsJack_OPFS2015_ORNL.031815.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/WellsJack_OPFS2015_ORNL.031815.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/WellsJack_OPFS2015_ORNL.031815.pdf)
 
