@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power10 on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/power10/</link><description>Recent content in Power10 on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 17 Jul 2023 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/power10/feed.xml" rel="self" type="application/rss+xml"/><item><title>IBM POWER10 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower10usermanual/</link><pubDate>Mon, 17 Jul 2023 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower10usermanual/</guid><description/></item><item><title>IBM POWER10 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower10functionalsimulator/</link><pubDate>Sun, 09 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower10functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER10 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER10 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a little endian Linux environment.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER10 architecture.
+While the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10 processor,
+it may not model all aspects of the IBM Power Systems POWER10 hardware and thus may not exactly reflect the behavior of the POWER10 hardware.&lt;/p&gt;</description></item><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-100/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER
+processors.&lt;br /&gt;
+It defines the instructions the processor executes.&lt;/p&gt;
+&lt;p&gt;It is comprised of three books and a set of appendices.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Book I
+&lt;ul&gt;
+&lt;li&gt;Power ISA User Instruction Set Architecture, covers the base instruction set and related facilities available to the
+application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book II
+&lt;ul&gt;
+&lt;li&gt;Power ISA Virtual Environment Architecture, defines the storage model and related instructions and facilities
+available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book III
+&lt;ul&gt;
+&lt;li&gt;Power ISA Operating Environment Architecture, defines the supervisor instructions and related facilities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>Introducing IBM® POWER10 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/introducing-ibm-power10-functional-simulator/</link><pubDate>Fri, 02 Oct 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/introducing-ibm-power10-functional-simulator/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/bradford-thomasson-9b89044/"&gt;Brad Thomasson&lt;/a&gt;, Cognitive Software Engineer, IBM&lt;/p&gt;
+&lt;p&gt;After announcing the newest
+&lt;a href="https://newsroom.ibm.com/2020-08-17-IBM-Reveals-Next-Generation-IBM-POWER10-Processor"&gt;IBM POWER10 processor at the Hot Chips 2020 in August&lt;/a&gt;,
+our IBM Cognitive Systems Simulation team is now proud to present the
+&lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux
+applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the
+first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute.
+This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
+&lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10
+processor, it may not model all aspects of the IBM Power Systems POWER10 hardware and thus may not exactly reflect the
+behavior of the POWER10 hardware.&lt;/p&gt;
+&lt;p&gt;Features/support available in the simulator include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;POWER10 hardware reference model&lt;/li&gt;
+&lt;li&gt;Full instruction set simulator for Power ISA as implemented in POWER10&lt;/li&gt;
+&lt;li&gt;Models complex SMP effects&lt;/li&gt;
+&lt;li&gt;Architectural modeled areas:
+&lt;ul&gt;
+&lt;li&gt;Functional behavior of all units (Load/Store, FXU, FPU, DFP, VMX, VSX, etc.)&lt;/li&gt;
+&lt;li&gt;Exceptions and Interrupt handling&lt;/li&gt;
+&lt;li&gt;Address translation, both Paravirtualized HPT and two level Radix Tree&lt;/li&gt;
+&lt;li&gt;Memory and basic translation cache modeling (SLBs, TLBs, ERATs)&lt;/li&gt;
+&lt;li&gt;Instruction Prefix Support&lt;/li&gt;
+&lt;li&gt;VSX Matrix-Multiply Assist (MMA) Instructions for AI&lt;/li&gt;
+&lt;li&gt;Reduced-Precision instructions to accelerate matrix multiplication&lt;/li&gt;
+&lt;li&gt;Copy-Paste Facility&lt;/li&gt;
+&lt;li&gt;New AIL/HAIL programmability feature for Linux/Hybrid cloud&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux and Hypervisor development and debug platform&lt;/li&gt;
+&lt;li&gt;TCL command-line interface provides:
+&lt;ul&gt;
+&lt;li&gt;Custom user initialization scripts&lt;/li&gt;
+&lt;li&gt;Processor state control for debug: Step, Run, Cycle run-to, Stop, etc.&lt;/li&gt;
+&lt;li&gt;Register and Memory R/W interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our
+Cognitive Systems Simulation team through the
+&lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt;
+or consider joining the
+&lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;OpenPOWER Foundation Slack workspace&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

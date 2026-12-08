@@ -1,0 +1,6 @@
+dn: cn=nanjingbyosoft,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nanjingbyosoft
+description: Nanjing Byosoft
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

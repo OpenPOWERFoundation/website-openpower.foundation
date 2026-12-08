@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Snap on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/snap/</link><description>Recent content in Snap on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 13 Feb 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/snap/feed.xml" rel="self" type="application/rss+xml"/><item><title>FPGA Enablement for CAPI2.0</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/fgpaenablementcapi20/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/fgpaenablementcapi20/</guid><description>&lt;p&gt;The purpose of this documentation is to describe how to enable a new customer card to support CAPI SNAP framework.
+SNAP is a open-source programming framework for FPGA Accelerations.
+Its homepage is &lt;a href="https://github.com/open-power/snap"&gt;https://github.com/open-power/snap&lt;/a&gt;.
+With it, you can develop accelerators with CAPI technology easily.&lt;/p&gt;
+&lt;p&gt;This documentation describes the flow and steps to enable a new PCIe FPGA card to have CAPI2.0 features,
+and to support SNAP developing framework.
+If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
+this documentation will guide you on how to enable it.
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+walk through the working flow to enable SNAP.&lt;/p&gt;</description></item></channel></rss>

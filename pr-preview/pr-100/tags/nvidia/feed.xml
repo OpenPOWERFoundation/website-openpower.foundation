@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nvidia on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/nvidia/</link><description>Recent content in Nvidia on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 09 Apr 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/nvidia/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Members Bring Research and Insight to NVIDIA GTC 2021</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</link><pubDate>Fri, 09 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</guid><description>&lt;p&gt;&lt;em&gt;By&lt;/em&gt; &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;&lt;em&gt;Ganesan Narayanasamy&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Leader, OpenPOWER Academic Discussion
+Group and IBM POWER enablement&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Academic and research organizations have always been leaders in pushing the boundaries of science and technology, and
+work closely with companies to solve some of the world’s biggest challenges. As the leader of the OpenPOWER Academic
+Discussion Group, I believe working with academics and research centers to develop and adopt POWER/OpenPOWER Systems is
+a key to growing our ecosystem.&lt;/p&gt;
+&lt;p&gt;Summits and conferences throughout the year provide an opportunity for technology leaders to discuss the latest advances
+in technology and better understand remarkable pieces of hardware. One of the conferences I look forward to each year is
+NVIDIA’s GTC - taking place April 12-16, 2021.&lt;/p&gt;
+&lt;p&gt;NVIDIA’s GTC brings together a global community of developers, researchers, engineers, and innovators to experience
+global innovation and collaboration. The event delivers the latest breakthroughs in AI, HPC, accelerated data science,
+healthcare, graphics, government and more. It’s ranked by some as the #1 AI Conference and this year&amp;rsquo;s registration is
+FREE for the virtual event.&lt;/p&gt;
+&lt;p&gt;If you’re attending GTC 2021, below are a handful of sessions you’ll be interested in from OpenPOWER Foundation members
+IBM, Oak Ridge National Laboratory, CINECA and Ohio State University.&lt;/p&gt;
+&lt;p&gt;If there&amp;rsquo;s a GTC session not included here that you think would be valuable to the OpenPOWER community, we want to know
+about it! Share them with us on Twitter at &lt;a href="https://twitter.com/openpowerorg"&gt;@openpowerorg&lt;/a&gt; and
+&lt;a href="https://twitter.com/GanesanBlue"&gt;@ganesanblue&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Aerodynamic Flow Control Simulations with Many GPUs on the Summit Supercomputer&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S3123&lt;/li&gt;
+&lt;li&gt;Nicholson Koukpaizan, Postdoctoral Research Associate, Oak Ridge National Laboratory&lt;/li&gt;
+&lt;li&gt;A GPU-accelerated computational fluid dynamics (CFD) solver was used for aerodynamic flow control simulations on the
+Summit supercomputer at Oak Ridge Leadership Computing Facility. The GPU implementation of the FORTRAN 90 code relies
+on OpenACC directives to offload work to the GPU and message-passing interface (MPI) for multi-core/multi-device
+parallelism, taking advantage of the CUDA-aware MPI capability. We&amp;rsquo;ll address implementation details, as well as
+performance results and optimization. Finally, we&amp;rsquo;ll present new scientific results obtained by leveraging the GPUs
+for the control of aerodynamic flow separation using fluidic oscillators (actuators that generate spatially
+oscillating jets without any moving part). We&amp;rsquo;ll add a few details pertaining to CFD and aerodynamic flow control to
+make the talk accessible to people who are not necessarily familiar with these domains.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Fluid Dynamic Simulations of Euplectella aspergillum Sponge&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID E31218&lt;/li&gt;
+&lt;li&gt;Giorgio Amati, Senior HPC engineering, CINECA&lt;/li&gt;
+&lt;li&gt;We present our experience in simulating the flow around a silica-based sponge, the &amp;ldquo;Euplectella Aspergillum,&amp;rdquo; using a
+TOP500 machine equipped with NVIDIA GPUs. A Lattice Boltzmann Method (LBM)-based code was used to explore fluid
+dynamical features of this complex structure. We&amp;rsquo;ll present some physical results, together with details of code
+implementations and performance figures (up to about 4,000 V100 GPU) for our MPI+OpenACC LBM code.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Accelerating GPU-Enabled HPC and Data Science Applications with On-the-Fly Compression&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31664&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University&lt;/li&gt;
+&lt;li&gt;We&amp;rsquo;ll discuss the effectiveness of using high-performance GPU-based compression algorithms to improve large message
+transfers for GPU-resident data in MPI libraries. We&amp;rsquo;ll discuss the performance bottleneck of transferring large
+GPU-resident data, which is due to the relatively low throughput of the commodity networks (such as Ethernet and
+InfiniBand). We&amp;rsquo;ll provide an overview of the proposed on-the-fly message compression schemes in CUDA-Aware MPI
+libraries, like MVAPICH2-GDR, to reduce communication volume. We&amp;rsquo;ll highlight the challenges of integrating
+compression algorithms into MPI libraries and discuss optimization strategies. We&amp;rsquo;ll use the popular OSU
+micro-benchmark suite and representative applications from HPC and data science to demonstrate the efficiency of the
+proposed solutions. The experimental evaluations show that we can gain up to 37% improvement in execution time of
+AWP-ODC and 2.86x improvement in Dask throughput.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Introducing Cloud-Native Supercomputing: Bare-Metal, Secured Supercomputing Architecture&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S32021&lt;/li&gt;
+&lt;li&gt;Gilad Shainer, SVP Marketing, Networking, NVIDIA, Dhabaleswar K (DK) Panda, Professor and University Distinguished
+Scholar, Ohio State University and Paul Calleja, Director, Research Computing Services, University Of Cambridge&lt;/li&gt;
+&lt;li&gt;High performance computing and artificial intelligence supercomputers have evolved to be the primary data processing
+engines for wide commercial use, hosting a variety of users and applications. While providing the highest possible
+performance, supercomputers must also offer multi-tenancy security. Therefore they need to be designed as cloud-native
+supercomputing platforms. The key element that enables this architecture transition is the data processing unit (DPU).
+DPU is a fully integrated data-center-on-a-chip platform that can manage the data center infrastructure instead of the
+host processor, enabling security and orchestration of the supercomputer. This architecture enables supercomputing
+platforms to deliver optimal bare-metal performance, while natively supporting multi-node tenant isolation. We&amp;rsquo;ll
+introduce the new supercomputing architecture, and include first applications performance results.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Optimizing Communication on GPU-Based HPC Systems for Dask and cuML Using MVAPICH2-GDR&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31627&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University and Aamir Shafi,
+Research Scientist, Ohio State University&lt;/li&gt;
+&lt;li&gt;Dask and cuML are important components of the NVIDIA RAPIDS framework capable of executing in the Multi-Node Multi-GPU
+setting on a cluster of GPUs connected with an RDMA-capable interconnect like InfiniBand. The MVAPICH2-GDR library is
+a high-performance implementation of the MPI standard for programming such systems. We&amp;rsquo;ll present our approach to
+architecting MVAPICH2-GDR-based communication backends for Dask and cuML. The backend for Dask exploits mpi4py over
+MVAPICH2-GDR and supports communication using asynchronous I/O communication co-routines. We&amp;rsquo;ll present performance
+evaluation results from multiple HPC clusters (OSU cluster with v100 GPUs, TACC’s Frontera with 32 NVIDIA Quadro RTX
+5000 GPUs, and SDSC’s Comet with 32 NVIDIA P100 GPUs) and demonstrate the efficiency of MPI-based backends using
+micro-benchmark results and applications like sum of cuPy array with transpose, cuDF merge, K-Means, Nearest
+Neighbors, Random Forest, and tSVD.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;High Performance Scalable Distributed Deep Learning with MVAPICH2-GDR&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID S31646&lt;/li&gt;
+&lt;li&gt;Dhabaleswar K (DK) Panda, Professor and University Distinguished Scholar, Ohio State University and Hari Subramoni,
+Research Scientist, Ohio State University&lt;/li&gt;
+&lt;li&gt;We&amp;rsquo;ll highlight recent advances in AI and HPC technologies to improve the performance of deep neural network training
+(DNN) on NVIDIA GPUs. We&amp;rsquo;ll discuss many exciting challenges and opportunities for HPC and AI researchers.
+Traditionally, DL frameworks have utilized a single GPU to accelerate the performance of DNN training/inference.
+However, approaches to parallelize training are being actively explored. Several DL frameworks, such as TensorFlow,
+have emerged that offer ease-of-use and flexibility to train complex DNNs. We&amp;rsquo;ll will provide an overview of
+interesting trends in DL frameworks from an architectural/performance standpoint, and evaluate new high-level
+distributed frameworks like DeepSpeed and Horovod. We&amp;rsquo;ll highlight new challenges for message-passing interface
+runtimes to efficiently support DNN training, and will discuss different parallelization strategies for distributed
+training. Finally, we scale DNN training for very-large pathology images using model-parallelism to 1,024 NVIDIA V100
+GPUs.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;300 Years In the Making: IBM is Solving Big Problems by Revitalizing Old Methods with New Technology&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID SS33244&lt;/li&gt;
+&lt;li&gt;Matt Drahzal, Worldwide Business Development - Cognitive Systems, IBM Systems&lt;/li&gt;
+&lt;li&gt;In the 1700s, Thomas Bayes created a now widely-known and relatively simple method for finding the probability of one
+event happening. Nearly 300 years later, NVIDIA GPUs made it possible to apply this theorem to the exploding field of
+high-performance computing. In this session, Matt Drahzal will share how IBM and NVIDIA collaborated to create an
+appliance for HPC clusters that will make workloads run faster and generate better results. Application areas that are
+already seeing strong results from the IBM Bayesian Optimization Accelerator include automotive, aerospace, electronic
+design and oil &amp;amp; gas.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;To the Edge with the Mayflower Autonomous Ship&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33194&lt;/li&gt;
+&lt;li&gt;Andy Stanford-Clark, Chief Technology Officer, IBM UK/Ireland&lt;/li&gt;
+&lt;li&gt;Learn how the Mayflower Autonomous Ship (MAS) will self-navigate across oceans, run operations 24/7, and collect and
+analyze large amounts of real-time data on climate and ocean health with its AI Captain powered by IBM Automation. The
+MAS is led by the marine research organization, ProMare, with IBM acting as both lead technology partner and lead
+scientific partner for the project. To enable accelerated discovery that wasn&amp;rsquo;t possible before, the MAS will run AI &amp;amp;
+Automation workloads on NVIDIA Jetson AGX Xavier Edge devices. MAS represents a new class of efficient, crewless, and
+solar-powered ships, which combines new and time-tested automation technologies.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Working Together: Four things a data scientist should demand from enterprise IT&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33231&lt;/li&gt;
+&lt;li&gt;Douglas O&amp;rsquo;Flaherty, Program Director, IBM Storage&lt;/li&gt;
+&lt;li&gt;As data science matures in an organization, there are new demands on the data science teams that are often unfamiliar.
+Rather than seeing the need to work with enterprise IT as an inhibitor to innovation, the data science teams should be
+asking the enterprise IT teams to actively apply their expertise to support the data science mission. Enhancements in
+storage, intelligent data management, and hybrid cloud make it easier to scale data science productivity and
+collaboration - if you know what to ask for. In this session, you will hear from IBM&amp;rsquo;s leader in enterprise data
+science, Steve Eliuk, as he describes the scale and the challenges of building their enterprise data science
+environment. And, how they are leveraging IBM&amp;rsquo;s tools and platforms to manage that growth.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;IBM + NVIDIA for Accelerated, High-Performing and Secure ADAS/AV Development&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Session ID: SS33232&lt;/li&gt;
+&lt;li&gt;Frank Kraemer, IBM Systems Architect&lt;/li&gt;
+&lt;li&gt;The automobile is one of the most technically sophisticated and connected platforms on the planet. Building advanced
+driver assistance systems (ADAS) and autonomous vehicles (AV) combines miles and miles of data, consumer behavior, and
+simulation together. Simple access to data for deep learning AI, development, and system testing is required. These
+requirements create a growing need for hybrid cloud data management. To become industry leaders, ADAS/AV developers
+need a high-performance, accelerated, scalable information architecture which will help them deliver insights faster.
+NVIDIA and IBM Storage have been working together for many years to develop reference architectures, to deliver
+accelerated, high-performing, scalable and secure end to end AI infrastructure for ADAS/AV.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.nvidia.com/en-us/gtc/"&gt;Click here to learn more and register for GTC 2021!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
+&lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
+&lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
+closely with hardware vendors to test different configurations. Many of these configurations push the limits of
+processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
+of working with NVIDIA general-purpose computing on graphics processing unit (GPGPU) technologies, we realized a
+difference around architecture such as SXM2, NVLink and PCI interconnections, and PPC64LE and x86. Changing these
+architecture interactions helps remove data congestion through the bus when interacting with GPGPU technologies. For
+example, SXM2 with NVLink on the PPC64LE system can use system memory with GPGPU hardware where SXM2 with NVLink on x86
+provides GPGPU to GPGPU throughput but no access to system memory.&lt;/p&gt;
+&lt;p&gt;Through extensive testing using the same GPGPU located in different systems with different hardware architectures, while
+processing, we found a set of pathways that can reduce time and change the scope of work. Working with Tech Data and
+other hardware vendors, we are able to provide a set of AI demos for users who want to test how GPGPU technologies
+interact across different systems. The demo runs real algorithms used for research on real systems in real time. For
+example users will be able to watch a recently published tool used to identify owls in the forest from sound
+(&lt;a href="https://doi.org/10.1002/rse2.125"&gt;https://doi.org/10.1002/rse2.125&lt;/a&gt;) run classification of over 100,000 images on two
+different architectures at the same time. This research generally produces hundreds of terabytes of data per season to
+process so finding the best architecture for pushing data through the GPGPU was important. During each demo users are
+provided different information about how the systems are performing like GPU load, GPU memory usage and GPU throughput.
+There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
+a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
+&lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;AI is the most buzz-worthy technology today,
+with &lt;a href="https://www.techworld.com/picture-gallery/tech-innovation/weirdest-uses-of-ai-strange-uses-of-ai-3677707/"&gt;applications ranging&lt;/a&gt; from
+creating TV news anchors to creating new perfumes. At IBM, we have been focused on this topic for a long time. In 1959,
+we &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/ibm700series/impacts/"&gt;demonstrated a computer winning at checkers&lt;/a&gt;,
+which was a milestone in AI. The company then
+built &lt;a href="https://www.ibm.com/ibm/history/ibm100/us/en/icons/deepblue/"&gt;Deep Blue&lt;/a&gt; in 1997, a machine that beat the world
+chess champion. More recently, IBM released &lt;a href="https://www.ibm.com/watson"&gt;Watson&lt;/a&gt; - you may have heard of it
+playing &lt;a href="https://www.youtube.com/watch?v=P18EdAKuC1U"&gt;Jeopardy&lt;/a&gt; or &lt;a href="https://www.ibm.com/watson-advertising/news/introducing-the-new-weather-channel-app"&gt;powering The Weather App&lt;/a&gt;.
+IBM continues to push the boundaries of AI
+with &lt;a href="https://www.research.ibm.com/artificial-intelligence/project-debater/"&gt;Project Debater&lt;/a&gt;, which is the first AI
+system that can debate with humans on complex topics.&lt;/p&gt;
+&lt;p&gt;In fact, after seeing the Watson Grand Challenge in 2011, Google expressed interest in using POWER for their own
+projects,
+and &lt;a href="https://www-03.ibm.com/press/us/en/pressrelease/41684.wss"&gt;the OpenPOWER Foundation was born&lt;/a&gt;. &lt;a href="https://openpowerfoundation.org/"&gt;The Foundation&lt;/a&gt; is
+built around principles of partnership and collaboration, and enables individuals and companies alike to leverage POWER
+technology for their applications.&lt;/p&gt;
+&lt;p&gt;One of our key goals at IBM is to lower the bar of entry to deploying AI. And as the CTO of IBM Power Systems for the UK
+and Ireland, I’ve witnessed the impact that POWER can have on ecosystems. A few years ago, I decided to try to deploy an
+AI application on POWER myself. I took inspiration from an OpenPOWER Foundation blog
+post, &lt;a href="https://openpowerfoundation.org/deep-learning-goes-to-the-dogs/"&gt;Deep Learning Goes to the Dogs&lt;/a&gt;, and decided to
+recreate their model to classify different dog breeds on my own IBM Power Systems server.&lt;/p&gt;
+&lt;p&gt;I began by using the Stanford Dogs data set, which contains images of 120 breeds of dogs from around the world, and IBM
+Watson Machine Learning Community Edition (IBM WML CE, formerly known as PowerAI). IBM WML CE was created to simplify
+the aggregation of hundreds of open source packages necessary to build a single deep learning framework. I used it to
+make my dog classification work.&lt;/p&gt;
+&lt;p&gt;The only problem was that it didn’t work in &lt;strong&gt;all cases&lt;/strong&gt;. While my model was good enough to identify dogs in photos
+that I took of my children at Crufts, it kept tripping up on classifying dachshunds, a favourite of my daughter :&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQGzuDG7BBC4bA/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=V6S5ToENlBXAG9ptru4masv27EHdOIKPslIFd_x3HXU" alt="The model didn’t know how to classify dachshunds, before Elizabeth fixed it!"&gt;&lt;/p&gt;
+&lt;p&gt;The problem here is that the dachshund was not included in the original 120-breed data set. My model didn’t know what a
+dachshund was. In order for it to recognise a dachshund, I needed to upload and label dozens of photos of dachshunds,
+usually in a specific format, which is a lot of work.&lt;/p&gt;
+&lt;p&gt;Enter my daughter Elizabeth.&lt;/p&gt;
+&lt;p&gt;Elizabeth is a big fan of dogs, and was happy to lend her expertise for the benefit of my project.&lt;/p&gt;
+&lt;p&gt;PowerAI Vision makes it easy for someone like my daughter, a subject matter expert, to come in and do this work, instead
+of requiring it be done by a data scientist. It’s the key to democratising artificial intelligence.&lt;/p&gt;
+&lt;p&gt;My daughter channelled her passion for and knowledge of dogs and whipped my model into shape in no time.&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://media.licdn.com/dms/image/C5612AQHncaW380qn5g/article-inline_image-shrink_1000_1488/0?e=1580947200&amp;amp;v=beta&amp;amp;t=j96X3kOiprgqaKhWFPia7IIgQYJ3vunxHa251roE7W8" alt="After my daughter trained the model to recognize dachshunds, using PowerAI Vision."&gt;&lt;/p&gt;
+&lt;p&gt;“Okay, David,” you might be thinking. “Dogs are a fun topic, but let’s get serious. Why is classifying dachshunds so
+important to you?”&lt;/p&gt;
+&lt;p&gt;Well, the truth is that through the OpenPOWER Foundation and tools like PowerAI, artificial intelligence models can be
+built for any number of applications.&lt;/p&gt;
+&lt;p&gt;In fact, this &lt;strong&gt;exact same&lt;/strong&gt; technology is being used in the UK to detect cancers. Predicting which patients with stage
+II colorectal cancer will suffer a recurrence after surgery is difficult. However, many are routinely prescribed
+chemotherapy, even though it may cause severe side effects. In some patients these can be
+fatal. &lt;a href="https://oxfordbio.com/"&gt;Oxford Cancer Biomarkers&lt;/a&gt; (OCB) was established in 2012 to discover and develop
+biomarkers (a quantifiable biological parameter that provides insight into a patient’s clinical state) to advance
+personalized medicine within oncology, focusing on colorectal cancer and its treatments. On a personal note, my father
+was successfully treated for this cancer. OCB &lt;a href="https://meridianit.co.uk/ocb-case-study/"&gt;partnered&lt;/a&gt; with IBM and the IBM
+Business Partner Meridian to apply PowerAI Vision (using Power Systems AC922 servers, which pair POWER9 CPUs and NVIDIA
+Tesla V100 with NVLink GPUs) to identify novel diagnostic biomarkers in tumor microenvironments, with the potential to
+enhance early diagnosis and treatment decisions.&lt;/p&gt;
+&lt;p&gt;My daughter can use her expertise to help classify dog breeds - and now there’s no limit to how you can use your own
+expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the
+Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of
+mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems,
+accelerators, adapters, commercial and open source software. Then in August of this year, we, along with IBM,
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;took our commitment to being open even deeper into the stack&lt;/a&gt;
+with the opening of the POWER instruction set architecture (ISA).&lt;/p&gt;
+&lt;p&gt;During my opening remarks at the recent OpenPOWER Summit in Lyon, I sketched the linkage between two distinct extremes
+of hardware in the OpenPOWER Ecosystem and the impact this has on our ecosystem overall.&lt;/p&gt;
+&lt;p&gt;At one extreme we have the world&amp;rsquo;s fastest supercomputers - for example the &lt;a href="https://www.olcf.ornl.gov/summit/"&gt;Summit&lt;/a&gt;
+and &lt;a href="https://computing.llnl.gov/computers/sierra"&gt;Sierra&lt;/a&gt; systems in the US that draw on the expertise of over a dozen
+OpenPOWER Foundation members including IBM, Nvidia, Mellanox and Red Hat.&lt;/p&gt;
+&lt;p&gt;At the other extreme is the release of the
+&lt;a href="https://github.com/antonblanchard/microwatt"&gt;Microwatt FPGA Soft CPU Core[0]&lt;/a&gt;. Implemented in VHDL and released under
+an open source license, this proof of concept core runs at about 100MHz and fits on an embedded board barely 2.5” by 1”.
+Performance is modest to be sure, but in this particular case, it’s not so much about the FLOPS as it is about
+flexibility.&lt;/p&gt;
+&lt;p&gt;See, both Microwatt and Summit/Sierra &lt;em&gt;share a common Instruction Set Architecture&lt;/em&gt;. Granted, Microwatt at present is
+confined to the subset of integer instructions, but the toolchain (compilers, linkers, loaders etc.) used to create
+software for it are identical and can generate code without modification for either run time environment[1].  Indeed,
+the developers of Microwatt used a recent version of Fedora to build the binaries to exercise the implementation during
+development.&lt;/p&gt;
+&lt;p&gt;This commonality of instruction set architecture accomplishes several things.&lt;/p&gt;
+&lt;p&gt;First, it provides groups interested in developing bespoke acceleration hardware that needs extensions to the ISA with a
+stable and mature environment in which to experiment, prototype and implement. You could put Microwatt core(s) into a
+large Xilinx FPGA alongside your specialised FPGA acceleration logic, add your custom instructions to the ISA[2] and
+do your proof of concept before migrating to an ASIC or Full Silicon solution. Along the way, you’ll be able to
+participate in the ISA Working Group to ensure the instructions you add will fit into the official ISA going forward.&lt;/p&gt;
+&lt;p&gt;Secondly, a common ISA gives developers of embedded systems a mature 64 bit ISA and associated ecosystem to work with
+whether their target be FPGAs, ASICs or full custom silicon SoC. It is clear from conversations that we have had since
+the opening of the ISA was announced in August that there is an appetite for a high performance, open 64 bit ISA
+solution to complement the increasingly vibrant (and, in a good way, less complex) 32 bit Open ISAs that have captured
+so much mindshare.&lt;/p&gt;
+&lt;p&gt;Last, but by no means least, this architecture enables an even lower cost entry point for individual developers looking
+to “tinker” with a 64 bit POWER platform - a great compliment to things like
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing’s&lt;/a&gt; developer and mid range Blackbird and Talos II POWER9 based systems, or
+&lt;a href="https://www.inspurpower.com/"&gt;Inspur&lt;/a&gt;, &lt;a href="https://www-355.ibm.com/systems/power/openpower/"&gt;IBM&lt;/a&gt;,
+&lt;a href="https://yadro.com/tatlin"&gt;Yadro&lt;/a&gt; and
+&lt;a href="https://openpowerfoundation.org/wistron-introduces-new-concepts-and-demonstrates-mihawk-results-at-openpower-china-summit-2018/"&gt;Wistron’s&lt;/a&gt;
+high-end servers that power data centres and supercomputers around the globe.&lt;/p&gt;
+&lt;p&gt;All from a common ISA (a very mature one at that).&lt;/p&gt;
+&lt;p&gt;In her
+&lt;a href="https://www.youtube.com/watch?v=ufBtrGJVF6g&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=31&amp;amp;t=2s"&gt;keynote at the OpenPOWER Summit&lt;/a&gt;
+in Lyons last week, &lt;a href="https://www.linkedin.com/in/mendy-furmanek-640425/"&gt;Mendy Furmanek&lt;/a&gt;, President of the OpenPOWER
+Foundation, compared an ecosystem to the sea - when the tide rises, all the boats, large and small, rise up with it.
+Likewise a software or hardware ecosystem - as more ways to contribute arise, everyone benefits. The recent opening of
+the POWER ISA and the release of Microwatt provide two new ways to get involved in the OpenPOWER ecosystem.&lt;/p&gt;
+&lt;p&gt;If you’re at &lt;a href="https://sc19.supercomputing.org/"&gt;SC19 in Denver&lt;/a&gt; this month, drop by the OpenPOWER Booth (Booth 1494) or
+our stand in the &lt;a href="https://www.ibm.com/it-infrastructure/resources/events/supercomputing"&gt;IBM Booth (Booth 1525)&lt;/a&gt; to chat
+about how you can do just that. Perhaps you are an individual contributor who would like to develop on OpenPOWER.
+Perhaps you are looking to develop a custom acceleration solution and want a robust and mature ISA to underpin your
+work, or perhaps you are looking to develop an indiginous microprocessor for hyperscale and HPC application and want to
+draw on a proven HPC-ready ISA.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER can help you get there.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;We look forward to you joining us in this new chapter in OpenPOWER’s journey!&lt;/p&gt;
+&lt;p&gt;P.S. Rumor has it that Microwatt will be ready to run a standard Linux distro in the not too distant future, stay tuned…
+;)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;FOOTNOTES&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;[0] To hear more about Microwatt, check out Anton Blanchard and Michael Neuling’s presentation at the EU Summit on our
+&lt;a href="https://www.youtube.com/watch?v=qXUh7w_mfR0&amp;amp;list=PLEqfbaomKgQoZf-PgLWIA_on6Cj25volf&amp;amp;index=6&amp;amp;t=355s"&gt;Youtube channel&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;[1] For the very technically inclined, Microwatt uses the standard PPC64LE toolchain with compiler flags set to
+prevent generation of floating point and vector instructions which, in its current form at least, microwatt doesn’t
+implement.&lt;/p&gt;
+&lt;p&gt;As an example -
+&lt;code&gt;CFLAGS = -Os -g -Wall -std=c99 -msoft-float -mno-string -mno-multiple -mno-vsx -mno-altivec -mlittle-endian -fno-stack-protector -mstrict-align -ffreestanding -fdata-sections -ffunction-sections&lt;/code&gt;&lt;/p&gt;
+&lt;p&gt;[2] There is even &lt;a href="https://www.talospace.com/2019/09/a-beginners-guide-to-hacking-microwatt.html"&gt;a tutorial&lt;/a&gt;,
+contributed by an open source community member, on how to add a simple instruction already available&lt;/p&gt;</description></item><item><title>The Ohio State University Announces Enhanced Support of Power Systems for High-Performance Computing</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/ohio-state-enhanced-power-support/</link><pubDate>Thu, 22 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/ohio-state-enhanced-power-support/</guid><description>&lt;p&gt;By &lt;a href="http://web.cse.ohio-state.edu/~panda.2/"&gt;Dhabaleswar&lt;/a&gt; K (DK) Panda, Professor and University Distinguished Scholar
+of Computer Science and Engineering, The Ohio State University&lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://cse.osu.edu/"&gt;Department of Computer Science and Engineering&lt;/a&gt; at The Ohio State University has made major
+contributions to the field of high-performance computing for many years. Recently, our
+&lt;a href="http://nowlab.cse.ohio-state.edu/"&gt;Network Based Computing Lab&lt;/a&gt; introduced two enhancements to further support the
+growth of computing on Power Systems.&lt;/p&gt;
+&lt;h2 id="high-performance-mpi-and-deep-learning-on-openpower"&gt;&lt;strong&gt;High-Performance MPI and Deep Learning on OpenPOWER&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Our MVAPICH team now provides optimized support for OpenPOWER platforms with NVIDIA GPUs and NVLink to extract
+high-performance and scalability for MPI and Deep Learning applications. The latest MVAPICH2-GDR 2.3a release supports
+efficient CUDA IPC by exploiting multiple CUDA streams for multi-GPU systems with and without NVLink.&lt;/p&gt;
+&lt;p&gt;Highlights of this release include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Excellent MPI-level point-to-point communication for Device-to-Device (D-D), Device-to-Host (D-H) and Host-to-Host
+(H-H) paths, in addition to the CUDA-aware MPI design in the MVAPICH2-GDR library&lt;/li&gt;
+&lt;li&gt;Unidirectional bandwidth up to 35,390 Mbytes/sec for intra-node D-D communication&lt;/li&gt;
+&lt;li&gt;Bidirectional bandwidth up to 23,400 Mbytes/sec for inter-node D-D communication&lt;/li&gt;
+&lt;li&gt;High-performance and scalable collective communication support for broadcast, reduce and all-reduce, the common
+collective operations in Deep Learning.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;These features provide novel ways to extract the highest performance and scalability on the emerging CORAL systems with
+OpenPOWER, NVIDIA GPUs and InfiniBand.&lt;/p&gt;
+&lt;p&gt;More than 2,800 organizations in 85 countries already use the MVAPICH2 library, including Sunway TaihuLight, the #1
+SuperComputer in the world. For more information on the MVAPICH2-GDR 2.3 library and its performance figures, please
+&lt;a href="http://mvapich.cse.ohio-state.edu/"&gt;visit our website&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id="rdma-hadoop-library-empowering-openpower"&gt;&lt;strong&gt;RDMA-Hadoop Library Empowering OpenPOWER&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;Our HiBD (High-Performance Big Data) team now provides optimized designs and support in the RDMA-Hadoop library for
+OpenPOWER platforms with the InfiniBand network. New designs and optimized techniques are included in the latest
+RDMA-Hadoop 2.x 1.3.0 library to exploit the OpenPOWER architecture.&lt;/p&gt;
+&lt;p&gt;Highlights of this release include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The proposed designs can achieve up to 2.26X performance improvement for Hadoop workloads, compared to the default
+designs running on OpenPOWER platforms.&lt;/li&gt;
+&lt;li&gt;These features provide novel ways to extract the highest performance and scalability for big data workloads on the
+emerging OpenPOWER platforms with InfiniBand interconnect, such as upcoming CORAL systems.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For more information on the RDMA-Hadoop 2.x 1.3.0 library and its performance figures, please
+&lt;a href="http://hibd.cse.ohio-state.edu/"&gt;visit our website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;We are excited for the opportunities provided by both these recent releases and look forward to future improvements to
+high-performance computing leveraging Power Systems.&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Members to Present at SC17 Conference</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-sc17-conference/</link><pubDate>Tue, 07 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-sc17-conference/</guid><description>&lt;p&gt;SC17 takes place November 12-17, 2017. Dedicated to showcasing work in high performance computing, networking, storage
+and analysis by the international HPC community, this year’s event is bound to be memorable.&lt;/p&gt;
+&lt;p&gt;OpenPOWER Foundation members including IBM, NVIDIA, Mellanox, Oak Ridge National Laboratory, Lawrence Livermore National
+Laboratory and Red Hat will be presenting a variety of talks, panels, research papers, tutorials, workshops, posters and
+Birds of a Feather sessions. Be sure to evaluate the sessions below and attend as many as possible at SC17!&lt;/p&gt;
+&lt;h2 id="ibm"&gt;&lt;strong&gt;IBM&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut149&amp;amp;sess=sess232"&gt;Application Porting and Optimization on GPU-Accelerated POWER Architectures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof104&amp;amp;sess=sess308"&gt;Charting the PMIxRoadmap&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=emt104&amp;amp;sess=sess195"&gt;DOME Hot-Water Cooled MicroDataCenter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp110&amp;amp;sess=sess144"&gt;Eighth Annual Workshop for the Energy Efficient HPC Working Group (EE HPC WG)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp106&amp;amp;sess=sess109"&gt;Joint International Workshop on Parallel Data Storage and Data Intensive Scalable Computing Systems (PDSW-DISCS)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=imp107&amp;amp;sess=sess393"&gt;Making HPC Consumable: Helping Wet-Lab Chemists Access the Power of Computational Methods&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=exforum116&amp;amp;sess=sess149"&gt;OpenCAPI: High Performance, Host-Agnostic, Coherent Accelerator Interface&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post182&amp;amp;sess=sess293"&gt;P08: Performance Optimization of Matrix-free Finite-Element Algorithms within deal.II&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post231&amp;amp;sess=sess293"&gt;P58: Wharf: Sharing Docker Images across Hosts from a Distributed Filesystem&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post147&amp;amp;sess=sess293"&gt;P79: Porting the Opacity Client Library to a CPU-GPU Cluster Using OpenMP 4.5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof168&amp;amp;sess=sess355"&gt;PowerAPI, GEOPM and Redfish: Open Interfaces for Power/Energy Measurement and Control&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap251&amp;amp;sess=sess164"&gt;Topology-Aware GPU Scheduling for Learning Workloads in Cloud Environments&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=emt101&amp;amp;sess=sess195"&gt;Towards a Composable Computer System&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp154&amp;amp;sess=sess119"&gt;Workshop on Education for High Performance Computing (EduHPC)&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="nvidia"&gt;&lt;strong&gt;NVIDIA&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut149&amp;amp;sess=sess232"&gt;Application Porting and Optimization on GPU-Accelerated POWER Architectures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pan128&amp;amp;sess=sess256"&gt;How Serious Are We About the Convergence Between HPC and Big Data?&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof204&amp;amp;sess=sess327"&gt;Interactivity in Supercomputing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof192&amp;amp;sess=sess336"&gt;OpenACC API User Experience, Vendor Reaction, Relevance, and Roadmap&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut135&amp;amp;sess=sess224"&gt;Scalable Parallel Programming Using OpenACC for Multicore, GPUs, and Manycore&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap567&amp;amp;sess=sess161"&gt;Toward Standardized Near-Data Processing with Unrestricted Data Placement for GPUs&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap565&amp;amp;sess=sess178"&gt;Understanding Error Propagation in Deep Learning Neural Network (DNN) Accelerators and Applications&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="mellanox"&gt;&lt;strong&gt;Mellanox&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof175&amp;amp;sess=sess385"&gt;Accelerating Big Data Processing and Machine/Deep Learning Middleware on Modern HPC Clusters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof104&amp;amp;sess=sess308"&gt;Charting the PMIx Roadmap&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=exforum117&amp;amp;sess=sess153"&gt;Interconnect Your Future with Mellanox “Smart” Interconnect&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap554&amp;amp;sess=sess163"&gt;Why Is MPI So Slow? Analyzing the Fundamental Limits in Implementing MPI-3.1&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="oak-ridge-national-laboratory"&gt;&lt;strong&gt;Oak Ridge National Laboratory&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp109&amp;amp;sess=sess116"&gt;2nd International Workshop on Post Moore&amp;rsquo;s Era Supercomputing (PMES)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp115&amp;amp;sess=sess114"&gt;8th Workshop on Latest Advances in Scalable Algorithms for Large-Scale Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut149&amp;amp;sess=sess232"&gt;Application Porting and Optimization on GPU-Accelerated POWER Architectures&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pan125&amp;amp;sess=sess255"&gt;Best Practices for Architecting Performance and Capacity in the Burst Buffer Era&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp110&amp;amp;sess=sess144"&gt;Eighth Annual Workshop for the Energy Efficient HPC Working Group (EE HPC WG)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof172&amp;amp;sess=sess351"&gt;Exascale Challenges and Opportunities&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp120&amp;amp;sess=sess134"&gt;Fourth SC Workshop on Best Practices for HPC Training&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof225&amp;amp;sess=sess310"&gt;HPC Education: Meeting of the SIGHPC Education Chapter&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof204&amp;amp;sess=sess327"&gt;Interactivity in Supercomputing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp117&amp;amp;sess=sess112"&gt;Machine Learning in HPC Environments&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof192&amp;amp;sess=sess336"&gt;OpenACC API User Experience, Vendor Reaction, Relevance, and Roadmap&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pan114&amp;amp;sess=sess249"&gt;Post Moore Supercomputing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof176&amp;amp;sess=sess347"&gt;Regression Testing and Monitoring Tools&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut113&amp;amp;sess=sess208"&gt;Scalable HPC Visualization and Data Analysis Using VisIt&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap180&amp;amp;sess=sess169"&gt;Scientific User Behavior and Data-Sharing Trends in a Petascale File System&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof144&amp;amp;sess=sess374"&gt;Software Engineering and Reuse in Computational Science and Engineering&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof149&amp;amp;sess=sess354"&gt;Software Engineers: Careers in Research&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp111&amp;amp;sess=sess123"&gt;The 2nd International Workshop on Data Reduction for Big Scientific Data (DRBSD-2)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=inv114&amp;amp;sess=sess183"&gt;TOP500 - Past, Present, Future&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof224&amp;amp;sess=sess311"&gt;Total Cost of Ownership and HPC System Procurement&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="lawrence-livermore-national-laboratory"&gt;&lt;strong&gt;Lawrence Livermore National Laboratory&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp113&amp;amp;sess=sess131"&gt;4th International Workshop on HPC User Support Tools (HUST-17)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp110&amp;amp;sess=sess144"&gt;Eighth Annual Workshop for the Energy Efficient HPC Working Group (EE HPC WG)&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=wksp117&amp;amp;sess=sess112"&gt;Machine Learning in HPC Environments&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof194&amp;amp;sess=sess335"&gt;Modeling and Simulation of Communication in HPC Systems&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post147&amp;amp;sess=sess293"&gt;P79: Porting the Opacity Client Library to a CPU-GPU Cluster Using OpenMP 4.5&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post203&amp;amp;sess=sess293"&gt;P82: Performance Evaluation of the NVIDIA Tesla P100: Our Directive-Based Partitioning and Pipelining vs. NVIDIA’s Unified Memory&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=post154&amp;amp;sess=sess293"&gt;P94: Fully Hierarchical Scheduling: Paving the Way to Exascale Workloads&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=pap605&amp;amp;sess=sess167"&gt;Performance Modeling under Resource Constraints Using Deep Transfer Learning&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=tut173&amp;amp;sess=sess242"&gt;Power-Aware High Performance Computing: Challenges and Opportunities for Application and System Developers&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof173&amp;amp;sess=sess349"&gt;The Green500: Trends in Energy-Efficient Supercomputing&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=imp106&amp;amp;sess=sess279"&gt;Using HPC to Impact US Manufacturing through the HPC4Mfg Program&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="red-hat"&gt;&lt;strong&gt;Red Hat&lt;/strong&gt;&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://sc17.supercomputing.org/?post_type=page&amp;amp;p=5407&amp;amp;id=bof121&amp;amp;sess=sess348"&gt;Ceph Applications in HPC Environments&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>OpenPOWER and Open Compute Open the Data Center</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-open-compute-data-center/</link><pubDate>Wed, 08 Mar 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-open-compute-data-center/</guid><description>&lt;p&gt;&lt;em&gt;By Bryan Talik, President, OpenPOWER Foundation&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/open-compute-summit.jpg" alt="Open Compute Summit 2017"&gt;&lt;/p&gt;
+&lt;p&gt;The old adage “birds of a feather flock together” often proves true, and the members of the OpenPOWER Foundation are a
+testament to that wisdom. In fact, members of the OpenPOWER Foundation are coming together at the
+&lt;a href="http://www.opencompute.org/ocp-u.s.-summit-2017/"&gt;2017 U.S. Open Compute Summit&lt;/a&gt; in Santa Clara, CA on March 8 to
+celebrate openness.&lt;/p&gt;
+&lt;h2 id="living-and-breathing-open-values"&gt;Living and Breathing Open Values&lt;/h2&gt;
+&lt;p&gt;To say that OpenPOWER and its members embrace open collaboration would be an understatement, and at Open Compute Summit
+our members are living by that value.&lt;/p&gt;
+&lt;p&gt;Andy Walsh, &lt;a href="https://www.xilinx.com/"&gt;Xilinx&lt;/a&gt; Director of Strategic Market Development and OpenPOWER Foundation Board
+member explains, “We very much support open standards and the broad innovation they foster. Open Compute and OpenPOWER
+are catalysts in enabling new data center capabilities in computing, storage, and networking.”  &lt;/p&gt;
+&lt;p&gt;“Open standards and communities lead to rapid innovation,” says Adam Smith, CEO of
+&lt;a href="http://www.alpha-data.com/"&gt;Alpha Data&lt;/a&gt;.  “We are proud to support the latest advances of OpenPOWER accelerator
+technology featuring Xilinx FPGAs. Alpha Data’s production-ready FPGA accelerator boards provide leading edge
+development platforms for the highest performance solutions, significantly reducing the development time required to
+accelerate applications using FPGAs.”&lt;/p&gt;
+&lt;p&gt;Some members even see collaboration as they key to satisfying the performance demands that the computing market craves.&lt;/p&gt;
+&lt;p&gt;“The computing industry is at an inflection point between conventional processing and specialized processing,”
+&lt;a href="http://blog.rackspace.com/the-latest-zaius-barreleye-g2-open-compute-openpower-server/"&gt;said Aaron Sullivan, distinguished engineer at Rackspace&lt;/a&gt;.
+“To satisfy this shift in our industry, Rackspace and Google announced an OCP-OpenPOWER server platform last year,
+codenamed Zaius and Barreleye G2. At the OCP Summit, both companies are putting on the first public display of Zaius and
+Barreleye G2, marking a radical step forward for OCP and our industry. This server platform will advance the
+performance, bandwidth and power consumption demands for emerging applications that leverage machine learning, cognitive
+systems, real-time analytics and big data platforms. We look forward to our continued work alongside Google, OpenPOWER,
+OpenCAPI, and other Zaius project members, sharing the benefits with contributors and consumers across the world.”&lt;/p&gt;
+&lt;h2 id="get-hands-on-with-openpower-at-booth-c10"&gt;Get Hands on with OpenPOWER at Booth C10&lt;/h2&gt;
+&lt;p&gt;To showcase all of the great Open Compute Project collaborations our members are designing, developing, and producing
+we’ll have our own booth for the second year in a row! Come join us at booth C10 at the Santa Clara Convention center to
+see the latest demonstrations:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Prototypes of the product
+&lt;a href="https://blog.rackspace.com/first-look-zaius-server-platform-google-rackspace-collaboration"&gt;codenamed Zaius&lt;/a&gt;, the
+Open Compute POWER9server platform designed by Google and Rackspace in collaboration with ODM partner Ingrasys
+Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
+specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
+create a starting point for your own server design.&lt;/li&gt;
+&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. &lt;/li&gt;
+&lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
+features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
+and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
+&lt;li&gt;Wistron and E4 Computing will showcase their
+&lt;a href="http://cms-en.e4company.com//media/36581/pr_e4ce_wistron_ocpsummit_march8.pdf"&gt;newly announced OCP-form factor POWER8 server&lt;/a&gt;.
+Featuring two POWER8 processors, four NVIDIA Tesla P100 GPUs with the NVLink interconnect, and liquid cooling, the new
+platform represents an ideal OCP-compliant HPC system.&lt;/li&gt;
+&lt;li&gt;In collaboration with many partners – IBM, Xilinx, and Alpha Data will have a line-up of several FPGA adaptors
+designed for POWER8 and POWER9.  Featuring PCIe Gen3 CAPI1.0 for POWER8, PCIe Gen4 CAPI2.0 and 25G/s CAPI3.0 for
+POWER9, these new FPGAs bring acceleration to a whole new level.  OpenPOWER member engineers will be on-hand to
+provide information regarding the CAPI SNAP developer and programming framework as well as OpenCAPI.&lt;/li&gt;
+&lt;li&gt;IBM will showcase their work performed at
+&lt;a href="https://code.facebook.com/posts/1155412364497262/facebook-opens-lab-to-others-to-validate-infrastructure-software/"&gt;Facebook&amp;rsquo;s Disaggregate Lab&lt;/a&gt;
+— where they tested Leopard and Knox with IBM&amp;rsquo;s Spectrum Scale software. This demonstrates the flexibility of using
+high performance open hardware with software-defined storage.&lt;/li&gt;
+&lt;li&gt;Additionally, IBM has previously tested POWER8-based OCP and OpenPOWER Barreleye servers with IBM&amp;rsquo;s Spectrum Scale
+software, a full-featured global parallel file system with roots in High Performance Computing and now widely adopted
+in commercial enterprises across all industries for data management at petabyte scale. This work will also be shown at
+our booth.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It is very exciting to see how the ecosystem is coming together to revolutionize the datacenter, and Open Compute Summit
+is a great opportunity to network and build collaborative relationships with other open-minded organizations.&lt;/p&gt;
+&lt;p&gt;Hope to see you at the Summit and booth C10!&lt;/p&gt;</description></item><item><title>Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/</link><pubDate>Mon, 05 Oct 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/</guid><description>&lt;p&gt;&lt;em&gt;By Scot Schultz Director of HPC and Technical Computing, Mellanox&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="business-challenge"&gt;Business Challenge&lt;/h2&gt;
+&lt;p&gt;Some computing jobs are so large that they must be split into pieces and solved in parallel, distributed via the network
+across a number of computing nodes. We find some of the world’s largest computing jobs in the realm of scientific
+research, where continuous advancement will require extreme-scale computing with machines that are 500-to-1000 times
+more capable than today’s supercomputers. As researchers constantly refine their models and push to increased
+resolutions, the demand for more parallel computation and advanced networking capabilities is paramount.&lt;/p&gt;
+&lt;h2 id="computing-challenge"&gt;Computing Challenge&lt;/h2&gt;
+&lt;p&gt;Efficient high-performance computing systems require &lt;a href="http://bit.ly/1Lctmnq"&gt;high-bandwidth, low-latency connections&lt;/a&gt;
+between thousands of multi-processor nodes, as well as high-speed storage systems. As a result of the ubiquitous data
+explosion and the ascendance of Big Data, especially unstructured data, today’s systems need to move enormous amounts of
+data as well as perform more sophisticated analysis.&lt;/p&gt;
+&lt;p&gt;The network now becomes the critical element of gaining insight from today’s massive flows of data.&lt;/p&gt;
+&lt;h2 id="solution"&gt;Solution&lt;/h2&gt;
+&lt;p&gt;Only Mellanox delivers an industry standards based solutions with advanced native hardware acceleration engines, but
+leveraging the latest advancement from IBM’s OpenPOWER architecture takes performance to whole new level.&lt;/p&gt;
+&lt;p&gt;Already deployed in over 50% of the world’s most powerful super computing systems, Mellanox’s high speed interconnect
+solutions are proven to deliver the highest scalability, efficiency, and unmatched performance for HPC systems. The
+latest &lt;a href="http://bit.ly/1Lctmnq"&gt;Mellanox EDR 100Gb/s interconnect architecture&lt;/a&gt; includes native support for one of the
+newest innovations brought forth by OpenPOWER,
+&lt;a href="http://ibm.co/1QVeo58"&gt;the Coherent Accelerator Processor Interface (CAPI)&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://bit.ly/1Lctmnq"&gt;Mellanox 100Gb/s ConnectX®-4 architecture with native support for CAPI&lt;/a&gt; is capable of handling
+communications of massive parallelism. By delivering up to 100Gb/s of reliable, zero-loss connectivity, ConnectX-4 with
+CAPI provides an optimized platform for moving enormous volumes of data. With much tighter integration between the
+Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
+bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
+CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
+performance and increased scalability. Because CAPI provides a level of integration that removes additional latency
+compared to platforms featuring traditional PCI-Express bus semantics, the Mellanox interconnect can move data in and
+out of the system with even greater efficiency.&lt;/p&gt;
+&lt;p&gt;Back to tackling the world’s toughest scientific problems –Mellanox ConnectX-4 EDR 100Gb/s “Smart” interconnect
+technology and IBM’s POWER architecture with CAPI can help. &lt;a href="http://1.usa.gov/1VxO4EN"&gt;Oak Ridge National Laboratory&lt;/a&gt;
+and &lt;a href="http://1.usa.gov/1M9X2hi"&gt;Lawrence Livermore National Laboratory&lt;/a&gt; for example, have chosen solutions utilizing
+OpenPOWER designs developed by &lt;a href="http://bit.ly/1LruDJ5"&gt;Mellanox&lt;/a&gt;, &lt;a href="http://ibm.co/1Nf4jSK"&gt;IBM&lt;/a&gt;, and
+&lt;a href="http://bit.ly/1QThDtP"&gt;NVIDIA&lt;/a&gt;– for the Department of Energy’s next generation Summit and Sierra supercomputer systems.
+Summit and Sierra will deliver raw computing power at more than 100 petaflops at peak performance, which will make them
+the most powerful computers in world.&lt;/p&gt;
+&lt;p&gt;From innovation in nanotechnologies, climate research, medical research and discovering renewable energies, Mellanox and
+members of the OpenPOWER ecosystem are leading innovations in high performance computing.&lt;/p&gt;
+&lt;h2 id="learn-more-about-mellanox-100gbs-and-capi"&gt;Learn more about Mellanox 100Gb/s and CAPI&lt;/h2&gt;
+&lt;p&gt;Mellanox CAPI attached interconnects are suitable for the largest deployments, but they are also accessible for more
+modest clusters, clouds, and commercial datacenters. Here are a few ways to get started.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1RpVW5w"&gt;Learn more about Mellanox ConnectX-4 100Gb Adapters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1LruDJ5"&gt;Read the Mellanox ConnectX-4 Product Brief&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1FQWXSH"&gt;Follow a tutorial to get acquainted with your ConnectX-4 adapter on Linux&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1Lctmnq"&gt;Download a whitepaper on SwitchIB, the switch architecture for 100Gb interconnects&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1RpVW5w"&gt;Engage with others using Mellanox 100Gb technology and find solutions in the Developer Community&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep coming to see blog posts from IBM and other OpenPOWER Foundation partners on how you can use CAPI to accelerate
+computing, networking and storage.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;CAPI Series 1: Accelerating Business Applications in the Data-Driven Enterprise with CAPI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;CAPI Series 2: Using CAPI and Flash for larger, faster NoSQL and analytics&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;About Scot Schultz&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/10/ScotSchultz.jpg"&gt;&lt;img src="images/ScotSchultz.jpg" alt="Scot Schultz, Mellanox"&gt;&lt;/a&gt;Scot
+Schultz is a HPC technology specialist with broad knowledge in operating systems, high speed interconnects and processor
+technologies. Joining the Mellanox team in March 2013 as Director of HPC and Technical Computing, Schultz is 25-year
+veteran of the computing industry. Scot currently maintains his role as Director of Educational Outreach, founding
+member of the HPC Advisory Council and of various other industry organizations. Follow him on Twitter:
+&lt;a href="https://twitter.com/ScotSchultz"&gt;@ScotSchultz&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Opening the Flood Gates- OpenPOWER Two Years Later</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-two-years-later/</link><pubDate>Thu, 06 Aug 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-two-years-later/</guid><description>&lt;p&gt;&lt;strong&gt;By Brad McCredie, President, OpenPOWER Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The journey of a thousand miles begins with one step. – Lao Tzu, Chinese Philosopher&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Two years ago, on August 6, 2013, IBM, along with Google, Tyan, NVIDIA and Mellanox, came together to announce the
+creation of OpenPOWER with the goal of building a worldwide collaborative ecosystem based on IBM’s POWER architecture.
+This bold move reversed the ongoing trend of data center architectures becoming increasingly closed.  IBM built a broad
+partnership with technology providers and clients to build an open data center platform that would allow collaboration
+and foster innovation. Nobody knew exactly what would happen next, but we all knew that for better or worse we would be
+turning the world of IT infrastructure on its head.&lt;/p&gt;
+&lt;p&gt;Until that moment, Internet-scale cloud providers and other compute-centric industries had been forced to use
+one-size-fits-all servers powered by commodity x86 processors. The market lacked choice, and the trend was moving
+towards a completely closed, one supplier architecture. That’s what we set out to disrupt, and with technology
+innovators and consumers alike now able to license and modify POWER technologies, anyone can design or purchase systems
+custom-tailored to their needs. This open licensing has helped to grow a vast ecosystem of developers, ISVs, hardware
+manufacturers, academic centers, and individuals all committed to advancing innovation around OpenPOWER.&lt;/p&gt;
+&lt;p&gt;_&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/08/OPF-Members.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/OPF-Members.jpg" alt="OpenPOWER Member Segments"&gt;&lt;/a&gt;_The
+&lt;a href="https://openpowerfoundation.org/blogs/the-open-secret-behind-the-success-of-openpower/"&gt;secret sauce of OpenPOWER&lt;/a&gt; lies
+in the open business model, which allows this ecosystem to continue to deliver innovation through collaboration. This
+has led to over a dozen new hardware solutions and we’re not stopping there. Today, there are
+&lt;a href="https://openpowerfoundation.org/membership/current-members/"&gt;147 members&lt;/a&gt; across 22 countries in the OpenPOWER
+Foundation, and thousands of developers working on bringing new OpenPOWER-based innovations to market. There are now
+more than 1600 Linux applications running on POWER, including popular database and data analytics applications like
+Redis Labs, MariaDB, Hadoop, MongoDB, Zend and Apache Spark, as well as HPC applications like AMBER, GROMACS, NAMD,
+GAMESS, WRF, HYCOM, BLAST, BWA, Bowtie and SOAP. The collaboration that is taking place is staggering. We’ve got
+hundreds of collaborative projects and POCs underway across members and together with end-users.&lt;/p&gt;
+&lt;p&gt;These solutions and applications are being built around the globe, as OpenPOWER members have established dozens of
+hands-on development centers around the world that provide tools and access to the latest OpenPOWER platforms. In
+addition, developers can now utilize OpenPOWER anywhere thanks to
+&lt;a href="http://www-03.ibm.com/press/us/en/pressrelease/47082.wss"&gt;SuperVessel&lt;/a&gt;, a free OpenPOWER-based cloud service designed
+to bring university students, business partners and developers into the growing ecosystem to create apps.&lt;/p&gt;
+&lt;p&gt;In the cutting edge arena of HPC, OpenPOWER is emerging as a leader, as members introduce several supercomputing centers
+where researchers and developers can take advantage of GPU-acceleration on OpenPOWER-compatible systems and drive new
+technology development. These include the
+&lt;a href="https://www-03.ibm.com/press/us/en/pressrelease/47222.wss"&gt;POWER Acceleration and Design Center&lt;/a&gt; in Montpellier,
+France, the &lt;a href="http://www-03.ibm.com/press/us/en/pressrelease/45350.wss"&gt;Jülich Supercomputing Center&lt;/a&gt; in Germany, and
+state-of-the-art supercomputers at the
+&lt;a href="http://www-03.ibm.com/press/us/en/pressrelease/45387.wss"&gt;Oak Ridge and Lawrence Livermore National Laboratories&lt;/a&gt;
+(US).  Validation of the open strategy has come in key wins with the US Dept of Energy CORAL project and a significant
+investment from the STFC in the UK.&lt;/p&gt;
+&lt;p&gt;As Lao Tzu said, every journey begins with a single step, and we’ve been amazed at what we’ve discovered, created, and
+disrupted along ours. As with every journey, we are still working our way along, and we couldn’t be more excited about
+revealing what lays ahead for OpenPOWER and the revolution we’ve only just begun.&lt;/p&gt;
+&lt;p&gt;Come along on our journey as we have many more exciting updates coming in the near future, so be sure to continue
+following OpenPOWER on &lt;a href="https://twitter.com/OpenPOWERorg"&gt;Twitter&lt;/a&gt;, &lt;a href="https://www.facebook.com/openpower"&gt;Facebook&lt;/a&gt;, and
+&lt;a href="https://www.linkedin.com/grp/home?gid=7460635"&gt;LinkedIn&lt;/a&gt; for the latest updates.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;About Brad McCredie&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2014/03/Untitled-2.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/Untitled-2.jpg" alt="Untitled-2"&gt;&lt;/a&gt;Dr.
+Bradley McCredie is an IBM Fellow, Vice President of IBM Power Systems Development and President of the OpenPOWER
+Foundation. Brad first joined IBM focusing on packaging for IBM’s mainframe systems. He later took a position within the
+IBM Power Systems development organization and has since worked in a variety of development and executive roles for
+POWER-based systems. In his current role, he oversees the development and delivery of IBM Power Systems that incorporate
+the latest technology advancements to support clients&amp;rsquo; changing business needs.&lt;/em&gt;&lt;/p&gt;</description></item></channel></rss>

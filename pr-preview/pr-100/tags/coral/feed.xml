@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Coral on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/coral/</link><description>Recent content in Coral on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 05 Oct 2015 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/coral/feed.xml" rel="self" type="application/rss+xml"/><item><title>Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/</link><pubDate>Mon, 05 Oct 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/</guid><description>&lt;p&gt;&lt;em&gt;By Scot Schultz Director of HPC and Technical Computing, Mellanox&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="business-challenge"&gt;Business Challenge&lt;/h2&gt;
+&lt;p&gt;Some computing jobs are so large that they must be split into pieces and solved in parallel, distributed via the network
+across a number of computing nodes. We find some of the world’s largest computing jobs in the realm of scientific
+research, where continuous advancement will require extreme-scale computing with machines that are 500-to-1000 times
+more capable than today’s supercomputers. As researchers constantly refine their models and push to increased
+resolutions, the demand for more parallel computation and advanced networking capabilities is paramount.&lt;/p&gt;
+&lt;h2 id="computing-challenge"&gt;Computing Challenge&lt;/h2&gt;
+&lt;p&gt;Efficient high-performance computing systems require &lt;a href="http://bit.ly/1Lctmnq"&gt;high-bandwidth, low-latency connections&lt;/a&gt;
+between thousands of multi-processor nodes, as well as high-speed storage systems. As a result of the ubiquitous data
+explosion and the ascendance of Big Data, especially unstructured data, today’s systems need to move enormous amounts of
+data as well as perform more sophisticated analysis.&lt;/p&gt;
+&lt;p&gt;The network now becomes the critical element of gaining insight from today’s massive flows of data.&lt;/p&gt;
+&lt;h2 id="solution"&gt;Solution&lt;/h2&gt;
+&lt;p&gt;Only Mellanox delivers an industry standards based solutions with advanced native hardware acceleration engines, but
+leveraging the latest advancement from IBM’s OpenPOWER architecture takes performance to whole new level.&lt;/p&gt;
+&lt;p&gt;Already deployed in over 50% of the world’s most powerful super computing systems, Mellanox’s high speed interconnect
+solutions are proven to deliver the highest scalability, efficiency, and unmatched performance for HPC systems. The
+latest &lt;a href="http://bit.ly/1Lctmnq"&gt;Mellanox EDR 100Gb/s interconnect architecture&lt;/a&gt; includes native support for one of the
+newest innovations brought forth by OpenPOWER,
+&lt;a href="http://ibm.co/1QVeo58"&gt;the Coherent Accelerator Processor Interface (CAPI)&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://bit.ly/1Lctmnq"&gt;Mellanox 100Gb/s ConnectX®-4 architecture with native support for CAPI&lt;/a&gt; is capable of handling
+communications of massive parallelism. By delivering up to 100Gb/s of reliable, zero-loss connectivity, ConnectX-4 with
+CAPI provides an optimized platform for moving enormous volumes of data. With much tighter integration between the
+Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
+bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
+CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
+performance and increased scalability. Because CAPI provides a level of integration that removes additional latency
+compared to platforms featuring traditional PCI-Express bus semantics, the Mellanox interconnect can move data in and
+out of the system with even greater efficiency.&lt;/p&gt;
+&lt;p&gt;Back to tackling the world’s toughest scientific problems –Mellanox ConnectX-4 EDR 100Gb/s “Smart” interconnect
+technology and IBM’s POWER architecture with CAPI can help. &lt;a href="http://1.usa.gov/1VxO4EN"&gt;Oak Ridge National Laboratory&lt;/a&gt;
+and &lt;a href="http://1.usa.gov/1M9X2hi"&gt;Lawrence Livermore National Laboratory&lt;/a&gt; for example, have chosen solutions utilizing
+OpenPOWER designs developed by &lt;a href="http://bit.ly/1LruDJ5"&gt;Mellanox&lt;/a&gt;, &lt;a href="http://ibm.co/1Nf4jSK"&gt;IBM&lt;/a&gt;, and
+&lt;a href="http://bit.ly/1QThDtP"&gt;NVIDIA&lt;/a&gt;– for the Department of Energy’s next generation Summit and Sierra supercomputer systems.
+Summit and Sierra will deliver raw computing power at more than 100 petaflops at peak performance, which will make them
+the most powerful computers in world.&lt;/p&gt;
+&lt;p&gt;From innovation in nanotechnologies, climate research, medical research and discovering renewable energies, Mellanox and
+members of the OpenPOWER ecosystem are leading innovations in high performance computing.&lt;/p&gt;
+&lt;h2 id="learn-more-about-mellanox-100gbs-and-capi"&gt;Learn more about Mellanox 100Gb/s and CAPI&lt;/h2&gt;
+&lt;p&gt;Mellanox CAPI attached interconnects are suitable for the largest deployments, but they are also accessible for more
+modest clusters, clouds, and commercial datacenters. Here are a few ways to get started.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1RpVW5w"&gt;Learn more about Mellanox ConnectX-4 100Gb Adapters&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1LruDJ5"&gt;Read the Mellanox ConnectX-4 Product Brief&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1FQWXSH"&gt;Follow a tutorial to get acquainted with your ConnectX-4 adapter on Linux&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1Lctmnq"&gt;Download a whitepaper on SwitchIB, the switch architecture for 100Gb interconnects&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://bit.ly/1RpVW5w"&gt;Engage with others using Mellanox 100Gb technology and find solutions in the Developer Community&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep coming to see blog posts from IBM and other OpenPOWER Foundation partners on how you can use CAPI to accelerate
+computing, networking and storage.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;CAPI Series 1: Accelerating Business Applications in the Data-Driven Enterprise with CAPI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;CAPI Series 2: Using CAPI and Flash for larger, faster NoSQL and analytics&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;About Scot Schultz&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/10/ScotSchultz.jpg"&gt;&lt;img src="images/ScotSchultz.jpg" alt="Scot Schultz, Mellanox"&gt;&lt;/a&gt;Scot
+Schultz is a HPC technology specialist with broad knowledge in operating systems, high speed interconnects and processor
+technologies. Joining the Mellanox team in March 2013 as Director of HPC and Technical Computing, Schultz is 25-year
+veteran of the computing industry. Scot currently maintains his role as Director of Educational Outreach, founding
+member of the HPC Advisory Council and of various other industry organizations. Follow him on Twitter:
+&lt;a href="https://twitter.com/ScotSchultz"&gt;@ScotSchultz&lt;/a&gt;&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Department of Energy Awards $425 Million for Next Generation Supercomputing Technologies</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/department-of-energy-awards-425-million-for-next-generation-supercomputing-technologies/</link><pubDate>Thu, 20 Nov 2014 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/department-of-energy-awards-425-million-for-next-generation-supercomputing-technologies/</guid><description>&lt;p&gt;WASHINGTON — U.S. Secretary of Energy Ernest Moniz today announced two new High Performance Computing (HPC) awards to
+put the nation on a fast-track to next generation exascale computing, which will help to advance U.S. leadership in
+scientific research and promote America’s economic and national security.&lt;/p&gt;
+&lt;p&gt;Secretary Moniz announced $325 million to build two state-of-the-art supercomputers at the Department of Energy’s Oak
+Ridge and Lawrence Livermore National Laboratories.  The joint Collaboration of Oak Ridge, Argonne, and Lawrence
+Livermore (CORAL) was established in early 2014 to leverage supercomputing investments, streamline procurement processes
+and reduce costs to develop supercomputers that will be five to seven times more powerful when fully deployed than
+today’s fastest systems in the U.S. In addition, Secretary Moniz also announced approximately $100 million to further
+develop extreme scale supercomputing technologies as part of a research and development program titled FastForward 2.&lt;/p&gt;
+&lt;p&gt;“High-performance computing is an essential component of the science and technology portfolio required to maintain U.S.
+competitiveness and ensure our economic and national security,” Secretary Moniz said. “DOE and its National Labs have
+always been at the forefront of HPC and we expect that critical supercomputing investments like CORAL and FastForward 2
+will again lead to transformational advancements in basic science, national defense, environmental and energy research
+that rely on simulations of complex physical systems and analysis of massive amounts of data.”&lt;/p&gt;
+&lt;p&gt;Both CORAL awards leverage the IBM Power Architecture, NVIDIA’s Volta GPU and Mellanox’s Interconnected technologies to
+advance key research initiatives for national nuclear deterrence, technology advancement and scientific discovery. Oak
+Ridge National Laboratory’s (ORNL’s) new system, Summit, is expected to provide at least five times the performance of
+ORNL’s current leadership system, Titan. Lawrence Livermore National Laboratory’s (LLNL’s) new supercomputer, Sierra, is
+expected to be at least seven times more powerful than LLNL’s current machine, Sequoia. Argonne National Laboratory will
+announce its CORAL award at a later time.&lt;/p&gt;
+&lt;p&gt;The second announcement today, FastForward 2, seeks to develop critical technologies needed to deliver next-generation
+capabilities that will enable affordable and energy-efficient advanced extreme scale computing research and development
+for the next decade.  The joint project between DOE Office of Science and National Nuclear Security Administration
+(NNSA) will be led by computing industry leaders AMD, Cray, IBM, Intel and NVIDIA.&lt;/p&gt;
+&lt;p&gt;In an era of increasing global competition in high-performance computing, advancing the Department of Energy’s computing
+capabilities is key to sustaining the innovation edge in science and technology that underpins U.S. national and
+economic security while driving down the energy and costs of computing. The overall goal of both CORAL and FastForward 2
+is to establish the foundation for the development of exascale computing systems that would be 20-40 times faster than
+today’s leading supercomputers.&lt;/p&gt;
+&lt;p&gt;For more information on CORAL, please click on the following fact
+sheet &lt;a href="http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral"&gt;HERE&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

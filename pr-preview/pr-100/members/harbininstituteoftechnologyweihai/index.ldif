@@ -1,0 +1,6 @@
+dn: cn=harbininstituteoftechnologyweihai,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: harbininstituteoftechnologyweihai
+description: Harbin Institute of Technology Weihai
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

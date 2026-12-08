@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Compliance on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/compliance/</link><description>Recent content in Compliance on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 23 Jul 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/compliance/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/architecture/</link><pubDate>Tue, 23 Jul 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/architecture/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Architecture Compliance Definition document is to give a consistent approach to compliance
+under the guidance of the Compliance Work Group.&lt;/p&gt;
+&lt;p&gt;It contains the following :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Document the OpenPOWER specifications that contain the interfaces that are required to be OpenPOWER compliant&lt;/li&gt;
+&lt;li&gt;Document an overview of the Compliance Test Harness and Test Suite Specifications that have been developed in the
+Compliance Work Group, and an outline of the contents expected in each specification&lt;/li&gt;
+&lt;li&gt;Document procedures on how to measure and document compliance and where to submit the report for compliance&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Version 1.1.0 of the document is based on the POWER8™ systems and the POWER9™ systems and reflects work by the
+Compliance Work Group to improve the document.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Architecture Compliance Definition document is a Standards Track, Work Group Specification owned by the
+Compliance Workgroup and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group
+(WG) Process document. Comments about this document may be submitted to the Compliance Workgroup by emailing to
+&lt;a href="mailto:openpower-arch-comp-def@mailinglist.openpowerfoundation.org"&gt;openpower-arch-comp-def@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Advanced Accelerator Adapter 25Gbps I/O Compliance Specification</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/advancedacceleratoradapter/</link><pubDate>Mon, 05 Nov 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/advancedacceleratoradapter/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Advanced Accelerator Adapter Compliance 25Gbps I/O Test Harness and Test Suite
+specification is to provide the test suite requirements to demonstrate OpenPOWER Advanced Accelerator Adapter 25G I/O
+compliance for POWER9™ systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the following specification : OpenPOWER Advanced Accelerator Adapter
+Electro-Mechanical Specification which describes electro-mechanical specification for advanced accelerator adapters
+within the OpenPOWER ecosystem supported by IBM POWER9.&lt;/p&gt;
+&lt;p&gt;There are two accelerator approaches for the 25Gbit/sec interface and the compliance for each approach is defined in
+this document. The first approach is a Mezzanine Adapter Card which is attached to the system planar via two connectors.
+The Mezzanine Adapter Card for OpenPOWER systems based on the POWER9 processor attaches to the 25Gbit/sec interface
+native to the POWER9 and plugs into the mezzanine card connectors.&lt;/p&gt;
+&lt;p&gt;The second approach is a Cabled Interface Extension to an adapter card. It uses a PCIe card as an example but the cabled
+extension does not require the adapter card be PCIe. POWER9 platforms support the optional cabling of the 25Gbit/sec
+Advanced Accelerator Interface to the advanced accelerator adapter in a riser card plugged into a PCIe slot in the same
+system. In addition, the adapter could be located in different drawer of the rack.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
+questions, etc. can be submitted to the public mailing list for this document at
+&lt;a href="mailto:openpower-25gio-thts@mailinglist.openpowerfoundation.org"&gt;openpower-25gio-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>CAPI Accelerator Compliance Test Specification</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/caia/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/caia/</guid><description>&lt;p&gt;The purpose of the OpenPOWER CAPI Accelerator Compliance Test Specification is to provide the test suite requirements to
+demonstrate OpenPOWER CAPI Accelerator solution compliance for POWER™ systems. The input to this specification are the
+following specifications which define the hardware interfaces which are the subject of this OpenPOWER CAPI Accelerator
+Compliance document:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OpenPOWER Power Service Layer (PSL) to Accelerator Function Unit (AFU) Interface CAPI Specification, which describes
+the interface to communicate to the acceleration logic running on the FPGA.&lt;/li&gt;
+&lt;li&gt;OpenPOWER Coherent Accelerator Interface Architecture Version (CAIA) Specification which describes a coherent
+accelerator interface structure for coherently attaching accelerators to the POWER systems using a standard PCIe bus.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
+questions, etc. can be submitted to the public mailing list for this document at
+&lt;a href="mailto:capi_accelerator@mailinglist.openpowerfoundation.org"&gt;capi_accelerator@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>FSI Compliance Specification TS/TH</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/fsi/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/fsi/</guid><description>&lt;p&gt;The purpose of the OpenPOWER FSI Compliance Test Harness and Test Suite (TH/TS) Specification is to provide the test
+suite requirements to be able to demonstrate OpenPOWER FSI compliance for POWER™ systems. The input to this
+specification is the following specification: Field Replaceable Unit (FRU) Service Interface (FSI) – OpenFSI
+Specification which describes the FSI Protocol in detail, including the timing and electrical specification.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
+questions, etc. can be submitted to the public mailing list for this document at
+&amp;lt;openpower-fsi–thts@mailinglist.openpowerfoundation.org&amp;gt;.&lt;/p&gt;</description></item></channel></rss>

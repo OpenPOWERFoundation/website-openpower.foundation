@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>James-Kulina on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/james-kulina/</link><description>Recent content in James-Kulina on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 22 Mar 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/james-kulina/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Foundation Provides Microwatt for Fabrication on Skywater Open PDK Shuttle</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-provides-microwatt-for-fabrication-on-skywater-open-pdk-shuttle/</link><pubDate>Mon, 22 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-provides-microwatt-for-fabrication-on-skywater-open-pdk-shuttle/</guid><description>&lt;p&gt;The OpenPOWER based Microwatt CPU core has been selected to be included in the
+&lt;a href="https://www.efabless.com/open_shuttle_program"&gt;Efabless Open MPW Shuttle Program&lt;/a&gt;. Microwatt’s inclusion in the program
+represents a lower barrier to entry for chip manufacturing. It also demonstrates the ability to create fully designed,
+fabricated chips relying on a complete, end-to-end open source environment - including open governance, specifications,
+tooling, IP, hardware, software and manufacturing.&lt;/p&gt;
+&lt;p&gt;The Efabless Open MPW Shuttle Program provides fabrication for fully open-source projects using the
+&lt;a href="https://www.skywatertechnology.com/press-releases/google-partners-with-skywater-and-efabless-to-enable-open-source-manufacturing-of-custom-asics/"&gt;SkyWater Open Source PDK&lt;/a&gt;.
+It’s sponsored by Google and allows designers to experiment and test innovative designs with lower risk and fabrication
+costs.&lt;/p&gt;
+&lt;p&gt;“Chip fabrication has essentially always been done in closed, proprietary environments, with incredibly prohibitive
+costs and risks associated with it,” said Tim Ansell, software engineer, Google. “SKY130 is the industry’s first open
+source foundry process design kit, and fabricating a completely open source processor like Microwatt showcases how much
+progress we’ve made in open source hardware.”&lt;/p&gt;
+&lt;p&gt;Ansell helped develop a fully open sourced Process Development Kit (PDK) in partnership with Skywater in 2020, and
+joined the &lt;a href="https://openpowerfoundation.org/about-us/board-of-directors/"&gt;OpenPOWER Foundation Board of Directors&lt;/a&gt; in
+January 2021 to bring software development techniques and practices into the world of open source hardware.&lt;/p&gt;
+&lt;p&gt;Microwatt is a small, simple CPU core written in VHDL 2008 designed as a proof of concept when the POWER ISA was open
+sourced at
+&lt;a href="https://openpowerfoundation.org/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/"&gt;OpenPOWER Summit North America 2019&lt;/a&gt;.
+Since then, it has grown to support Micropython, Zephyr and Linux.&lt;/p&gt;
+&lt;p&gt;“The OpenPOWER Foundation is thrilled to be participating in the first fully open sourced shuttle program,” said James
+Kulina, Executive Director, OpenPOWER Foundation. “This new open approach for chip fabrication has the potential to
+change the innovation curve for the semiconductor industry, providing easier access to trial and test new ideas rapidly
+at lower costs.”&lt;/p&gt;
+&lt;p&gt;Stay tuned on our blog for more information on Microwatt and the Skywater Open PDK Shuttle program. To discuss the
+project further, please join the
+&lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;OpenPOWER Foundation Slack&lt;/a&gt;
+workspace or reach out to &lt;a href="https://twitter.com/jameskulina"&gt;James Kulina&lt;/a&gt; or &lt;a href="https://twitter.com/mithro"&gt;Tim Ansell&lt;/a&gt; on
+Twitter.&lt;/p&gt;</description></item><item><title>OpenPOWER in 2020: a year in review</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-in-2020-a-year-in-review/</link><pubDate>Mon, 21 Dec 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-in-2020-a-year-in-review/</guid><description>&lt;p&gt;&lt;strong&gt;James Kulina, executive director, OpenPOWER Foundation&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Can you believe it’s already the end of year, as we’re getting ready to close out the year and wave goodbye to 2020?
+It’s certainly hard for me to believe that it’s only been six months since I
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/"&gt;joined the OpenPOWER Foundation&lt;/a&gt;
+as executive director.&lt;/p&gt;
+&lt;p&gt;It has been a one-of-a-kind year for all of us - and yet, despite it all we’ve managed to accomplish great things as an
+open source community. The title of Linux Foundation’s annual report summarizes it nicely:
+&lt;a href="https://www.linuxfoundation.org/blog/2020/12/download-the-2020-linux-foundation-annual-report/"&gt;advancing open collaboration amid the challenges of a lifetime&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;When I reflect back on 2020, there are three things that stick out to me. I’ll remember 2020 as the year that POWER
+technology was used for the most noble purposes, the year of the community coming together, and the year in which we
+made strides to develop a fully open ecosystem surrounding the POWER ISA.&lt;/p&gt;
+&lt;h2 id="power-used-for-good"&gt;POWER used for good&lt;/h2&gt;
+&lt;p&gt;I was inspired to see all the different ways POWER technology contributed to a healthier world. When the coronavirus
+spread across the world,
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-members-help-combat-covid-19/"&gt;OpenPOWER members jumped into action&lt;/a&gt;.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Scientists from Lawrence Livermore National Laboratory and Oak Ridge National Laboratory worked on research to help
+understand the outbreak and develop treatments.&lt;/li&gt;
+&lt;li&gt;Members such as CINECA, Barcelona Supercomputing Center and Jülich Supercomputing Centre participated in the
+Exscalate4CoV program to help study the coronavirus and identify solutions to more quickly address pandemic
+situations.&lt;/li&gt;
+&lt;li&gt;IBM helped to launch the COVID-19 High Performance Computing Consortium with the White House Office of Science and
+Technology Policy and the U.S. Department of Energy.&lt;/li&gt;
+&lt;li&gt;Other members, like Nimbix and NVIDIA, provided complementary resources to others working at the forefront of
+coronavirus research efforts.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;It shouldn’t come as a surprise that OpenPOWER members and technology are vital to important research efforts - it’s
+quite common. In fact, just this year
+&lt;a href="https://openpowerfoundation.org/openpower-foundation-members-help-combat-covid-19/"&gt;we shared details on research projects&lt;/a&gt;
+that took place at Oak Ridge National Laboratory in areas like nuclear waste remediation, fusion energy, climate change,
+cancer research and pharmacology.&lt;/p&gt;
+&lt;p&gt;I can’t wait to see how OpenPOWER members help solve new challenges in 2021.&lt;/p&gt;
+&lt;h2 id="a-fully-open-ecosystem"&gt;A fully open ecosystem&lt;/h2&gt;
+&lt;p&gt;In 2020, we continued to develop a fully open source ecosystem and built on top of the recently
+&lt;a href="https://newsroom.ibm.com/2019-08-21-IBM-Demonstrates-Commitment-to-Open-Hardware-Movement"&gt;open sourced POWER ISA&lt;/a&gt;. New
+contributions made this year included:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/a2i-power-processor-core-contributed-to-openpower-community-to-advance-open-hardware-collaboration/"&gt;A2I POWER processor core&lt;/a&gt;,
+a multi-threaded core designed for high streaming throughput&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/openpower-foundation-introduces-ibm-hardware-and-software-contributions-at-openpower-summit-2020/"&gt;A2O POWER processor core&lt;/a&gt;,
+for enhanced single-thread performance&lt;/li&gt;
+&lt;li&gt;Open Cognitive Environment (Open-CE), based on IBM’s PowerAI to improve consumability of AI and deep learning
+frameworks&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In addition to these open source contributions, other advances were made this year to help OpenPOWER developers and
+members create new technologies on Power. Antmicro joined the OpenPOWER Foundation this year, and announced support for
+the POWER ISA in Renode, its multi-architecture simulator for software and hardware co-development.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/welcome-antmicro-to-the-openpower-foundation/"&gt;Antmicro’s Michael Gielda shared with us&lt;/a&gt;
+that, “when the POWER ISA became open source, given our strong belief in a vendor-neutral, multi-solution ecosystem that
+is needed to make open hardware a reality, it was only a matter of time for us to join OpenPOWER.”&lt;/p&gt;
+&lt;p&gt;Enabling developers to test applications based on the POWER ISA was an important step in growing the OpenPOWER
+footprint, so we’re thrilled to have Antmicro’s support and collaboration.&lt;/p&gt;
+&lt;h2 id="community-momentum"&gt;Community momentum&lt;/h2&gt;
+&lt;p&gt;Despite a challenging environment this year, our community found new ways to connect and collaborate. This year’s
+OpenPOWER Summit was a virtual event for the first time, and it was the most highly attended event we’ve held to date.&lt;/p&gt;
+&lt;p&gt;We also launched our OpenPOWER Foundation Slack channel, which has been instrumental in allowing organic collaboration
+and discussion between members of our community. Anyone interested in learning more about OpenPOWER can
+&lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;quickly and easily join the channel.&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Last but not least, we kicked off important collaborations with other Linux Foundation projects this year. Bridging the
+gap between various Linux Foundation communities across AI, Cloud Native, Edge, Networking and more will help us develop
+new applications for POWER technology.&lt;/p&gt;
+&lt;p&gt;As 2020 comes to a close and we begin looking forward to the year ahead, I’m excited to continue building momentum for
+the OpenPOWER ecosystem. One of my biggest priorities for 2021 is making OpenPOWER more accessible to a wider audience.
+We have a number of initiatives in the pipeline that will help us achieve that goal - so stay tuned.&lt;/p&gt;
+&lt;p&gt;What about you - what stands out to you most about open source hardware and software from 2020? And what’s your biggest
+priority heading into the new year? Let me know in the comments below!&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Executive Director Seeks to Accelerate Ecosystem Growth</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/</link><pubDate>Mon, 01 Jun 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-executive-director-seeks-to-accelerate-ecosystem-growth/</guid><description>&lt;p&gt;By James Kulina, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7535&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;300&amp;rdquo;]&lt;img src="images/JamesKulina_Bio_Photo-300x225.jpg" alt="James Kulina"&gt;
+“It’s my goal to make OpenPOWER one of the easiest platforms to go from an idea to a silicon chip.”&lt;br /&gt;
+- James Kulina, Executive Director, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;Hey everyone - I’m a new face here, but I’m very excited to finally say “hello” and formally introduce myself.&lt;/p&gt;
+&lt;p&gt;First, I want to thank
+&lt;a href="https://openpowerfoundation.org/new-executive-director-selected-to-lead-openpower-foundation/"&gt;my predecessor, Hugh Blemings&lt;/a&gt;.
+Hugh, the OpenPOWER Foundation is one of the most open and high-performance architecture and ecosystems in the industry
+today, and in no small part as a result of your commitment. On behalf of our members, thank you for your leadership.
+We’re lucky to have you continue on as an advisor to our board of directors!&lt;/p&gt;
+&lt;p&gt;I’ve worked in open source infrastructure software throughout my career. Most recently, I was COO at Hyper.sh, an open
+source software startup focused on secure container technology. We co-developed and launched the
+&lt;a href="https://www.openstack.org/news/view/365/kata-containers-project-launches-to-build-secure-container-infrastructure"&gt;Kata Containers&lt;/a&gt;
+project, one of the industry’s first hypervisor-based container runtimes, as well as contributors to other open source
+projects including Kubernetes, Docker, and Open Containers Initiative before a successful exit.&lt;/p&gt;
+&lt;p&gt;Prior to that, I worked in product management focusing on OpenStack at Paris-based startup eNovance and Red Hat (which
+&lt;a href="https://www.redhat.com/en/about/press-releases/red-hat-acquire-enovance-leader-openstack-integration-services"&gt;acquired eNovance&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;I believe the success of open source software has paved the way and set the stage for open source hardware. As Executive
+Director, our mission of growing an open sustainable ecosystem for the POWER Architecture and its associated
+technologies remains more important than ever.&lt;/p&gt;
+&lt;p&gt;The open-sourcing of the POWER ISA last August was a seminal moment for the Foundation. My objective is to build
+momentum on that achievement and to accelerate the development of a more complete ecosystem and supply chain around the
+POWER ISA. It’s my goal to make OpenPOWER one of the easiest platforms to go from an idea to a silicon chip.&lt;/p&gt;
+&lt;p&gt;You’ll continue to hear updates from me here on the OpenPOWER blog, but you can also find me on
+&lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;LinkedIn&lt;/a&gt; and &lt;a href="https://twitter.com/jameskulina"&gt;Twitter&lt;/a&gt;. We’re also opening
+up our OpenPOWER Foundation Slack workspace, and I’d love for all members and followers to join us there. Slack will
+become a forum for OpenPOWER advocates to connect and collaborate with each other. Please
+&lt;a href="https://openpowerfoundation.org/get-involved/slack-workspace/"&gt;submit this form&lt;/a&gt; to receive an invite, and feel free to
+ask any questions you have for me in the &lt;em&gt;#Social-James Kulina AMA channel.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>New Executive Director Selected to Lead OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/new-executive-director-selected-to-lead-openpower-foundation/</link><pubDate>Thu, 30 Apr 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/new-executive-director-selected-to-lead-openpower-foundation/</guid><description>&lt;p&gt;[caption id=&amp;ldquo;attachment_5638&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/Hugh-1-150x150.jpg" alt=""&gt; &amp;ldquo;It’s been an honour and
+joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation.&amp;rdquo; - Hugh Blemings[/caption]&lt;/p&gt;
+&lt;p&gt;I had the good fortune to join the OpenPOWER Foundation as Executive Director in late 2017. Over the ensuing 2.5 years
+I’ve worked with some fantastic people both within our Membership and of course the broader OpenPOWER Ecosystem. Some of
+these folk are new to me, others ones I’ve known through the broader open technical commons for over 20 years.&lt;/p&gt;
+&lt;p&gt;I’ve also been privileged to be a part of the team that has brought about some of the most significant steps in the
+OpenPOWER journey, not least of which the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;opening of the POWER ISA&lt;/a&gt; in
+August 2019.&lt;/p&gt;
+&lt;p&gt;Over the last few months I have found it more difficult to do justice to the ED role. The root causes are personal in
+nature and thankfully transient and now fully behind me. These challenges provided an opportunity to reflect, and I
+determined that a change is in order.  This coupled with the appearance of a fantastic potential successor made the
+correct decision clear.&lt;/p&gt;
+&lt;p&gt;Accordingly I will step down as Executive Director of the OpenPOWER Foundation on 1 June 2020. I indicated to the Board
+my desire to ensure as seamless a transition as possible and am delighted to be able to stay on as an Advisor to the
+Board after the transition concludes.&lt;/p&gt;
+&lt;p&gt;While I have not identified a specific next step personally, I can say this: I will be staying in the Open Source space,
+I will &lt;em&gt;not&lt;/em&gt; be undertaking a role that conflicts with the OpenPOWER mission and that I intend returning to
+people/engineering team management which is where my heart lies.&lt;/p&gt;
+&lt;p&gt;Anyways, enough about me! :)&lt;/p&gt;
+&lt;p&gt;I am delighted to advise that my successor is New York-based &lt;a href="https://www.linkedin.com/in/james-kulina/"&gt;James Kulina&lt;/a&gt;.
+James was most recently Chief Operating Officer at Hyper.sh and comes from a background in open source enterprise
+software and hardware and has been interested in OpenPOWER for many years.&lt;/p&gt;
+&lt;p&gt;He is uniquely well placed, having extensive experience in both startup and enterprise settings, to guide OpenPOWER and
+the OpenPOWER Foundation through the many exciting opportunities before us and also happens to be a super nice chap!
+James will be reaching out shortly in a follow on blog post to introduce himself further.&lt;/p&gt;
+&lt;p&gt;It’s been an honour and joy to have been part of the OpenPOWER ecosystem as ED of the Foundation. We have a bright
+future to look forward to, and I look forward to continuing to be involved for many years to come as a member of the
+community.&lt;/p&gt;
+&lt;p&gt;In closing I wish all of you personally and professionally the very best.&lt;/p&gt;
+&lt;p&gt;-Hugh&lt;/p&gt;</description></item></channel></rss>

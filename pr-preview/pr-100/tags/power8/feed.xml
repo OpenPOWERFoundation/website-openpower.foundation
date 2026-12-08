@@ -1,0 +1,426 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power8 on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/power8/</link><description>Recent content in Power8 on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Sun, 09 Jan 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/power8/feed.xml" rel="self" type="application/rss+xml"/><item><title>IBM POWER8 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8functionalsimulator/</link><pubDate>Sun, 09 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8functionalsimulator/</guid><description>&lt;p&gt;The IBM POWER8 Functional Simulator is a simulation environment developed by IBM.
+It is designed to provide enough POWER8 processor complex functionality to allow the entire software stack to execute,
+including loading, booting and running a Fedora 20 BE (Big Endian) kernel image or a Debian LE (Little Endian) kernel image.
+The intent for this tool is to educate, enable new application development,
+and to facilitate porting of existing Linux applications to the POWER8 architecture.
+While the IBM POWER8 Functional Simulator serves as a full instruction set simulator for the POWER8 processor,
+it may not model all aspects of the IBM Power Systems POWER8 hardware and thus may not exactly reflect the behavior of the POWER8 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER8 Dellovo</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8dellovo/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8dellovo/</guid><description>&lt;p&gt;The POWER8 Dellovo is based on IBM® Power Architecture®, IBM® POWER8® with NVIDIA® NVLink™ Technology systems are designed
+for use in high-performance computing (HPC) and data analytics systems.
+They consist of superscalar multiprocessors that are massively multithreaded.
+The NVLink interconnect enables ultra-fast communication between the central processing unit (CPU) and
+the graphics processing unit (GPU) and between GPUs.
+POWER8 with NVLink systems incorporate the high-speed differential POWER8 Memory Buffer, which supports several DDR technologies.&lt;/p&gt;</description></item><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-100/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER
+processors.&lt;br /&gt;
+It defines the instructions the processor executes.&lt;/p&gt;
+&lt;p&gt;It is comprised of three books and a set of appendices.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Book I
+&lt;ul&gt;
+&lt;li&gt;Power ISA User Instruction Set Architecture, covers the base instruction set and related facilities available to the
+application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book II
+&lt;ul&gt;
+&lt;li&gt;Power ISA Virtual Environment Architecture, defines the storage model and related instructions and facilities
+available to the application programmer.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Book III
+&lt;ul&gt;
+&lt;li&gt;Power ISA Operating Environment Architecture, defines the supervisor instructions and related facilities.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description></item><item><title>IBM POWER8 Turismo</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8turismo/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8turismo/</guid><description>&lt;p&gt;The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big data, and analytics.
+They consist of superscalar multiprocessors that are massively multithreaded.
+POWER8 systems incorporate the high-speed differential POWER8 memory buffer, which supports several DDR technologies.
+POWER8 systems use the Coherent Accelerator Processor Interface (CAPI) to attach specialized processors,
+and permit them direct access to the memory address space.&lt;/p&gt;</description></item><item><title>I/O Design Architecture Compliance Test Harness and Test Suite</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/ioda/</link><pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/ioda/</guid><description>&lt;p&gt;This is the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification.&lt;/p&gt;
+&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification
+is to provide the test suite requirements to be able to demonstrate OpenPOWER I/O Design Architecture, compliance for
+POWER(TM) systems. It describes the tests required in the test suite and a test harness needed to execute the test
+suite. It also describes the successful execution of the test suite, including what it means for an optional feature to
+fail.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the OpenPOWER I/O Design Architecture (IODA) Specification which describes the chip
+architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER systems.&lt;/p&gt;
+&lt;p&gt;This specification defines the PHB hardware and firmware requirements for these functions:&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;MMIO Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;DMA and MSI Partitionable-Endpoint Number Determination,&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State and Enhanced Error Handling,&lt;/li&gt;
+&lt;li&gt;Error-Injection,&lt;/li&gt;
+&lt;li&gt;DMA with No Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Page Migration,&lt;/li&gt;
+&lt;li&gt;DMA with Multilevel TCE Tables,&lt;/li&gt;
+&lt;li&gt;DMA Read Sync Register,&lt;/li&gt;
+&lt;li&gt;Message-Signalled Interrupt,&lt;/li&gt;
+&lt;li&gt;PCIe Configura- tion Space, and&lt;/li&gt;
+&lt;li&gt;Partitionable-Endpoint State Table.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;This document is proposed as a Standard Track, Work Group Specification work product owned by the Compliance Workgroup
+and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
+Comments, questions, etc. can be submitted to the public mailing list for this document at
+&lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Instruction Set Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/isa/</link><pubDate>Thu, 07 May 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/isa/</guid><description>&lt;p&gt;The OpenPOWER ISA Compliance Definition defines the test suite requirements to demonstrate OpenPOWER ISA Profile
+compliance for POWER systems. The purpose of the OpenPOWER ISA Profile Compliance Test Harness and Test Suite (TH/TS)
+Specification, is to provide the test suite requirements to be able to demonstrate OpenPOWER ISA Profile compliance for
+POWER based systems.&lt;/p&gt;
+&lt;p&gt;The input to this specification is the IBM POWER ISA, implementation of all of the ISA is required, there are no
+optional sections.&lt;/p&gt;
+&lt;p&gt;The testing of a processor implementation’s compliance against the Power ISA – OpenPOWER Profile ensures that software
+shown to execute properly on one compliant processor implementation will execute properly on a different also compliant
+processor implementation. The testing is not intended to show that the processor implementation under test is robust
+under all possible operating conditions, inputs, or event time interactions. It is intend to show that the processor
+implementation under test implemented the ISA as specified and the ISA specification was interpreted by the processor
+developers as intended by the ISA specification author.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
+questions, etc. can be submitted to the public mailing list for this document at
+&lt;a href="mailto:openpower-isa-thts@mailinglist.openpowerfoundation.org"&gt;openpower-isa-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Architecture Compliance Definition</title><link>/website-openpower.foundation/pr-preview/pr-100/compliance/architecture/</link><pubDate>Tue, 23 Jul 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/compliance/architecture/</guid><description>&lt;p&gt;The purpose of the OpenPOWER Architecture Compliance Definition document is to give a consistent approach to compliance
+under the guidance of the Compliance Work Group.&lt;/p&gt;
+&lt;p&gt;It contains the following :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Document the OpenPOWER specifications that contain the interfaces that are required to be OpenPOWER compliant&lt;/li&gt;
+&lt;li&gt;Document an overview of the Compliance Test Harness and Test Suite Specifications that have been developed in the
+Compliance Work Group, and an outline of the contents expected in each specification&lt;/li&gt;
+&lt;li&gt;Document procedures on how to measure and document compliance and where to submit the report for compliance&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Version 1.1.0 of the document is based on the POWER8™ systems and the POWER9™ systems and reflects work by the
+Compliance Work Group to improve the document.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Architecture Compliance Definition document is a Standards Track, Work Group Specification owned by the
+Compliance Workgroup and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group
+(WG) Process document. Comments about this document may be submitted to the Compliance Workgroup by emailing to
+&lt;a href="mailto:openpower-arch-comp-def@mailinglist.openpowerfoundation.org"&gt;openpower-arch-comp-def@mailinglist.openpowerfoundation.org&lt;/a&gt;&lt;/p&gt;</description></item><item><title>IBM Power System S821LC</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms821lc/</link><pubDate>Mon, 21 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms821lc/</guid><description>&lt;p&gt;The IBM S821LC is a 1U Dual-socket POWER8 Rack Server.&lt;/p&gt;
+&lt;p&gt;IBM Power Systems S821LC brings open innovation and high-density computing to the Linux server market. It offers
+superior virtualization and incorporates POWER8 processors, accelerators, and faster I/O using Coherent Accelerator
+Processor Interface (CAPI) technology. The server optimizes processing power, offers increased workload throughput and
+reduces datacenter floor space requirements. With the ability to meet diverse needs, the server is built on open
+standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 1U POWER8 system was developed from OpenPOWER system reference designs, uses OpenPOWER firmware from
+git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>IBM Power System S822LC for Big Data</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822lcbd/</link><pubDate>Fri, 18 Jan 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822lcbd/</guid><description>&lt;p&gt;The IBM S822LC is a 2U Dual-socket POWER8 Rack Server for Big Data.&lt;/p&gt;
+&lt;p&gt;The IBM Power S822LC for Big Data provides industry-leading performance, data throughput and virtualization with a
+flexible design to meet broad workload requirements. With the ability to meet diverse needs, the server is built on open
+standards and incorporates accelerators.&lt;/p&gt;
+&lt;p&gt;This 2-socket, 2U POWER8 system was developed from OpenPOWER system reference designs, uses OpenPOWER firmware from
+git-hub and complies with OpenPOWER specifications.&lt;/p&gt;</description></item><item><title>IBM POWER8 Processor User Manual</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8usermanual/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmpower8usermanual/</guid><description>&lt;p&gt;This user’s manual describes the IBM POWER8 processor single-chip module (SCM) features, facilities, components, and use.
+It provides information about the POWER8 processor from a programming model point of view,
+and is intended to be a companion to the Power Instruction Set Architecture (ISA) documentation.
+This document focuses primarily on the microprocessor core and the storage subsystem.
+It is intended for system software and hardware developers and application programmers.&lt;/p&gt;</description></item><item><title>YADRO VESNIN Gen1</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/yadrovesningen1/</link><pubDate>Fri, 10 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/yadrovesningen1/</guid><description>&lt;p&gt;The world&amp;rsquo;s first OpenPOWER enterprise class high-performance 4-socket server designed for data intensive applications
+with outstanding footprint.&lt;/p&gt;</description></item><item><title>Porting and Benchmarking of BWAKIT pipeline on Open POWER architecture</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/portingandbenchmarkingofbwakitpipeline/</link><pubDate>Wed, 20 Sep 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/portingandbenchmarkingofbwakitpipeline/</guid><description>&lt;p&gt;This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.&lt;/p&gt;
+&lt;p&gt;Next Generation Sequencing (NGS) technology produces large volume of genome data,
+which gets processed using various open source Bioinformatics tools.
+The configuration and compilation of some of the bioinformatics tools (e.g. BWAKIT, root) are challenging,
+requiring application porting for some architectures (e.g. IBM Power).
+Moreover, the application porting should not change the semantics of the program and output generated
+from different architectures should be similar across different architectures.
+Burrows-Wheeler Aligner (BWA) is the most popular genome mapping application used in BWAKIT toolset.
+The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end solution for genome mapping.
+This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
+execute the BWAKIT pipeline successfully.
+In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Users’ Manuals&lt;/li&gt;
+&lt;li&gt;Datasheets&lt;/li&gt;
+&lt;li&gt;Reference Design documentation&lt;/li&gt;
+&lt;li&gt;Firmware Training&lt;/li&gt;
+&lt;li&gt;Mechanical documentation&lt;/li&gt;
+&lt;li&gt;System Tools&lt;/li&gt;
+&lt;li&gt;much more &amp;hellip; , to foster innovation in developing around POWER.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This new portal replaces IBM Customer Connect’s OpenPOWER Connect space that OpenPOWER Members and
+other OpenPOWER interested parties may have used in the past.&lt;/p&gt;</description></item><item><title>Ingrasys Barreleye</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ingrasysbarreleye/</link><pubDate>Tue, 23 Aug 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ingrasysbarreleye/</guid><description>&lt;p&gt;The Ingrasys Barreleye is a 1U Dual-socket POWER8 OCP Rack Server.&lt;/p&gt;
+&lt;p&gt;This Power8 2-socket server system Open Compute, Open Rack form factor, is based upon OCP Barreleye G1 specification.&lt;/p&gt;</description></item><item><title>StackVelocity Saba SV2245-1N-2P8-1</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/stackvelocitysabasv22451n2p81/</link><pubDate>Wed, 15 Jun 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/stackvelocitysabasv22451n2p81/</guid><description>&lt;p&gt;The StackVelocity Saba SV2245-1N-2P8-1 is a 2U Dual Socket POWER8 Storage Rich High Performance Server.&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Development Platform Reference SP010 Design</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/developmentplatformsp010/</link><pubDate>Sun, 24 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/developmentplatformsp010/</guid><description>&lt;p&gt;Collection of hardware designs for the SP010 POWER8 reference platform.
+This OpenPOWER Development Platform Workgroup Note provides the material used for the design of
+the Tyan SP010 development system as a reference for developers of OpenPOWER systems based on the IBM POWER8 chipset.&lt;/p&gt;</description></item><item><title>Zoom Server OpenPower8/CP1</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/zoomopenpower8cp1/</link><pubDate>Mon, 11 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/zoomopenpower8cp1/</guid><description>&lt;p&gt;The Zoom OpenPower8 2-Socket 2U Rack Server also known as &amp;ldquo;RedPower&amp;rdquo;.&lt;/p&gt;</description></item><item><title>IBM Power System S812L</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms812l/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms812l/</guid><description>&lt;p&gt;The IBM S812L is a 2U Single-socket POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>IBM Power System S812LC</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms812lc/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms812lc/</guid><description>&lt;p&gt;The IBM S812LC is a 2U Single-socket POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>IBM Power System S822L</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822l/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822l/</guid><description>&lt;p&gt;The IBM S822L, Tutela, is a 2U Dual-socket POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>IBM Power System S822LC</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822lc/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms822lc/</guid><description>&lt;p&gt;The IBM S822LC is a 2U Dual-socket POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>IBM Power System S824L</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/ibms824l/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/ibms824l/</guid><description>&lt;p&gt;The IBM S824L is a 4U Dual-socket POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>Neu Cloud Oriental NL2200</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/neucloudorientalnl2200/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/neucloudorientalnl2200/</guid><description>&lt;p&gt;The Beijing Neu Cloud Oriental NL2200 is a 2U Dual Socket POWER8 rack server with 2 version : 2200-L2C and 2200-L2G.&lt;/p&gt;</description></item><item><title>Neu Cloud Oriental NL2205</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/neucloudorientalnl2205/</link><pubDate>Thu, 31 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/neucloudorientalnl2205/</guid><description>&lt;p&gt;The Beijing Neu Cloud Oriental NL2205 is a 2U Dual Socket POWER8 rack server with 2 version : 2205-L2C and 2205-L2G.&lt;/p&gt;</description></item><item><title>Wistron P81D2-2P Polaris</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/wistronp81d22p/</link><pubDate>Wed, 30 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/wistronp81d22p/</guid><description>&lt;p&gt;This is a 2U dual-socket OpenPOWER platform POWER8 Rack Server.&lt;/p&gt;</description></item><item><title>Tyan GT75-BP012</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/tyangt75bp012/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/tyangt75bp012/</guid><description>&lt;p&gt;This is a 1U single-socket OpenPOWER platform POWER8 Rack Server that supports up to 1,024GB memory.&lt;/p&gt;</description></item><item><title>Tyan TN71-BP012</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/tyantn71bp012/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/tyantn71bp012/</guid><description>&lt;p&gt;This is a 2U single-socket OpenPOWER platform POWER8 Rack Server that supports up to 1,024GB memory.&lt;/p&gt;</description></item><item><title>Porting GPU-Accelerated Applications to POWER8 Systems</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/portinggpuacceleratedapplicationstopower8systems/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/portinggpuacceleratedapplicationstopower8systems/</guid><description>&lt;p&gt;With the US Department of Energy’s announcement of plans to base two future flagship supercomputers on
+IBM POWER CPUs, NVIDIA GPUs, NVIDIA NVLink interconnect, and Mellanox high-speed networking,
+many developers are getting started building GPU-accelerated applications that run on IBM POWER processors.
+The good news is that porting existing applications to this platform is easy.
+In fact, smooth sailing is already being reported by software development leaders such as
+Erik Lindahl, Professor of Biophysics at the Science for Life Laboratory, Stockholm University &amp;amp; KTH,
+developer of the GROMACS molecular dynamics package:&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;The combination of POWER8 CPUs &amp;amp; NVIDIA Tesla accelerators is amazing.
+It is the highest performance we have ever seen in individual cores,
+and the close integration with accelerators is outstanding for heterogeneous parallelization.
+Thanks to the little endian chip and standard CUDA environment it took us less than 24 hours to port and accelerate GROMACS.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Tyan GN70-BP010</title><link>/website-openpower.foundation/pr-preview/pr-100/ready/tyangn70bp010/</link><pubDate>Thu, 24 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/ready/tyangn70bp010/</guid><description>&lt;p&gt;This is a 2U single-socket OpenPOWER platform POWER8 Rack Server that is the first POWER8 reference system.&lt;/p&gt;</description></item><item><title>Coherent Accelerator Interface Architecture</title><link>/website-openpower.foundation/pr-preview/pr-100/specifications/caia/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/specifications/caia/</guid><description>&lt;p&gt;This document defines the Coherent Accelerator Interface Architecture (CAIA) for the IBM® POWER® systems. The
+information contained in this document allows various CAIA-compliant accelerator implementations to meet the needs of a
+wide variety of systems and applications. Compatibility with the CAIA allows applications and system software to migrate
+from one implementation to another with minor changes.&lt;/p&gt;</description></item><item><title>IO Design Architecture (IODA) Specification</title><link>/website-openpower.foundation/pr-preview/pr-100/specifications/ioda/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/specifications/ioda/</guid><description>&lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) specification is to describe the chip architecture for key
+aspects of PCIe® based host bridge (PHB) designs for IBM® POWER systems.&lt;/p&gt;</description></item><item><title>PSL / AFU Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-100/specifications/pslafuinterface/</link><pubDate>Tue, 15 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/specifications/pslafuinterface/</guid><description>&lt;p&gt;A CAPI based accelerator interfaces to the POWER system through a logic unit called the Power Service Layer (PSL). The
+Accelerator Function Unit (AFU) contains the logic that implements the unique acceleration function.&lt;/p&gt;
+&lt;p&gt;The POWER Service Layer to Accelerator Functional Unit (PSL / AFU) interface communicates to the acceleration logic
+running on the FPGA. Through this interface, the PSL offers services to the AFU. The services offered are cache-line
+oriented and allow the AFU to make buffering versus throughput trade-offs.&lt;/p&gt;
+&lt;p&gt;The interface to the AFU is composed of six independent interfaces :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AFU Command Interface is the interface through which the AFU sends service requests to the PSL.&lt;/li&gt;
+&lt;li&gt;AFU Buffer Interface is the interface through which the PSL moves data to and from the AFU.&lt;/li&gt;
+&lt;li&gt;PSL Response Interface is the interface through which the PSL reports status about service requests.&lt;/li&gt;
+&lt;li&gt;AFU MMIO Interface is the interface through which software reads and writes can access registers within the AFU.&lt;/li&gt;
+&lt;li&gt;AFU Control Interface allows the PSL job management functions to control the state of the AFU.&lt;/li&gt;
+&lt;li&gt;AFU DMA Interface allows the AFU to send native PCIe Writes and Reads and to receive Read Completion data.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Together these interfaces allow software to control the AFU state and allow the AFU to access data in the system.&lt;/p&gt;
+&lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Accelerator Workgroup and handled
+in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. It was
+created using the Master Template Guide version 1.0.0. Comments, questions, etc. can be submitted to the public mailing
+list for this document at &lt;a href="mailto:aclwg-afu_psl@mailinglist.openpowerfoundation.org"&gt;aclwg-afu_psl@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Delft University Analyzes Genomics with Apache Spark and OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/genomics-with-apache-spark/</link><pubDate>Mon, 14 Dec 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/genomics-with-apache-spark/</guid><description>&lt;p&gt;&lt;em&gt;By Zaid Al-Ars, Cofounder, Bluebee, Chair of the OpenPOWER Foundation Personalized Medicine Working Group, and
+Assistant Professor at Delft University of Technology&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The collaboration between the Computer Engineering Lab of the Delft University of Technology (TUDelft) and the IBM
+Austin Research Lab (ARL) started two years ago. Peter Hofstee invited me for a sabbatical visit to ARL to collaborate
+on big data challenges in the field of genomics and to investigate areas of common interest to work on together. The
+genomics field poses a number of challenges for high-performance computing systems and requires architectural
+optimizations to various subsystem components to effectively run the algorithms used in this field. Examples of such
+required architectural optimizations are:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Optimizations to the I/O subsystem, due to the large data file sizes that need to be accessed repetitively&lt;/li&gt;
+&lt;li&gt;Optimizations to the memory subsystem, due to the in-memory processing requirements of genomics applications&lt;/li&gt;
+&lt;li&gt;Optimizations to the scalability of the algorithms to utilize the available processing capacity of a cluster
+infrastructure.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;To address these requirements, we set out to implement such genomics algorithms using a scalable big data framework that
+is capable of performing in-memory computation on a high performance cluster with optimized I/O subsystem.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2183&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/12/Delft-1.jpg"&gt;&lt;img src="images/Delft-1-768x1024.jpg" alt="Frank Liu and Zaid Al-Ars stand next to the ten-node POWER8 cluster running their tests"&gt;&lt;/a&gt;
+Frank Liu and Zaid Al-Ars stand next to the ten-node POWER8 cluster running their tests[/caption]&lt;/p&gt;
+&lt;h2 id="sparking-the-innov8-with-power8-university-challenge"&gt;Sparking the Innov8 with POWER8 University Challenge&lt;/h2&gt;
+&lt;p&gt;From this starting point, we had the idea of building a high-performance system for genomics applications and enter it
+in
+the &lt;a href="http://www-03.ibm.com/systems/power/education/academic/university-challenge.html?cmp=IBMSocial&amp;amp;ct=C3970CMW&amp;amp;cm=h&amp;amp;IIO=BSYS&amp;amp;csr=blog&amp;amp;cr=casyst&amp;amp;ccy=us"&gt;Innov8 with POWER8 University Challenge&lt;/a&gt;.
+In the process, the TUDelft would bring together various OpenPOWER technologies developed by IBM, Xilinx, Bluebee
+and others to create a solution for a computational challenge that has a direct impact in healthcare for cancer
+diagnostics as well as a scientific impact on genomics research in general. We selected Apache Spark as our big data
+software stack of choice, due to its scalable in-memory computing capabilities, and the easy integration it offers to a
+number of big data storage systems and programming APIs. However, a lot of work was needed in order to realize this
+solution, both related to the practicalities of installing and running Apache Spark on Power systems, something which
+has not yet been done at the time, as well as building the big data framework for genomics applications.&lt;/p&gt;
+&lt;p&gt;The first breakthrough came a couple of months after my sabbatical, when Tom Hubregtsen (a TUDelft student back then,
+working on his MSc thesis within ARL) was able to setup and run an Apache Spark implementation on a POWER8 system, by
+modifying and rewriting a whole host of libraries and middleware components in the software stack. Tom worked hard to
+achieve this important feat as a stepping-stone to his actual work on integrating Flash-based storage into the Spark
+software stack. He focused on CAPI connected Flash, and modified Apache Spark to spill intermediate data directly to the
+Flash system. The results were very promising, showing up to 70% reduction in the overhead as a result of the direct
+data spilling.&lt;/p&gt;
+&lt;p&gt;Building on Tom’s work, Hamid Mushtaq (a researcher in the TUDelft) successfully ran Spark on a five-node IBM Power
+cluster owned by the TUDelft. Hamid then continued to create a Spark-based big data framework that enables segmentation
+of the large data volumes used in the analysis, and enables transparent distribution of the analysis on a scalable
+cluster. He also made use of the in-memory computation capabilities of Spark to enable dynamic load balancing across the
+cluster, depending on the processing requirements of the input files. This enables efficient utilization of the
+available computation resources in the compute cluster. Results show that we can reduce the compute time of well-known
+pipelines by more than an order of magnitude, reducing the execution time from hours to minutes. This implementation is
+now being ported by Frank Liu at ARL on a ten-node POWER8 cluster to check for further scalability and optimization
+potential.&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_2184&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/12/Delft-2.jpg"&gt;&lt;img src="images/Delft-2-1024x683.jpg" alt="Left to right: Hamid Mushtaq, Sofia Danko and Daniel Molnar"&gt;&lt;/a&gt;
+Left to right: Hamid Mushtaq, Sofia Danko and Daniel Molnar[/caption]&lt;/p&gt;
+&lt;h2 id="fpga-acceleration"&gt;FPGA Acceleration&lt;/h2&gt;
+&lt;p&gt;Keeping in mind the high computational requirements of the various genomics algorithms used, as well as the available
+parallelism in these algorithms, we identified early on the benefits of using FPGA acceleration approaches to improve
+the performance even further. However, it is rather challenging to use hardware acceleration in combination with Spark,
+something that has not yet been shown to work on any system so far, mainly because of the difficulty of integrating
+FPGAs into the Java-based Spark software stack. Daniel Molnar (an internship student at the TUDelft) took up this
+challenge and within a short amount of time was able to write native functions that connect Spark through the Java
+Native Interface (JNI) to FPGA hardware accelerators for specific kernels. These kernels are now being integrated and
+evaluated for their system requirements and the speedup they can achieve.&lt;/p&gt;
+&lt;h2 id="improving-genomics-data-compression"&gt;Improving Genomics Data Compression&lt;/h2&gt;
+&lt;p&gt;Further improvements to the genomics scalable Spark pipeline are being investigated by Sofia Danko (a TUDelft PhD
+student), who is looking at the accuracy of the analysis on Power and proposing approaches to ensure high-quality output
+that can be used in a clinical environment. She is also investigating state-of-the-art genomics data compression
+techniques to facilitate low-cost storage and transport of DNA information. Initial results of her analysis show that
+specialized compression techniques can reduce the size of genomics input files to a fraction of the original size,
+achieving compression ratios as low as 16%.&lt;/p&gt;
+&lt;p&gt;We are excited to be part of the Innov8 university challenge. Innov8 helps the students to work as a team with shared
+objectives, and motivates them to achieve rather ambitious goals that have relevant societal impact they can be proud
+of. The team is still working to improve the results of the project, by increasing both the performance as well as the
+quality of the output. We are also looking forward to present our project in the IBM InterConnect 2016 conference, and
+to compete with other world-class universities participating in the Innov8 university challenge&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/12/zaid.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/zaid-150x150.jpg" alt="zaid"&gt;&lt;/a&gt;&lt;em&gt;Zaid Al-Ars is
+cofounder of Bluebee, where he leads the development of the Bluebee genomics solutions. Zaid is also an assistant
+professor at the Computer Engineering Lab of Delft University of Technology, where he leads the research and education
+activities of the multi/many-core research theme of the lab. Zaid is involved in groundbreaking genomics
+research projects such as the optimized child cancer diagnostics pipeline with University Medical Center Utrecht and de
+novo DNA assembly research projects of novel organisms with Leiden University.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>American Megatrends Custom Built Server Management Platform for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/american-megatrends-custom-built-server-management-platform-for-openpower/</link><pubDate>Fri, 13 Nov 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/american-megatrends-custom-built-server-management-platform-for-openpower/</guid><description>&lt;p&gt;&lt;strong&gt;&lt;em&gt;By Christine M. Follett, Marketing Communications Manager, American Megatrends, Inc.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;As one of the newest members of the OpenPOWER Foundation, we at American Megatrends, Inc. (AMI) are very excited get
+started and contribute to the mission and goals of the Foundation. Our President and CEO, Subramonian Shankar, who
+founded the company thirty years ago, shares his thoughts on joining the Foundation:&lt;/p&gt;
+&lt;p&gt;“Participating in OpenPOWER with partners such as IBM and TYAN will allow AMI to more rapidly engage as our market
+continues to grow, and will ensure our customers receive the industry’s most reliable and feature-rich platform
+management technologies. As a market leader for core server firmware and management technologies, we are eager to assist
+industry leaders in enabling next generation data centers as they rethink their approach to systems design.”&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/MegaRAC_SPX_logo_1500x1200-300x240.png" alt="MegaRAC_SPX_logo_1500x1200"&gt; The primary technology that AMI is
+currently focusing on relative to its participation in the OpenPOWER Foundation is a full-featured server management
+solution called MegaRAC® SPX, in particular a custom version of this product developed for POWER8-based platforms.
+MegaRAC SPX for POWER8 is a powerful development framework for server management solutions composed of firmware and
+software components based on industry standards like IPMI 2.0, SMASH, Serial over LAN (SOL). It offers key
+serviceability features including remote presence, CIM profiles and advanced automation.&lt;/p&gt;
+&lt;p&gt;MegaRAC SPX for POWER8 also features a high level of modularity, with the ability to easily configure and build firmware
+images by selecting features through an intuitive graphical development tool chain. These features are available in
+independently maintained packages for superior manageability of the firmware stack. You can learn more about MegaRAC SPX
+at our website dedicated to AMI remote management technology &lt;a href="http://www.megarac.com/live/embedded/megarac-spx/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/AMI-dashboard.png" alt="AMI dashboard"&gt;&lt;/p&gt;
+&lt;p&gt;Foundation founding member TYAN has been an early adopter of MegaRAC SPX for POWER8, adopting it for one of their recent
+platforms. According to Albert Mu, Vice President of MITAC Computing Technology Corporation’s TYAN Business Unit, “AMI
+has been a critical partner in the development of our POWER8-based platform, the TN71-BP012, which is based on the
+POWER8 Architecture and provides tremendous memory capacity as well as outstanding performance that fits in datacenter,
+Big Data or HPC environments. We are excited that AMI has strengthened its commitment to the POWER8 ecosystem by joining
+the OpenPOWER Foundation.”&lt;/p&gt;
+&lt;p&gt;Founded in 1985, AMI is known worldwide for its AMIBIOS® firmware. From our start as the industry’s original independent
+BIOS vendor, we have evolved to become a key supplier of state-of-the-art hardware, software and utilities to top-tier
+manufacturers of desktop, server, mobile and embedded computing systems.&lt;/p&gt;
+&lt;p&gt;With AMI’s extensive product lines, we are uniquely positioned to provide all of the fundamental components to help
+OpenPOWER innovate across the system stack, providing performance, manageability, and availability for today&amp;rsquo;s modern
+data centers. AMI prides itself on its unique position as the only company in the industry that offers products and
+services based on all of these core technologies.&lt;/p&gt;
+&lt;p&gt;AMI is extremely proud to join our fellow OpenPOWER member organizations working collaboratively to build advanced
+server, networking, storage and acceleration technology as well as industry-leading open source software. Together we
+can deliver more choice, control and flexibility to developers of next-generation hyperscale and cloud data centers.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;About Christine M. Follett&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/Christine-Follett.png" alt="Christine Follett"&gt;Christine M. Follett is Marketing Communications Manager for American
+Megatrends, Inc. (AMI). Together with the global sales and marketing team of AMI, which spans seven countries, she works
+to expand brand awareness and market share for the company’s diverse line of OEM, B2B/Channel and B2C technology
+products, including AMI&amp;rsquo;s industry leading Aptio® V UEFI BIOS firmware, innovative StorTrends® Network Storage hardware
+and software products, MegaRAC® remote server management tools and unique solutions based on the popular Android™ and
+Linux® operating systems.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Using CAPI and Flash for larger, faster NoSQL and analytics</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/</link><pubDate>Fri, 25 Sep 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/</guid><description>&lt;p&gt;&lt;em&gt;By Brad Brech, Distinguished Engineer, IBM Power Systems Solutions&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="capi-flash-benefits-infographicbusiness-challenge"&gt;&lt;a href="http://ibm.co/1FxOPq9"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/CAPI_Flash_Infographic-475x1024.jpg" alt="CAPI Flash Benefits Infographic"&gt;&lt;/a&gt;Business Challenge&lt;/h2&gt;
+&lt;p&gt;Suppose you’re a game developer with a release coming up. If things go well, your user base could go from zero to
+hundreds of thousands in no time. And these gamers expect your app to capture and store their data, so the game always
+knows who&amp;rsquo;s playing and their progress in the game, no matter where they log in. You’re implementing an underlying
+database to serve these needs.&lt;/p&gt;
+&lt;p&gt;Oh—and you’ve got to do that without adding costly DRAM to existing systems, and without much of a budget to build a
+brand-new large shared memory or distributed multi-node database solution. Don’t forget that you can’t let your
+performance get bogged down with IO latency from a traditionally attached flash storage array.&lt;/p&gt;
+&lt;p&gt;More and more, companies are choosing NoSQL over traditional relational databases. NoSQL offers simple data models,
+scalability, and exceptionally speedy access to in-memory data. Of particular interest to companies running complex
+workloads is NoSQL&amp;rsquo;s high availability for key value stores (KVS) like
+&lt;a href="https://redislabs.com/solutions-redis-labs-on-power"&gt;Redis&lt;/a&gt; and MemcacheDB, document stores such as mongoDB and
+couchDB, and column stores Cassandra and BigTable.&lt;/p&gt;
+&lt;h2 id="computing-challenge"&gt;Computing Challenge&lt;/h2&gt;
+&lt;p&gt;NoSQL isn&amp;rsquo;t headache-free.&lt;/p&gt;
+&lt;p&gt;Running NoSQL workloads fast enough to get actionable insights from them is expensive and complex. That requires your
+business either to invest heavily in a shared-memory system or to set up a multi-node networked solution that adds
+complexity and latency when accessing your valuable data.&lt;/p&gt;
+&lt;p&gt;Back to our game developer and their demanding gamers. As the world moves to the cloud, developers need to offer users
+rapid access to online content, often tagged with metadata. Metadata needs low response times as it is constantly being
+accessed by users. NoSQL provides flexibility for content-driven applications to not only provide fast access to data
+but also store diverse data sets. That makes our game developer an excellent candidate for using CAPI-attached Flash to
+power a NoSQL database.&lt;/p&gt;
+&lt;h2 id="the-solution"&gt;The Solution&lt;/h2&gt;
+&lt;p&gt;Here&amp;rsquo;s where CAPI comes in. Because CAPI allows you to attach devices with memory coherency at incredibly low latency,
+you can use CAPI to affix flash storage that functions more like extended block system memory for larger, faster NoSQL.
+Coming together, OpenPOWER Foundation technology innovators including
+&lt;a href="https://redislabs.com/solutions-redis-labs-on-power"&gt;Redis Labs&lt;/a&gt;,
+&lt;a href="https://insights.ubuntu.com/2014/10/10/ubuntu-with-redis-labs-altera-and-ibm-power-supply-new-nosql-data-store-solution/"&gt;Canonical&lt;/a&gt;,
+and &lt;a href="http://ibm.co/1FxOPq9"&gt;IBM&lt;/a&gt; created this brilliant new deployment model, and they built
+&lt;a href="http://ibm.co/1FxOPq9"&gt;Data Engine for NoSQL&lt;/a&gt;—one of the first commercially available CAPI solutions.&lt;/p&gt;
+&lt;p&gt;CAPI-attached flash enables great things. By CAPI-attaching a 56 TB flash storage array to the POWER8 CPU via an FPGA,
+the application gets direct access to a large flash array with reduced I/O latency and overhead compared to standard
+I/O-attached flash. End-users can:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;em&gt;Create a fast path to a vast store of memory&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Reduce latency by cutting the number of code instructions to retrieve data from 20,000 to as low as 2000, by
+eliminating I/O overhead&lt;span id="_ftnref1"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn1"&gt;1&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Increase performance by increasing bandwidth by up to 5X on a per-thread basis&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn1"&gt;1&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Lower deployment costs by 3X through massive infrastructure consolidation&lt;span id="_ftnref2"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;em&gt;Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;h2 id="get-started-with-data-engine-for-nosql"&gt;Get Started with Data Engine for NoSQL&lt;/h2&gt;
+&lt;p&gt;Getting started is easy, and our goal is to provide you with the resources you need to begin. This living list will
+continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
+can stay up to date.&lt;/p&gt;
+&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://ibm.co/1KTPS44"&gt;Data Engine for NoSQL Solution Brief&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://ibm.co/1izYfXN"&gt;Data Engine for NoSQL Whitepaper&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL:&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://ibm.co/1FxOPq9"&gt;Contact IBM about Data Engine for NoSQL&lt;/a&gt; to build the Data Engine for NoSQL configuration for
+you&lt;/li&gt;
+&lt;li&gt;&lt;a href="http://ibm.co/1VeInq6"&gt;Get community support&lt;/a&gt; for your solutions and share results with your peers on the
+&lt;a href="http://ibm.co/1VeInq6"&gt;CAPI Developer Community&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Reach out to the OpenPOWER Foundation community on
+&lt;a href="https://twitter.com/intent/tweet?screen_name=OpenPOWERorg&amp;amp;text=CAPI-Flash%20enables%20me%20to"&gt;Twitter&lt;/a&gt;,
+&lt;a href="https://www.facebook.com/openpower"&gt;Facebook&lt;/a&gt;, and &lt;a href="https://www.linkedin.com/grp/home?gid=7460635"&gt;LinkedIn&lt;/a&gt; along
+the way&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Keep coming to see blog posts from IBM and other OpenPOWER Foundation partners on how you can use CAPI to accelerate
+computing, networking and storage.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/capi-drives-business-performance/"&gt;CAPI Series 1: Accelerating Business Applications in the Data-Driven Enterprise with CAPI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/"&gt;CAPI Series 3: Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; &lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/BradBrech.jpg" alt="BradBrech"&gt;About Brad Brech&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Brad Brech is a Distinguished Engineer and the CTO of POWER Solutions in the IBM Systems Division. He is currently
+focused on POWER and OpenPOWER and solutions and is the Chief Engineer for the CAPI attached Flash solution enabler. His
+responsibilities include technical strategy, solution identification, and working delivery strategies with solutions
+teams. Brad is an IBM Distinguished Engineer, a member of the IBM Academy of Technology and past Board member of The
+Green Grid.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;span id="_ftn1"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftnref1"&gt;[1]&lt;/a&gt;Based on performance analysis comparing typical I/O Model flow (PCIe) to CAPI
+Attached Coherent Model flow.&lt;/p&gt;
+&lt;p&gt;&lt;span id="_ftn2"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftnref2"&gt;[2]&lt;/a&gt; Based on competitive system configuration cost comparisons by IBM and Redis
+Labs.&lt;/p&gt;</description></item><item><title>Members can now request early access to Tyan reference board</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/blogpost1/</link><pubDate>Thu, 10 Jul 2014 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/blogpost1/</guid><description>&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/Tyan-reference-Board-300x180.jpg" alt="Tyan reference Board"&gt; We are excited with the progress that
+the OpenPOWER Foundation member companies have made since our public launch in San Francisco back in April. Members can
+now request early access to the Tyan reference board shown below by
+emailing &lt;a href="mailto:bernice.tsai@mic.com.tw"&gt;Bernice Tsai&lt;/a&gt; at Tyan. This is a single socket, ATX form factor, Power8
+Motherboard that can members can bring up an &lt;a href="https://wiki.debian.org/ppc64el"&gt;Debian Linux Distribution&lt;/a&gt; (Little
+Endian) to start innovating with. We look forward to seeing the great ideas that will be generated by working together!&lt;/p&gt;
+&lt;p&gt;Gordon&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Unveils First Innovations and Roadmap</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-unveils-first-innovations-and-roadmap/</link><pubDate>Wed, 23 Apr 2014 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-foundation-unveils-first-innovations-and-roadmap/</guid><description>&lt;p&gt;San Francisco, CA – Open Innovation Summit – 23 April 2014 –
+The &lt;a href="https://openpowerfoundation.org/"&gt;OpenPOWER Foundation&lt;/a&gt;, an open development community dedicated to accelerating
+data center innovation, today took its first steps to deliver transformative system designs based
+on &lt;a href="http://www-03.ibm.com/press/us/en/pressrelease/43702.wss"&gt;IBM’s new POWER8 processor&lt;/a&gt;. At the Open Innovation Summit
+today, with over 100 leading industry executives and technologists on hand, the Foundation showed the first reference
+board and OEM systems, and innovations including many forms of acceleration, advanced memory and networking. OpenPOWER
+has grown to more than two dozen members including global hardware and software thought leaders. Formed by Google, IBM,
+Mellanox Technologies, NVIDIA, and Tyan, the Foundation makes POWER hardware and software available for open
+development, as well as POWER intellectual property licensable to other manufacturers. OpenPOWER is greatly expanding
+the ecosystem of innovators providing value back to the industry and end users. “We are very pleased with the growth of
+the OpenPOWER community and the progress made by the Working Group members even at this early stage,” said Gordon
+MacKean, Chairman, OpenPOWER Foundation. “The projects feeding the innovation pipeline to date will greatly enhance the
+performance of the next generation of servers by eliminating system-level bottlenecks.” &lt;strong&gt;Initial OpenPOWER Designs&lt;/strong&gt; At
+the summit, the OpenPOWER Foundation presented its first white box server details including a development and reference
+design from Tyan, and firmware and operating system developed by IBM, Google, and Canonical. The OpenPOWER Software
+stack in this white box design is targeted for ease of implementation in hybrid deployments. IBMnoted it will be
+deploying systems leveraging this OpenPOWER hardware and software stack in Softlayer later this year. Information on
+OpenPOWER projects is available on the Foundation’s new web
+site, &lt;a href="https://openpowerfoundation.org/"&gt;www.openpowerfoundation.org&lt;/a&gt;. &lt;strong&gt;Example Innovative Solutions&lt;/strong&gt; OpenPOWER also
+announced new ways to use POWER-based technologies to address critical big data, cloud, and application challenges
+facing modern data centers. An early live demonstration of these innovations will be performed at the IBM Impact 2014
+Global Conference, Las Vegas Nevada, April 27 – May 1. These include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mellanox RDMA exploitation on POWER&lt;/strong&gt; – Using RDMA a 10X throughput andlatency improvement of Key Value Store
+applications was described. These capabilities will be further accelerated with future exploitation of
+POWER8 capabilities.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;NVIDIA GPU Accelerators&lt;/strong&gt; – NVIDIA is adding CUDA software support for NVIDIA GPUs with IBM POWER CPUs. IBM and
+NVIDIA are demonstrating the first GPU accelerator framework for Java, showing an order of magnitude performance
+improvement on Hadoop Analytics applications compared to a CPU-only implementation. NVIDIA will offer its NVLinkTM
+high-speed GPU interconnect as a licensed technology to OpenPOWER Foundation members.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Xilinx FPGA accelerator with CAPI attach&lt;/strong&gt; – IBM described a memcached Key Value Store showing a
+35X power/performance improvement with an order of magnitude latency reduction.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Altera FPGA accelerator with CAPI attach&lt;/strong&gt; - IBM described a Monte Carlo financial instruments model with a 200X
+speedup.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Micron, Samsung Electronics, and SK Hynix memory&lt;/strong&gt; – Each of these innovative memory companies is committed to
+supporting the OpenPower Foundation through the supply of memory and storage components for an open ecosystem.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;New OpenPOWER Foundation Members&lt;/strong&gt; Twenty-five members have joined OpenPOWER including Canonical, Samsung Electronics,
+Micron, Hitachi, Emulex, Fusion-IO, SK Hynix, Xilinx, Jülich Supercomputer Center, Oregon State University, and several
+others since OpenPOWER formed as a legal entity in December 2013. &lt;strong&gt;About OpenPOWER Foundation&lt;/strong&gt; The goal of the
+OpenPOWER Foundation is to create an open ecosystem, using the POWER Architecture to share expertise, investment, and
+server-class intellectual property to serve the evolving needs of customers.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;OpenPOWER enables collaborative innovation for shared building blocks&lt;/li&gt;
+&lt;li&gt;OpenPOWER supports independent innovation by members&lt;/li&gt;
+&lt;li&gt;OpenPOWER builds on industry leading technology&lt;/li&gt;
+&lt;li&gt;OpenPOWER thrives as an open development community&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;For further details, a full membership roster, and getting involved in the OpenPOWER Foundation,
+visit &lt;a href="https://openpowerfoundation.org/"&gt;www.openpowerfoundation.org&lt;/a&gt;. Contact: Calista Redmond Director, Business
+Development OpenPOWER Foundation Email &lt;a href="mailto:membership@open-power.org"&gt;membership@open-power.org&lt;/a&gt; Phone 720-396-4384
+&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2014/04/OpenPOWER-April-23-press-release-5-pm-4-22-14.pdf"&gt;Download Press Release&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

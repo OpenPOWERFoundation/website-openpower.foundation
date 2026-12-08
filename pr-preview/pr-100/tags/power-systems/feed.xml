@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Power-Systems on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/power-systems/</link><description>Recent content in Power-Systems on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Tue, 24 Sep 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/power-systems/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Partners and Experts Host an Introduction to POWER at IEM, Kolkata</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;Earlier this month, the &lt;a href="http://iem.edu.in/"&gt;Institute of Engineering &amp;amp; Management&lt;/a&gt; in Kolkata, India welcomed OpenPOWER
+experts and novices to a full day workshop to discuss how to use IBM POWER systems for big data analysis and artificial
+intelligence applications.&lt;/p&gt;
+&lt;p&gt;More than 200 participants from around Kolkata attended; attendees included not only students and faculty from local
+universities, but also professionals from the state’s Ministry of Higher Education.&lt;/p&gt;
+&lt;p&gt;After an introduction to the OpenPOWER platform, partners and researchers across industries shared their experience
+using IBM POWER to support genomics programs, image analytics and more.
+&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Professor Arghya Kusum Das&lt;/a&gt; from the University of Wisconsin at
+Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see
+the white paper &lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;Another crowd-favorite session was the Introduction to Watson Machine Learning Acceleration (WML-A). Participants got
+hands-on experience with WML-A through &lt;a href="https://jupyter.org/"&gt;JupyterLab Notebook&lt;/a&gt; .&lt;/p&gt;
+&lt;p&gt;Please see the full workshop on &lt;a href="https://m.youtube.com/watch?v=GYH69Yr75h4"&gt;YouTube&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you are interested in attending a similar session, we are looking to schedule more worldwide, including in India and
+the U.S. Be sure to also check out
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit 2019 Europe&lt;/a&gt;, happening next
+month (October 31-November 1) in Lyons, France!&lt;/p&gt;</description></item><item><title>Introducing IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/introducing-ibm-power9-functional-simulator/</link><pubDate>Fri, 09 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/introducing-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
+&lt;p&gt;As we launch POWER9, our IBM Cognitive Systems Simulation team is proud to introduce the POWER9 Functional Simulator as
+a new publicly available simulation environment.
+&lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Click here&lt;/a&gt; to download the POWER9 Functional Simulator
+from our website.&lt;/p&gt;
+&lt;p&gt;By implementing the functional behavior of all core units, as well as the generalized simulation of the memory, disk,
+network, and system console, our simulator enables execution of the entire software stack including loading, booting and
+running a little-endian Linux environment on a local x86 host. Using the TCL command-line interface then allows users to
+customize system initialization and processor state control.&lt;/p&gt;
+&lt;p&gt;Simulating the full Power ISA instruction set as implemented in POWER9, this tool serves as a vehicle for education, new
+application development, and porting of existing Linux applications to the POWER9 architecture.&lt;/p&gt;
+&lt;p&gt;Features/support available in the simulator include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;POWER9 hardware reference model&lt;/li&gt;
+&lt;li&gt;Full instruction set simulator for Power ISA as implemented in POWER9&lt;/li&gt;
+&lt;li&gt;Models complex SMP effects&lt;/li&gt;
+&lt;li&gt;Architectural modeled areas:
+&lt;ul&gt;
+&lt;li&gt;Functional behavior of all units (Load/Store, FXU, FPU, VMX, VSX, etc.)&lt;/li&gt;
+&lt;li&gt;Exceptions and Interrupt handling&lt;/li&gt;
+&lt;li&gt;Address translation, both Paravirtualized HPT and two-level Radix Tree&lt;/li&gt;
+&lt;li&gt;Memory and basic translation cache modeling (SLBs, TLBs, ERATs)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Linux and Hypervisor development and debug platform&lt;/li&gt;
+&lt;li&gt;TCL command-line interface provides:
+&lt;ul&gt;
+&lt;li&gt;Custom user initialization scripts&lt;/li&gt;
+&lt;li&gt;Processor state control for debug: Step, Run, Cycle run-to, Stop, etc.&lt;/li&gt;
+&lt;li&gt;Register and Memory R/W interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We have already seen how this capability, in addition to support for the Software Development Kit (SDK) for Linux on
+Power, has provided OpenPOWER partners with a powerful set of features for development projects such as:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Optimization of compilers&lt;/li&gt;
+&lt;li&gt;Testing of open-source firmware and upstream Linux kernels&lt;/li&gt;
+&lt;li&gt;Development of execution-driven performance models&lt;/li&gt;
+&lt;li&gt;Creation of early software prototyping environments&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;The POWER9 Functional Simulator’s instruction tracing feature and its companion tools allow users to optimize their code
+by analyzing the behavior on a microarchitectural level. User-controlled instruction traces, driven by workloads
+executed on the POWER9 Functional Simulator, can be digested by post-processing tools that generate a cycle accurate
+representation of the POWER9’s pipeline stages. Each instruction can be analyzed throughout the pipeline using graphical
+and statistical tools. This provides users with all the details necessary to optimize their code and maximize
+performance.&lt;/p&gt;
+&lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our
+Cognitive Systems Simulation team through the
+&lt;a href="https://www.ibm.com/technologyconnect/issuemgmt/home.xhtml"&gt;Customer Connect Support Channel&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo;
+width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt;
+&amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson,
+Chair, Board of Directors, OpenPOWER Foundation[/caption]&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation is an innovative, collaborative and crucially important organization in the world of
+high-powered computing, and I’m fortunate and excited for the opportunity to lead its board of directors.&lt;/p&gt;
+&lt;p&gt;First, let me share some of my background. I’ve been a “computer geek” since my first BASIC program on my Atari 800XL,
+and I’ve been working with opensource-based technologies since 2001. Today, I work for Canonical and help develop
+Ubuntu. I have experience across both hardware and software on POWER. I’ve worked on the POWER-based CellBE processor
+project, the first processor used on the Sony PlayStation 3. In addition, I played an instrumental role in getting the
+first port of Ubuntu working on POWER.&lt;/p&gt;
+&lt;p&gt;My primary goal in my position as chair of the OpenPOWER board of directors is to showcase the potential and performance
+that you can get from the OpenPOWER platform. I want to see Power succeed in providing another infrastructure to
+developers. There’s so much opportunity for improved performance with POWER.&lt;/p&gt;
+&lt;h2 id="software-and-hardware"&gt;&lt;strong&gt;Software and Hardware&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;If you only have hardware at your fingertips, you’re missing out on the full stack of options.&lt;/p&gt;
+&lt;p&gt;As chairperson, I hope to bring more of a software focus to the organization. There is a vibrant and thriving community
+at the ecosystem level in software, and I want to build that up and support developers in the software space to attract
+and grow the software side of POWER, while continuing to support hardware.&lt;/p&gt;
+&lt;h2 id="on-ai-and-machine-learning"&gt;&lt;strong&gt;On AI and Machine Learning&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;POWER is currently advancing through innovations in Artificial Intelligence and Machine Learning. Utilizing these
+technologies means getting more bang for your buck. Space in data centers is limited, but AI and ML allow organizations
+to get more power from the same amount of space. For instance, four POWER machines can generate the same results as
+10-12 traditional units. I plan to harness this potential and help POWER grow further in these areas.&lt;/p&gt;
+&lt;h2 id="the-power-ecosystem"&gt;&lt;strong&gt;The POWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry. I want to make
+developers excited about a POWER machine, not afraid of it.&lt;/p&gt;
+&lt;p&gt;Once you realize what you can get out of power, it’s pretty bad ass.&lt;/p&gt;
+&lt;p&gt;I’d love to talk with you about POWER systems and the OpenPOWER Foundation.
+&lt;a href="https://www.linkedin.com/in/williamsonrobbie/"&gt;Connect with me on LinkedIn here!&lt;/a&gt;&lt;/p&gt;</description></item></channel></rss>

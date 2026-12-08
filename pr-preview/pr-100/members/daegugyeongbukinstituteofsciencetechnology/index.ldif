@@ -1,0 +1,6 @@
+dn: cn=daegugyeongbukinstituteofsciencetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: daegugyeongbukinstituteofsciencetechnology
+description: Daegu Gyeongbuk Institute of Science &amp; Technology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

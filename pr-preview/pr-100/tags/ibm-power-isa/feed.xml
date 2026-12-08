@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ibm-Power-Isa on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/ibm-power-isa/</link><description>Recent content in Ibm-Power-Isa on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 09 Oct 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/ibm-power-isa/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Summit North America 2019: Introducing the Microwatt FPGA Soft CPU Core</title><link>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</link><pubDate>Wed, 09 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Microwatt.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;The success of open source software has made the march toward open hardware that extends down to the chip level
+inevitable. With the
+&lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;release of the IBM POWER ISA&lt;/a&gt; at
+OpenPOWER Summit North America, we are one step closer to achieving that vision as an open technical commons.&lt;/p&gt;
+&lt;p&gt;The number of inquiries that we have received since this announcement tells us we’re on the right track! Specifically,
+the Microwatt FPGA Soft CPU Core written in VHDL that was developed by
+&lt;a href="https://www.linkedin.com/in/antonblanchard/?originalSubdomain=au"&gt;Anton Blanchard&lt;/a&gt; and his colleagues at IBM has all
+but stolen the show.&lt;/p&gt;
+&lt;p&gt;While originally intended as a proof of concept, the core has garnered global interest from the open community - with
+intrepid early adopters contributing code to extend and improve it (check out some of the code on Github,
+&lt;a href="https://github.com/antonblanchard/microwatt"&gt;here&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;So why the excitement? On the lowest level of the stack, Microwatt gives interested parties a way to play with custom
+instructions and changes to the CPU itself. As one open source developer put it to me “It’s just a &lt;em&gt;make&lt;/em&gt; away”&lt;/p&gt;
+&lt;p&gt;Microwatt also gives developers the opportunity to try out a basic 64-bit POWER core on low cost FPGA hardware or even
+in a software simulation environment.&lt;/p&gt;
+&lt;p&gt;Taken together these in turn open up the possibility of embedded and purpose-built accelerator applications based on
+POWER - developed with something like Microwatt, implemented on a high end FPGA, ASIC or custom silicon. That’s pretty
+cool.&lt;/p&gt;
+&lt;p&gt;I mentioned in a passing &lt;a href="https://twitter.com/hughhalf/status/1179613610219171841"&gt;tweet&lt;/a&gt; last week that I was lucky
+enough to be privy to discussions about where this could all lead. If you’re at
+&lt;a href="https://events19.linuxfoundation.org/events/open-source-summit-europe-2019/"&gt;Open Source Summit&lt;/a&gt; this month, I
+encourage you to stay an extra day or two to check out our upcoming
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt; - we are currently adding
+additional open hardware sessions, and I have a &lt;em&gt;hunch&lt;/em&gt; that there may be a pretty special announcement about Microwatt
+and other things on the open ISA too.&lt;/p&gt;
+&lt;p&gt;Watch Anton’s entire session on Microwatt at the OpenPOWER Summit North America below.&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/JdMTLs7EMM0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item></channel></rss>

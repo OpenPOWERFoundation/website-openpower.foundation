@@ -1,0 +1,6 @@
+dn: cn=beijingsunwayxinyuetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingsunwayxinyuetechnology
+description: Beijing Sunway XinYue Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

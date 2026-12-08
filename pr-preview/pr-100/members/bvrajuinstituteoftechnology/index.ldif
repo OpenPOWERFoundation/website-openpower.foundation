@@ -1,0 +1,6 @@
+dn: cn=bvrajuinstituteoftechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bvrajuinstituteoftechnology
+description: BV Raju Institute of Technology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=alexandrejsobrinho,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: alexandrejsobrinho
+description: Alexandre J. Sobrinho
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

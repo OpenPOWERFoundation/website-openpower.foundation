@@ -1,0 +1,763 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Policies on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/</link><description>Recent content in Policies on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 01 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/policy/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Logo Guidelines</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/logo/</link><pubDate>Mon, 01 Aug 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/policy/logo/</guid><description>&lt;p&gt;The OpenPOWER Marks and logos may only be used by OpenPOWER management and marketing committee in accordance with these Guidelines. The Core Marks and logos listed here may be used for promoting events, contests, industry activities and any external and internal materials of the OpenPOWER Foundation.:
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_1_hu_d56739616f9d661e.webp" alt="The OpenPOWER core word marks and core logos"&gt;
+&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;&lt;strong&gt;The OpenPOWER Logo placement guideline&lt;/strong&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_2_hu_d8378c18da3189d8.webp" alt="Correct and incorrect placement and usage of the OpenPOWER core logo"&gt;
+&lt;/dd&gt;
+&lt;dd&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_6_hu_aac21b1cbcc4a849.webp" alt="Correct and incorrect placement and usage of the OpenPOWER Ready logos"&gt;
+&lt;/dd&gt;
+&lt;dt&gt;&lt;strong&gt;OpenPOWER fonts&lt;/strong&gt;&lt;/dt&gt;
+&lt;dd&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_3_hu_9393901f5b9edd6c.webp" alt="The core fonts: Ubuntu for web materials and Helvetica for presentations and printed materials"&gt;
+&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Colors&lt;/strong&gt;&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;The OpenPOWER official colors are used for the OpenPOWER management and marketing committee in presentations, media and other external materials of the OpenPOWER Foundation.&lt;/dt&gt;
+&lt;dd&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_4_hu_8e82543bab2b87ad.webp" alt="The primary and secondary OpenPOWER color palettes with RGB and CMYK values"&gt;
+&lt;/dd&gt;
+&lt;/dl&gt;
+&lt;p&gt;&lt;strong&gt;OpenPOWER Visualizations&lt;/strong&gt;&lt;/p&gt;
+&lt;dl&gt;
+&lt;dt&gt;OpenPOWER official Visualizations usage of official colors, fonts and designs in presentations, media and other external materials of the OpenPOWER Foundation.&lt;/dt&gt;
+&lt;dd&gt;
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/opf_usage_guidelines_5_hu_7500ffd3e680be5f.webp" alt="Examples of the logo on graphic materials and on a presentation slide"&gt;
+&lt;/dd&gt;
+&lt;/dl&gt;</description></item><item><title>OpenPOWER Trademark</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/trademark/</link><pubDate>Tue, 01 Feb 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/policy/trademark/</guid><description>&lt;p&gt;These OpenPOWER Foundation Trademark and Logo Usage Guidelines (“&lt;strong&gt;Guidelines&lt;/strong&gt;”) address the authorized uses of
+OpenPOWER Foundation’s (“&lt;strong&gt;OpenPower&lt;/strong&gt;”, “&lt;strong&gt;OpenPOWER&lt;/strong&gt; &lt;strong&gt;Foundation&lt;/strong&gt;”, or the “&lt;strong&gt;Foundation&lt;/strong&gt;”) trademarks and logos.
+The OpenPOWER Marks may only be used by OpenPOWER management, members, and licensees in accordance with these
+Guidelines. Neither OpenPOWER members nor non-members may use OpenPOWER’s Marks unless they first obtain a written
+license from OpenPOWER (except with respect to Foundation members’ use of the OpenPOWER marks for website links on
+members’ websites, which use does not require a separate license agreement but must be in strict accordance with these
+Guidelines). Please see Section 1 below on how to request a license.&lt;/p&gt;
+&lt;p&gt;OpenPOWER reserves the right to modify these Guidelines from time to time as it deems necessary. The trademarks and
+logos owned by the Foundation are collectively referred to in these Guidelines as the “&lt;strong&gt;Marks&lt;/strong&gt;” or the “&lt;strong&gt;OpenPOWER
+Marks&lt;/strong&gt;”.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Approval for Use of OpenPOWER Marks and Trademark License&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Foundation members in good standing may use the Core Marks (as defined below) (a) to indicate membership in the
+Foundation (b) on the members’ websites as links to the Foundation’s website, which uses do not require a separate
+license grant and approval, but must still be in strict accordance with these Guidelines. For all other uses of any
+OpenPOWER Mark, you must comply with the following procedure for obtaining OpenPOWER’s approval:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;License Request&lt;/strong&gt;. Before any use of any OpenPOWER Mark, you shall submit a License Request via OpenPOWER Request
+Form for approval.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Review&lt;/strong&gt;. After receiving the License Request, the [board of directors] of OpenPOWER, in its sole discretion, will
+decide whether the requested use is approved. In approving or disapproving the proposed use, the [board of directors]
+shall consider whether the proposed use complies with these Guidelines. Though OpenPOWER [board of directors] will act
+with its sole discretion in approving or disapproving the proposed use, the board of directors will make such
+decisions free of any unfair discrimination among those proposing a use of an OpenPOWER Mark.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Denial&lt;/strong&gt;. If the use is not approved, you may not use the OpenPOWER Mark(s) as proposed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Approval&lt;/strong&gt;. If OpenPOWER approves your License Request in full or in part, OpenPOWER shall issue to you an
+Application Approval Statement that describes (a) which Mark or Marks you are granted a license to use and for (b)
+what purposes. You only have a license to use the specific approved Mark(s) or category of Marks listed in the
+Application Approval Statement (e.g., the category of Marks referred to as the “Core Marks”, or the category of Marks
+referred to as the “READY Marks”), and only for the specific purposes described in the Application Approval Statement.
+If you desire to obtain a license to use additional Marks or to use the Marks previously licensed for additional
+purposes, you must submit another License Request.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start="2"&gt;
+&lt;li&gt;&lt;strong&gt;Scope of License and Trademark License Agreement&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;By approving your use of a Mark, OpenPOWER grants you a limited, non-exclusive, non- sub-licensable, non-transferable,
+non-assignable, revocable, royalty-free license to use the Marks listed in the Application Approval Statement for the
+specific purposes described in the Application Approval Statement pursuant to the terms of the Trademark License
+Agreement, available from &lt;a href="mailto:admin@openpowerfoundation.org"&gt;admin@openpowerfoundation.org&lt;/a&gt;. Your use of the approved OpenPOWER Mark must be in accordance
+with the Trademark License Agreement and these Guidelines. Your failure to adhere to the Trademark License Agreement and
+these Guidelines may result in termination of your right to use the approved Marks.&lt;/p&gt;
+&lt;ol start="3"&gt;
+&lt;li&gt;&lt;strong&gt;OpenPOWER Core Marks&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;List of Core Marks&lt;/strong&gt;. The following marks are referred to herein as the “&lt;strong&gt;Core Marks&lt;/strong&gt;”:
+&lt;ul&gt;
+&lt;li&gt;The following word marks (the “Core Word Marks”):
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/coretrademarks_hu_84e13b9372d18db2.webp" alt="The core word marks OPENPOWER and OpenPOWER with the registered trademark symbol"&gt;
+&lt;/li&gt;
+&lt;li&gt;The following logo (the “Core Logo”):
+&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/images/policy/corelogos_hu_7c0b45a4c2ed04d0.webp" alt="The OpenPOWER core logos: the color logo and the white-on-black logo"&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Permitted Uses of Core Marks&lt;/strong&gt;. The Core Marks listed above may be used for the following purposes:
+&lt;ul&gt;
+&lt;li&gt;Indicating your membership in the OpenPOWER Foundation if you are, in fact, a member in good standing of the
+Foundation; and&lt;/li&gt;
+&lt;li&gt;Promoting events, contests, and industry activities—other than the sale of products or services—organized or
+sponsored by you that support the mission of OpenPOWER and which have been approved by OpenPOWER as indicated in the
+Application Approval Statement.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start="4"&gt;
+&lt;li&gt;&lt;strong&gt;OpenPOWER READY Marks&lt;/strong&gt;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;List of Ready Marks&lt;/strong&gt;. The following marks are referred to herein as the “READY Marks”:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The following word marks (the “&lt;strong&gt;READY Word Marks&lt;/strong&gt;”; together with the Core Word Marks, the “Word Marks”):
+&lt;ul&gt;
+&lt;li&gt;OPENPOWER REAY™&lt;/li&gt;
+&lt;li&gt;OpenPOWER READYTM™&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;The following logos (the “&lt;strong&gt;READY Logos&lt;/strong&gt;”; together with the Core Logos, the “OpenPOWER Logos”): TMTMTM&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Permitted Uses of READY Marks&lt;/strong&gt;. The READY Marks listed above may be used on or in connection with the products or
+services listed in your Application Approval Statement to indicate that such products or services support the ideals of
+the Foundation. OpenPOWER Ready is a mark used by the OpenPOWER Foundation to enable OpenPOWER ecosystem product
+developers to indicate that a product has been shown/demonstrated to meet a minimum set of characteristics and should be
+interoperable with other OpenPOWER Ready products. OpenPOWER Ready Definitions and Criteria are listed here: OpenPOWER
+Ready Criteria Document.&lt;/p&gt;
+&lt;ol start="5"&gt;
+&lt;li&gt;&lt;strong&gt;Proper Usage of OpenPOWER Marks in General&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Typeface and Capitalization&lt;/strong&gt;. Unless using a stylized version of the OpenPOWER Marks (in which case you have to use
+the identical version provided), always use the marks in bolded format and either use (a) all uppercase letters or (b)
+the precise combination of uppercase and lower case letters&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;No Modifications&lt;/strong&gt;. Always use the proper spelling and design of OpenPOWER Marks. You may not use any variations of
+OpenPOWER Marks, including without limitation similar marks, phonetic equivalents, foreign language equivalents,
+takeoffs, and abbreviations. You may not translate any of the Marks into any other language, even if they are used in
+non- English speaking countries, without the prior written permission of OpenPOWER. Variations of the OpenPOWER Marks
+may confuse consumers as to the source of the goods or services bearing the altered mark, and such uses may infringe
+OpenPOWER’s trademark rights and be actionable under applicable laws.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Trademark Symbol&lt;/strong&gt;. Always use OpenPOWER Marks together with the symbol that denotes the appropriate status of the
+mark in the relevant jurisdiction, when applicable. Trademark symbols are discussed in more detail in Section 7 below.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Trademark Legend&lt;/strong&gt;. Use the OpenPOWER trademark legend in conjunction with your use of the OpenPOWER Marks to
+identify OpenPOWER as the owner of the marks. The legend should be printed in legible type in a location typically
+used for copyright and other legal notices. For example, legends are typically printed at the end of a document or
+advertisement, on the back of a brochure or flier, on the front cover of documentation, or at the bottom of a web
+page. You must use the following standard OpenPOWER legend in all marketing collateral bearing any OpenPOWER Mark:&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;“[Insert all OpenPOWER Marks that are referred to or displayed in the marketing collateral] are trademarks or registered
+trademarks of OpenPOWER Foundation. All rights reserved. Unauthorized use is strictly prohibited.”&lt;/p&gt;
+&lt;p&gt;Logo marks may be identified by the word portion of the mark, followed by the words “Design mark” (for example,
+“OPENPOWER Design mark”).&lt;/p&gt;
+&lt;ol start="6"&gt;
+&lt;li&gt;&lt;strong&gt;Prohibited Uses of OpenPOWER Marks in General&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;In addition to the prohibited uses set forth elsewhere in these Guidelines, OpenPOWER does not permit you to use any
+OpenPOWER Mark in the following ways:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;As part of your own company or product name, trademark, service mark, or logo. You must also take particular care not
+to adopt any company or product name, trademark, service mark, or logo that is confusingly similar to the OpenPOWER
+Marks.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In combination with any other non-OpenPOWER trademarks.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The OpenPOWER Marks may not appear in the descriptions of goods or services used in an application to register a
+trademark or service mark.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;The OpenPOWER Marks may not appear in or as part of an Internet domain name, word or with a hyphen.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In combination with other words, symbols, or numbers either as one&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;To identify products or services that are not OpenPOWER’s. The OpenPOWER Marks may not appear in or as part of the
+name of a product (including in or as part of the tagline for a product). The OpenPOWER Marks may not appear in or as
+part of the name of an event or a group not sponsored by OpenPOWER, including events or groups sponsored by member
+companies.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In a manner likely to cause confusion between OpenPOWER’s services and the products or services of a third party, or
+in any other manner that infringes, dilutes, or impairs OpenPOWER’s rights in any OpenPOWER Mark.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In a manner that disparages, defames, or negatively portrays OpenPOWER, its mission, any of its products or services,
+ors its members, or in any other manner that is misleading, libelous, obscene, offensive, infringing, or otherwise
+objectionable, unlawful, or in poor taste.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In a manner that may, in OpenPOWER’s judgment, diminish goodwill in any OpenPOWER Mark.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In connection with any unlawful activities or to encourage unlawful&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In a manner that is likely to mislead the public as to any sponsorship, activities, affiliation, or endorsement of
+your company, or your products or services by the Foundation.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;In a manner that suggests your products or services have already been certified for use with any architecture,
+systems, designs, standards, interfaces, or specifications. Without limiting the generality of the foregoing, the
+Marks may not be used in combination with, adjacent to, or misleadingly near the words “approved,” “certified,” or
+“tested.”&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Note that Foundation may deny any person or entity with access to the logo artwork files if, in Foundation’s sole
+discretion, the Foundation determines that the given person or entity is at that time making improper use of the Marks.
+The Foundation is not, however, under any duty to police compliance with these Guidelines, except as provided under the
+law.&lt;/p&gt;
+&lt;ol start="7"&gt;
+&lt;li&gt;&lt;strong&gt;Trademark Symbols in General&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;You must always use OpenPOWER Marks together with the symbol that denotes the appropriate status of the mark in the
+relevant jurisdiction, when applicable. For example, in the United States, a mark registered with the U.S. Patent and
+Trademark Office is denoted by the symbol ®, and an unregistered mark is denoted by the symbol ™ for trademark or SM for
+service mark. The trademark symbols are to be placed immediately after the mark in superscript (i.e., TRADEMARK™,
+SERVICE MARK ℠, REGISTERED MARK ®). If you do not have the appropriate symbol keys in your word processing software,
+then using the TM, SM, or ® symbol in parenthetical form is also permissible (i.e., (TM), (SM), (R)). Do not use the ®
+symbol for a mark that is not registered in the particular country in which you use the mark. Falsely indicating
+(whether intentionally or by mistake) that a mark is registered (e.g., using the ® symbol) when it is not, triggers
+various civil and criminal penalties in many nations around the world.&lt;/p&gt;
+&lt;p&gt;The registered trademark symbol ® or the unregistered trademark symbol ™ (as applicable depending on the given country
+in which you are using the applicable Mark) should appear with the first use of the applicable OpenPOWER Word Mark in a
+document, major section, web page, and/or paragraph; and all occurrences of the OpenPOWER Logos. Different rules may
+apply depending on whether the particular Mark has been registered in the particular country in which it is being used.
+Some of the OpenPOWER Marks have been registered in several countries around the world. You should confer with OpenPOWER
+as to the status of the particular OpenPOWER Mark in the country at issue. Do not use the ® symbol for the OpenPOWER
+Marks in any country in which the applicable OpenPOWER Mark is not registered; falsely indicating that a mark is
+registered may trigger various civil and criminal penalties. If there is any doubt as to the appropriate trademark
+symbol to be used, you should use the unregistered trademark symbol ™. Ultimately, however, OpenPOWER has the right to
+determine which symbol is appropriate, and you may desire to confer with OpenPOWER as to which symbol to use when in
+doubt. Furthermore, the following rules apply:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The ® or ™ symbol must appear in superscript.&lt;/li&gt;
+&lt;li&gt;There must be no space between the mark and the ® or ™ symbol.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Remember, if you are only referring to the Foundation in word form (such as, for example, to state “We are a member of
+OpenPOWER Foundation”), that is corporate name usage and no special marking or permission is required.&lt;/p&gt;
+&lt;ol start="8"&gt;
+&lt;li&gt;&lt;strong&gt;Repeated References&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;For repeated references to OpenPOWER Marks in a continuous document (such as a press release), use the appropriate
+notice symbol with any use of any particular Mark in the title of the document and with the first use of any particular
+Mark in the body of the text. Subsequent use of any particular Word Mark does not require further notice.&lt;/p&gt;
+&lt;p&gt;For repeated references to the OpenPOWER Marks in materials that can be easily separated and re-ordered (such as a
+website or transparencies), use the appropriate notice with the first use of any particular Mark on each “page.”
+Subsequent use of any particular Mark on the same “page” does not require further notice.&lt;/p&gt;
+&lt;p&gt;In all other contexts, use the appropriate notice with each and every use of the OpenPOWER Marks.&lt;/p&gt;
+&lt;ol start="9"&gt;
+&lt;li&gt;&lt;strong&gt;Use as an Adjective&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Always use the Word Marks as an adjective followed by a noun. For example, the OpenPOWER® Mark should always be followed
+by a noun such as “specification,” “technology,” “architecture,” or “protocol.”&lt;/p&gt;
+&lt;p&gt;Examples:&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Okay&lt;/strong&gt;: “Our event promotes adoption of the OpenPOWER® architecture .”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Not okay&lt;/strong&gt;: “Our product brings OpenPOWER® to you.”&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Not okay&lt;/strong&gt;: “OpenPOWER® your product!”&lt;/p&gt;
+&lt;p&gt;Never use the Word Marks as verbs or stand-alone nouns, or in the possessive or plural forms. For example, do not state
+“OpenPOWER® provides a remote controller the power to modify the behavior of network devices.” Rather, the Word Marks
+should each be followed by a noun, as described above.&lt;/p&gt;
+&lt;ol start="10"&gt;
+&lt;li&gt;&lt;strong&gt;Manner of Use of OpenPOWER Logos&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Use of Digital Artwork File; No Modifications&lt;/strong&gt;. OpenPOWER will provide authorized users with graphic samples for
+use in reproducing the OpenPOWER Logos. You must use the OpenPOWER Logos exactly as they are shown in the OpenPOWER
+digital artwork file. You may not imitate the OpenPOWER Logos in any of your materials. You may not change the colors
+of the OpenPOWER Logos. You may not alter the OpenPOWER Logos in any manner (including without limitation
+proportionally), and you should use the OpenPOWER Logos in a manner that ensures each representation of the design
+mark is consistent, undistorted, and clear.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Sizing&lt;/strong&gt;. The OpenPOWER Logos cannot be larger or more prominent than your company or product name, trademark,
+service mark, or logo appearing on any material in which an OpenPOWER Logo appears. The OpenPOWER Logos should not be
+displayed in a size so small that any design feature or the registered or unregistered trademark symbol of the mark is
+lost and should appear in exactly the same spatial relationships as set forth in the graphics samples provided by
+OpenPOWER.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Background and Placement&lt;/strong&gt;. You may not place the OpenPOWER Logos on a busy background. Each OpenPOWER Logo should
+appear by itself, in a reasonable size, and should have a minimum of space on either side that equals its height. Each
+OpenPOWER Logo must appear with the ™ or ®symbol exactly as shown in the OpenPOWER digital artwork files. With layouts
+where a OpenPOWER Logo appears with groups of other marks, i.e., other alliances or associations, a clear zone of at
+least 100% of the OpenPOWER Logos size should surround the OpenPOWER Logo.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Restriction on Combination&lt;/strong&gt;. You may not combine any OpenPOWER Logo with any other feature, including other marks,
+words, graphics, photos, slogans, numbers, design features, or symbols.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;For more Information. Use the Contact Us form on our website for more information on the OpenPOWER Ready mark.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ol start="11"&gt;
+&lt;li&gt;&lt;strong&gt;Organization Name Usage&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;“OpenPOWER” is not only a trademark used to identify OpenPOWER’s products and services; it also serve to denote our
+trade organization itself. When making a reference to the Foundation, do not use any trademark symbols because corporate
+names in word form, used in any manner or in any context, are not considered trademarks or service marks. When using
+“OpenPOWER” or “OpenPOWER Foundation” as a reference to the organization, “OpenPOWER” or “OpenPOWER Foundation” may be
+used as a noun or in the possessive form and no trademark symbol should be included.&lt;/p&gt;
+&lt;ol start="12"&gt;
+&lt;li&gt;&lt;strong&gt;Website Links&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;You may place a link to the OpenPOWER website on your website if the link is not a prominent feature of the site or used
+in any way to confuse or mislead consumers, or to imply sponsorship or endorsement by the OpenPOWER Foundation of your
+organization. You may refer to the OpenPOWER organization name in a plain text font and format, provided this use
+follows the rules provided in these Guidelines, and provided that you include appropriate wording such as “This way to
+openpowerfoundation.org.”&lt;/p&gt;
+&lt;ol start="13"&gt;
+&lt;li&gt;&lt;strong&gt;Questions&lt;/strong&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;These Guidelines provide guidance for the use of OpenPOWER Marks in the most common circumstances. However, rules or
+requirements may vary from country to country and use to use. Merely because a particular use is not addressed in these
+Guidelines does not mean that such use is allowed. Direct any questions regarding use not covered in these Guidelines to
+OpenPOWER using the &lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/contact/"&gt;contact form&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Cookie Policy</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/cookie/</link><pubDate>Sun, 16 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/policy/cookie/</guid><description>&lt;h2 id="use-of-cookies-on-our-website"&gt;Use of cookies on our website&lt;/h2&gt;
+&lt;p&gt;In common with many websites, we use &lt;em&gt;cookies&lt;/em&gt; to help us gather and store information about visitors to our websites. A
+cookie is a small data file that our server sends to your browser when you visit the site. The use of cookies helps us
+to assist your use of certain aspects of the site. You can delete cookies at any time or you can set your browser to
+reject or disable cookies, however if you do this you may not be able to access all or parts of our site. You can obtain
+information about how to manage cookies by clicking &lt;em&gt;help&lt;/em&gt; on your browser&amp;rsquo;s menu or visiting
+&lt;a href="https://www.aboutcookies.org"&gt;www.aboutcookies.org&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;We primarily use information from cookies for the following purposes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Traffic monitoring
+&lt;ul&gt;
+&lt;li&gt;the IP address from which you access the site&lt;/li&gt;
+&lt;li&gt;the type of browser and operating system used to access the site&lt;/li&gt;
+&lt;li&gt;the date and time of your access to the site&lt;/li&gt;
+&lt;li&gt;the pages you visit&lt;/li&gt;
+&lt;li&gt;the Internet address of the website from which you accessed the site&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;To register you in programs and to recognize your website preferences.&lt;/li&gt;
+&lt;li&gt;To recognize repeat visitors for statistical/analytical purposes.&lt;/li&gt;
+&lt;li&gt;Anonymous tracking of interaction with online advertising
+&lt;ul&gt;
+&lt;li&gt;to monitor the number of times that a banner ad is displayed and the number of times it is clicked.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;To compile and report to third parties (such as advertisers) aggregate statistics about our users in terms of numbers,
+traffic patterns and related site information.&lt;/li&gt;
+&lt;li&gt;Monitor your use of our website(s) in order to make our communications to you as relevant as possible and for other
+marketing and advertising research purposes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We also use unique identifiers, clear gifs (also known as web bugs or web beacons), which are tiny graphics embedded in
+web pages and email messages that we use in connection with cookies to collect non-personal information from users to
+analyze site usage, manage content on the site, track visits to other related sites, and track the performance of online
+advertising.&lt;/p&gt;
+&lt;p&gt;Please note that third parties (including, for example, advertising networks and providers of external services like web
+traffic analysis services) may also use cookies, over which we have no control. These cookies are likely to be
+analytical/performance cookies or targeting cookies. Except for essential cookies, all cookies will expire after 12
+months.&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Web Systems Terms of Use</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/termsofuse/</link><pubDate>Sun, 16 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/policy/termsofuse/</guid><description>&lt;h2 id="legal-notices"&gt;Legal Notices&lt;/h2&gt;
+&lt;p&gt;The OpenPOWER Foundation, hereby also known as the Operators of this Website, provide it as a public service to our
+users.&lt;/p&gt;
+&lt;p&gt;Please carefully review the following basic rules that govern your use of the Website. Please note that your use of the
+Website constitutes your unconditional agreement to follow and be bound by these Terms and Conditions of Use. If you
+(the &lt;em&gt;User&lt;/em&gt;) do not agree to them, do not use the Website, provide any materials to the Website or download any
+materials from the Website.&lt;/p&gt;
+&lt;p&gt;OpenPOWER Foundation reserves the right to update or modify these Terms and Conditions at any time without prior notice
+to User. Your use of the Website following any such change constitutes your unconditional agreement to follow and be
+bound by these Terms and Conditions as changed. For this reason, we encourage you to review these Terms and Conditions
+of Use whenever you use the Website.&lt;/p&gt;
+&lt;p&gt;These Terms and Conditions of Use apply to the use of the Website and do not extend to any linked third-party sites.
+These Terms and Conditions and our Privacy Policy, which are hereby incorporated by reference, contain the entire
+agreement (the &lt;em&gt;Agreement&lt;/em&gt;) between you and the OpenPOWER Foundation with respect to the Website. Any rights not
+expressly granted herein are reserved.&lt;/p&gt;
+&lt;h2 id="permitted-and-prohibited-uses"&gt;Permitted and Prohibited Uses&lt;/h2&gt;
+&lt;p&gt;You may use the Website for the sole purpose of sharing and exchanging ideas with other Users. You may not use the
+Website to violate any applicable local, state, national, or international law, including without limitation any
+applicable laws relating to antitrust or other illegal trade or business practices, federal and state securities laws,
+regulations promulgated by the U.S. Securities and Exchange Commission, any rules of any national or other securities
+exchange, and any U.S. laws, rules, and regulations governing the export and re-export of commodities or technical data.&lt;/p&gt;
+&lt;p&gt;You may not upload or transmit any material that infringes or misappropriates any person&amp;rsquo;s copyright, patent, trademark,
+or trade secret, or disclose via the Website any information the disclosure of which would constitute a violation of any
+confidentiality obligations you may have.&lt;/p&gt;
+&lt;p&gt;You may not upload any viruses, worms, Trojan horses, or other forms of harmful computer code, nor subject the Website&amp;rsquo;s
+network or servers to unreasonable traffic loads, or otherwise engage in conduct deemed disruptive to the ordinary
+operation of the Website.&lt;/p&gt;
+&lt;p&gt;You are strictly prohibited from communicating on or through the Website any unlawful, harmful, offensive, threatening,
+abusive, libelous, harassing, defamatory, vulgar, obscene, profane, hateful, fraudulent, sexually explicit, racially,
+ethnically, or otherwise objectionable material of any sort, including, but not limited to, any material that encourages
+conduct that would constitute a criminal offense, give rise to civil liability, or otherwise violate any applicable
+local, state, national, or international law.&lt;/p&gt;
+&lt;p&gt;You are expressly prohibited from compiling and using other Users&amp;rsquo; personal information, including addresses, telephone
+numbers, fax numbers, email addresses or other contact information that may appear on the Website, for the purpose of
+creating or compiling marketing and/or mailing lists and from sending other Users unsolicited marketing materials,
+whether by facsimile, email, or other technological means.&lt;/p&gt;
+&lt;p&gt;You also are expressly prohibited from distributing Users&amp;rsquo; personal information to third-party parties for marketing
+purposes. The OpenPOWER Foundation shall deem the compiling of marketing and mailing lists using Users’ personal
+information, the sending of unsolicited marketing materials to Users, or the distribution of Users&amp;rsquo; personal information
+to third parties for marketing purposes as a material breach of these Terms and Conditions of Use, and reserve the right
+to terminate or suspend your access to and use of the Website and to suspend or revoke your membership in the consortium
+without refund of any membership dues paid.&lt;/p&gt;
+&lt;p&gt;The OpenPOWER Foundation note that unauthorized use of Users&amp;rsquo; personal information in connection with unsolicited
+marketing correspondence also may constitute violations of various state and federal anti-spam statutes. The OpenPOWER
+Foundation reserves the right to report the abuse of Users&amp;rsquo; personal information to the appropriate law enforcement and
+government authorities, and will fully cooperate with any authorities investigating violations of these laws.&lt;/p&gt;
+&lt;h2 id="user-submissions"&gt;User Submissions&lt;/h2&gt;
+&lt;p&gt;The OpenPOWER Foundation does not want to receive confidential or proprietary information from you through the Website.
+Any material, information, or other communication you transmit or post (&lt;em&gt;Contributions&lt;/em&gt;) to the Website will be
+considered non-confidential.&lt;/p&gt;
+&lt;p&gt;All contributions to this site are licensed by you under the MIT License to anyone who wishes to use them, including the
+OpenPOWER Foundation members and the Website users.&lt;/p&gt;
+&lt;p&gt;If you work for a company or at a University, it&amp;rsquo;s likely that you&amp;rsquo;re not the copyright holder of anything you make,
+even in your free time. Before making contributions to this site, get written permission from your employer.&lt;/p&gt;
+&lt;h2 id="user-discussion-lists-and-forums"&gt;User Discussion Lists and Forums&lt;/h2&gt;
+&lt;p&gt;The OpenPOWER Foundation Website administrators may, but are not obligated to, monitor or review any areas on the
+Website where users transmit or post communications or communicate solely with each other, including but not limited to
+user forums and email lists, and the content of any such communications. The Website administrators, however, will have
+no liability related to the content of any such communications, whether or not arising under the laws of copyright,
+libel, privacy, obscenity, or otherwise. The Website administrators may edit or remove content on the Website at their
+discretion at any time.&lt;/p&gt;
+&lt;h2 id="use-of-personally-identifiable-information"&gt;Use of Personally Identifiable Information&lt;/h2&gt;
+&lt;p&gt;Information submitted to the Website is governed according to the OpenPOWER Foundation&amp;rsquo;s current Privacy Policy and the
+stated license of this website.&lt;/p&gt;
+&lt;p&gt;You agree to provide true, accurate, current, and complete information when registering with the Website. It is your
+responsibility to maintain and promptly update this account information to keep it true, accurate, current, and
+complete. If you provide any information that is fraudulent, untrue, inaccurate, incomplete, or not current, or we have
+reasonable grounds to suspect that such information is fraudulent, untrue, inaccurate, incomplete, or not current, we
+reserve the right to suspend or terminate your account without notice and to refuse any and all current and future use
+of the Website.&lt;/p&gt;
+&lt;p&gt;Although sections of the Website may be viewed simply by visiting the Website, in order to access some Content and/or
+additional features offered at the Website, you may need to sign on as a guest or register as a member. If you create an
+account on the Website, you may be asked to supply your name, address, a User ID and password. You are responsible for
+maintaining the confidentiality of the password and account and are fully responsible for all activities that occur in
+connection with your password or account. You agree to immediately notify us of any unauthorized use of either your
+password or account or any other breach of security. You further agree that you will not permit others, including those
+whose accounts have been terminated, to access the Website using your account or User ID. You grant the Website
+administrators and all other persons or entities involved in the operation of the Website the right to transmit,
+monitor, retrieve, store, and use your information in connection with the operation of the Website and in the provision
+of services to you. The Operators cannot and do not assume any responsibility or liability for any information you
+submit, or your or third parties&amp;rsquo; use or misuse of information transmitted or received using website. To learn more
+about how we protect the privacy of the personal information in your account, please visit our Privacy Policy.&lt;/p&gt;
+&lt;h2 id="indemnification"&gt;Indemnification&lt;/h2&gt;
+&lt;p&gt;You agree to defend, indemnify and hold harmless the OpenPOWER Foundation, Website administrators and operators, agents,
+vendors or suppliers from and against any and all claims, damages, costs and expenses, including reasonable
+attorneys’ fees, arising from or related to your use or misuse of the Website, including, without limitation, your
+violation of these Terms and Conditions, the infringement by you, or any other subscriber or user of your account, of
+any intellectual property right or other right of any person or entity.&lt;/p&gt;
+&lt;h2 id="termination"&gt;Termination&lt;/h2&gt;
+&lt;p&gt;These Terms and Conditions of Use are effective until terminated by either party. If you no longer agree to be bound by
+these Terms and Conditions, you must cease use of the Website. If you are dissatisfied with the Website, their content,
+or any of these terms, conditions, and policies, your sole legal remedy is to discontinue using the Website. The
+Operators reserve the right to terminate or suspend your access to and use of the Website, or parts of the Website,
+without notice, if we believe, in our sole discretion, that such use :&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;is in violation of any applicable law&lt;/li&gt;
+&lt;li&gt;is harmful to our interests or the interests, including intellectual property or other rights, of another person or
+entity&lt;/li&gt;
+&lt;li&gt;where the Operators have reason to believe that you are in violation of these Terms and Conditions of Use.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id="warranty-disclaimer"&gt;WARRANTY DISCLAIMER&lt;/h2&gt;
+&lt;p&gt;THE WEBSITE AND ASSOCIATED MATERIALS ARE PROVIDED ON AN &lt;em&gt;AS IS&lt;/em&gt; AND &lt;em&gt;AS AVAILABLE&lt;/em&gt; BASIS. TO THE FULL EXTENT PERMISSIBLE
+BY APPLICABLE LAW, THE OPERATORS DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE, OR NON-INFRINGEMENTOF INTELLECTUAL PROPERTY. THE
+OPERATORS MAKE NO REPRESENTATIONS OR WARRANTY THAT THE WEBSITE WILL MEET YOUR REQUIREMENTS, OR THAT YOUR USE OF THE
+WEBSITE WILL BE UNINTERRUPTED, TIMELY, SECURE, OR ERROR FREE; NOR DO THE OPERATORS MAKE ANY REPRESENTATION OR WARRANTY
+AS TO THE RESULTS THAT MAY BE OBTAINED FROM THE USE OF THE WEBSITE. THE OPENPOWER FOUNDATION MAKES NO REPRESENTATIONS OR
+WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, AS TO THE OPERATION OF THE WEBSITE OR THE INFORMATION, CONTENT, MATERIALS,
+OR PRODUCTS INCLUDED ON THE WEBSITE.&lt;/p&gt;
+&lt;p&gt;IN NO EVENT SHALL THE OPENPOWER FOUNDATION, WEBSITE ADMINS OR OPERATORS OR ANY OF THEIR AGENTS, VENDORS OR SUPPLIERS BE
+LIABLE FOR ANY DAMAGES WHATSOEVER (INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF PROFITS, BUSINESS INTERRUPTION,
+LOSS OF INFORMATION) ARISING OUT OF THE USE, MISUSE OF OR INABILITY TO USE THE WEBSITE, EVEN IF THE OPENPOWER FOUNDATION
+HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. THIS DISCLAIMER CONSTITUTES AN ESSENTIAL PART OF THIS AGREEMENT.
+BECAUSE SOME JURISDICTIONS PROHIBIT THE EXCLUSION OR LIMITATION OF LIABILITY FOR CONSEQUENTIAL OR INCIDENTAL DAMAGES,
+THE ABOVE LIMITATION MAY NOT APPLY TO YOU.&lt;/p&gt;
+&lt;p&gt;YOU UNDERSTAND AND AGREE THAT ANY CONTENT DOWNLOADED OR OTHERWISE OBTAINED THROUGH THE USE OF THE WEBSITE IS AT YOUR OWN
+DISCRETION AND RISK AND THAT YOU WILL BE SOLELY RESPONSIBLE FOR ANY DAMAGE TO YOUR COMPUTER SYSTEM OR LOSS OF DATA OR
+BUSINESS INTERRUPTION THAT RESULTS FROM THE DOWNLOAD OF CONTENT. THE OPERATORS SHALL NOT BE RESPONSIBLE FOR ANY LOSS OR
+DAMAGE CAUSED, OR ALLEGED TO HAVE BEEN CAUSED, DIRECTLY OR INDIRECTLY, BY THE INFORMATION OR IDEAS CONTAINED, SUGGESTED
+OR REFERENCED IN OR APPEARING ON THE WEBSITE. YOUR PARTICIPATION IN THE WEBSITE IS SOLELY AT YOUR OWN RISK. NO ADVICE OR
+INFORMATION, WHETHER ORAL OR WRITTEN, OBTAINED BY YOU FROM THE OPERATORS OR THROUGH THE OPERATORS, THEIR EMPLOYEES, OR
+THIRD PARTIES SHALL CREATE ANY WARRANTY NOT EXPRESSLY MADE HEREIN. YOU ACKNOWLEDGE, BY YOUR USE OF THE WEBSITE, THAT
+YOUR USE OF THE WEBSITE IS AT YOUR SOLE RISK.&lt;/p&gt;
+&lt;p&gt;LIABILITY LIMITATION. UNDER NO CIRCUMSTANCES AND UNDER NO LEGAL OR EQUITABLE THEORY, WHETHER IN TORT, CONTRACT,
+NEGLIGENCE, STRICT LIABILITY OR OTHERWISE, SHALL THE OPERATORS OR ANY OF THEIR AGENTS, VENDORS OR SUPPLIERS BE LIABLE TO
+USER OR TO ANY OTHER PERSON FOR ANY INDIRECT, SPECIAL, INCIDENTAL OR CONSEQUENTIAL LOSSES OR DAMAGES OF ANY NATURE
+ARISING OUT OF OR IN CONNECTION WITH THE USE OF OR INABILITY TO USE THE WEBSITE OR FOR ANY BREACH OF SECURITY ASSOCIATED
+WITH THE TRANSMISSION OF SENSITIVE INFORMATION THROUGH THE WEBSITE OR FOR ANY INFORMATION OBTAINED THROUGH THE WEBSITE,
+INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOST PROFITS, LOSS OF GOODWILL, LOSS OR CORRUPTION OF DATA, WORK STOPPAGE,
+ACCURACY OF RESULTS, OR COMPUTER FAILURE OR MALFUNCTION, EVEN IF AN AUTHORIZED REPRESENTATIVE OF THE OPERATORS HAS BEEN
+ADVISED OF OR SHOULD HAVE KNOWN OF THE POSSIBILITY OF SUCH DAMAGES.&lt;/p&gt;
+&lt;p&gt;THE OPERATORS&amp;rsquo;S TOTAL CUMULATIVE LIABILITY FOR ANY AND ALL CLAIMS IN CONNECTION WITH THE WEBSITE WILL NOT EXCEED FIVE
+U.S. DOLLARS ($5.00). USER AGREES AND ACKNOWLEDGES THAT THE FOREGOING LIMITATIONS ON LIABILITY ARE AN ESSENTIAL BASIS OF
+THE BARGAIN AND THAT THE OPERATORS WOULD NOT PROVIDE THE WEBSITE ABSENT SUCH LIMITATION.&lt;/p&gt;
+&lt;h2 id="general"&gt;General&lt;/h2&gt;
+&lt;p&gt;The Website is hosted in the European Union. The Operators make no claims that the Content on the Website is appropriate
+or may be downloaded outside of the United States or European Union. Access to the Content may not be legal by certain
+persons or in certain countries. If you access the Website from outside the United States or the European Union, you do
+so at your own risk and are responsible for compliance with the laws of your jurisdiction. The provisions of the UN
+Convention on Contracts for the International Sale of Goods will not apply to these Terms. A party may give notice to
+the other party only in writing at that party’s principal place of business, attention of that party&amp;rsquo;s principal legal
+officer, or at such other address or by such other method as the party shall specify in writing. Notice shall be deemed
+given upon personal delivery or facsimile, or, if sent by certified mail with postage prepaid, 5 business days after the
+date of mailing, or, if sent by international overnight courier with postage prepaid, 7 business days after the date of
+mailing. If any provision herein is held to be unenforceable, the remaining provisions will continue in full force
+without being affected in any way. Further, the parties agree to replace such unenforceable provision with an
+enforceable provision that most closely approximates the intent and economic effect of the unenforceable provision.
+Section headings are for reference purposes only and do not define, limit, construe or describe the scope or extent of
+such section. The failure of the Operators to act with respect to a breach of this Agreement by you or others does not
+constitute a waiver and shall not limit the Operators&amp;rsquo; rights with respect to such breach or any subsequent breaches.
+Any action or proceeding arising out of or related to this Agreement or User&amp;rsquo;s use of the Website must be brought in the
+courts of the United States, and you consent to the exclusive personal jurisdiction and venue of such courts. Any cause
+of action you may have with respect to your use of the Website must be commenced within one (1) year after the claim or
+cause of action arises. These Terms set forth the entire understanding and agreement of the parties and supersedes any
+and all oral or written agreements or understandings between the parties, as to their subject matter. The waiver of a
+breach of any provision of this Agreement shall not be construed as a waiver of any other or subsequent breach.&lt;/p&gt;
+&lt;h2 id="links-to-other-materials"&gt;Links to Other Materials&lt;/h2&gt;
+&lt;p&gt;The Website may contain links to sites owned or operated by independent third parties. These links are provided for your
+convenience and reference only. We do not control such sites and, therefore, we are not responsible for any content
+posted on these sites. The fact that the Operators offer such links should not be construed in any way as an
+endorsement, authorization, or sponsorship of that site, its content or the companies or products referenced therein,
+and the Operators reserve the right to note its lack of affiliation, sponsorship, or endorsement on the Website. If you
+decide to access any of the third party sites linked to by the Website, you do this entirely at your own risk. Because
+some sites employ automated search results or otherwise link you to sites containing information that may be deemed
+inappropriate or offensive, the Operators cannot be held responsible for the accuracy, copyright compliance, legality,
+or decency of material contained in third party sites, and you hereby irrevocably waive any claim against us with
+respect to such sites.&lt;/p&gt;
+&lt;h2 id="notification-of-possible-copyright-infringement"&gt;Notification of Possible Copyright Infringement&lt;/h2&gt;
+&lt;p&gt;In the event you believe that material or content published on the Website may infringe on your copyright or that of
+another, please contact us.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>/website-openpower.foundation/pr-preview/pr-100/policy/privacy/</link><pubDate>Thu, 09 Dec 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/policy/privacy/</guid><description>&lt;p&gt;OpenPOWER Foundation (&amp;ldquo;OpenPOWER,&amp;rdquo; &amp;ldquo;we&amp;rdquo;, &amp;ldquo;our&amp;rdquo;, or &amp;ldquo;us&amp;rdquo;) respects your privacy and is committed to protecting it in
+accordance with this policy.&lt;br /&gt;
+This policy outlines the way in which we manage any personal data obtained through the OpenPOWER Foundation websites,
+such as but not limited to openpower.foundation, &lt;a href="https://www.openpowerfoundation.org"&gt;www.openpowerfoundation.org&lt;/a&gt; (the &amp;ldquo;Website&amp;rdquo;) or otherwise provided by or
+about individuals (&amp;ldquo;you&amp;rdquo;, &amp;ldquo;your&amp;rdquo;) in the course of you joining or receiving the services under our membership program,
+attending our events or subscribing to our mailing list (our &amp;ldquo;Services&amp;rdquo;).&lt;/p&gt;
+&lt;p&gt;This policy explains:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;What personal data we collect about you in the course of your engagement with our Services, why we collect it, who it
+goes to and how long we keep it for;&lt;/li&gt;
+&lt;li&gt;How we use your personal data;&lt;/li&gt;
+&lt;li&gt;How we protect your personal data; and&lt;/li&gt;
+&lt;li&gt;Your legal rights in respect of your personal data, including how to access and update the information we hold about
+you.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Please note that some of the provisions here will only apply if you are based in the EU.&lt;/p&gt;
+&lt;p&gt;The relevant sections of the policy are listed below:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;About us&lt;/li&gt;
+&lt;li&gt;What information do we collect about you?&lt;/li&gt;
+&lt;li&gt;Why do we collect your personal data and on what grounds?&lt;/li&gt;
+&lt;li&gt;Marketing communications&lt;/li&gt;
+&lt;li&gt;Who do we share your information with?&lt;/li&gt;
+&lt;li&gt;Will my data be sent abroad?&lt;/li&gt;
+&lt;li&gt;How long do you keep my personal data?&lt;/li&gt;
+&lt;li&gt;Your rights in respect of your personal data&lt;/li&gt;
+&lt;li&gt;Cookies and other technologies&lt;/li&gt;
+&lt;li&gt;Third party links on the Website&lt;/li&gt;
+&lt;li&gt;Changes to this policy&lt;/li&gt;
+&lt;li&gt;Contact us&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;By continuing to use the OpenPOWER Website and our Services, you agree to our use of your personal data on the terms
+outlined in this policy.&lt;/p&gt;
+&lt;h2 id="about-us"&gt;About Us&lt;/h2&gt;
+&lt;p&gt;For the purposes of applicable data protection laws, the OpenPOWER Foundation with its registered address at 445 Hoes
+Lane Piscataway, NJ 08854 (&amp;ldquo;OpenPOWER&amp;rdquo;, &amp;ldquo;we&amp;rdquo;, &amp;ldquo;us&amp;rdquo; or &amp;ldquo;our&amp;rdquo;) is the controller of your data. This means that we are the
+primary entity who decides the purposes and means for dealing with your personal data.&lt;/p&gt;
+&lt;h2 id="working-groups-and-committees"&gt;Working Groups and Committees&lt;/h2&gt;
+&lt;p&gt;Although we are headquartered in the US, OpenPOWER is a global membership organization operated through various Working
+Groups and the Technical Steering Committee which are run by our Members (&amp;ldquo;Members&amp;rdquo;).&lt;br /&gt;
+This means some of your personal data (primarily your member profile and the data you have provided) may be shared with
+the OpenPOWER community.&lt;/p&gt;
+&lt;h2 id="what-information-do-we-collect-about-you"&gt;What information do we collect about you?&lt;/h2&gt;
+&lt;p&gt;We collect several types of information from and about our Members, Website users, and email subscribers, including :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Personal data we collect directly from you :
+&lt;ul&gt;
+&lt;li&gt;Information required signing up for and administering membership, e.g. title, name, contact details, company name,
+job title, newsletter settings and time zone.&lt;/li&gt;
+&lt;li&gt;Information provided to us if you contact us or make an enquiry, such as records and copies of your correspondence
+(including e-mail addresses) if you contact us electronically, including through the &lt;em&gt;Contact Us&lt;/em&gt; page of our
+Website.&lt;/li&gt;
+&lt;li&gt;Information we receive from you when you sign up to OpenPOWER conferences and events including financial and
+transaction data (e.g. bank account and payment card details)&lt;/li&gt;
+&lt;li&gt;Information about your internet connection, the equipment you use to access our Website and usage details.&lt;/li&gt;
+&lt;li&gt;Information you provide us when you connect or engage with us via social media platforms, including but not limited
+to [LinkedIn, Twitter, Facebook or YouTube] (&lt;em&gt;Social Media Platforms&lt;/em&gt;).&lt;/li&gt;
+&lt;li&gt;Annonymized information that is about you but individually does not identify you, such as OpenPOWER events you have
+registered for and OpenPOWER Work Groups you participate in.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;Information received from other sources :
+&lt;ul&gt;
+&lt;li&gt;Technical information regarding your visits to the Website including, but not limited to, traffic data, location
+data, weblogs and other communication data.&lt;/li&gt;
+&lt;li&gt;Publically available details, such as contact details on your personal website or Social Media Platforms.&lt;/li&gt;
+&lt;li&gt;Information that you or another representative provides in connection with a Membership application, Membership
+agreement, or Membership profile or status, which shall include your contact information and marketing preferences.&lt;/li&gt;
+&lt;li&gt;Any relevant personal data that you may have submitted to our affiliate partners (including Linux Foundation, Oregon
+State University Open Source Lab) (&lt;em&gt;Affiliate Partners&lt;/em&gt;) or other service providers in the course of them providing
+the Services on our behalf.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You may also provide information to be published or displayed (hereinafter, &amp;ldquo;posted&amp;rdquo;) on areas of the Website, our
+affiliate websites (including Linux Foundation, Oregon State University Open Source Lab and other partner Platforms)
+(&lt;em&gt;Affiliate Partners&lt;/em&gt;) and Social Media Platforms that are visible to other Website users, Members, or other
+participants in Working Groups that you participate in (collectively, &lt;em&gt;User Contributions&lt;/em&gt;). Your User Contributions are
+posted on and transmitted to others at your own risk. Although we limit access to certain pages, please be aware that no
+security measures are perfect or impenetrable. Additionally, although our Members are bound by confidentiality
+provisions, we cannot control the actions of our Members, Website users or Affiliate Partners with whom you may choose
+to share your User Contributions. Therefore, we cannot and do not guarantee that your User Contributions will not be
+viewed by unauthorized persons.&lt;/p&gt;
+&lt;h2 id="why-do-we-collect-your-personal-data-and-on-what-grounds"&gt;Why do we collect your personal data and on what grounds?&lt;/h2&gt;
+&lt;p&gt;We will only use your personal data if we have a permitted lawful basis to do so.&lt;/p&gt;
+&lt;p&gt;Generally we collect your personal data because is it necessary for :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Performing our contract for the Services with you;&lt;/li&gt;
+&lt;li&gt;The pursuit of our legitimate interests (as set out below); or&lt;/li&gt;
+&lt;li&gt;Complying with our legal obligations&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We may also rely on your consent to use your personal data for:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Keeping you informed of OpenPOWER events, work products and offers, e.g. through our Working Group individual emails
+and daily digest (see &amp;ldquo;Marketing Communications&amp;rdquo;)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;You have the right to withdraw your consent to these activities at any time, which will mean (unless another lawful
+basis applies to your data) that we will cease to process the affected data after consent is withdrawn. However, please
+note this may result in us being unable to provide you with certain features of the Website and/or Services.&lt;/p&gt;
+&lt;p&gt;The primary purpose for which we collect information about you is to provide you with Services you have requested from
+us (i.e. to perform our contract with you).&lt;/p&gt;
+&lt;p&gt;We also collect information about you for the following purposes :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;To perform our contract with you
+&lt;ul&gt;
+&lt;li&gt;To provide members with their membership benefits&lt;/li&gt;
+&lt;li&gt;To process your communications, your membership of and subscription to the Website and to enable your use of the
+Website and the Services&lt;/li&gt;
+&lt;li&gt;For supplying Services to you&lt;/li&gt;
+&lt;li&gt;For continuity of service, (e.g. to restore your membership if you are coming back after a long break). This will be
+in accordance with our data retention practices (see “How long do you keep my personal data?” below)&lt;/li&gt;
+&lt;li&gt;To provide you with information or Services that you request from us&lt;/li&gt;
+&lt;li&gt;For handling member contacts, queries, complaints or disputes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;For our legitimate interests :
+&lt;ul&gt;
+&lt;li&gt;For market research and analytical purposes, e.g. to improve our understanding of membership and event attendance
+trends and profiles&lt;/li&gt;
+&lt;li&gt;For improving existing Services and developing new products and Services&lt;/li&gt;
+&lt;li&gt;For promoting, marketing and advertising our Services&lt;/li&gt;
+&lt;li&gt;Protecting OpenPOWER and our members/customers by taking appropriate legal action against third parties who have
+committed criminal acts or are in breach of legal obligations to OpenPOWER&lt;/li&gt;
+&lt;li&gt;To effectively handle any legal claims or regulatory enforcement actions taken against OpenPOWER&lt;/li&gt;
+&lt;li&gt;To generally run the Website and for internal operations, in order to provide you with an up to date, efficient and
+reliable service&lt;/li&gt;
+&lt;li&gt;Making important communications about your membership&lt;/li&gt;
+&lt;li&gt;Maintaining our membership database&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;To comply with our legal obligations :
+&lt;ul&gt;
+&lt;li&gt;To help prevent fraudulent activity, including on your account (for example, if we collect your card details we will
+check these details with credit agencies and reserve the right to refuse to make available the Website and/or our
+Services if, for example, the card details provided are reported to be fraudulent or credit agencies report the
+activities as being fraudulent)&lt;/li&gt;
+&lt;li&gt;To comply with our legal and regulatory obligations (including under applicable data protection laws)&lt;/li&gt;
+&lt;li&gt;For preventing, investigating and detecting crime, fraud or anti-social behaviour and prosecuting offenders,
+including working with law enforcement agencies&lt;/li&gt;
+&lt;li&gt;To fulfil our duties to our members.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="marketing-communications"&gt;Marketing Communications&lt;/h2&gt;
+&lt;p&gt;If you have consented to receive marketing messages about our goods and services, we will use your information to send
+you such messages by email. If you do not want us to use your information in this way, please check the relevant box
+available in proximity to when and where we collect your data.&lt;br /&gt;
+If you have previously consented, you may revoke your consent by adjusting your user preferences in your account profile
+or clicking on the &amp;ldquo;unsubscribe&amp;rdquo; or &amp;ldquo;unwatch&amp;rdquo; link at the bottom of any marketing message.&lt;br /&gt;
+Please note that you may not opt out of receiving messages that are transactional in nature rather than marketing
+messages (e.g., messages regarding the status of your Membership and are service related)&lt;/p&gt;
+&lt;h2 id="who-do-we-share-your-information-with"&gt;Who do we share your information with?&lt;/h2&gt;
+&lt;p&gt;We may disclose aggregated non-personal information about our Members and Website users. This is information that does
+not identify you or any individual.&lt;/p&gt;
+&lt;p&gt;We may disclose personal data that we collect or you provide as described in this privacy policy with the following
+third parties :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Our Affiliate Partners who we use to provide the Services to you.&lt;/li&gt;
+&lt;li&gt;Contractors, service providers and other third parties we use to support our business and who are bound by contractual
+obligations to keep personal data confidential and use it only for the purposes for which we disclose it to them.&lt;/li&gt;
+&lt;li&gt;Third parties we may be required to disclose such personal data to in order to comply with our legal obligations or
+enforce our legal rights, e.g. any relevant authority or enforcement body and fraud protection and credit risk
+reduction agencies.&lt;/li&gt;
+&lt;li&gt;Any potential or actual third party buyer of our operations and/or assets in the event that we sell, trade or license
+ownership of any part of the OpenPOWER business or assets (including management of the Website).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id="will-my-data-be-sent-abroad"&gt;Will my data be sent abroad?&lt;/h2&gt;
+&lt;p&gt;As our contacts database is based and hosted in the US, any personal data you submit to us will be held here.
+Additionally, OpenPOWER members are based in multiple different countries and may be affiliated with multiple,
+cross-border Working Groups. If you are based in the EU, this means your personal data may be transferred outside of the
+European Economic Area to another jurisdiction. Where this is the case and we are responsible for making such a
+transfer, we will ensure that these are made subject to appropriate safeguards as required by applicable data protection
+laws, to ensure that a similar degree of protection is afforded to your personal data. These will include the use of EU
+Commission approved standard contractual clauses or transfers of countries deemed to provide an adequate level of
+protection for personal data by the European Commission.&lt;br /&gt;
+You can obtain further information about the safeguards in place for your international transfers of personal data by
+contacting us.&lt;/p&gt;
+&lt;h2 id="how-long-do-you-keep-my-personal-data"&gt;How long do you keep my personal data?&lt;/h2&gt;
+&lt;p&gt;We keep your data for as long as it&amp;rsquo;s necessary to meet the relevant purposes for which we&amp;rsquo;ve collected your data,
+including for the purpose of satisfying any legal, accounting or reporting requirements. To determine the appropriate
+length of time for holding your data, we consider the amount, nature, and sensitivity of the personal data, the
+potential risk of harm, from unauthorised use or disclosure of your personal data, the purpose for which we process your
+data and whether we can achieve those purposes through other means, along with the applicable legal requirements.
+Details of retention periods for different aspects of your personal data will be available and can be requested from us
+by Contacting Us. In some circumstances you can ask us to delete your data: see &amp;ldquo;Your rights in respect of your personal
+data&amp;rdquo; below for further information. In some circumstances we may anonymise your personal data (so that it can no longer
+be associated with you) for research or statistical purposes in which case we may use this information indefinitely
+without further notice to you.&lt;/p&gt;
+&lt;h2 id="your-rights-in-respect-of-your-personal-data"&gt;Your rights in respect of your personal data&lt;/h2&gt;
+&lt;p&gt;The following section applies only if you are based in the EU. In certain circumstances you have rights under data
+protection laws in relation to the personal data we hold about you.&lt;/p&gt;
+&lt;p&gt;You can request to :&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Access information held about you.&lt;/li&gt;
+&lt;li&gt;Rectify any incorrect or incomplete data we hold about you. It is both in our interest and yours that any personal
+data we hold about you is accurate, complete and current. If the data we hold about you is inaccurate in any way,
+please contact us to have your personal data corrected. You can update any incorrect contact information yourself by
+contacting &lt;a href="mailto:admin@openpowerfoundation.org"&gt;admin@openpowerfoundation.org&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Delete, restrict or remove the data we hold about you.&lt;/li&gt;
+&lt;li&gt;Transfer the data we hold about you to another party.&lt;/li&gt;
+&lt;li&gt;Object to any further processing of your data. You can make all such requests via email to
+&lt;a href="mailto:admin@openpowerfoundation.org"&gt;admin@openpowerfoundation.org&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;We will endeavour to respond to your requests within one month and free of charge. Please note that in respect of all
+these rights, we reserve the right to:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Refuse your request based on the exemptions set out in the applicable data protection laws&lt;/li&gt;
+&lt;li&gt;Request for proof of your ID to process the request or request further information&lt;/li&gt;
+&lt;li&gt;Charge you a reasonable administrative fee for any repetitive, manifestly unfounded or excessive requests&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;If we refuse your request to exercise these rights, we will give reasons for our refusal and allow you to challenge our
+decision. If you have any concerns about how we handle your data, please contact us. If you are not satisfied after
+we&amp;rsquo;ve tried to resolve your issue, you&amp;rsquo;ll be entitled to lodge a complaint with the data protection regulator for your
+country of residence.&lt;/p&gt;
+&lt;h2 id="security-of-your-data"&gt;Security of your data&lt;/h2&gt;
+&lt;p&gt;We have put in place appropriate security measures to prevent your personal data from being accidentally lost, used or
+accessed in an unauthorised way, altered or disclosed. In addition, we limit access to your personal data to those
+employees, agents, contractors and other third parties who have a business need to know. They will only process your
+personal data on our instructions and they are subject to a duty of confidentiality. We have put in place procedures to
+deal with any suspected personal data breach and will notify you and any applicable regulator of a breach where we are
+legally required to do so.&lt;/p&gt;
+&lt;h2 id="cookies-and-other-technologies"&gt;Cookies and other Technologies&lt;/h2&gt;
+&lt;p&gt;In common with many websites, we use &amp;ldquo;cookies&amp;rdquo; to help us gather and store information about visitors to our websites. A
+cookie is a small data file that our server sends to your browser when you visit the site. The use of cookies helps us
+to distinguish you from other users of the Website and assist your use of certain aspects of the site. You can delete
+cookies at any time or you can set your browser to reject or disable cookies, however if you do this you may not be able
+to access all or parts of our site. You can obtain information about how to manage cookies by clicking &amp;ldquo;help&amp;rdquo; on your
+browser’s menu or visiting &lt;a href="https://www.aboutcookies.org"&gt;www.aboutcookies.org&lt;/a&gt;. Details of the cookies that we set, or are set by third parties, on our
+websites can be found in our cookie policy : &lt;a href="https://openpowerfoundation.org/cookie-policy/"&gt;https://openpowerfoundation.org/cookie-policy/&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id="third-party-links-on-the-website"&gt;Third Party Links on the Website&lt;/h2&gt;
+&lt;p&gt;The Website may contain links to other websites not owned and operated by OpenPOWER, for example, Social Media Platforms
+and Affiliate Partner websites. We do not control these third-party websites and are not responsible for their privacy
+statements. When you leave our website, we encourage you to read the privacy notice of every website you visit.&lt;/p&gt;
+&lt;h2 id="changes-to-this-policy"&gt;Changes to this Policy&lt;/h2&gt;
+&lt;p&gt;We may from time to time review and amend this Privacy Policy to take into account changes in law, technology and our
+operations. We will post any changes to this Privacy Policy on the Website from time to time and, where appropriate,
+notify you by e-mail. Please periodically review this Privacy Policy before using the Website as continued use of the
+Website shall indicate your acceptance of any changes. All personal data held by us will be governed by the most recent
+Privacy Policy posted on the Website.&lt;/p&gt;
+&lt;h2 id="contact-us"&gt;Contact us&lt;/h2&gt;
+&lt;p&gt;If you have any queries relating to this privacy notice (including any requests to exercise your legal rights in respect
+of your data), you can contact us through the Contact Us page of our Website.&lt;/p&gt;</description></item></channel></rss>

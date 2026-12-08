@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Referencedesign on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-100/tags/referencedesign/</link><description>Recent content in Referencedesign on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 19 Apr 2017 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-100/tags/referencedesign/feed.xml" rel="self" type="application/rss+xml"/><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Users’ Manuals&lt;/li&gt;
+&lt;li&gt;Datasheets&lt;/li&gt;
+&lt;li&gt;Reference Design documentation&lt;/li&gt;
+&lt;li&gt;Firmware Training&lt;/li&gt;
+&lt;li&gt;Mechanical documentation&lt;/li&gt;
+&lt;li&gt;System Tools&lt;/li&gt;
+&lt;li&gt;much more &amp;hellip; , to foster innovation in developing around POWER.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This new portal replaces IBM Customer Connect’s OpenPOWER Connect space that OpenPOWER Members and
+other OpenPOWER interested parties may have used in the past.&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Development Platform Reference SP010 Design</title><link>/website-openpower.foundation/pr-preview/pr-100/resources/developmentplatformsp010/</link><pubDate>Sun, 24 Apr 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-100/resources/developmentplatformsp010/</guid><description>&lt;p&gt;Collection of hardware designs for the SP010 POWER8 reference platform.
+This OpenPOWER Development Platform Workgroup Note provides the material used for the design of
+the Tyan SP010 development system as a reference for developers of OpenPOWER systems based on the IBM POWER8 chipset.&lt;/p&gt;</description></item></channel></rss>
