@@ -1,0 +1,6 @@
+dn: cn=ibm,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ibm
+description: IBM
+level: platinum
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

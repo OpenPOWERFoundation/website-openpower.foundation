@@ -1,0 +1,6 @@
+dn: cn=wuxijinganintelligencetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: wuxijinganintelligencetechnology
+description: Wuxi Jingan Intelligence Technology Co Ltd
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

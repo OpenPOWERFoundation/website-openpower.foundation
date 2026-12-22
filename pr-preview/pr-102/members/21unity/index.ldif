@@ -1,0 +1,6 @@
+dn: cn=21unity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 21unity
+description: 21Unity
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

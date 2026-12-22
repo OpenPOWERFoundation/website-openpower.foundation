@@ -1,0 +1,6 @@
+dn: cn=auburnresearchandtechnologyfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: auburnresearchandtechnologyfoundation
+description: Auburn Research and Technology Foundation
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

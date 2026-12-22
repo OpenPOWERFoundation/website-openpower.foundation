@@ -1,0 +1,6 @@
+dn: cn=ircona,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ircona
+description: Ircona
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

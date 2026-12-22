@@ -1,0 +1,6 @@
+dn: cn=garwoodcenterforcorporateinnovation-ucberkeley,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: garwoodcenterforcorporateinnovation-ucberkeley
+description: Garwood Center for Corporate Innovation - UC Berkeley CA
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

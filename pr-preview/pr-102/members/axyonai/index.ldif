@@ -1,0 +1,6 @@
+dn: cn=axyonai,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: axyonai
+description: Axyon AI
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

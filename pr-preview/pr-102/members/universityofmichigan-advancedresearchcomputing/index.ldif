@@ -1,0 +1,6 @@
+dn: cn=universityofmichigan-advancedresearchcomputing,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofmichigan-advancedresearchcomputing
+description: University of Michigan - Advanced Research Computing
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

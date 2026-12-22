@@ -1,0 +1,6 @@
+dn: cn=janhenke,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: janhenke
+description: Jan Henke
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=opencomputingsingapore,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: opencomputingsingapore
+description: Open Computing Singapore
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

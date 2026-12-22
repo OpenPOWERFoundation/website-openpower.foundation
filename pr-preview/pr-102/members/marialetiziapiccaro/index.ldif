@@ -1,0 +1,6 @@
+dn: cn=marialetiziapiccaro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: marialetiziapiccaro
+description: Maria Letizia Piccaro
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=praveenkumar,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: praveenkumar
+description: Praveen Kumar
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
