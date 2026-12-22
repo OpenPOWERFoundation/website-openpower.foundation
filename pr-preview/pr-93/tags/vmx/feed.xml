@@ -9,13 +9,15 @@ The user can choose to bind to platform specific static archives or dynamic shar
 For example the Vector Multiply-by-10 Unsigned Quadword operations introduced in PowerISA 3.0 (POWER9) can be
 implement in a few vector instructions on earlier PowerISA versions.&lt;/li&gt;
 &lt;li&gt;Provide equivalent functions across versions of the compiler.
-For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm in earlier compiler versions.&lt;/li&gt;
+For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm
+in earlier compiler versions.&lt;/li&gt;
 &lt;li&gt;Provide higher order functions not provided directly by the PowerISA.
 For example vector SIMD implementation for ASCII &lt;code&gt;__isalpha&lt;/code&gt;, etc.
 Another example full &lt;code&gt;__int128&lt;/code&gt; implementations of Count Leading Zeros, Population Count, and Multiply.&lt;/li&gt;
 &lt;li&gt;Provide optimized run-time libraries for quadword integer multiply and multi-quadword integer multiply and add.&lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>Vector Intrinsics Porting Guide</title><link>/website-openpower.foundation/pr-preview/pr-93/specifications/vectorintrinsicportingguide/</link><pubDate>Mon, 08 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/specifications/vectorintrinsicportingguide/</guid><description>&lt;p&gt;The goal of this project is to provide functional equivalents of the Intel MMX, SSE, and AVX intrinsic functions,
-that are commonly used in Linux applications, and make them (or equivalents) available for the PowerPC64LE platform.&lt;/p&gt;
-&lt;p&gt;This document is a Work Group Note work product owned by the System Software Workgroup and
-handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
-Comments, questions, etc. can be submitted to the public mailing list for this document at &lt;a href="mailto:syssw-programming-guides@mailinglist.openpowerfoundation.org"&gt;syssw-programming-guides@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
+&lt;/ul&gt;</description></item><item><title>Vector Intrinsics Porting Guide</title><link>/website-openpower.foundation/pr-preview/pr-93/specifications/vectorintrinsicportingguide/</link><pubDate>Mon, 08 Jan 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-93/specifications/vectorintrinsicportingguide/</guid><description>&lt;p&gt;The goal of this project is to provide functional equivalents of the Intel MMX, SSE, and AVX intrinsic functions, that
+are commonly used in Linux applications, and make them (or equivalents) available for the PowerPC64LE platform.&lt;/p&gt;
+&lt;p&gt;This document is a Work Group Note work product owned by the System Software Workgroup and handled in compliance with
+the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments, questions, etc. can be
+submitted to the public mailing list for this document at
+&lt;a href="mailto:syssw-programming-guides@mailinglist.openpowerfoundation.org"&gt;syssw-programming-guides@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
