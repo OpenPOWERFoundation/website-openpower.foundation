@@ -9,7 +9,8 @@ The user can choose to bind to platform specific static archives or dynamic shar
 For example the Vector Multiply-by-10 Unsigned Quadword operations introduced in PowerISA 3.0 (POWER9) can be
 implement in a few vector instructions on earlier PowerISA versions.&lt;/li&gt;
 &lt;li&gt;Provide equivalent functions across versions of the compiler.
-For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm in earlier compiler versions.&lt;/li&gt;
+For example builtins provided in later versions of the compiler can be implemented as inline functions with inline asm
+in earlier compiler versions.&lt;/li&gt;
 &lt;li&gt;Provide higher order functions not provided directly by the PowerISA.
 For example vector SIMD implementation for ASCII &lt;code&gt;__isalpha&lt;/code&gt;, etc.
 Another example full &lt;code&gt;__int128&lt;/code&gt; implementations of Count Leading Zeros, Population Count, and Multiply.&lt;/li&gt;
