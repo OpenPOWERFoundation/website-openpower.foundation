@@ -1,0 +1,6 @@
+dn: cn=freebsdfoundation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: freebsdfoundation
+description: FreeBSD Foundation
+level: associate
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

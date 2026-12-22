@@ -1,0 +1,6 @@
+dn: cn=newhorizoncollege-marathallicampus,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: newhorizoncollege-marathallicampus
+description: New Horizon College - Marathalli Campus
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

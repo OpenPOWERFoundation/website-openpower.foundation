@@ -1,0 +1,6 @@
+dn: cn=jonasskeppstedt,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jonasskeppstedt
+description: Jonas Skeppstedt
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

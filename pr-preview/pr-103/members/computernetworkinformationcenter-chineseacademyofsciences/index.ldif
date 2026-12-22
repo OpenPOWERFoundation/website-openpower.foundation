@@ -1,0 +1,6 @@
+dn: cn=computernetworkinformationcenter-chineseacademyofsciences,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: computernetworkinformationcenter-chineseacademyofsciences
+description: Computer Network Information Center, Chinese Academy of Sciences
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

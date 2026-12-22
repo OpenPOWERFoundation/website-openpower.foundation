@@ -1,0 +1,6 @@
+dn: cn=northeasternuniversity-softwarecollege,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: northeasternuniversity-softwarecollege
+description: Northeastern University - Software Collage
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=oregonstateuniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: oregonstateuniversity
+description: Oregon State University
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

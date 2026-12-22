@@ -1,0 +1,6 @@
+dn: cn=nyriadlimited,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nyriadlimited
+description: Nyriad Limited
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

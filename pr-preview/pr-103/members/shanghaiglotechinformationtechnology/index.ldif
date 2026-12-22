@@ -1,0 +1,6 @@
+dn: cn=shanghaiglotechinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaiglotechinformationtechnology
+description: Shanghai Glotech Information Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

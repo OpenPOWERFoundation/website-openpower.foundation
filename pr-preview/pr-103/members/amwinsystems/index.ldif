@@ -1,0 +1,6 @@
+dn: cn=amwinsystems,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: amwinsystems
+description: Amwin Systems
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

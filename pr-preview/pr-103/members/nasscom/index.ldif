@@ -1,0 +1,6 @@
+dn: cn=nasscom,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: nasscom
+description: NASSCOM
+level: Associate
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

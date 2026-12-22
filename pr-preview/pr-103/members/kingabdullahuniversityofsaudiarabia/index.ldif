@@ -1,0 +1,6 @@
+dn: cn=kingabdullahuniversityofsaudiarabia,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: kingabdullahuniversityofsaudiarabia
+description: King Abdullah University of Saudi Arabia (KAUST)
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

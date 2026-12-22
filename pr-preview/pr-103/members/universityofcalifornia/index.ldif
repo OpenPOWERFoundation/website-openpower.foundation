@@ -1,0 +1,6 @@
+dn: cn=universityofcalifornia,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofcalifornia
+description: University of California - CHIPS Lab
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
