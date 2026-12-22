@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-# Dozens of Products Introduced and Under Development, Six Work Groups Chartered, Rackspace and Others Expand Roster to 80 Members Worldwide
+## Dozens of Products Introduced and Under Development, Six Work Groups Chartered, Rackspace and Others Expand Roster to 80 Members Worldwide
 
 PISCATAWAY, N.J., Dec. 16, 2014 /PRNewswire-USNewswire/ -- One year after its formation, the
 [OpenPOWER Foundation](http://www.openpowerfoundation.org/) today announced continued membership growth and increasing

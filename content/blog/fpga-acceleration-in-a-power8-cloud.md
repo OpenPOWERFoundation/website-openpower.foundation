@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 OpenStack is one of the popular software that people use to run a cloud. It managers hardware resources like memory,
 disks, X86 and POWER processors and then provide IaaS to users. Based on existing OpenStack, more kinds of hardware
@@ -37,7 +37,7 @@ into cloud. Organization: IBM China Research Lab (CRL)
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Chen-Fei_OPFS2015_IBM_031315_final.pdf)
 

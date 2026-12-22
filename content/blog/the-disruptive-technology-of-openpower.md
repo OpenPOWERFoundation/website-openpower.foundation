@@ -11,7 +11,7 @@ innovative and open platform for our industry. I will share my Top Ten List of O
 Center. Anything and everything is fair game on this list across the all disciplines, technologies and markets. Come
 join us in a fun look at how the OpenPOWER Foundation will continue to shake up the Data Center.
 
-### Speaker
+## Speaker
 
 [Dr. Bradley McCredie](https://www.linkedin.com/profile/view?id=16651393&authType=NAME_SEARCH&authToken=h87g&locale=en_US&srchid=32272301421437407216&srchindex=1&srchtotal=1&trk=vsrp_people_res_name&trkInfo=VSRPsearchId%3A32272301421437407216%2CVSRPtargetId%3A16651393%2CVSRPcmpt%3Aprimary)
 is an IBM Fellow, Vice President of IBM Power Systems Development and President of the OpenPOWER Foundation. Brad first

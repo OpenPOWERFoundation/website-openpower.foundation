@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 The POWER8 processor is the latest RISC (Reduced Instruction Set Computer) microprocessor from IBM and the first
 processor supporting the new OpenPOWER software environment.   Power8 was designed to deliver unprecedented performance
@@ -31,7 +31,7 @@ Academy of Technology - IBM Master Inventor
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind2_OPFS2015_IBM_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Gschwind2_OPFS2015_IBM_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Gschwind2_OPFS2015_IBM_031315_final.pdf)
 

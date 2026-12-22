@@ -14,8 +14,8 @@ By Leif Reinert, Bradford Thomasson and Saif Abrar
 
 As we launch POWER9, our IBM Cognitive Systems Simulation team is proud to introduce the POWER9 Functional Simulator as
 a new publicly available simulation environment.
-[Click here](https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html) to download the POWER9 Functional Simulator
-from our website.
+[Download the POWER9 Functional Simulator](https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html) from our
+website.
 
 By implementing the functional behavior of all core units, as well as the generalized simulation of the memory, disk,
 network, and system console, our simulator enables execution of the entire software stack including loading, booting and

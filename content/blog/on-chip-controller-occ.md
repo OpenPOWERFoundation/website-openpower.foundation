@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objective
+## Objective
 
 Demonstrate POWER processor and memory capabilities that can be exploited using open source OCC firmware.
 
@@ -26,7 +26,7 @@ On Chip Controller (OCC) which recently was released as open source.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/RosedahlTodd_OPFS2015_IBM_-031615.pdf)
 

@@ -54,7 +54,7 @@ developments from the OpenPOWER Foundation.
 ---
 
 [![mkg](/images/mkg.jpeg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Michael Gschwind is a
-Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group. 
+Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group.
  He was also a Chief Architect responsible for creating the little-endian Power software environment which forms the
 foundation of the OpenPOWER ecosystem and the software environment for the Cell SPE, the first general purpose
 programmable accelerator. Dr. Gschwind is an IBM Master Inventor, a member of the IBM Academy and a Fellow of the IEEE._

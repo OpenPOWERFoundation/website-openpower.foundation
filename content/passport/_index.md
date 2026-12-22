@@ -11,6 +11,6 @@ _As a non-member, you can still interact with all systems and see all public inf
 system._
 
 Please read our [getting started guide](/guide/gettingstarted).  
-You can find the web usage documentation [here](https://files.openpowerfoundation.org/s/Sj756P5B39T7XnP).
+You can read the [web usage documentation](https://files.openpowerfoundation.org/s/Sj756P5B39T7XnP).
 
 Please enter your details for member access to the member web systems.

@@ -58,7 +58,7 @@ common goal of releasing the first version of the open source framework by the e
 
 ![capi-snap-levyx-tile](images/CAPI-SNAP-Levyx-Tile-1024x512.png)
 
-## Bringing Developers CAPI in a SNAP!
+## Bringing Developers CAPI in a SNAP
 
 Today, at [OpenPOWER Summit Europe](https://openpowerfoundation.org/openpower-summit-europe/), we are announcing the
 CAPI Storage, Networking, and Acceleration Programming Framework, or CAPI SNAP Framework.  The framework fulfills the
@@ -79,7 +79,7 @@ Framework will allow us to bring processing even closer to the data and simplify
 acceleration,” adding “we see the CAPI SNAP capability being used to initially boost or enable rich real-time analytics
 and stream processing in variety of increasingly Machine to Machine driven use cases.”
 
-## Learn More and Try CAPI SNAP for Yourself!
+## Learn More and Try CAPI SNAP for Yourself
 
 For those interested in the CAPI SNAP Framework, we encourage you to watch for announcements at the OpenPOWER Summit
 Europe.  You can also read more about CAPI and its capabilities in the accelerated enterprise in our

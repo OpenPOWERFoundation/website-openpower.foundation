@@ -46,14 +46,14 @@ To build coreboot image, follow the steps below:
 
 1. Clone the coreboot repository:
 
-   ```
+   ```bash
    git clone https://github.com/Dasharo/coreboot.git \
       --depth=1 -b raptor-cs_talos-2/rel_v0.7.0
    ```
 
 2. Start docker container:
 
-   ```
+   ```bash
    cd coreboot
    docker run --rm -it \
       -v $PWD:/home/coreboot/coreboot \
@@ -64,7 +64,7 @@ To build coreboot image, follow the steps below:
 
 3. Configure and start the build process inside of the container:
 
-   ```
+   ```bash
    (docker) cp configs/config.raptor-cs-talos-2 .config
    (docker) make olddefconfig
    (docker) make
@@ -72,34 +72,34 @@ To build coreboot image, follow the steps below:
 
 After image is built you can exit the container, either with `exit` or Ctrl+D. To flash it to your platform:
 
-0. Make sure you're running System Package v2.00, if not, get it from
-   [here](https://wiki.raptorcs.com/wiki/Talos_II/Firmware) and
+0. Make sure you're running System Package v2.00, if not, get it from the
+   [Talos II firmware page](https://wiki.raptorcs.com/wiki/Talos_II/Firmware) and
    [update/downgrade](https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware). Start the
    platform once so SEEPROM is also updated, then power off.
 
 1. Copy images to BMC:
 
-   ```
+   ```bash
    scp -O build/bootblock.signed.ecc root@<BMC_IP>:/tmp/bootblock.signed.ecc
    scp -O build/coreboot.rom.signed.ecc root@<BMC_IP>:/tmp/coreboot.rom.signed.ecc
    ```
 
 2. Log in to BMC through SSH:
 
-   ```
+   ```bash
    ssh root@<BMC_IP>
    ```
 
 3. Flash both partitions:
 
-   ```
+   ```bash
    pflash -e -P HBB -p /tmp/bootblock.signed.ecc
    pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
    ```
 
 4. Boot the platform as usual and enjoy coreboot running on Talos II:
 
-[![asciicast](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg)]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5
+[![asciicast](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg)](https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5)
 
 ## Building and flashing Heads
 
@@ -112,14 +112,14 @@ and TPM (more about it later).
 
 1. Just as earlier, start with cloning the repository:
 
-   ```
+   ```bash
    git clone https://github.com/Dasharo/heads.git \
       --depth=1 -b raptor-cs_talos-2/release
    ```
 
 2. Start docker container:
 
-   ```
+   ```bash
    cd heads
    docker run --rm -it \
       -v $PWD:/home/heads/heads \
@@ -130,7 +130,7 @@ and TPM (more about it later).
 
 3. Build:
 
-   ```
+   ```bash
    (docker) make BOARD=talos-2
    ```
 
@@ -144,19 +144,19 @@ Steps for flashing Heads are similar to those done for coreboot.
 
 1. Copy the Heads binary to the BMC (assuming in the Heads root directory):
 
-   ```
+   ```bash
    scp -O build/zImage.bundled root@<BMC_IP>:/tmp/zImage.bundled
    ```
 
 2. Log in to the BMC:
 
-   ```
+   ```bash
    ssh root@<BMC_IP>
    ```
 
 3. Flash the BOOTKERNEL partition with Heads:
 
-   ```
+   ```bash
    pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
    ```
 
@@ -177,14 +177,14 @@ require manual power cycle.
 To start, obtain full flash image, either by downloading it from
 [RaptorCS release page](https://wiki.raptorcs.com/wiki/Talos_II/Firmware) or reading from existing image on BMC with:
 
-```
+```bash
 pflash -r /tmp/talos.pnor
 ```
 
 After that, you can "flash" the partitions mentioned earlier by adding additional parameters to use the file instead of
 physical flash:
 
-```
+```bash
 pflash -f -P <partition> -p <image_file> -F /tmp/talos.pnor
 ```
 
@@ -193,7 +193,7 @@ Change `<partition>` to one of `HBB`, `HBI`, `BOOTKERNEL` and `<image_file>` to 
 
 To tell BMC to present the contents of this file as flash, run:
 
-```
+```bash
 mboxctl --backend file:/tmp/talos.pnor
 ```
 
@@ -208,14 +208,14 @@ except for different reported erase block size and maybe different access times.
 
 To get back to original flash, run:
 
-```
+```bash
 mboxctl --backend vpnor
 ```
 
 It will report an error (`Failed to post message: Connection timed out`), but will revert to physical device
 nonetheless. This can be confirmed by checking the output of `mboxctl --lpc-state`:
 
-```
+```bash
 root@talos:~# mboxctl --lpc-state
 LPC Bus Maps: Flash Device
 ```
@@ -223,7 +223,7 @@ LPC Bus Maps: Flash Device
 Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
 choose to accept it:
 
-```
+```bash
 pflash -E -p /tmp/talos.pnor
 ```
 
@@ -243,15 +243,15 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn't support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-[here](https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md).
+preliminary results can be found in
+[3mdeb's user perspective notes](https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md).
 
 Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(https://github.com/Dasharo/dasharo-issues/issues/446, https://github.com/Dasharo/dasharo-issues/issues/32), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.
+(<https://github.com/Dasharo/dasharo-issues/issues/446>, <https://github.com/Dasharo/dasharo-issues/issues/32>), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.
 
 ## TPM
 

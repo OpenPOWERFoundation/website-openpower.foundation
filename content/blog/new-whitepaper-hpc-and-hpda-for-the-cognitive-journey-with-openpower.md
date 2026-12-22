@@ -25,11 +25,11 @@ multiple industries, we highlight the need for clients to evaluate systems based
 workflows and show how adopting high-value offerings from the OpenPOWER Foundation featuring data-centric design can
 help lower costs and accelerate time-to-insight on your journey to becoming a Cognitive business.
 
-Read the Executive Summary and download the full version [here](http://ibm.co/29wENZQ).
+Read the Executive Summary and [download the full version of the whitepaper](http://ibm.co/29wENZQ).
 
 ---
 
-[![](images/Chari.png)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)
+[![Dr. Srini Chari, co-founder of Cabot Partners](images/Chari.png)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)
 
 _Dr. Srini Chari has over 30 years of experience in information technology and emerging computing technologies. His
 current focus areas include high performance computing, analytics and cloud computing. Prior to co-founding the IT

@@ -42,11 +42,9 @@ Appentra plans to certify both Parallelware tools as
 For more detail on the product roadmap of Parallelware Trainer and Parallelware Analyzer, view Arenaz’ full session
 video and slides below.
 
-https://www.youtube.com/watch?v=6unHYjQruEg
+<https://www.youtube.com/watch?v=6unHYjQruEg>
 
- 
-
-<iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/LFrg0y165DM5zN" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe slideshare="LFrg0y165DM5zN" >}}
 
 **[How Parallelware technology eases HPC software development for POWER systems](//www.slideshare.net/ganesannarayanasamy/how-parallelware-technology-eases-hpc-software-development-for-power-systems "How Parallelware technology eases HPC software development for POWER systems")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**

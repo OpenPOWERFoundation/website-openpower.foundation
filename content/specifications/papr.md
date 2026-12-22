@@ -16,7 +16,7 @@ date: 2024-10-28
 draft: false
 ---
 
-## Power Architecture Platform Requirements.
+## Power Architecture Platform Requirements
 
 The purpose of this document is to detail a stable platform architecture to be used by:
 

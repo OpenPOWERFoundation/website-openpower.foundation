@@ -8,7 +8,9 @@ tags:
   - "featured"
 ---
 
-# **Inspur Power Systems and Yadro Join OpenPOWER Foundation as Platinum Members**
+<!-- markdownlint-disable MD013 -->
+
+## **Inspur Power Systems and Yadro Join OpenPOWER Foundation as Platinum Members**
 
 PISCATAWAY, N.J.--(BUSINESS WIRE)--The OpenPOWER Foundation announced today two new Platinum-level
 members: [Inspur Power Systems](http://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.inspurpower.com%2F&esheet=51893639&newsitemid=0&lan=en-US&anchor=Inspur+Power+Systems&index=1&md5=fe4e1a4bc11fd7ed1f5dbd15f1ef17ce) and [Yadro](http://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fyadro.com%2F&esheet=51893639&newsitemid=0&lan=en-US&anchor=Yadro&index=2&md5=592bce6ca137c5dfaa2ae4b4e1f276da).
@@ -58,12 +60,12 @@ Founded in 2013 by Google, IBM, NVIDIA, Tyan and Mellanox, the organization has 
 sectors of the High Performance Computing ecosystem. For more information on OpenPOWER Foundation,
 visit [www.openpowerfoundation.org](http://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.openpowerfoundation.org%2F&esheet=51893639&newsitemid=0&lan=en-US&anchor=www.openpowerfoundation.org&index=7&md5=d146a1d547471814cf70d2efe49d94a7).
 
-## Contacts
+### Contacts
 
 **Media:** OpenPOWER Foundation Joni Sterlacci, 732-562-5464 [j.sterlacci@ieee.org](mailto:j.sterlacci@ieee.org)
 
-[![](https://mms.businesswire.com/bwapps/mediaserver/CopyApprovalViewMedia?token=1109464809&key=EZO8Xv8_pRzsAgUUzO8hfqzjphthuYnJhxLIuqXhFYka "http://www.openpowerfoundation.org")](http://www.openpowerfoundation.org/)
+[![OpenPOWER Foundation logo](https://mms.businesswire.com/bwapps/mediaserver/CopyApprovalViewMedia?token=1109464809&key=EZO8Xv8_pRzsAgUUzO8hfqzjphthuYnJhxLIuqXhFYka "http://www.openpowerfoundation.org")](http://www.openpowerfoundation.org/)
 
-## Contacts
+### Contact details
 
 **Media:** OpenPOWER Foundation Joni Sterlacci, 732-562-5464

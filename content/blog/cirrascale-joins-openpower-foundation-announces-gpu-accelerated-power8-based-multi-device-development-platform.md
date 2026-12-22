@@ -9,7 +9,7 @@ tags:
   - "featured"
 ---
 
-### The Cirrascale RM4950 4U POWER8-based development platform, with Cirrascale SR3514 PCIe switch riser, enables up to four NVIDIA Tesla GPU Accelerators or other compatible PCIe Gen 3.0 devices.
+## The Cirrascale RM4950 4U POWER8-based development platform, with Cirrascale SR3514 PCIe switch riser, enables up to four NVIDIA Tesla GPU Accelerators or other compatible PCIe Gen 3.0 devices
 
 ![gI_90416_RM4950_SideView_PR](/images/gI_90416_RM4950_SideView_PR.png)Cirrascale Corporation®, a premier developer of
 build-to-order, open architecture blade-based and rackmount computing infrastructure, today announced its membership

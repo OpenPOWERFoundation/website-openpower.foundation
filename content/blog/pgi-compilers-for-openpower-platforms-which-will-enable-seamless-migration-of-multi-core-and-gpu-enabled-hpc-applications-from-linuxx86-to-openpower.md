@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Presentation objective
+## Presentation objective
 
 PGI Fortran, C and C++ compilers & tools are used on Linux/x86 processor-based systems at over 5000 high-performance
 computing (HPC) sites around the world.  They are distinguished by HPC-focused optimizations including automatic SIMD
@@ -37,7 +37,7 @@ engineer at Cray Research Superservers and Floating Point Systems. He can be rea
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Miles_OPFS2015_031815.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Miles_OPFS2015_031815.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Miles_OPFS2015_031815.pdf)
 

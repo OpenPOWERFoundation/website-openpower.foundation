@@ -58,8 +58,8 @@ Throwdown:
   platform for PHP running on POWER8 which can significantly improve the performance of data analysis for a variety of
   applications.  One of its key features is Z-Ray, an analytics tool that evaluates application performance, giving
   insight into website data like event monitoring, database queries, execution and memory performance. Through the
-  OpenPOWER App Throwdown, we can see firsthand how POWER’s open architecture is able to drive meaningful innovation. 
-  No matter the winner, we are proud to work with all of these top-rate teams.
+  OpenPOWER App Throwdown, we can see firsthand how POWER’s open architecture is able to drive meaningful innovation. No
+  matter the winner, we are proud to work with all of these top-rate teams.
 
 So, now is the time to cast your vote with your social media voice.  Tweet #IBMEnterpriseApp and the Twitter handle of
 the ISV you feel most deserves to win.  The winner will be announced at the IBM Enterprise2014 ISV/MSP Mashup.  Then, be

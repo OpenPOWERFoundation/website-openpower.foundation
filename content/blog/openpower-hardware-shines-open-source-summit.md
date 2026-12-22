@@ -10,8 +10,8 @@ tags:
 By: Hugh Blemings, Executive Director, OpenPOWER Foundation
 
 \[caption id="attachment\_5637" align="alignleft"
-width="150"\][![](/images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg) "The
-OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to
+width="150"\][![Hugh Blemings, Executive Director, OpenPOWER Foundation](/images/Hugh-150x150.jpg)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Hugh.jpg)
+"The OpenPOWER ecosystem includes the fastest and most open production systems available today - from workstation to
 hyperscale." - Hugh Blemings, Executive Director, OpenPOWER Foundation\[/caption\]
 
 Last week I was fortunate enough to attend the [Linux Foundation's](https://www.linuxfoundation.org/)
@@ -33,7 +33,7 @@ machine up to 22 cores/socket for a monster 176 threads if you want, and it’ll
 (For the record, all this computing power did little to improve my gaming abilities when I tried
 [Xonotic](https://www.xonotic.org/)…)
 
-https://twitter.com/hughhalf/status/1035568611174305792
+<https://twitter.com/hughhalf/status/1035568611174305792>
 
 Performance aside, there was one consistent theme in the majority of conversations we had with conference attendees that
 really resonated with folks – the openness of OpenPOWER systems. The Talos II as configured was running entirely libré
@@ -53,7 +53,7 @@ black-box management engines running on the CPU either...
 If you'd like to hear more about what's happening across the OpenPOWER ecosystem, our
 [OpenPOWER Summit Europe](https://openpowerfoundation.org/summit-2018-10-eu/) takes place next month in Amsterdam. With
 a theme of “Open the Future,” it will feature a bunch of technical sessions, an exhibition of solutions from our members
-and some industry changing announcements too! 
+and some industry changing announcements too!
 
 P.S. Oh and the two days before our event, check out the
 [Open Compute Summit](https://www.opencompute.org/summit/regional-summit-2018) in the same conference centre

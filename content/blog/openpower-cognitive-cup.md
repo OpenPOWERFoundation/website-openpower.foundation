@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 _By Mike Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM_
 
 Cognitive Applications have transformed the face of computing and how humans interact with computers. Some examples are
@@ -42,8 +44,8 @@ The Cognitive Cup has three categories, varying in difficulty, to give newcomers
 cognitive applications or experienced developers the opportunity to showcase their advanced skills. The three categories
 are:
 
-- **ArtNet****:** Develop an application that recognizes artworks, styles, periods, artists, and artistic techniques. 
-  By defining a network and training it with existing artwork, create an application that speaks to the inner art
+- **ArtNet****:** Develop an application that recognizes artworks, styles, periods, artists, and artistic techniques. By
+  defining a network and training it with existing artwork, create an application that speaks to the inner art
   connoisseur in you! We invite you to use your own imagination on what a cognitive application can do when meeting the
   world of Art. To get started, check out the [WikiArt](http://www.wikiart.org/) database.
 - **TuneNet****:** Application development is a difficult undertaking, and TuneNet is an invitation to develop assistive
@@ -66,15 +68,15 @@ We’ll even reward bonus points to solutions that combine the Cognitive Cup and
 Spark parallelism with Cognitive Applications, these tracks use a common cloud image that includes both our deep
 learning frameworks and Spark.
 
-### To learn more about the SuperVessel environment, [watch our Google Hangout](http://bit.ly/296L5Rw) and hear from experts on how to access and sign up for a SuperVessel virtual machine.
+### To learn more about the SuperVessel environment, [watch our Google Hangout](http://bit.ly/296L5Rw) and hear from experts on how to access and sign up for a SuperVessel virtual machine
 
-### To sign up for the Developer Challenge, visit [http://openpower.devpost.com](http://openpower.devpost.com).
+### To sign up for the Developer Challenge, visit [http://openpower.devpost.com](http://openpower.devpost.com)
 
 ---
 
-[![](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr. Michael Gschwind is
-Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development of
-hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
+[![Dr. Michael Gschwind, IBM](/images/33601413.jpg)](https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg)_Dr.
+Michael Gschwind is Chief Engineer for Machine Learning and Deep Learning for IBM Systems where he leads the development
+of hardware/software integrated products for cognitive computing. During his career, Dr. Gschwind has been a technical
 leader for IBM's key transformational initiatives, leading the development of the OpenPOWER Hardware Architecture as
 well as the software interfaces of the OpenPOWER Software Ecosystem. In previous assignments, he was a chief architect
 for Blue Gene, POWER8, POWER7, and Cell BE. Dr. Gschwind is a Fellow of the IEEE, an IBM Master Inventor and a Member of

@@ -29,4 +29,4 @@ ideas from developers participating in the [OpenPOWER Developer Challenge](http:
 Negahban, is one of the judges and he is extremely eager to inspect the submissions as they arrive. He will also
 participate in the awards ceremony at SC16, helping to recognize the winning teams.
 
-## We have now reached the halfway point, so please remember to register if you haven’t already done so by going to [http://openpower.devpost.com](http://openpower.devpost.com).
+## We have now reached the halfway point, so please remember to register if you haven’t already done so by going to [http://openpower.devpost.com](http://openpower.devpost.com)

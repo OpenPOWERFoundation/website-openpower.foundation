@@ -5,7 +5,9 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+<!-- markdownlint-disable MD013 -->
+
+## Abstract
 
 It’s been nearly a year since the public launch of OpenPower and the community of technology leaders that make up our
 community have made significant progress towards our original goals. While growth of the membership is a critical
@@ -25,7 +27,7 @@ Electrical Engineering from Carleton University.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/MacKean-McCredie_OPFS2015_KEYNOTE15-03-16-gm5.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/MacKean-McCredie_OPFS2015_KEYNOTE15-03-16-gm5.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/MacKean-McCredie_OPFS2015_KEYNOTE15-03-16-gm5.pdf)
 

@@ -31,4 +31,4 @@ developers as intended by the ISA specification author.
 This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
 in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
 questions, etc. can be submitted to the public mailing list for this document at
-openpower-isa-thts@mailinglist.openpowerfoundation.org.
+<openpower-isa-thts@mailinglist.openpowerfoundation.org>.

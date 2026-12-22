@@ -13,4 +13,3 @@ This IBM® Redbooks® publication focuses on gathering the correct technical inf
 and laying out simple guidance for optimizing code performance on IBM POWER8® processor-based systems.
 There is straightforward performance optimization that can be performed with a minimum of effort and
 without extensive previous experience or in-depth knowledge.
-

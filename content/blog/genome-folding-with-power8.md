@@ -17,7 +17,8 @@ arranged in the nucleus of a cell in three dimensions, with extraordinary precis
 easily as a piece of paper.
 
 \[caption id="attachment\_2151" align="aligncenter"
-width="625"\][![An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an extraordinarly long contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.](images/Artist_Interpretation_4_Credit_MaryEllenScherl-1021x1024.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/11/Artist_Interpretation_4_Credit_MaryEllenScherl.jpg)
+width="625"\][![An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an
+extraordinarly long contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.](images/Artist_Interpretation_4_Credit_MaryEllenScherl-1021x1024.jpg)](https://openpowerfoundation.org/wp-content/uploads/2015/11/Artist_Interpretation_4_Credit_MaryEllenScherl.jpg)
 An artist’s interpretation of chromatin folded up inside the nucleus. The artist has rendered an extraordinarly long
 contour into a small area, in two dimensions, by hand. Credit: Mary Ellen Scherl.\[/caption\]
 
@@ -33,7 +34,7 @@ Lurking just beneath the surface, this announcement represents a major computati
 have been using IBM’s new POWER8 scale-out systems packed with NVIDIA Tesla K40 GPU accelerators to build a 3-D
 visualization of the human genome and model the reaction of the genome to this surgical procedure.
 
-https://www.youtube.com/watch?v=Tn5qgEqWgW8
+<https://www.youtube.com/watch?v=Tn5qgEqWgW8>
 
 The total length of the human genome is over 3 billion base pairs (a typical measure of the size of a human or mammalian
 genome) and the data required to analyze a single person’s genome can easily exceed a terabyte: enough to fill a stack

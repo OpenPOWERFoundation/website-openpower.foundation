@@ -10,8 +10,8 @@ tags:
 By Wistron Corporation
 
 \[caption id="attachment\_5650" align="aligncenter"
-width="526"\][![](/images/Mihawk.png)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Mihawk.png) Wistron
-Mihawk\[/caption\]
+width="526"\][![Wistron Mihawk 2U POWER9 server](/images/Mihawk.png)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Mihawk.png)
+Wistron Mihawk\[/caption\]
 
 This June, CS2C (China Standard Software Co., Ltd.) announced their new
 product—[NKAS V7U2](https://openpowerfoundation.org/?resource_lib=china-standard-software-co-ltd-neokylin-linux-advanced-server%EF%BC%8Cneokylin-virtualization-manager%EF%BC%8Cneokylin-ha-cluster-software%EF%BC%8Cneokylin-load-balance-software%EF%BC%8Cneokylin)
@@ -33,8 +33,8 @@ develop their product. Mihawk is also certified as OpenPOWER Ready and provides 
 We are very proud of our partner’s success, and we hope to help more customers like them in the future.
 
 \[caption id="attachment\_5649" align="aligncenter"
-width="982"\][![](/images/Table-1.png)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Table-1.png) Table 1.
-Wistron Mihawk specification\[/caption\]
+width="982"\][![Mihawk configurations: 12 3.5-inch bays, 24 2.5-inch bays, or 16 2.5-inch plus 8 U.2 NVMe bays](/images/Table-1.png)](https://openpowerfoundation.org/wp-content/uploads/2018/08/Table-1.png)
+Table 1. Wistron Mihawk specification\[/caption\]
 
 For more information, please contact: [mailto:EBG\_sales@wistron.com](mailto:EBG_sales@wistron.com).
 

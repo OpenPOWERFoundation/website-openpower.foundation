@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 As the Chair of the OpenPOWER Technical Steering Committee Mr. Brown will be discussing the technical agenda of the
 OpenPOWER Foundation and the structure of foundation workgroups.  He will describe the scope and objectives of key
@@ -42,7 +42,7 @@ Master Inventor.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/JDBrown_OPFS2015_030615.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/JDBrown_OPFS2015_030615.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/JDBrown_OPFS2015_030615.pdf)
 

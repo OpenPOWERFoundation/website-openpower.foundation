@@ -39,4 +39,4 @@ other product/company/brand names mentioned in the above is the registered trade
 United States and other countries.
 
 \*\*Campaign webpage: [http://www.tyan.com/campaign/openpower/](http://www.tyan.com/campaign/openpower/) - See more at:
-http://www.tyan.com/newsroom\_pressroom\_detail.aspx?id=1648#sthash.qtKrcBw2.dpuf
+<http://www.tyan.com/newsroom_pressroom_detail.aspx?id=1648#sthash.qtKrcBw2.dpuf>

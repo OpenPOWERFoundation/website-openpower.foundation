@@ -31,7 +31,7 @@ I recently caught up with [Michael Gielda](https://www.linkedin.com/in/mgielda/?
 development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
 in general.
 
-![](images/Renode-OpenPOWER-1024x675.png)
+![Renode simulating an OpenPOWER system](images/Renode-OpenPOWER-1024x675.png)
 
 **Can you tell us more about [Antmicro](https://antmicro.com/) and what your company does?**
 

@@ -66,6 +66,10 @@ processor. Our observations indicate that the gzip card yields approximately 80%
 standard methods. This was within an acceptable range for our users since the speed of both compression and
 decompression is so much greater than those achieved by the standard methods.
 
-<table><tbody><tr><td>15 GB .fastq sequence file</td><td><strong>Compressed</strong></td><td><strong>Runtime</strong></td><td><strong>Compression ratio</strong></td><td><strong>Compression</strong><strong>?</strong><strong> rate (GB/s)</strong></td></tr><tr><td>CPU gzip</td><td>3.1 GB</td><td>28m 53s</td><td>5.16</td><td>0.006</td></tr><tr><td>CPU gzip -9</td><td>2.9 GB</td><td>133M 36s</td><td>5.17</td><td>0.001</td></tr><tr><td>Power/CAPI Genwqe_gzip</td><td>4.2 GB</td><td>71 seconds</td><td>3.57</td><td>0.152</td></tr></tbody></table>
+| 15 GB .fastq sequence file | **Compressed** | **Runtime** | **Compression ratio** | **Compression? rate (GB/s)** |
+| -------------------------- | -------------- | ----------- | --------------------- | ---------------------------- |
+| CPU gzip                   | 3.1 GB         | 28m 53s     | 5.16                  | 0.006                        |
+| CPU gzip -9                | 2.9 GB         | 133M 36s    | 5.17                  | 0.001                        |
+| Power/CAPI Genwqe_gzip     | 4.2 GB         | 71 seconds  | 3.57                  | 0.152                        |
 
 **Table-1:** Compression ratio comparison between CPU and FPGA of a 15GB fastq DNA sequence file.

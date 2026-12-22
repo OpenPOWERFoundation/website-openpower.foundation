@@ -9,7 +9,8 @@ date: 2021-01-07
 draft: false
 ---
 
-The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big data, and analytics.
+The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big
+data, and analytics.
 They consist of superscalar multiprocessors that are massively multithreaded.
 POWER8 systems incorporate the high-speed differential POWER8 memory buffer, which supports several DDR technologies.
 POWER8 systems use the Coherent Accelerator Processor Interface (CAPI) to attach specialized processors,

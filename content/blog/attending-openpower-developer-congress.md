@@ -14,6 +14,8 @@ tags:
   - "nimbix"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 Prominent OpenPOWER Foundation members have provided the reasons they’re taking time out of their busy days to support
 the [OpenPOWER Developer Congress](https://openpowerfoundation.org/openpower-developer-congress/) and send their experts
 and team members.

@@ -26,4 +26,4 @@ and multi-processor system implementations.
 This document is a Standard Track, Work Group Specification work product owned by the System Software Workgroup and
 handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. It
 was created using the Master Template Guide version 1.0.0. Comments, questions, etc. can be submitted to the public
-mailing list for this document at syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org.
+mailing list for this document at <syssw-linux_architecture_ref@mailinglist.openpowerfoundation.org>.

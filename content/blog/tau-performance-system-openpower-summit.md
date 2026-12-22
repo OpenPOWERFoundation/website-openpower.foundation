@@ -16,7 +16,7 @@ we developed, and it has been successfully applied to evaluate the performance o
 I recently had the chance to share early results in my session “TAU for Accelerating AI Applications” at the
 [OpenPOWER Summit Europe 2018](https://openpowerfoundation.org/summit-2018-10-eu/).
 
-<iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/2k282L9ATrumrV" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe slideshare="2k282L9ATrumrV" >}}
 
 **[TAU for Accelerating AI Applications at OpenPOWER Summit Europe](//www.slideshare.net/OpenPOWERorg/tau-for-accelerating-ai-applications-at-openpower-summit-europe "TAU for Accelerating AI Applications at OpenPOWER Summit Europe ")**
 from **[OpenPOWERorg](https://www.slideshare.net/OpenPOWERorg)**

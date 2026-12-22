@@ -8,7 +8,7 @@ tags:
 ---
 
 \[caption id="attachment\_5954" align="alignleft"
-width="188"\][![](images/Greg_S_headshot.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Greg_S_headshot.jpg)
+width="188"\][![Greg Scantlen, CEO, CreativeC](images/Greg_S_headshot.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/Greg_S_headshot.jpg)
 Greg Scantlen, CEO, CreativeC\[/caption\]
 
 [The Vienna Ab initio Simulation Package](https://www.vasp.at/index.php/about-vasp/59-about-vasp) – also known as VASP –
@@ -43,7 +43,7 @@ alloy.
 Improved hip and knee implants are only one advancement that could be made from running VASP on an OpenPOWER system –
 and there are certainly others!
 
-**[![](images/CreativeC-LOGO-300dpi-RGB-page-001-300x262.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/CreativeC-LOGO-300dpi-RGB-page-001.jpg)About
+**[![CreativeC logo](images/CreativeC-LOGO-300dpi-RGB-page-001-300x262.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/CreativeC-LOGO-300dpi-RGB-page-001.jpg)About
 CreativeC**
 
 CreativeC’s mission is to facilitate Science and Engineering by computing faster. CreativeC’s discipline is work

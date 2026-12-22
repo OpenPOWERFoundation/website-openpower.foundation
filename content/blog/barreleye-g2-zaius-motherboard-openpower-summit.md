@@ -63,8 +63,8 @@ width="625"\][![SlimSAS – to – SXM2 Interposer for support Volta GPU and FPG
 SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card\[/caption\]
 
 Conference attendees also saw first-in-industry technology demos from Rackspace, including a demo of the world’s first
-production-ready PCIe Gen4 NVM Express System. You can read about that
-[here](https://openpowerfoundation.org/blogs/openpower-pcie/).
+production-ready PCIe Gen4 NVM Express System. You can read about
+[that PCIe Gen4 NVM Express demo](https://openpowerfoundation.org/blogs/openpower-pcie/).
 
 Rackspace expects to do limited access customer betas later this year, based on Barreleye G2 Accelerator servers.
 

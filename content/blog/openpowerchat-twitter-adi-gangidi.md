@@ -7,6 +7,8 @@ tags:
   - "featured"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 Hi OpenPOWER Foundation members,
 
 We’re excited to announce our next Twitter chat on Thursday, July 12 at 4:00 p.m. ET.

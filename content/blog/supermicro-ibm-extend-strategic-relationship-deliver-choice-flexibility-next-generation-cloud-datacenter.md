@@ -33,7 +33,7 @@ expertise in server design, development and manufacturing will foster collaborat
 widespread industry innovation."
 
 **About OpenPOWER** To learn more about OpenPOWER and to view the complete list of current members, go to
-http://www.openpowerfoundation.org. Use #OpenPOWER to join the conversation.
+<http://www.openpowerfoundation.org>. Use #OpenPOWER to join the conversation.
 
 **About Super Micro Computer Inc. (NASDAQ: SMCI)** Supermicro (NASDAQ: SMCI), the leading innovator in high-performance,
 high-efficiency server technology, is a premier provider of advanced server Building Block Solutions® for Data Center,

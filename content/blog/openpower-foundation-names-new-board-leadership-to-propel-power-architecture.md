@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-### John Zannos of Canonical elected Chair; Calista Redmond of IBM elected President
+## John Zannos of Canonical elected Chair; Calista Redmond of IBM elected President
 
 **PISCATAWAY, NJ, Jan. 5, 2016** – The OpenPOWER Foundation today announced the election of John Zannos, Canonical,
 Chair, and Calista Redmond, IBM, President of the OpenPOWER Foundation Board of Directors, effective January 1, 2016.
@@ -66,7 +66,7 @@ unprecedented choice and value to the industry, and I look forward to helping dr
 **Momentum Continues with 2016 OpenPOWER Summit** The OpenPOWER Foundation will host its 2016 OpenPOWER Summit:
 Revolutionizing the Datacenter at the San Jose Convention Center April 5-7. Open to the public, the event will feature
 keynote presentations from technology industry leaders, member presentations and an exhibitor pavilion. To register,
-exhibit, present or learn more, visit https://openpowerfoundation.org/openpower-summit-2016/.
+exhibit, present or learn more, visit <https://openpowerfoundation.org/openpower-summit-2016/>.
 
 **About OpenPOWER Foundation** The OpenPOWER Foundation is a global, open development membership organization formed to
 facilitate and inspire collaborative innovation on the POWER architecture. OpenPOWER members share expertise, investment
@@ -79,4 +79,4 @@ I/O, and platform optimization for software appliances, or advanced hardware tec
 
 For further details visit [www.openpowerfoundation.org](https://openpowerfoundation.org/).
 
-\# # # Media Contact Abby Schoffman, Text100 212.871.3928 abby.schoffman@text100.com
+\# # # Media Contact Abby Schoffman, Text100 212.871.3928 <abby.schoffman@text100.com>

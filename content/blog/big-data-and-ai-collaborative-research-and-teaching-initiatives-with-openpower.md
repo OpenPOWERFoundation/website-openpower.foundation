@@ -15,7 +15,7 @@ tags:
 
 [Arghya Kusum Das](https://www.linkedin.com/in/arghya-kusum-das-567a4761/), Ph.D., Asst. Professor, UW-Platteville
 
-![](images/Blog-Post_2.19.20.png)
+![Title graphic: Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER](images/Blog-Post_2.19.20.png)
 
 In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
 work closely with hardware system designers to improve the quality of the institute’s research and teaching.
@@ -65,6 +65,6 @@ The first of these planned events is the OpenPOWER Big Data and AI workshop taki
 will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
 industry research, and other initiatives.
 
-You can register for the workshop [**here**](https://www.uwplatt.edu/big-data-ai).
+You can [**register for the workshop**](https://www.uwplatt.edu/big-data-ai).
 
 Can’t wait to see you there!

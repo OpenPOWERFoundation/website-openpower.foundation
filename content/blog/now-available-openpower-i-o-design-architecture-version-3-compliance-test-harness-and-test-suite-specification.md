@@ -20,7 +20,7 @@ which describes the chip architecture for key aspects of PCI Express® (PCIe)-ba
 systems. This specification defines the PHB hardware and firmware requirements for the functions shown in the following
 diagram.
 
-![](images/OpenPOWER-IO-Design-Architecture-v3-Specification.png)
+![IODA3 PHB functions: MMIO and DMA/MSI endpoint number determination, endpoint state and EEH, error injection, DMA modes and TCE tables, MSI, PCI configuration space and the PEST](images/OpenPOWER-IO-Design-Architecture-v3-Specification.png)
 
 The purpose of the OpenPOWER IODA3 Compliance TH/TS Specification is to provide the test suite requirements to be able
 to demonstrate OpenPOWER IODA3 compliance for POWER9™ systems. It describes the required and optional tests needed in

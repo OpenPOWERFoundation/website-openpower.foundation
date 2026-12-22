@@ -47,7 +47,8 @@ aiming to focus our research and development even more on the open-sourced Power
 Right now, our team consists of six people, all dedicated to advancing research on OpenPOWER.
 
 \[caption id="attachment\_3938" align="aligncenter"
-width="625"\]![From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio Lorenzetti](images/unicamp-team-1024x768.jpg)
+width="625"\]![From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio
+Lorenzetti](images/unicamp-team-1024x768.jpg)
 From left to right: Rafael Sene, Klaus Kiwi, Julianna Rodrigues, Rodolfo Azevedo, Breno Leitão, MaurÃ­cio
 Lorenzetti\[/caption\]
 
@@ -116,7 +117,7 @@ teams to migrate packages to Power by having dedicated compiler machines. Among 
 - Performance benchmark and comparison study of processor architectures: This project aims to build a reliable benchmark
   study between most known hardware architectures, complementing research that we developed in the past.
 
-## If you're curious about our projects, you can visit our webpage [openpower.ic.unicamp.br](http://openpower.ic.unicamp.br/) or get in touch with one of our staff members, and if you're interested in more great projects being developed with OpenPOWER, join the [OpenPOWER Developer Challenge](http://bit.ly/1RUu76u).
+## If you're curious about our projects, you can visit our webpage [openpower.ic.unicamp.br](http://openpower.ic.unicamp.br/) or get in touch with one of our staff members, and if you're interested in more great projects being developed with OpenPOWER, join the [OpenPOWER Developer Challenge](http://bit.ly/1RUu76u)
 
 ---
 

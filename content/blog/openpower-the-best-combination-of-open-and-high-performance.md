@@ -19,6 +19,8 @@ tags:
   - "raptor-computing"
 ---
 
+<!-- markdownlint-disable MD013 -->
+
 By [Hugh Blemings](https://www.linkedin.com/in/hugh-blemings/), Executive Director, OpenPOWER Foundation
 
 At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the

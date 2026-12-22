@@ -38,4 +38,4 @@ This specification defines the PHB hardware and firmware requirements for these 
 This document is proposed as a Standard Track, Work Group Specification work product owned by the Compliance Workgroup
 and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
 Comments, questions, etc. can be submitted to the public mailing list for this document at
-openpower-ioda-thts@mailinglist.openpowerfoundation.org.
+<openpower-ioda-thts@mailinglist.openpowerfoundation.org>.
