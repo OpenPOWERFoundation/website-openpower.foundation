@@ -9,7 +9,7 @@ architecture on which to go from an idea to a silicon chip.&lt;/p&gt;
 &lt;p&gt;I recently caught up with &lt;a href="https://www.linkedin.com/in/mgielda/?originalSubdomain=pl"&gt;Michael Gielda&lt;/a&gt;, VP of business
 development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
 in general.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt="Renode simulating an OpenPOWER system"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Can you tell us more about &lt;a href="https://antmicro.com/"&gt;Antmicro&lt;/a&gt; and what your company does?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Of course! Antmicro is a software-driven tech company developing modern computing solutions for our customers based on
 open source platforms and paradigms. We provide engineering services and strategic guidance across a broad range of open

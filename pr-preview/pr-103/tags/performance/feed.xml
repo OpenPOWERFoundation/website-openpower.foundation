@@ -57,7 +57,7 @@ analytics.&lt;/li&gt;
 &lt;p&gt;The intelligent and close integration enabled by CAPI with IBM POWER CPUs removes much of the latency associated with
 the I/O bus on other platforms (PCI-E). It also makes the accelerator a peer to the POWER CPU cores, allowing it to
 access the accelerator natively.  Consequently, a very small investment can help your system perform better than ever.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48"&gt;https://www.youtube.com/watch?v=h1SE48&lt;/a&gt;_aHRo&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48_aHRo"&gt;https://www.youtube.com/watch?v=h1SE48_aHRo&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="supported-by-the-openpower-foundation-community"&gt;&lt;strong&gt;Supported by the OpenPOWER Foundation Community&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We often see breakthroughs when businesses open their products to developers, inviting them to innovate. To this end IBM
 helped create the OpenPOWER Foundation, now with 150 members, dedicated to innovating around the POWER CPU architecture.&lt;/p&gt;

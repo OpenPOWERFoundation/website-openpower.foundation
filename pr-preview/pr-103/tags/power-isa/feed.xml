@@ -159,7 +159,7 @@ architecture on which to go from an idea to a silicon chip.&lt;/p&gt;
 &lt;p&gt;I recently caught up with &lt;a href="https://www.linkedin.com/in/mgielda/?originalSubdomain=pl"&gt;Michael Gielda&lt;/a&gt;, VP of business
 development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
 in general.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt="Renode simulating an OpenPOWER system"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Can you tell us more about &lt;a href="https://antmicro.com/"&gt;Antmicro&lt;/a&gt; and what your company does?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Of course! Antmicro is a software-driven tech company developing modern computing solutions for our customers based on
 open source platforms and paradigms. We provide engineering services and strategic guidance across a broad range of open
@@ -409,18 +409,14 @@ rights, covenants, and licenses granted by OPF to Recipient under this Agreement
 litigation or proceeding is initiated.&lt;/p&gt;
 &lt;p&gt;1.7 Without limiting any other rights or remedies of OPF, if Recipient materially breaches the terms of this Agreement,
 OPF may terminate this Agreement at its discretion.&lt;/p&gt;
-&lt;ol start="2"&gt;
-&lt;li&gt;&lt;strong&gt;Modifications to the Power ISA&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;2. &lt;strong&gt;Modifications to the Power ISA&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;2.1 Recipient shall have the right to submit Contributions to the Power ISA through a prospectively authorized process
 by OPF, but shall not implement such Contributions until fully approved through the prospectively authorized OPF
 process.&lt;/p&gt;
 &lt;p&gt;2.2 Recipient may create Custom Extensions as described and permitted in the Power ISA. Recipient is encouraged, but not
 required, to bring their Custom Extensions through the authorized OPF process for contributions. For clarity, Custom
 Extensions cannot be guaranteed to be compatible with another third party’s Custom Extensions.&lt;/p&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;&lt;strong&gt;Ownership&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;3. &lt;strong&gt;Ownership&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;3.1 Nothing in this Agreement shall be deemed to transfer to Recipient any ownership interest in any intellectual
 property of OPF or of any contributor to the Power ISA, including but not limited to any copyrights, trade secrets,
 know-how, trademarks associated with the Power ISA or any patents, registrations or applications for protection of such
@@ -430,9 +426,7 @@ Chips, subject to the ownership rights of OPF and any contributors to the Power 
 deemed to transfer to OPF any ownership interest in any intellectual property of Recipient, including but not limited to
 any copyrights, trade secrets, know-how, trademarks, patents, registrations or applications for protection of such
 intellectual property.&lt;/p&gt;
-&lt;ol start="4"&gt;
-&lt;li&gt;&lt;strong&gt;Limitation of Liability&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;4. &lt;strong&gt;Limitation of Liability&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;4.1 THE POWER ISA AND ANY OTHER INFORMATION CONTAINED IN OR PROVIDED UNDER THIS DOCUMENT ARE PROVIDED ON AN “AS IS”
 BASIS. OPF makes no representations or warranties, either express or implied, including but not limited to, warranties
 of merchantability, fitness for a particular purpose, or non-infringement, or that any practice or implementation of the
@@ -440,9 +434,7 @@ Power ISA or other OPF documentation will not infringe any third party patents, 
 rights. In no event will OPF or any other person or entity submitting any Contribution to OPF be liable for damages
 arising directly or indirectly from any use of the Power ISA or any other information contained in or provided under
 this document.&lt;/p&gt;
-&lt;ol start="5"&gt;
-&lt;li&gt;&lt;strong&gt;Compliance with Law&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;5. &lt;strong&gt;Compliance with Law&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;5.1 Recipient shall be responsible for compliance with all applicable laws, regulations and ordinances, and will obtain
 all necessary permits and authorizations applicable to the future conduct of its business involving the Power ISA.
 Recipient agrees to comply with all applicable international trade laws and regulations such as export controls,
@@ -452,14 +444,10 @@ compliance with, all applicable export controls and embargo/sanctions laws, regu
 including but not limited to, the U.S. International Traffic in Arms Regulations (“ITAR”), the U.S. Export
 Administration Regulations (“EAR”), and the regulations of the Office of Foreign Assets Control (“OFAC”), U.S.
 Department of Treasury.&lt;/p&gt;
-&lt;ol start="6"&gt;
-&lt;li&gt;&lt;strong&gt;Choice of Law&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;6. &lt;strong&gt;Choice of Law&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;6.1 This Agreement is governed by the laws of the State of New York, without regard to the conflict of law provisions
 thereof.&lt;/p&gt;
-&lt;ol start="7"&gt;
-&lt;li&gt;&lt;strong&gt;Publicity&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;7. &lt;strong&gt;Publicity&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;7.1 Nothing contained in these terms shall be construed as conferring any right to use in advertising, publicity or
 other promotional activities any name, trade name, trademark or other designation of any Party hereto (including any
 contraction, abbreviation or simulation of any of the foregoing).&lt;/p&gt;</description></item><item><title>IBM Announces New Open Source Contributions at OpenPOWER Summit Europe 2019</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</link><pubDate>Wed, 22 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</guid><description>&lt;p&gt;By: Mendy Furmanek, Director, OpenPOWER Processor Enablement, IBM and President, OpenPOWER Foundation&lt;/p&gt;
@@ -513,7 +501,8 @@ only way for the industry to succeed is through open collaboration - a rising ti
 We’re proud to be part of the movement that is enabling the ecosystem to innovate more quickly with our IP and making
 great strides in computing. Thank you for being a part of the movement with us!&lt;/p&gt;
 &lt;p&gt;Please view my full session from OpenPOWER Summit Europe 2019 below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the
 Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of
 mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems,
@@ -599,7 +588,6 @@ making it available to the growing open technical commons, we’ll enable innova
 space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop
 on POWER through its mature ISA and software ecosystem will be nearly limitless.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=v95CNTCCim0"&gt;https://www.youtube.com/watch?v=v95CNTCCim0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;h2 id="the-impact-of-an-open-power-isa-and-open-source-designs"&gt;&lt;strong&gt;The Impact of an Open POWER ISA and Open Source Designs&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily
 the case. In fact, we believe the open source community can leverage the contributions made by IBM rather quickly.&lt;/p&gt;
@@ -619,80 +607,73 @@ Foundation partners including IBM and Google share their perspectives on the new
 &lt;h2 id="excitement-from-the-openpower-ecosystem"&gt;&lt;strong&gt;Excitement From the OpenPOWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve already heard incredibly positive feedback on today&amp;rsquo;s announcements from a number of our partners:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
+&lt;li&gt;
+&lt;p&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
 with our community. The opening of the POWER ISA and alignment of the OpenPOWER Foundation with the Linux Foundation
 is a reflection of our mature, sustainable and growing ecosystem. These changes will result in more consortia-driven
 initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman
-of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
+of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
 market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage,
 datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as
 well as value in the openness of OpenPOWER technology and software stack. Inspur Power Systems is very excited about
 the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We
 congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps.&amp;rdquo; - John Hu, General
-Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
+Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
 POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but
 for any application that is intended to last. With this single, vital step, Raptor Computing Systems can now offer
 truly high performance systems with absolutely no compromises on user freedom. Make no mistake, this is a milestone
 for the industry &amp;ndash; computing as it should have been, and can be again, thanks to IBM&amp;rsquo;s willingness to embrace open
 systems and Raptor Computing Systems&amp;rsquo; commitment to owner control.” - Timothy Pearson, CTO,
-&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
 improve the quality and efficiency of the software developed on this platform. The tools developed at the University
 of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the
 performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software
 ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory,
-&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
+&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
 one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of
 Open—solutions built on our POWER9  &amp;ldquo;MiHawk&amp;rdquo; server has a great combination of high performance and ability to run an
 entirely open software stack, from firmware to applications. By leveraging POWER9s impressive memory capability, PCIe
 Gen4, and OpenCAPI technologies this server excels in AI, cloud, and BigData. We&amp;rsquo;re excited to see IBM and the
 OpenPOWER Foundation take the ecosystem to the next level of openness with the announcements today and are already
 considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise
-Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
+Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
 &lt;a href="https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/"&gt;hybrid memory systems&lt;/a&gt;. As advocates
 for open hardware standards we&amp;rsquo;re pleased to see the POWER ISA opened up, a positive step for the overall ecosystem
-and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
+and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
 first commercially supported distributions on the architecture. As a long-time participant in open technical
 communities, software and more recently hardware, it&amp;rsquo;s great to see IBM and the OpenPOWER Foundation continuing their
 drive toward a truly open hardware and software stack that&amp;rsquo;s enterprise-ready. We look forward to the next generation
 of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards
-and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
+and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
 architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product
 development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing
 architectures. In particular Molex &amp;amp; BittWare are looking forward to potentially leveraging the new OMI, Open Memory
 Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO,
-&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
+&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
 excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data
 to move through the system more efficiently in the areas of accelerators, networking and storage, as well as general
 compute off-load. We at SmartDV believe that having an ecosystem where industry leaders can drive innovation through
@@ -701,18 +682,17 @@ available OpenCAPI Bus Functional Model that supports OpenCAPI 3.0 as well as 3.
 includes an extensive test suite that performs random or directed protocol tests to create a range of scenarios to
 effectively verify the design under test. SmartDV is also offering a synthesizable OpenCAPI transactor for emulation
 and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice
-President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
+President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
 and software products that are reliable, safe and secure. To meet the challenges of today&amp;rsquo;s complex systems, the
 industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the
 opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the
 latest methodologies, we are ready to support the emerging open hardware development landscape.&amp;rdquo; - Dr. Mike Bartley,
-Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/li&gt;
+Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant
 juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or
 consider joining us at our upcoming

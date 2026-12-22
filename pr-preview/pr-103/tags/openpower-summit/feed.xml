@@ -5,9 +5,9 @@ our IBM Cognitive Systems Simulation team is now proud to present the
 &lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux
 applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the
-first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt="Close-up of the IBM POWER10 processor"&gt; &lt;em&gt;A close-up of the first
+commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
 &lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute.
 This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
 &lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10
@@ -40,7 +40,6 @@ behavior of the POWER10 hardware.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our
 Cognitive Systems Simulation team through the
 &lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt;
@@ -70,7 +69,7 @@ excited to announce the opening of the out-of-order A2O core design. A2O provide
 is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
 Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt="A2O POWER processor core design"&gt;&lt;/p&gt;
 &lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
 &lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
@@ -106,13 +105,12 @@ together with depth, at the lowest possible cost when compared directly with nat
 &lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
 116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
 OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt="The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency"&gt;&lt;/p&gt;
 &lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
 contributions, as well as other developments in the OpenPOWER ecosystem,
 &lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America 2019: FPGAs in the Datacenter</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-2019-fpgas-in-the-datacenter/</link><pubDate>Fri, 04 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-2019-fpgas-in-the-datacenter/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Nimbix.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Nimbix.png" alt="OpenPOWER Summit NA 2019 title slide: FPGAs in the Datacentre, Steve Hebert, Nimbix"&gt;&lt;/p&gt;
 &lt;p&gt;FPGAs have been in the data center for a long time - so when we talk about them today, what we’re really discussing is
 the new way that FPGAs are being applied in computing.&lt;/p&gt;
 &lt;p&gt;At OpenPOWER Summit North America in August, Nimbix CEO Steve Hebert dove deeper into the history of FPGAs, starting in
@@ -121,12 +119,21 @@ workloads - at hyperscale - allows us to process information even faster with th
 FPGAs provide. This is key as the computing ecosystem leans even heavier into cloud and workloads such as machine
 learning and big data processing.&lt;/p&gt;
 &lt;p&gt;Watch the entire session below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/_7vq1sY_K_s" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/_7vq1sY_K_s" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Interested in hearing more from Steve? Check out our interview with him on the impact of the open sourcing of the POWER
 ISA on the community and Nimbix specifically.&lt;/p&gt;
-&lt;blockquote class="twitter-tweet"&gt;&lt;p dir="ltr" lang="en"&gt;Hear &lt;a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw"&gt;@Nimbix&lt;/a&gt; CEO &lt;a href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw"&gt;@stevemhebert&lt;/a&gt;'s thoughts on &lt;a href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw"&gt;@IBMPowerSystems&lt;/a&gt;' latest contributions to the &lt;a href="https://twitter.com/hashtag/opensource?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#opensource&lt;/a&gt; community and how they're set to transform the industry. &lt;a href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#OpenPOWERSummit&lt;/a&gt;&lt;/p&gt;— OpenPOWER Foundation (@OpenPOWERorg) &lt;a href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw"&gt;August 27, 2019&lt;/a&gt;&lt;/blockquote&gt;
+&lt;blockquote class="twitter-tweet"&gt;
+&lt;p dir="ltr" lang="en"&gt;Hear &lt;a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw"&gt;@Nimbix&lt;/a&gt; CEO &lt;a
+href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw"&gt;@stevemhebert&lt;/a&gt;'s thoughts on &lt;a
+href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw"&gt;@IBMPowerSystems&lt;/a&gt;' latest contributions to the &lt;a
+href="https://twitter.com/hashtag/opensource?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#opensource&lt;/a&gt; community and how
+they're set to transform the industry. &lt;a
+href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#OpenPOWERSummit&lt;/a&gt;&lt;/p&gt;—
+OpenPOWER Foundation (@OpenPOWERorg) &lt;a
+href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw"&gt;August 27, 2019&lt;/a&gt;
+&lt;/blockquote&gt;
 &lt;script async src="https://platform.twitter.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Counting the Stars - Neural Networks for Star Classification</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-2019-counting-the-stars-neural-networks-for-star-classification/</link><pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-2019-counting-the-stars-neural-networks-for-star-classification/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Counting-the-Stars.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Counting-the-Stars.png" alt="OpenPOWER Summit NA 2019 title slide: Counting the Stars, Jez Wain, Atos"&gt;&lt;/p&gt;
 &lt;p&gt;The European Space Agency launched the &lt;a href="https://sci.esa.int/web/gaia"&gt;Gaia Satellite&lt;/a&gt; in 2013. The satellite contains a
 900 million-pixel camera and it takes a photograph of about 2 million stars every hour. As &lt;a href="https://atos.net/en/"&gt;Atos’&lt;/a&gt;
 Jez Wain says, “it’s not your grand-dad’s digital camera.”&lt;/p&gt;
@@ -139,7 +146,7 @@ University of Geneva to investigate the use of machine learning to help with thi
 described the Gaia project before presenting the approach taken to construct and optimize a neural network capable of
 classifying the different star types.&lt;/p&gt;
 &lt;p&gt;Watch the full session below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/4xfnTc5uLUk" width="840" height="472" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_start"&gt;﻿&lt;/span&gt;&lt;/iframe&gt;</description></item><item><title>The Next Step in the OpenPOWER Foundation Journey</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/the-next-step-in-the-openpower-foundation-journey/</link><pubDate>Tue, 20 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/the-next-step-in-the-openpower-foundation-journey/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/hugh-blemings/?originalSubdomain=au"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER
+&lt;iframe src="https://www.youtube.com/embed/4xfnTc5uLUk" title="YouTube video" width="840" height="472" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>The Next Step in the OpenPOWER Foundation Journey</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/the-next-step-in-the-openpower-foundation-journey/</link><pubDate>Tue, 20 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/the-next-step-in-the-openpower-foundation-journey/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/hugh-blemings/?originalSubdomain=au"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER
 Foundation&lt;/p&gt;
 &lt;p&gt;Today marks one of the most important days in the life of the OpenPOWER Foundation. With IBM announcing new
 contributions to the open source community including the POWER Instruction Set Architecture (ISA) and key hardware
@@ -159,7 +166,6 @@ making it available to the growing open technical commons, we’ll enable innova
 space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop
 on POWER through its mature ISA and software ecosystem will be nearly limitless.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=v95CNTCCim0"&gt;https://www.youtube.com/watch?v=v95CNTCCim0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;h2 id="the-impact-of-an-open-power-isa-and-open-source-designs"&gt;&lt;strong&gt;The Impact of an Open POWER ISA and Open Source Designs&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily
 the case. In fact, we believe the open source community can leverage the contributions made by IBM rather quickly.&lt;/p&gt;
@@ -179,80 +185,73 @@ Foundation partners including IBM and Google share their perspectives on the new
 &lt;h2 id="excitement-from-the-openpower-ecosystem"&gt;&lt;strong&gt;Excitement From the OpenPOWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve already heard incredibly positive feedback on today&amp;rsquo;s announcements from a number of our partners:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
+&lt;li&gt;
+&lt;p&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
 with our community. The opening of the POWER ISA and alignment of the OpenPOWER Foundation with the Linux Foundation
 is a reflection of our mature, sustainable and growing ecosystem. These changes will result in more consortia-driven
 initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman
-of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
+of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
 market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage,
 datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as
 well as value in the openness of OpenPOWER technology and software stack. Inspur Power Systems is very excited about
 the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We
 congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps.&amp;rdquo; - John Hu, General
-Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
+Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
 POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but
 for any application that is intended to last. With this single, vital step, Raptor Computing Systems can now offer
 truly high performance systems with absolutely no compromises on user freedom. Make no mistake, this is a milestone
 for the industry &amp;ndash; computing as it should have been, and can be again, thanks to IBM&amp;rsquo;s willingness to embrace open
 systems and Raptor Computing Systems&amp;rsquo; commitment to owner control.” - Timothy Pearson, CTO,
-&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
 improve the quality and efficiency of the software developed on this platform. The tools developed at the University
 of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the
 performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software
 ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory,
-&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
+&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
 one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of
 Open—solutions built on our POWER9  &amp;ldquo;MiHawk&amp;rdquo; server has a great combination of high performance and ability to run an
 entirely open software stack, from firmware to applications. By leveraging POWER9s impressive memory capability, PCIe
 Gen4, and OpenCAPI technologies this server excels in AI, cloud, and BigData. We&amp;rsquo;re excited to see IBM and the
 OpenPOWER Foundation take the ecosystem to the next level of openness with the announcements today and are already
 considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise
-Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
+Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
 &lt;a href="https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/"&gt;hybrid memory systems&lt;/a&gt;. As advocates
 for open hardware standards we&amp;rsquo;re pleased to see the POWER ISA opened up, a positive step for the overall ecosystem
-and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
+and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
 first commercially supported distributions on the architecture. As a long-time participant in open technical
 communities, software and more recently hardware, it&amp;rsquo;s great to see IBM and the OpenPOWER Foundation continuing their
 drive toward a truly open hardware and software stack that&amp;rsquo;s enterprise-ready. We look forward to the next generation
 of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards
-and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
+and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
 architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product
 development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing
 architectures. In particular Molex &amp;amp; BittWare are looking forward to potentially leveraging the new OMI, Open Memory
 Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO,
-&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
+&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
 excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data
 to move through the system more efficiently in the areas of accelerators, networking and storage, as well as general
 compute off-load. We at SmartDV believe that having an ecosystem where industry leaders can drive innovation through
@@ -261,22 +260,22 @@ available OpenCAPI Bus Functional Model that supports OpenCAPI 3.0 as well as 3.
 includes an extensive test suite that performs random or directed protocol tests to create a range of scenarios to
 effectively verify the design under test. SmartDV is also offering a synthesizable OpenCAPI transactor for emulation
 and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice
-President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
+President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
 and software products that are reliable, safe and secure. To meet the challenges of today&amp;rsquo;s complex systems, the
 industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the
 opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the
 latest methodologies, we are ready to support the emerging open hardware development landscape.&amp;rdquo; - Dr. Mike Bartley,
-Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/li&gt;
+Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant
 juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or
 consider joining us at our upcoming
-&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt;!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America: Meet Speaker J Lynn</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-meet-speaker-j-lynn/</link><pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-meet-speaker-j-lynn/</guid><description>&lt;p&gt;This year’s
+&lt;a href="https://events.linuxfoundation.org/events/openpower-summit-eu-2019/"&gt;OpenPOWER Summit Europe&lt;/a&gt;!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America: Meet Speaker J Lynn</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-meet-speaker-j-lynn/</link><pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-north-america-meet-speaker-j-lynn/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;This year’s
 &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt; will be
 jam-packed with ground breaking announcements and technical presentations given by innovators from around the globe. We
 asked Scalable Systems Engineer and session speaker &lt;a href="https://twitter.com/justinrwlynn"&gt;J Lynn&lt;/a&gt; about their thoughts on
@@ -361,11 +360,12 @@ solving two bottlenecks:&lt;/p&gt;
 width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/SlimSAS.jpg"&gt;&lt;img src="images/SlimSAS-1024x445.jpg" alt="SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card"&gt;&lt;/a&gt;
 SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card[/caption]&lt;/p&gt;
 &lt;p&gt;Conference attendees also saw first-in-industry technology demos from Rackspace, including a demo of the world’s first
-production-ready PCIe Gen4 NVM Express System. You can read about that
-&lt;a href="https://openpowerfoundation.org/blogs/openpower-pcie/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+production-ready PCIe Gen4 NVM Express System. You can read about
+&lt;a href="https://openpowerfoundation.org/blogs/openpower-pcie/"&gt;that PCIe Gen4 NVM Express demo&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Rackspace expects to do limited access customer betas later this year, based on Barreleye G2 Accelerator servers.&lt;/p&gt;
 &lt;p&gt;Customers interested in participating, please reach out by emailing
-&lt;a href="mailto:hardware-engineering@lists.rackspace.com"&gt;hardware-engineering@lists.rackspace.com&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/xl-compilers-power9/</guid><description>&lt;p&gt;&lt;em&gt;This blog post was originally
+&lt;a href="mailto:hardware-engineering@lists.rackspace.com"&gt;hardware-engineering@lists.rackspace.com&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/xl-compilers-power9/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;This blog post was originally
 &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en"&gt;published by IBM here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The March 2018 OpenPOWER Summit in Las Vegas featured
 &amp;ldquo;&lt;a href="https://openpowerfoundation.org/summit-2018-03-us-agenda/"&gt;15 porting and tuning tools in 30 minutes&lt;/a&gt;&amp;rdquo;, where IBM&amp;rsquo;s
@@ -389,13 +389,13 @@ it &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d
 At the other side of the conference hall, we had one booth in the exhibition area where we demonstrated the capability
 of the new POWER compilers with videos and flyers.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5430&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Migrating-to-POWER9-1024x546.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Migrating-to-POWER9-1024x546.png" alt="Migrating to POWER9: start with POWER8 options, then add POWER9 options, libraries and built-in functions"&gt;&lt;/a&gt;
 Figure 1. Suggestion on how to migrate your application to POWER9[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5431&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/POWER9-technology-exploitation-1024x614.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/POWER9-technology-exploitation-1024x614.png" alt="Word cloud of POWER9 scalar, vector and BCD built-in functions"&gt;&lt;/a&gt;
 Figure 2. Exploit POWER9 technology using XL&amp;rsquo;s POWER9 exploited scalar &amp;amp; vector built-in functions (BIFs)[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5432&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/POWER9-technology-exploitation-2-1024x536.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/POWER9-technology-exploitation-2-1024x536.png" alt="Word cloud of MASS math library functions tuned for POWER9"&gt;&lt;/a&gt;
 Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math library tuned for POWER9 (MASS)[/caption]&lt;/p&gt;
 &lt;p&gt;Read more about our POWER9 exploitation here:&lt;/p&gt;
 &lt;ul&gt;
@@ -418,7 +418,7 @@ Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math l
 &lt;/ul&gt;
 &lt;p&gt;With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5433&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Compilers-1024x576.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/Compilers-1024x576.png" alt="IBM XL compilers on POWER9: up to 1.66x faster on the tonto benchmark than GCC 7"&gt;&lt;/a&gt;
 Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7[/caption]&lt;/p&gt;
 &lt;p&gt;During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from
 GCG, OpenPOWER Foundation, customers, and partners:&lt;/p&gt;
@@ -436,7 +436,7 @@ diversified infrastructure and will offer a range of OpenPOWER platforms around 
 artificial intelligence, and big data. In September, Inspur and IBM announced that they would set up a joint venture
 to develop open Power server products that fit into the Chinese market.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects:&lt;/h3&gt;
+&lt;h2 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Inspur showed an upcoming dual OpenPOWER9 server prototype machine&lt;/strong&gt;. This product can support all NVMe SSD and has
 four P100 GPU cards to meet the requirements of smart computing. Inspur also announced that they would fully support
@@ -474,21 +474,21 @@ that OpenPOWER members have developed.&lt;/p&gt;
 &lt;p&gt;In case you weren’t able to attend and participate, here is a recap of the conversation. Don’t forget to
 &lt;a href="https://openpowerfoundation.org/summit-2018-03-us/"&gt;register for OpenPOWER Summit 2018 here&lt;/a&gt;!&lt;/p&gt;
 &lt;h2 id="where-are-you-from-and-what-are-you-doing-with-power"&gt;Where are you from and what are you doing with POWER?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/Hulk"&gt;https://twitter.com/Hulk&lt;/a&gt;_Sm444sh/status/969304245827665920&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/Hulk_Sm444sh/status/969304245827665920"&gt;https://twitter.com/Hulk_Sm444sh/status/969304245827665920&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969304259605889024"&gt;https://twitter.com/hughhalf/status/969304259605889024&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/adi"&gt;https://twitter.com/adi&lt;/a&gt;_gangidi/status/969312647375130624&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/adi_gangidi/status/969312647375130624"&gt;https://twitter.com/adi_gangidi/status/969312647375130624&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/farbenstau/status/969307919090159617"&gt;https://twitter.com/farbenstau/status/969307919090159617&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="what-are-the-most-exciting-opportunities-for-power-in-2018"&gt;What are the most exciting opportunities for POWER in 2018?&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969306324755296256"&gt;https://twitter.com/hughhalf/status/969306324755296256&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969306504376369152"&gt;https://twitter.com/hughhalf/status/969306504376369152&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/Hulk"&gt;https://twitter.com/Hulk&lt;/a&gt;_Sm444sh/status/969306572978606080&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/adi"&gt;https://twitter.com/adi&lt;/a&gt;_gangidi/status/969318124477665282&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/Hulk_Sm444sh/status/969306572978606080"&gt;https://twitter.com/Hulk_Sm444sh/status/969306572978606080&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/adi_gangidi/status/969318124477665282"&gt;https://twitter.com/adi_gangidi/status/969318124477665282&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="what-are-you-most-looking-forward-to-at-openpower-summit-2018"&gt;What are you most looking forward to at OpenPOWER Summit 2018?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/Hulk"&gt;https://twitter.com/Hulk&lt;/a&gt;_Sm444sh/status/969308422121377792&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/Hulk_Sm444sh/status/969308422121377792"&gt;https://twitter.com/Hulk_Sm444sh/status/969308422121377792&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969310907644784640"&gt;https://twitter.com/hughhalf/status/969310907644784640&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/adi"&gt;https://twitter.com/adi&lt;/a&gt;_gangidi/status/969316730001555456&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/adi_gangidi/status/969316730001555456"&gt;https://twitter.com/adi_gangidi/status/969316730001555456&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="what-would-you-like-to-see-at-upcoming-openpower-summits-in-europe--china"&gt;What would you like to see at upcoming OpenPOWER Summits in Europe &amp;amp; China?&lt;/h2&gt;
-&lt;p&gt;&lt;a href="https://twitter.com/Hulk"&gt;https://twitter.com/Hulk&lt;/a&gt;_Sm444sh/status/969311694370627584&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://twitter.com/Hulk_Sm444sh/status/969311694370627584"&gt;https://twitter.com/Hulk_Sm444sh/status/969311694370627584&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969312636432035841"&gt;https://twitter.com/hughhalf/status/969312636432035841&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://twitter.com/hughhalf/status/969312975705161728"&gt;https://twitter.com/hughhalf/status/969312975705161728&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Join Our first #OpenPOWERChat on Twitter</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/join-first-openpowerchat-twitter-2/</link><pubDate>Tue, 20 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/join-first-openpowerchat-twitter-2/</guid><description>&lt;p&gt;Hi OpenPOWER Foundation members,&lt;/p&gt;
 &lt;p&gt;We’re excited to announce our first Twitter chat on Thursday, March 1 at 3:00 p.m. ET.&lt;/p&gt;
@@ -501,8 +501,8 @@ that OpenPOWER members have developed.&lt;/p&gt;
 &lt;p&gt;The conversation will kick off at 3 PM ET, so please drop in and answer as many or as few questions as you can.&lt;/p&gt;
 &lt;p&gt;Our chat will focus on the upcoming &lt;a href="https://openpowerfoundation.org/summit-2018-03-us/"&gt;OpenPOWER Summit&lt;/a&gt; and the
 innovations and collaboration that OpenPOWER members have developed for the conference.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0"&gt;Click here&lt;/a&gt; to add this event to your calendar.
-We look forward to chatting with you on Twitter on March 1!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit 2016: Vive la Révolution!</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-2016-vive-la-revolution/</link><pubDate>Tue, 09 Feb 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-2016-vive-la-revolution/</guid><description>&lt;p&gt;&lt;em&gt;By Calista Redmond, President, OpenPOWER Foundation&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0"&gt;Add this event to your calendar&lt;/a&gt;. We look
+forward to chatting with you on Twitter on March 1!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit 2016: Vive la Révolution!</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-2016-vive-la-revolution/</link><pubDate>Tue, 09 Feb 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-summit-2016-vive-la-revolution/</guid><description>&lt;p&gt;&lt;em&gt;By Calista Redmond, President, OpenPOWER Foundation&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/openpower-summit-2016/"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/OpenPOWER_Summit2016_logo2-1024x370.jpg" alt="OpenPOWER_Summit2016_logo2"&gt;&lt;/a&gt;OpenPOWER
 Summit is coming up April 5-8 in San Jose and we want you there! In fact, we&amp;rsquo;re making it easier than ever for you to
 attend by offering &lt;a href="http://bit.ly/1KuWHLD"&gt;20% off your registration fee&lt;/a&gt; by using our discount code. Just

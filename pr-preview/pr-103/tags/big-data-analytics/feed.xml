@@ -77,7 +77,7 @@ use NUMA local memory.&lt;/li&gt;
 of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of scale-in clusters (fewer powerful nodes
 connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark
 MLlib on such systems.&lt;/p&gt;
-&lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;:&lt;/h2&gt;
+&lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Awan, A. J. (2017). &lt;em&gt;Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server&lt;/em&gt;
 (Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Server"&gt;https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Serv&lt;/a&gt;&lt;/p&gt;

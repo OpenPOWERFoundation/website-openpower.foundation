@@ -143,11 +143,9 @@ need a high-performance, accelerated, scalable information architecture which wi
 NVIDIA and IBM Storage have been working together for many years to develop reference architectures, to deliver
 accelerated, high-performing, scalable and secure end to end AI infrastructure for ADAS/AV.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.nvidia.com/en-us/gtc/"&gt;Click here to learn more and register for GTC 2021!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -168,7 +166,8 @@ provided different information about how the systems are performing like GPU loa
 There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
 a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
 &lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -223,7 +222,8 @@ Business Partner Meridian to apply PowerAI Vision (using Power Systems AC922 ser
 Tesla V100 with NVLink GPUs) to identify novel diagnostic biomarkers in tumor microenvironments, with the potential to
 enhance early diagnosis and treatment decisions.&lt;/p&gt;
 &lt;p&gt;My daughter can use her expertise to help classify dog breeds - and now there’s no limit to how you can use your own
-expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+expertise to make the world a better place.&lt;/p&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the
 Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of
 mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems,
@@ -443,7 +443,7 @@ Open Compute POWER9server platform designed by Google and Rackspace in collabora
 Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
 specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
 create a starting point for your own server design.&lt;/li&gt;
-&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. &lt;/li&gt;
+&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification.&lt;/li&gt;
 &lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
 features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
 and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
@@ -493,7 +493,6 @@ CAPI provides an optimized platform for moving enormous volumes of data. With mu
 Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
 bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
 CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
 performance and increased scalability. Because CAPI provides a level of integration that removes additional latency

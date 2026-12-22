@@ -37,7 +37,7 @@ control over the tools (including the optimized ML/DL workflows) needed to accom
 research like this. We plan to start looking at how to bring this processing closer to the edge like phones and portable
 devices where the data is collected. Having Open-CE to be accessible on these edge devices can help maintain continuity
 and increase usage.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Picture1.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>Oak Ridge Leadership Computing Facility Enables Breakthrough Science</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</link><pubDate>Thu, 02 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</guid><description>&lt;p&gt;By: &lt;a href="https://www.olcf.ornl.gov/directory/staff-member/jack-wells/"&gt;Jack Wells&lt;/a&gt;, Director of Science, Oak Ridge National
+&lt;p&gt;&lt;img src="images/Picture1.png" alt="Figure 1, from the paper: the workflow monitoring several species"&gt;&lt;/p&gt;</description></item><item><title>Oak Ridge Leadership Computing Facility Enables Breakthrough Science</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</link><pubDate>Thu, 02 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/oak-ridge-leadership-computing-facility-enables-breakthrough-science/</guid><description>&lt;p&gt;By: &lt;a href="https://www.olcf.ornl.gov/directory/staff-member/jack-wells/"&gt;Jack Wells&lt;/a&gt;, Director of Science, Oak Ridge National
 Laboratory National Center for Computational Sciences&lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://www.olcf.ornl.gov/about-olcf/"&gt;Oak Ridge Leadership Computing Facility&lt;/a&gt; was established at Oak Ridge
 National Laboratory over &lt;a href="https://www.youtube.com/watch?v=CDfANp9ZE9k"&gt;25 years ago&lt;/a&gt;. We set out on a mission to
@@ -94,7 +94,6 @@ to hear your perspective in the comments section below!&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;**Note: Post updated to include final project, which was completed in February 2020.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -115,7 +114,8 @@ provided different information about how the systems are performing like GPU loa
 There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
 a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
 &lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -175,7 +175,7 @@ expertise to make the world a better place.&lt;/p&gt;</description></item><item>
 &lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
 advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
 build and deploy neural networks at a large scale.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
 AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
 monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the
@@ -252,5 +252,5 @@ to clients a single package of HPC and AI capabilities.&lt;/p&gt;
 &lt;p&gt;NCI will be able to introduce Australia’s first fully heterogeneous open architecture solution to support the needs of
 Australian researchers. The open architecture solution will include IBM Power Systems for HPC technology into its data
 center, providing increased flexibility, optimization, and efficiency.&lt;/p&gt;
-&lt;p&gt;To learn more about NCI Australia, visit their website &lt;a href="http://nci.org.au/"&gt;here&lt;/a&gt; or follow them on Twitter
-&lt;a href="https://twitter.com/NCInews"&gt;here&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;To learn more about NCI Australia, visit &lt;a href="http://nci.org.au/"&gt;their website&lt;/a&gt; or follow them on Twitter at
+&lt;a href="https://twitter.com/NCInews"&gt;@NCInews&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

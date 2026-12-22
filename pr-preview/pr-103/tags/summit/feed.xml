@@ -29,7 +29,7 @@ that can make the most immediate impact, and providing technical assistance to r
 that could warrant further study in the fight against the COVID-19 outbreak. More than
 &lt;a href="https://onezero.medium.com/the-worlds-most-powerful-supercomputer-has-entered-the-fight-against-coronavirus-3e98c4d67459"&gt;8,000 compounds were simulated&lt;/a&gt;
 to screen for those behind the main “spike” protein of the coronavirus.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/IRtBKUeAly4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/IRtBKUeAly4" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Oak Ridge is also a leading member of the COVID-19 High Performance Computing Consortium, contributing 200 petaflops and
 4608 POWER9 nodes to the cause.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Lawrence Livermore National Laboratory&lt;/strong&gt;&lt;/p&gt;
@@ -37,7 +37,7 @@ to screen for those behind the main “spike” protein of the coronavirus.&lt;/
 supercomputing to help
 &lt;a href="https://www.llnl.gov/news/lab-antibody-anti-viral-research-aids-covid-19-response"&gt;discover candidates for new antibodies and pharmaceutical drugs&lt;/a&gt;
 to combat COVID-19.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/XyfaP05mup4" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/XyfaP05mup4" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Lawrence Livermore - home to Sierra, the POWER-based second-most powerful supercomputer in the world - is also a member
 of the COVID-19 High Performance Computing Consortium, helping to contribute 31.7 petaflops and 7,001 nodes in
 partnership with Los Alamos National Laboratory and Sandia National Laboratories.&lt;/p&gt;
@@ -58,7 +58,7 @@ and &lt;a href="https://www.fz-juelich.de/ias/jsc/EN/Home/home_node.html"&gt;Jü
 the Italian-based E4C consortium working on research projects to better and more quickly face
 &lt;a href="https://www.hpcwire.com/off-the-wire/exscalate4cov-awarded-e3m-eu-call-to-combat-coronavirus/"&gt;pandemic situations such as coronavirus&lt;/a&gt;.
 All three will perform molecular dynamics simulations of viral proteins.&lt;/p&gt;</description></item><item><title>Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Arghya Kusum Das&lt;/a&gt;, Ph.D., Asst. Professor, UW-Platteville&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt="Title graphic: Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER"&gt;&lt;/p&gt;
 &lt;p&gt;In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
 work closely with hardware system designers to improve the quality of the institute’s research and teaching.&lt;/p&gt;
 &lt;p&gt;Recently, I have engaged with the OpenPOWER community to improve research efforts and also to help build collaborative
@@ -93,7 +93,7 @@ engage in practical discussion about big data and AI-based technologies.&lt;/p&g
 &lt;p&gt;The first of these planned events is the OpenPOWER Big Data and AI workshop taking place on April 7th, 2020. Attendees
 will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
 industry research, and other initiatives.&lt;/p&gt;
-&lt;p&gt;You can register for the workshop &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;You can &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;register for the workshop&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Can’t wait to see you there!&lt;/p&gt;</description></item><item><title>Exploring the Power of New Possibilities</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/exploring-the-power-of-new-possibilities/</link><pubDate>Mon, 19 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/exploring-the-power-of-new-possibilities/</guid><description>&lt;p&gt;By Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;In the six years since its creation, the OpenPOWER Foundation has facilitated our members combining their unique
 technologies and expertise, and through this enabled some major breakthroughs in modern computing. With more than 350
@@ -101,7 +101,7 @@ members from all around the world and from all layers of the hardware/software s
 new level of open.&lt;/p&gt;
 &lt;p&gt;While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to
 reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below!&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/9034_IBMPower_OpenPOWERInfographic_080519.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>Turbulence Simulations and Fine Grained Asynchronism for Pseudo-Spectral Codes</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</link><pubDate>Mon, 01 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, senior technical computing solution and
+&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-103/images/9034_IBMPower_OpenPOWERInfographic_080519.png" alt="OpenPOWER Foundation infographic: 350&amp;#43; members in 35 countries, 150&amp;#43; OpenPOWER Ready products, and POWER systems behind Summit and Sierra, the two fastest supercomputers"&gt;&lt;/p&gt;</description></item><item><title>Turbulence Simulations and Fine Grained Asynchronism for Pseudo-Spectral Codes</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</link><pubDate>Mon, 01 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, senior technical computing solution and
 client care manager, IBM&lt;/p&gt;
 &lt;p&gt;Continuing our series of posts coming out of the
 &lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;3&lt;/a&gt;&lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;rd&lt;/a&gt;
@@ -124,7 +124,7 @@ four at smaller problem sizes, with belief that it will hold up to larger proble
 Summit.&lt;/p&gt;
 &lt;p&gt;View Ravikumar’s full session &lt;a href="https://www.youtube.com/watch?v=_TlyHtqwc_4"&gt;video&lt;/a&gt; and
 &lt;a href="https://www.slideshare.net/ganesannarayanasamy/fine-grained-asynchronism-for-pseudospectral-codes-with-application-to-turbulence?ref=https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;slides&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Video: IBM and OpenPOWER Partner with Oak Ridge National Labs to Solve World's Toughest Challenges</title><link>/website-openpower.foundation/pr-preview/pr-103/blog/video-ibm-and-openpower-partner-with-oak-ridge-national-labs-to-solve-worlds-toughest-challenges/</link><pubDate>Tue, 15 Dec 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-103/blog/video-ibm-and-openpower-partner-with-oak-ridge-national-labs-to-solve-worlds-toughest-challenges/</guid><description>&lt;p&gt;&lt;em&gt;By Jack Wells, PhD, Director of Science, Oak Ridge National Laboratory&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=rn1t"&gt;https://www.youtube.com/watch?v=rn1t&lt;/a&gt;_T2QbSY&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=rn1t_T2QbSY"&gt;https://www.youtube.com/watch?v=rn1t_T2QbSY&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;The mission of Oak Ridge National Laboratory (ORNL) is to deliver scientific discoveries and technical breakthroughs
 that will accelerate the development and deployment of solutions in clean energy and global security, and in doing so
 create economic opportunity for the nation. By partnering with OpenPOWER, we are using the next generation POWER and GPU

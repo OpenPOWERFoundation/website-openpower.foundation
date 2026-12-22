@@ -3,7 +3,7 @@
 &lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
 advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
 build and deploy neural networks at a large scale.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
 AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
 monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the

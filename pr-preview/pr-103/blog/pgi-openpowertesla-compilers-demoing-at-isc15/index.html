@@ -26,58 +26,58 @@ is the other site where the IBM-developed CORAL supercomputers will be installed
 pretty quickly. Within those few thousand lines of code, 45 OpenACC pragmas are sprinkled in to enable parallel
 execution. Any C++ compiler that doesn’t implement OpenACC extensions ignores the pragmas, but with an OpenACC-enbled
 compiler like the one from PGI, they enable parallelization and offloading of compute intensive loops for execution on
-the NVIDIA K40 GPU. Here&rsquo;s what a section of the Lulush code with OpenACC pragmas looks like:</p><pre tabindex=0><code>
-3267 Real_t *pHalfStep = Allocate&lt;Real_t&gt;(length) ;
-3268
-3269 #pragma acc parallel loop
-3270 for (Index_t i = 0 ; i &lt; length ; ++i) {
-3271 e_new[i] = e_old[i] - Real_t(0.5) * delvc[i] * (p_old[i] + q_old[i])
-3272 + Real_t(0.5) * work[i];
-3273
-3274 if (e_new[i] &lt; emin ) {
-3275 e_new[i] = emin ;
-3276 }
-3277 }
-3278
-3279 CalcPressureForElems(pHalfStep, bvc, pbvc, e_new, compHalfStep, vnewc,
-3280 pmin, p_cut, eosvmax, length, regElemList);
-3281
-3282 #pragma acc parallel loop
-3283 for (Index_t i = 0 ; i &lt; length ; ++i) {
-3284 Real_t vhalf = Real_t(1.) / (Real_t(1.) + compHalfStep[i]) ;
-3285
-3286 if ( delvc[i] &gt; Real_t(0.) ) {
-3287 q_new[i] /* = qq_old[i] = ql_old[i] */ = Real_t(0.) ;
-3288 }
-3289 else {
-3290 Real_t ssc = ( pbvc[i] * e_new[i]
-3291 + vhalf * vhalf * bvc[i] * pHalfStep[i] ) / rho0 ;
-3292
-3293 if ( ssc &lt;= Real_t(.1111111e-36) ) {
-3294 ssc = Real_t(.3333333e-18) ;
-3295 } else {
-3296 ssc = SQRT(ssc) ;
-3297 }
-3298
-3299 q_new[i] = (ssc*ql_old[i] + qq_old[i]) ;
-3300 }
-3301
-3302 e_new[i] = e_new[i] + Real_t(0.5) * delvc[i]
-3303 * ( Real_t(3.0)*(p_old[i] + q_old[i])
-3304 - Real_t(4.0)*(pHalfStep[i] + q_new[i])) ;
-3305 }
-3306
-</code></pre><p>The PGI compilers have a nice feature where they report back to the user whether and how loops are parallelized, and
+the NVIDIA K40 GPU. Here&rsquo;s what a section of the Lulush code with OpenACC pragmas looks like:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>3267 Real_t *pHalfStep = Allocate&lt;Real_t&gt;(length) ;
+</span></span><span class=line><span class=cl>3268
+</span></span><span class=line><span class=cl>3269 #pragma acc parallel loop
+</span></span><span class=line><span class=cl>3270 for (Index_t i = 0 ; i &lt; length ; ++i) {
+</span></span><span class=line><span class=cl>3271 e_new[i] = e_old[i] - Real_t(0.5) * delvc[i] * (p_old[i] + q_old[i])
+</span></span><span class=line><span class=cl>3272 + Real_t(0.5) * work[i];
+</span></span><span class=line><span class=cl>3273
+</span></span><span class=line><span class=cl>3274 if (e_new[i] &lt; emin ) {
+</span></span><span class=line><span class=cl>3275 e_new[i] = emin ;
+</span></span><span class=line><span class=cl>3276 }
+</span></span><span class=line><span class=cl>3277 }
+</span></span><span class=line><span class=cl>3278
+</span></span><span class=line><span class=cl>3279 CalcPressureForElems(pHalfStep, bvc, pbvc, e_new, compHalfStep, vnewc,
+</span></span><span class=line><span class=cl>3280 pmin, p_cut, eosvmax, length, regElemList);
+</span></span><span class=line><span class=cl>3281
+</span></span><span class=line><span class=cl>3282 #pragma acc parallel loop
+</span></span><span class=line><span class=cl>3283 for (Index_t i = 0 ; i &lt; length ; ++i) {
+</span></span><span class=line><span class=cl>3284 Real_t vhalf = Real_t(1.) / (Real_t(1.) + compHalfStep[i]) ;
+</span></span><span class=line><span class=cl>3285
+</span></span><span class=line><span class=cl>3286 if ( delvc[i] &gt; Real_t(0.) ) {
+</span></span><span class=line><span class=cl>3287 q_new[i] /* = qq_old[i] = ql_old[i] */ = Real_t(0.) ;
+</span></span><span class=line><span class=cl>3288 }
+</span></span><span class=line><span class=cl>3289 else {
+</span></span><span class=line><span class=cl>3290 Real_t ssc = ( pbvc[i] * e_new[i]
+</span></span><span class=line><span class=cl>3291 + vhalf * vhalf * bvc[i] * pHalfStep[i] ) / rho0 ;
+</span></span><span class=line><span class=cl>3292
+</span></span><span class=line><span class=cl>3293 if ( ssc &lt;= Real_t(.1111111e-36) ) {
+</span></span><span class=line><span class=cl>3294 ssc = Real_t(.3333333e-18) ;
+</span></span><span class=line><span class=cl>3295 } else {
+</span></span><span class=line><span class=cl>3296 ssc = SQRT(ssc) ;
+</span></span><span class=line><span class=cl>3297 }
+</span></span><span class=line><span class=cl>3298
+</span></span><span class=line><span class=cl>3299 q_new[i] = (ssc*ql_old[i] + qq_old[i]) ;
+</span></span><span class=line><span class=cl>3300 }
+</span></span><span class=line><span class=cl>3301
+</span></span><span class=line><span class=cl>3302 e_new[i] = e_new[i] + Real_t(0.5) * delvc[i]
+</span></span><span class=line><span class=cl>3303 * ( Real_t(3.0)*(p_old[i] + q_old[i])
+</span></span><span class=line><span class=cl>3304 - Real_t(4.0)*(pHalfStep[i] + q_new[i])) ;
+</span></span><span class=line><span class=cl>3305 }
+</span></span><span class=line><span class=cl>3306
+</span></span></code></pre></div><p>The PGI compilers have a nice feature where they report back to the user whether and how loops are parallelized, and
 give advice on how source code might be modified to enable more or better parallelization or optimization. When the
-above loops are compiled, the corresponding messages emitted by the compiler look as follows:</p><pre tabindex=0><code>
-3267, Accelerator kernel generated
-3270, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
-3267, Generating copyout(e_new[:length])
-</code></pre><p>Generating copyin(delvc[:length],p_old[:length],q_old[:length],e_old[:length],work[:length])</p><p>Generating Tesla code</p><pre tabindex=0><code>
-3279, Accelerator kernel generated
-3283, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
-3279, Generating copyin(p_old[:length],q_old[:length],pHalfStep[:length],bvc[:length])
-</code></pre><p>Generating copy(e_new[:length])</p><p>Generating copyin(pbvc[:length],qq_old[:length],ql_old[:length],delvc[:length],compHalfStep[:length])</p><p>Generating copy(q_new[:length])</p><p>Generating Tesla code</p><p>The compiler generates an executable that includes both OpenPOWER CPU code and GPU-optimized code for any loops marked
+above loops are compiled, the corresponding messages emitted by the compiler look as follows:</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>3267, Accelerator kernel generated
+</span></span><span class=line><span class=cl>3270, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
+</span></span><span class=line><span class=cl>3267, Generating copyout(e_new[:length])
+</span></span></code></pre></div><p>Generating copyin(delvc[:length],p_old[:length],q_old[:length],e_old[:length],work[:length])</p><p>Generating Tesla code</p><div class=highlight><pre tabindex=0 class=chroma><code class=language-text data-lang=text><span class=line><span class=cl>
+</span></span><span class=line><span class=cl>3279, Accelerator kernel generated
+</span></span><span class=line><span class=cl>3283, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
+</span></span><span class=line><span class=cl>3279, Generating copyin(p_old[:length],q_old[:length],pHalfStep[:length],bvc[:length])
+</span></span></code></pre></div><p>Generating copy(e_new[:length])</p><p>Generating copyin(pbvc[:length],qq_old[:length],ql_old[:length],delvc[:length],compHalfStep[:length])</p><p>Generating copy(q_new[:length])</p><p>Generating Tesla code</p><p>The compiler generates an executable that includes both OpenPOWER CPU code and GPU-optimized code for any loops marked
 with OpenACC pragmas. It is a single executable usable on any Linux/OpenPOWER system, but which will offload loops for
 acceleration on any such system that incorporates NVIDIA GPUs. You can see in the messages that the PGI compiler is
 generating copyin/copyout calls to a runtime library that moves data back and forth between CPU memory and GPU memory.
@@ -96,4 +96,4 @@ IP Rights Policy</a></li><li><a href=https://files.openpowerfoundation.org/s/k5H
 Anti Trust Guidelines</a></li></ul></div></div></div><div class=col-md-3><h3 class=footer_info-title>Stay in touch, follow us</h3><div class=social__list><ul><li>Social Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://twitter.com/OpenPOWERorg aria-label=Twitter><i class="fab fa-twitter" aria-hidden=true></i></a><div class=tooltip-text>Twitter</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://www.facebook.com/openpower aria-label=Facebook><i class="fab fa-facebook" aria-hidden=true></i></a><div class=tooltip-text>Facebook</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href="https://www.linkedin.com/company/openpower-foundation/?viewAsMember=true" aria-label=LinkedIN><i class="fab fa-linkedin-in" aria-hidden=true></i></a><div class=tooltip-text>LinkedIN</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://www.youtube.com/channel/UCNVcHm09eXVbvUzZkQs0_Sg aria-label=YouTube><i class="fab fa-youtube" aria-hidden=true></i></a><div class=tooltip-text>YouTube</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=http://weixin.qq.com/r/2DrD20PEWx4krQe492-K aria-label=WeChat><i class="fab fa-weixin" aria-hidden=true></i></a><div class=tooltip-text>WeChat</div></div></li></ul></li><li>Discussion Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://discuss.openpowerfoundation.org/categories aria-label=Discuss><i class="fas fa-comments" aria-hidden=true></i></a><div class=tooltip-text>Discuss</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A aria-label=Slack><i class="fab fa-slack" aria-hidden=true></i></a><div class=tooltip-text>Slack</div></div></li></ul></li><li>Code Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://github.com/OpenPOWERFoundation aria-label=GitHub><i class="fab fa-github" aria-hidden=true></i></a><div class=tooltip-text>GitHub</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://gitlab.com/OpenPOWERFoundation aria-label=GitLab><i class="fab fa-gitlab" aria-hidden=true></i></a><div class=tooltip-text>GitLab</div></div></li></ul></li></ul></div></div></div><div class=row><div class="col-md-12 text-center"><span class=copyright-footer>Copyright © 2026 OpenPOWER Foundation.
 All rights reserved.
 The OpenPOWER Foundation has registered trademarks and uses trademarks.
-For a list of trademarks of the OpenPOWER Foundation, please see our Trademark and Logo Usage Guidelines.</span></div></div><div class=row><div class="col-md-12 text-center"><span class=poweredby-footer>Powered by OpenPOWER Systems using Open Source Technologies - hosted by <a href=https://osuosl.org/>Oregon State University Open Source Lab</a></span></div></div><div class=row><div class="col-lg-12 text-lg-center"><div class=version-footer><git>2ef970d9d</git></div></div></div></div></footer><script src=/website-openpower.foundation/pr-preview/pr-103/lib/jquery/jquery.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/jquery/jquery-migrate.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/bootstrap/js/bootstrap.bundle.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/easing/easing.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/wow/wow.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/superfish/hoverIntent.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/superfish/superfish.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/magnific-popup/magnific-popup.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/slick/slick.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/js/preload.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/js/scripts.min.js></script><script>$(document).ready(function(){$(".single-item").slick({lazyLoad:"ondemand",slidesToShow:1,slidesToScroll:1,autoplay:!0,autoplaySpeed:2e3,accessibility:!0,infinite:!0,dots:!0,fade:!0})})</script></body></html>
+For a list of trademarks of the OpenPOWER Foundation, please see our Trademark and Logo Usage Guidelines.</span></div></div><div class=row><div class="col-md-12 text-center"><span class=poweredby-footer>Powered by OpenPOWER Systems using Open Source Technologies - hosted by <a href=https://osuosl.org/>Oregon State University Open Source Lab</a></span></div></div><div class=row><div class="col-lg-12 text-lg-center"><div class=version-footer><git>cec48fff2</git></div></div></div></div></footer><script src=/website-openpower.foundation/pr-preview/pr-103/lib/jquery/jquery.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/jquery/jquery-migrate.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/bootstrap/js/bootstrap.bundle.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/easing/easing.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/wow/wow.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/superfish/hoverIntent.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/superfish/superfish.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/magnific-popup/magnific-popup.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/lib/slick/slick.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/js/preload.js></script><script src=/website-openpower.foundation/pr-preview/pr-103/js/scripts.min.js></script><script>$(document).ready(function(){$(".single-item").slick({lazyLoad:"ondemand",slidesToShow:1,slidesToScroll:1,autoplay:!0,autoplaySpeed:2e3,accessibility:!0,infinite:!0,dots:!0,fade:!0})})</script></body></html>
