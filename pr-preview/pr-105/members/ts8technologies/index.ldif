@@ -1,0 +1,6 @@
+dn: cn=ts8technologies,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: ts8technologies
+description: TS8 Technologies
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

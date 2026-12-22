@@ -1,0 +1,6 @@
+dn: cn=solidsilicon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: solidsilicon
+description: Solid Silicon
+level: platinum
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

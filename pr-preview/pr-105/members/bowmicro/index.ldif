@@ -1,0 +1,6 @@
+dn: cn=bowmicro,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: bowmicro
+description: Bowmicro
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

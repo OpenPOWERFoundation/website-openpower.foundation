@@ -1,0 +1,6 @@
+dn: cn=hefechip,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hefechip
+description: HeFeChip Corporation Limited
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

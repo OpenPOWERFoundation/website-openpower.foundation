@@ -1,0 +1,6 @@
+dn: cn=yfjuan,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: yfjuan
+description: YF Juan
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=baumanmoscowstatetechnicaluniversity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: baumanmoscowstatetechnicaluniversity
+description: Bauman Moscow State Technical University
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

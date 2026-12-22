@@ -1,0 +1,6 @@
+dn: cn=internationalroboticsschoolofmytyshi,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: internationalroboticsschoolofmytyshi
+description: International Robotics School of Mytyshi
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

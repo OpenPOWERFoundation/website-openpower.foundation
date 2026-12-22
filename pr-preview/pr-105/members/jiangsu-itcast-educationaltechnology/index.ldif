@@ -1,0 +1,6 @@
+dn: cn=jiangsu-itcast-educationaltechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jiangsu-itcast-educationaltechnology
+description: Jiangsu ITCAST Educational Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=siengineeringsolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: siengineeringsolutions
+description: S &amp; I Engineering Solutions
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

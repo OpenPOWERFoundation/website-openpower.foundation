@@ -1,0 +1,6 @@
+dn: cn=rtds,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: rtds
+description: RTDS Technologies
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

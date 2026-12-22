@@ -1,0 +1,6 @@
+dn: cn=texasadvancedcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: texasadvancedcomputingcenter
+description: Texas Advanced Computing Center
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=eugeniobissacott,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: eugeniobissacott
+description: Eugenio Bissacott
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

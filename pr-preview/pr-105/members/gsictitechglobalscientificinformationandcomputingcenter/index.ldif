@@ -1,0 +1,6 @@
+dn: cn=gsictitechglobalscientificinformationandcomputingcenter,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gsictitechglobalscientificinformationandcomputingcenter
+description: Titech, Global Scientific Information and Computing Center
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

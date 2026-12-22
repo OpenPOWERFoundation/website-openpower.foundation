@@ -1,0 +1,6 @@
+dn: cn=hiroshiesaki,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: hiroshiesaki
+description: Professor Hiroshi Esaki
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

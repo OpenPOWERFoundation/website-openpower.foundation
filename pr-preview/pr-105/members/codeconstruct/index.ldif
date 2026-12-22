@@ -1,0 +1,6 @@
+dn: cn=codeconstruct,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: codeconstruct
+description: Code Construct
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

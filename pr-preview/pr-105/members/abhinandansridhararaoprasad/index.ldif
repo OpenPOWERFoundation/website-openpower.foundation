@@ -1,0 +1,6 @@
+dn: cn=abhinandansridhararaoprasad,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: abhinandansridhararaoprasad
+description: Abhinandan Sridhara Rao Prasad
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

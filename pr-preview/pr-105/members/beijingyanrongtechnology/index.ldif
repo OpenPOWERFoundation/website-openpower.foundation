@@ -1,0 +1,6 @@
+dn: cn=beijingyanrongtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingyanrongtechnology
+description: Beijing Yan Rong Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=beijingcumulativeinformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijingcumulativeinformationtechnology
+description: Beijing Cumulative Information Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
