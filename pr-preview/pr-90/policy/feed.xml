@@ -1,4 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Policies on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/policy/</link><description>Recent content in Policies on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 01 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/policy/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Logo Guidelines</title><link>/website-openpower.foundation/pr-preview/pr-90/policy/logo/</link><pubDate>Mon, 01 Aug 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/policy/logo/</guid><description>&lt;p&gt;The OpenPOWER Marks and logos may only be used by OpenPOWER management and marketing committee in accordance with these Guidelines. The Core Marks and logos listed here may be used for promoting events, contests, industry activities and any external and internal materials of the OpenPOWER Foundation.:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Policies on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/policy/</link><description>Recent content in Policies on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Mon, 01 Aug 2022 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/policy/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Logo Guidelines</title><link>/website-openpower.foundation/pr-preview/pr-90/policy/logo/</link><pubDate>Mon, 01 Aug 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/policy/logo/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;The OpenPOWER Marks and logos may only be used by OpenPOWER management and marketing committee in accordance with these
+Guidelines. The Core Marks and logos listed here may be used for promoting events, contests, industry activities and any
+external and internal materials of the OpenPOWER Foundation.:
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/policy/opf_usage_guidelines_1_hu_d56739616f9d661e.webp" alt="The OpenPOWER core word marks and core logos"&gt;
 &lt;/p&gt;
 &lt;dl&gt;
@@ -61,18 +64,14 @@ referred to as the “READY Marks”), and only for the specific purposes descri
 If you desire to obtain a license to use additional Marks or to use the Marks previously licensed for additional
 purposes, you must submit another License Request.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start="2"&gt;
-&lt;li&gt;&lt;strong&gt;Scope of License and Trademark License Agreement&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;2. &lt;strong&gt;Scope of License and Trademark License Agreement&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;By approving your use of a Mark, OpenPOWER grants you a limited, non-exclusive, non- sub-licensable, non-transferable,
 non-assignable, revocable, royalty-free license to use the Marks listed in the Application Approval Statement for the
 specific purposes described in the Application Approval Statement pursuant to the terms of the Trademark License
 Agreement, available from &lt;a href="mailto:admin@openpowerfoundation.org"&gt;admin@openpowerfoundation.org&lt;/a&gt;. Your use of the approved OpenPOWER Mark must be in accordance
 with the Trademark License Agreement and these Guidelines. Your failure to adhere to the Trademark License Agreement and
 these Guidelines may result in termination of your right to use the approved Marks.&lt;/p&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;&lt;strong&gt;OpenPOWER Core Marks&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;3. &lt;strong&gt;OpenPOWER Core Marks&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;List of Core Marks&lt;/strong&gt;. The following marks are referred to herein as the “&lt;strong&gt;Core Marks&lt;/strong&gt;”:
 &lt;ul&gt;
@@ -94,9 +93,7 @@ Application Approval Statement.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start="4"&gt;
-&lt;li&gt;&lt;strong&gt;OpenPOWER READY Marks&lt;/strong&gt;.&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;4. &lt;strong&gt;OpenPOWER READY Marks&lt;/strong&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;List of Ready Marks&lt;/strong&gt;. The following marks are referred to herein as the “READY Marks”:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;The following word marks (the “&lt;strong&gt;READY Word Marks&lt;/strong&gt;”; together with the Core Word Marks, the “Word Marks”):
@@ -113,9 +110,7 @@ the Foundation. OpenPOWER Ready is a mark used by the OpenPOWER Foundation to en
 developers to indicate that a product has been shown/demonstrated to meet a minimum set of characteristics and should be
 interoperable with other OpenPOWER Ready products. OpenPOWER Ready Definitions and Criteria are listed here: OpenPOWER
 Ready Criteria Document.&lt;/p&gt;
-&lt;ol start="5"&gt;
-&lt;li&gt;&lt;strong&gt;Proper Usage of OpenPOWER Marks in General&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;5. &lt;strong&gt;Proper Usage of OpenPOWER Marks in General&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Typeface and Capitalization&lt;/strong&gt;. Unless using a stylized version of the OpenPOWER Marks (in which case you have to use
@@ -146,9 +141,7 @@ page. You must use the following standard OpenPOWER legend in all marketing coll
 trademarks of OpenPOWER Foundation. All rights reserved. Unauthorized use is strictly prohibited.”&lt;/p&gt;
 &lt;p&gt;Logo marks may be identified by the word portion of the mark, followed by the words “Design mark” (for example,
 “OPENPOWER Design mark”).&lt;/p&gt;
-&lt;ol start="6"&gt;
-&lt;li&gt;&lt;strong&gt;Prohibited Uses of OpenPOWER Marks in General&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;6. &lt;strong&gt;Prohibited Uses of OpenPOWER Marks in General&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;In addition to the prohibited uses set forth elsewhere in these Guidelines, OpenPOWER does not permit you to use any
 OpenPOWER Mark in the following ways:&lt;/p&gt;
 &lt;ul&gt;
@@ -206,9 +199,7 @@ Marks may not be used in combination with, adjacent to, or misleadingly near the
 discretion, the Foundation determines that the given person or entity is at that time making improper use of the Marks.
 The Foundation is not, however, under any duty to police compliance with these Guidelines, except as provided under the
 law.&lt;/p&gt;
-&lt;ol start="7"&gt;
-&lt;li&gt;&lt;strong&gt;Trademark Symbols in General&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;7. &lt;strong&gt;Trademark Symbols in General&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;You must always use OpenPOWER Marks together with the symbol that denotes the appropriate status of the mark in the
 relevant jurisdiction, when applicable. For example, in the United States, a mark registered with the U.S. Patent and
 Trademark Office is denoted by the symbol ®, and an unregistered mark is denoted by the symbol ™ for trademark or SM for
@@ -235,9 +226,7 @@ doubt. Furthermore, the following rules apply:&lt;/p&gt;
 &lt;/ul&gt;
 &lt;p&gt;Remember, if you are only referring to the Foundation in word form (such as, for example, to state “We are a member of
 OpenPOWER Foundation”), that is corporate name usage and no special marking or permission is required.&lt;/p&gt;
-&lt;ol start="8"&gt;
-&lt;li&gt;&lt;strong&gt;Repeated References&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;8. &lt;strong&gt;Repeated References&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;For repeated references to OpenPOWER Marks in a continuous document (such as a press release), use the appropriate
 notice symbol with any use of any particular Mark in the title of the document and with the first use of any particular
 Mark in the body of the text. Subsequent use of any particular Word Mark does not require further notice.&lt;/p&gt;
@@ -245,9 +234,7 @@ Mark in the body of the text. Subsequent use of any particular Word Mark does no
 website or transparencies), use the appropriate notice with the first use of any particular Mark on each “page.”
 Subsequent use of any particular Mark on the same “page” does not require further notice.&lt;/p&gt;
 &lt;p&gt;In all other contexts, use the appropriate notice with each and every use of the OpenPOWER Marks.&lt;/p&gt;
-&lt;ol start="9"&gt;
-&lt;li&gt;&lt;strong&gt;Use as an Adjective&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;9. &lt;strong&gt;Use as an Adjective&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Always use the Word Marks as an adjective followed by a noun. For example, the OpenPOWER® Mark should always be followed
 by a noun such as “specification,” “technology,” “architecture,” or “protocol.”&lt;/p&gt;
 &lt;p&gt;Examples:&lt;/p&gt;
@@ -257,9 +244,7 @@ by a noun such as “specification,” “technology,” “architecture,” or 
 &lt;p&gt;Never use the Word Marks as verbs or stand-alone nouns, or in the possessive or plural forms. For example, do not state
 “OpenPOWER® provides a remote controller the power to modify the behavior of network devices.” Rather, the Word Marks
 should each be followed by a noun, as described above.&lt;/p&gt;
-&lt;ol start="10"&gt;
-&lt;li&gt;&lt;strong&gt;Manner of Use of OpenPOWER Logos&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;10. &lt;strong&gt;Manner of Use of OpenPOWER Logos&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;p&gt;&lt;strong&gt;Use of Digital Artwork File; No Modifications&lt;/strong&gt;. OpenPOWER will provide authorized users with graphic samples for
@@ -291,25 +276,19 @@ words, graphics, photos, slogans, numbers, design features, or symbols.&lt;/p&gt
 &lt;p&gt;For more Information. Use the Contact Us form on our website for more information on the OpenPOWER Ready mark.&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;ol start="11"&gt;
-&lt;li&gt;&lt;strong&gt;Organization Name Usage&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;11. &lt;strong&gt;Organization Name Usage&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;“OpenPOWER” is not only a trademark used to identify OpenPOWER’s products and services; it also serve to denote our
 trade organization itself. When making a reference to the Foundation, do not use any trademark symbols because corporate
 names in word form, used in any manner or in any context, are not considered trademarks or service marks. When using
 “OpenPOWER” or “OpenPOWER Foundation” as a reference to the organization, “OpenPOWER” or “OpenPOWER Foundation” may be
 used as a noun or in the possessive form and no trademark symbol should be included.&lt;/p&gt;
-&lt;ol start="12"&gt;
-&lt;li&gt;&lt;strong&gt;Website Links&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;12. &lt;strong&gt;Website Links&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;You may place a link to the OpenPOWER website on your website if the link is not a prominent feature of the site or used
 in any way to confuse or mislead consumers, or to imply sponsorship or endorsement by the OpenPOWER Foundation of your
 organization. You may refer to the OpenPOWER organization name in a plain text font and format, provided this use
 follows the rules provided in these Guidelines, and provided that you include appropriate wording such as “This way to
 openpowerfoundation.org.”&lt;/p&gt;
-&lt;ol start="13"&gt;
-&lt;li&gt;&lt;strong&gt;Questions&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;13. &lt;strong&gt;Questions&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;These Guidelines provide guidance for the use of OpenPOWER Marks in the most common circumstances. However, rules or
 requirements may vary from country to country and use to use. Merely because a particular use is not addressed in these
 Guidelines does not mean that such use is allowed. Direct any questions regarding use not covered in these Guidelines to
@@ -522,9 +501,9 @@ respect to such sites.&lt;/p&gt;
 another, please contact us.&lt;/p&gt;</description></item><item><title>Privacy Policy</title><link>/website-openpower.foundation/pr-preview/pr-90/policy/privacy/</link><pubDate>Thu, 09 Dec 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/policy/privacy/</guid><description>&lt;p&gt;OpenPOWER Foundation (&amp;ldquo;OpenPOWER,&amp;rdquo; &amp;ldquo;we&amp;rdquo;, &amp;ldquo;our&amp;rdquo;, or &amp;ldquo;us&amp;rdquo;) respects your privacy and is committed to protecting it in
 accordance with this policy.&lt;br /&gt;
 This policy outlines the way in which we manage any personal data obtained through the OpenPOWER Foundation websites,
-such as but not limited to openpower.foundation, &lt;a href="https://www.openpowerfoundation.org"&gt;www.openpowerfoundation.org&lt;/a&gt; (the &amp;ldquo;Website&amp;rdquo;) or otherwise provided by or
-about individuals (&amp;ldquo;you&amp;rdquo;, &amp;ldquo;your&amp;rdquo;) in the course of you joining or receiving the services under our membership program,
-attending our events or subscribing to our mailing list (our &amp;ldquo;Services&amp;rdquo;).&lt;/p&gt;
+such as but not limited to openpower.foundation, &lt;a href="https://www.openpowerfoundation.org"&gt;www.openpowerfoundation.org&lt;/a&gt; (the
+&amp;ldquo;Website&amp;rdquo;) or otherwise provided by or about individuals (&amp;ldquo;you&amp;rdquo;, &amp;ldquo;your&amp;rdquo;) in the course of you joining or receiving the
+services under our membership program, attending our events or subscribing to our mailing list (our &amp;ldquo;Services&amp;rdquo;).&lt;/p&gt;
 &lt;p&gt;This policy explains:&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;What personal data we collect about you in the course of your engagement with our Services, why we collect it, who it
@@ -746,8 +725,9 @@ cookie is a small data file that our server sends to your browser when you visit
 to distinguish you from other users of the Website and assist your use of certain aspects of the site. You can delete
 cookies at any time or you can set your browser to reject or disable cookies, however if you do this you may not be able
 to access all or parts of our site. You can obtain information about how to manage cookies by clicking &amp;ldquo;help&amp;rdquo; on your
-browser’s menu or visiting &lt;a href="https://www.aboutcookies.org"&gt;www.aboutcookies.org&lt;/a&gt;. Details of the cookies that we set, or are set by third parties, on our
-websites can be found in our cookie policy : &lt;a href="https://openpowerfoundation.org/cookie-policy/"&gt;https://openpowerfoundation.org/cookie-policy/&lt;/a&gt;&lt;/p&gt;
+browser’s menu or visiting &lt;a href="https://www.aboutcookies.org"&gt;www.aboutcookies.org&lt;/a&gt;. Details of the cookies that we set, or
+are set by third parties, on our websites can be found in our cookie policy :
+&lt;a href="https://openpowerfoundation.org/cookie-policy/"&gt;https://openpowerfoundation.org/cookie-policy/&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="third-party-links-on-the-website"&gt;Third Party Links on the Website&lt;/h2&gt;
 &lt;p&gt;The Website may contain links to other websites not owned and operated by OpenPOWER, for example, Social Media Platforms
 and Affiliate Partner websites. We do not control these third-party websites and are not responsible for their privacy

@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nvlink on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/nvlink/</link><description>Recent content in Nvlink on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 12 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/nvlink/feed.xml" rel="self" type="application/rss+xml"/><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -97,7 +96,7 @@ Open Compute POWER9server platform designed by Google and Rackspace in collabora
 Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
 specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
 create a starting point for your own server design.&lt;/li&gt;
-&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. &lt;/li&gt;
+&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification.&lt;/li&gt;
 &lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
 features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
 and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;
@@ -120,7 +119,9 @@ our booth.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;It is very exciting to see how the ecosystem is coming together to revolutionize the datacenter, and Open Compute Summit
 is a great opportunity to network and build collaborative relationships with other open-minded organizations.&lt;/p&gt;
-&lt;p&gt;Hope to see you at the Summit and booth C10!&lt;/p&gt;</description></item><item><title>NVIDIA CUDA for IBM POWER</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/nvidiacudaforpower/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/nvidiacudaforpower/</guid><description>&lt;p&gt;The NVIDIA® CUDA® Toolkit provides a comprehensive development environment for C and C++ developers building GPU-accelerated applications.
-The CUDA Toolkit includes a compiler for NVIDIA GPUs, math libraries, and tools for debugging and optimizing the performance of your applications.
+&lt;p&gt;Hope to see you at the Summit and booth C10!&lt;/p&gt;</description></item><item><title>NVIDIA CUDA for IBM POWER</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/nvidiacudaforpower/</link><pubDate>Fri, 25 Mar 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/nvidiacudaforpower/</guid><description>&lt;p&gt;The NVIDIA® CUDA® Toolkit provides a comprehensive development environment for C and C++ developers building
+GPU-accelerated applications.
+The CUDA Toolkit includes a compiler for NVIDIA GPUs, math libraries, and tools for debugging and optimizing the
+performance of your applications.
 You’ll also find programming guides, user manuals, API reference, and other documentation to help
 you get started quickly accelerating your application with GPUs.&lt;/p&gt;</description></item></channel></rss>

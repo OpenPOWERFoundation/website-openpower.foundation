@@ -83,18 +83,14 @@ rights, covenants, and licenses granted by OPF to Recipient under this Agreement
 litigation or proceeding is initiated.&lt;/p&gt;
 &lt;p&gt;1.7 Without limiting any other rights or remedies of OPF, if Recipient materially breaches the terms of this Agreement,
 OPF may terminate this Agreement at its discretion.&lt;/p&gt;
-&lt;ol start="2"&gt;
-&lt;li&gt;&lt;strong&gt;Modifications to the Power ISA&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;2. &lt;strong&gt;Modifications to the Power ISA&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;2.1 Recipient shall have the right to submit Contributions to the Power ISA through a prospectively authorized process
 by OPF, but shall not implement such Contributions until fully approved through the prospectively authorized OPF
 process.&lt;/p&gt;
 &lt;p&gt;2.2 Recipient may create Custom Extensions as described and permitted in the Power ISA. Recipient is encouraged, but not
 required, to bring their Custom Extensions through the authorized OPF process for contributions. For clarity, Custom
 Extensions cannot be guaranteed to be compatible with another third party’s Custom Extensions.&lt;/p&gt;
-&lt;ol start="3"&gt;
-&lt;li&gt;&lt;strong&gt;Ownership&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;3. &lt;strong&gt;Ownership&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;3.1 Nothing in this Agreement shall be deemed to transfer to Recipient any ownership interest in any intellectual
 property of OPF or of any contributor to the Power ISA, including but not limited to any copyrights, trade secrets,
 know-how, trademarks associated with the Power ISA or any patents, registrations or applications for protection of such
@@ -104,9 +100,7 @@ Chips, subject to the ownership rights of OPF and any contributors to the Power 
 deemed to transfer to OPF any ownership interest in any intellectual property of Recipient, including but not limited to
 any copyrights, trade secrets, know-how, trademarks, patents, registrations or applications for protection of such
 intellectual property.&lt;/p&gt;
-&lt;ol start="4"&gt;
-&lt;li&gt;&lt;strong&gt;Limitation of Liability&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;4. &lt;strong&gt;Limitation of Liability&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;4.1 THE POWER ISA AND ANY OTHER INFORMATION CONTAINED IN OR PROVIDED UNDER THIS DOCUMENT ARE PROVIDED ON AN “AS IS”
 BASIS. OPF makes no representations or warranties, either express or implied, including but not limited to, warranties
 of merchantability, fitness for a particular purpose, or non-infringement, or that any practice or implementation of the
@@ -114,9 +108,7 @@ Power ISA or other OPF documentation will not infringe any third party patents, 
 rights. In no event will OPF or any other person or entity submitting any Contribution to OPF be liable for damages
 arising directly or indirectly from any use of the Power ISA or any other information contained in or provided under
 this document.&lt;/p&gt;
-&lt;ol start="5"&gt;
-&lt;li&gt;&lt;strong&gt;Compliance with Law&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;5. &lt;strong&gt;Compliance with Law&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;5.1 Recipient shall be responsible for compliance with all applicable laws, regulations and ordinances, and will obtain
 all necessary permits and authorizations applicable to the future conduct of its business involving the Power ISA.
 Recipient agrees to comply with all applicable international trade laws and regulations such as export controls,
@@ -126,14 +118,10 @@ compliance with, all applicable export controls and embargo/sanctions laws, regu
 including but not limited to, the U.S. International Traffic in Arms Regulations (“ITAR”), the U.S. Export
 Administration Regulations (“EAR”), and the regulations of the Office of Foreign Assets Control (“OFAC”), U.S.
 Department of Treasury.&lt;/p&gt;
-&lt;ol start="6"&gt;
-&lt;li&gt;&lt;strong&gt;Choice of Law&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;6. &lt;strong&gt;Choice of Law&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;6.1 This Agreement is governed by the laws of the State of New York, without regard to the conflict of law provisions
 thereof.&lt;/p&gt;
-&lt;ol start="7"&gt;
-&lt;li&gt;&lt;strong&gt;Publicity&lt;/strong&gt;&lt;/li&gt;
-&lt;/ol&gt;
+&lt;p&gt;7. &lt;strong&gt;Publicity&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;7.1 Nothing contained in these terms shall be construed as conferring any right to use in advertising, publicity or
 other promotional activities any name, trade name, trademark or other designation of any Party hereto (including any
 contraction, abbreviation or simulation of any of the foregoing).&lt;/p&gt;</description></item></channel></rss>

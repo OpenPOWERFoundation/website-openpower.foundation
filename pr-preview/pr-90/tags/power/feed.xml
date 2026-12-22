@@ -74,7 +74,7 @@ Instruction Set Architecture and its usage in the industry.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/A2_BGQ.pdf"&gt;A2I core&lt;/a&gt; was created as a high-frequency
 four-threaded design, optimized for throughput and targeted for 3 GHz in 45nm technology. It was created to provide high
 streaming throughput, balancing performance and power.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt=""&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt="The A2I POWER processor core"&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;“With a strong foundation of the open POWER ISA and now the A2I core, the open source hardware movement is poised to
 accelerate faster than ever,” said James Kulina, Executive Director, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;A2I was developed as a processor for customization and embedded use in system-on-chip (SoC) devices, however, it&amp;rsquo;s not
@@ -90,19 +90,18 @@ working on A2I in multiple use cases. where there has been an increasing contrib
 announced the A2O POWER processor core, an out-of-order follow-up to the A2I core. The A2O processor core is now
 open-source as a POWER ISA core for embedded use in SoC designs. The A2O offers better single-threaded performance,
 supports PowerISA 2.07, and has a modular design.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt="The A2O POWER processor core"&gt;&lt;/p&gt;
 &lt;p&gt;Potential A2O POWER processor core applications include artificial intelligence, autonomous driving, and secure
 computing.&lt;/p&gt;
 &lt;p&gt;If you want to get started with A2O POWER processor core, watch this short
 &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The A2O reference manual is available &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;A2O reference manual&lt;/a&gt; is available.&lt;/p&gt;
 &lt;p&gt;Join the &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; to engage in exciting projects
 on A2I and A2O processor core.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Source: All the images were taken from the&lt;/em&gt; &lt;a href="https://github.com/openpower-cores/a2i/tree/master/rel/doc"&gt;&lt;em&gt;Github Repo&lt;/em&gt;&lt;/a&gt;
 &lt;em&gt;and&lt;/em&gt;
 &lt;a href="https://openpowerna2020.sched.com/event/eOyb/ibm-open-sources-the-a2o-core-bill-flynn-ibm"&gt;&lt;em&gt;OpenPOWER Summit North America 2020&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Arghya Kusum Das&lt;/a&gt;, Ph.D., Asst. Professor, UW-Platteville&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt="Title graphic: Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER"&gt;&lt;/p&gt;
 &lt;p&gt;In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
 work closely with hardware system designers to improve the quality of the institute’s research and teaching.&lt;/p&gt;
 &lt;p&gt;Recently, I have engaged with the OpenPOWER community to improve research efforts and also to help build collaborative
@@ -137,8 +136,9 @@ engage in practical discussion about big data and AI-based technologies.&lt;/p&g
 &lt;p&gt;The first of these planned events is the OpenPOWER Big Data and AI workshop taking place on April 7th, 2020. Attendees
 will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
 industry research, and other initiatives.&lt;/p&gt;
-&lt;p&gt;You can register for the workshop &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Can’t wait to see you there!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America: Meet Speaker J Lynn</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-meet-speaker-j-lynn/</link><pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-meet-speaker-j-lynn/</guid><description>&lt;p&gt;This year’s
+&lt;p&gt;You can &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;register for the workshop&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Can’t wait to see you there!&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America: Meet Speaker J Lynn</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-meet-speaker-j-lynn/</link><pubDate>Thu, 15 Aug 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-summit-north-america-meet-speaker-j-lynn/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;This year’s
 &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt; will be
 jam-packed with ground breaking announcements and technical presentations given by innovators from around the globe. We
 asked Scalable Systems Engineer and session speaker &lt;a href="https://twitter.com/justinrwlynn"&gt;J Lynn&lt;/a&gt; about their thoughts on
@@ -282,7 +282,7 @@ Architecture defined by Power ISA 3.0.&lt;/p&gt;
 developments from the OpenPOWER Foundation.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2016/02/mkg.jpeg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/mkg.jpeg" alt="mkg"&gt;&lt;/a&gt;&lt;em&gt;Michael Gschwind is a
-Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group. 
+Chief Architect for Power Systems and the Chief Engineer for Machine Learning and Deep Learning in IBM’s Systems Group.
  He was also a Chief Architect responsible for creating the little-endian Power software environment which forms the
 foundation of the OpenPOWER ecosystem and the software environment for the Cell SPE, the first general purpose
 programmable accelerator. Dr. Gschwind is an IBM Master Inventor, a member of the IBM Academy and a Fellow of the IEEE.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Accelerating Business Applications in the Data-Driven Enterprise with CAPI</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/capi-drives-business-performance/</link><pubDate>Thu, 10 Sep 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/capi-drives-business-performance/</guid><description>&lt;p&gt;&lt;em&gt;By Sumit Gupta, VP, HPC &amp;amp; OpenPOWER Operations at IBM&lt;/em&gt; &lt;em&gt;This blog is part of a series:&lt;/em&gt;
@@ -335,7 +335,7 @@ analytics.&lt;/li&gt;
 &lt;p&gt;The intelligent and close integration enabled by CAPI with IBM POWER CPUs removes much of the latency associated with
 the I/O bus on other platforms (PCI-E). It also makes the accelerator a peer to the POWER CPU cores, allowing it to
 access the accelerator natively.  Consequently, a very small investment can help your system perform better than ever.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48"&gt;https://www.youtube.com/watch?v=h1SE48&lt;/a&gt;_aHRo&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48_aHRo"&gt;https://www.youtube.com/watch?v=h1SE48_aHRo&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="supported-by-the-openpower-foundation-community"&gt;&lt;strong&gt;Supported by the OpenPOWER Foundation Community&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We often see breakthroughs when businesses open their products to developers, inviting them to innovate. To this end IBM
 helped create the OpenPOWER Foundation, now with 150 members, dedicated to innovating around the POWER CPU architecture.&lt;/p&gt;

@@ -25,7 +25,6 @@ CAPI provides an optimized platform for moving enormous volumes of data. With mu
 Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
 bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
 CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
 performance and increased scalability. Because CAPI provides a level of integration that removes additional latency
@@ -93,5 +92,5 @@ capabilities is key to sustaining the innovation edge in science and technology 
 economic security while driving down the energy and costs of computing. The overall goal of both CORAL and FastForward 2
 is to establish the foundation for the development of exascale computing systems that would be 20-40 times faster than
 today’s leading supercomputers.&lt;/p&gt;
-&lt;p&gt;For more information on CORAL, please click on the following fact
-sheet &lt;a href="http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral"&gt;HERE&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;For more information on CORAL, please read the
+&lt;a href="http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral"&gt;CORAL collaboration fact sheet&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

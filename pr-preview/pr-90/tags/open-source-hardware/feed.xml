@@ -98,7 +98,7 @@ platform adheres to the &lt;a href="https://www.opencompute.org/"&gt;Open Comput
 open-source tooling and with open source peripheral IP such as &lt;a href="https://github.com/enjoy-digital/litex"&gt;LiteX&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/groups/librebmc/"&gt;LibreBMC&lt;/a&gt; is an open-source community project guided by the OPF
 Special Integration Group of the same name. The project details, including links to all source code and documentation,
-can be found &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;here&lt;/a&gt;. It also has inspired
+can be found in the &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;LibreBMC GitHub repository&lt;/a&gt;. It also has inspired
 &lt;a href="https://axiado.com/"&gt;Axiado Corporation&lt;/a&gt;, an AI-enhanced hardware security company, and
 &lt;a href="https://openpowerfoundation.org/blog/axiado-joins-openpower/"&gt;new OpenPOWER Foundation Silver member&lt;/a&gt;, to develop their
 own datacenter-ready secure control module (DC-SCM), Smart SCM solution, utilizing both the POWER ISA and OpenBMC
@@ -218,7 +218,7 @@ architecture on which to go from an idea to a silicon chip.&lt;/p&gt;
 &lt;p&gt;I recently caught up with &lt;a href="https://www.linkedin.com/in/mgielda/?originalSubdomain=pl"&gt;Michael Gielda&lt;/a&gt;, VP of business
 development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
 in general.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt="Renode simulating an OpenPOWER system"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Can you tell us more about &lt;a href="https://antmicro.com/"&gt;Antmicro&lt;/a&gt; and what your company does?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Of course! Antmicro is a software-driven tech company developing modern computing solutions for our customers based on
 open source platforms and paradigms. We provide engineering services and strategic guidance across a broad range of open

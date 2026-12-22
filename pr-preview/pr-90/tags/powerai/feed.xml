@@ -23,7 +23,7 @@ excited to announce the opening of the out-of-order A2O core design. A2O provide
 is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
 Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt="A2O POWER processor core design"&gt;&lt;/p&gt;
 &lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
 &lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
@@ -59,12 +59,12 @@ together with depth, at the lowest possible cost when compared directly with nat
 &lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
 116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
 OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt="The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency"&gt;&lt;/p&gt;
 &lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
 contributions, as well as other developments in the OpenPOWER ecosystem,
-&lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;a href="https://events.linuxfoundation.org/openpower-summit-north-america/"&gt;can be found online here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -125,18 +125,7 @@ and PowerAI. Students and faculty from the University were joined by experts fro
 &lt;a href="https://www.ibm.com/it-infrastructure/power"&gt;IBM POWER Systems&lt;/a&gt;,
 &lt;a href="https://www.avnet.com/wps/portal/ebv/"&gt;EBV Elektronik&lt;/a&gt; and the &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt;
 for a great session!&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Reims.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Reims.png" alt="OpenPOWER, POWER9 and PowerAI workshop at the University of Reims"&gt;&lt;/p&gt;
 &lt;p&gt;Multiple topics relating to POWER9, deep learning and PowerAI were discussed.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -147,9 +136,6 @@ developed with AI workloads in mind. He also showcased PowerAI, the software sid
 ease of use and straightforward installation that reduces time to market for implementors.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://fr.linkedin.com/in/franck-maul-76bba74"&gt;Franck Maul&lt;/a&gt;, EBV Elektronik: &lt;strong&gt;On Xilinx Offerings&lt;/strong&gt;: Maul
@@ -158,9 +144,6 @@ offering is the best fit for customers in the current market. He also showed of
 perfect fit with IBM AC922 servers.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/guillaume-houzeaux-0079b02/?originalSubdomain=es"&gt;Dr. Guillaume Houzeauk&lt;/a&gt;, The
@@ -169,9 +152,6 @@ the day’s more technical sessions, BSC examined how a major Spanish car manufa
 in a cluster of AC922 servers to improve automotive design and to reduce product cost and cycle time.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;Ander Ochoa Gilo, IBM: &lt;strong&gt;Distributed Deep Learning and Large Model Support&lt;/strong&gt;: Ochoa Gilo dove into the benefits of
@@ -181,13 +161,11 @@ servers, allowing users to select images with up to 10x more resolution vs x86 a
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;He also demonstrated another useful feature of PowerAI, distributed deep learning, which allows a model to be trained on
 two servers using RDMA connectivity between the memory of the AC922 servers, reducing training time. Finally, Ochoa Gilo
 showcased the SnapML framework, which allows non-deep learning models to be accelerated by the GPUs, reducing the
 training time by 4X. He ran live examples that demonstrated its effectiveness right out of the box – some researchers in
 the room were so impressed by the framework that they implemented it in their clusters before the demonstration ended!&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
@@ -199,7 +177,6 @@ minutes, offering the usefulness of the model to any software that can make an A
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;To wrap up, Besson explained the usefulness of being an open architecture, diving into CAPI and OpenCAPI and the
 benefits of using it in I/O intensive workloads.&lt;/p&gt;
 &lt;p&gt;AI is a key topic of interest for the University of Reims and its partners as further projects out of the University

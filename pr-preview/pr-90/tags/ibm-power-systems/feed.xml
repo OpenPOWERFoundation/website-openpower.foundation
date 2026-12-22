@@ -1,4 +1,5 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ibm-Power-Systems on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/ibm-power-systems/</link><description>Recent content in Ibm-Power-Systems on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 11 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/ibm-power-systems/feed.xml" rel="self" type="application/rss+xml"/><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Ibm-Power-Systems on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-90/tags/ibm-power-systems/</link><description>Recent content in Ibm-Power-Systems on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Wed, 11 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/tags/ibm-power-systems/feed.xml" rel="self" type="application/rss+xml"/><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -59,18 +60,7 @@ and PowerAI. Students and faculty from the University were joined by experts fro
 &lt;a href="https://www.ibm.com/it-infrastructure/power"&gt;IBM POWER Systems&lt;/a&gt;,
 &lt;a href="https://www.avnet.com/wps/portal/ebv/"&gt;EBV Elektronik&lt;/a&gt; and the &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt;
 for a great session!&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Reims.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Reims.png" alt="OpenPOWER, POWER9 and PowerAI workshop at the University of Reims"&gt;&lt;/p&gt;
 &lt;p&gt;Multiple topics relating to POWER9, deep learning and PowerAI were discussed.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -81,9 +71,6 @@ developed with AI workloads in mind. He also showcased PowerAI, the software sid
 ease of use and straightforward installation that reduces time to market for implementors.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://fr.linkedin.com/in/franck-maul-76bba74"&gt;Franck Maul&lt;/a&gt;, EBV Elektronik: &lt;strong&gt;On Xilinx Offerings&lt;/strong&gt;: Maul
@@ -92,9 +79,6 @@ offering is the best fit for customers in the current market. He also showed of
 perfect fit with IBM AC922 servers.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/guillaume-houzeaux-0079b02/?originalSubdomain=es"&gt;Dr. Guillaume Houzeauk&lt;/a&gt;, The
@@ -103,9 +87,6 @@ the day’s more technical sessions, BSC examined how a major Spanish car manufa
 in a cluster of AC922 servers to improve automotive design and to reduce product cost and cycle time.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;Ander Ochoa Gilo, IBM: &lt;strong&gt;Distributed Deep Learning and Large Model Support&lt;/strong&gt;: Ochoa Gilo dove into the benefits of
@@ -115,13 +96,11 @@ servers, allowing users to select images with up to 10x more resolution vs x86 a
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;He also demonstrated another useful feature of PowerAI, distributed deep learning, which allows a model to be trained on
 two servers using RDMA connectivity between the memory of the AC922 servers, reducing training time. Finally, Ochoa Gilo
 showcased the SnapML framework, which allows non-deep learning models to be accelerated by the GPUs, reducing the
 training time by 4X. He ran live examples that demonstrated its effectiveness right out of the box – some researchers in
 the room were so impressed by the framework that they implemented it in their clusters before the demonstration ended!&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
@@ -133,7 +112,6 @@ minutes, offering the usefulness of the model to any software that can make an A
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;To wrap up, Besson explained the usefulness of being an open architecture, diving into CAPI and OpenCAPI and the
 benefits of using it in I/O intensive workloads.&lt;/p&gt;
 &lt;p&gt;AI is a key topic of interest for the University of Reims and its partners as further projects out of the University
@@ -182,5 +160,38 @@ highly compressible.&lt;/p&gt;
 processor. Our observations indicate that the gzip card yields approximately 80% of the compression obtained using
 standard methods. This was within an acceptable range for our users since the speed of both compression and
 decompression is so much greater than those achieved by the standard methods.&lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;15 GB .fastq sequence file&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression&lt;/strong&gt;&lt;strong&gt;?&lt;/strong&gt;&lt;strong&gt; rate (GB/s)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip&lt;/td&gt;&lt;td&gt;3.1 GB&lt;/td&gt;&lt;td&gt;28m 53s&lt;/td&gt;&lt;td&gt;5.16&lt;/td&gt;&lt;td&gt;0.006&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip -9&lt;/td&gt;&lt;td&gt;2.9 GB&lt;/td&gt;&lt;td&gt;133M 36s&lt;/td&gt;&lt;td&gt;5.17&lt;/td&gt;&lt;td&gt;0.001&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;&lt;td&gt;4.2 GB&lt;/td&gt;&lt;td&gt;71 seconds&lt;/td&gt;&lt;td&gt;3.57&lt;/td&gt;&lt;td&gt;0.152&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;15 GB .fastq sequence file&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression? rate (GB/s)&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip&lt;/td&gt;
+&lt;td&gt;3.1 GB&lt;/td&gt;
+&lt;td&gt;28m 53s&lt;/td&gt;
+&lt;td&gt;5.16&lt;/td&gt;
+&lt;td&gt;0.006&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip -9&lt;/td&gt;
+&lt;td&gt;2.9 GB&lt;/td&gt;
+&lt;td&gt;133M 36s&lt;/td&gt;
+&lt;td&gt;5.17&lt;/td&gt;
+&lt;td&gt;0.001&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;
+&lt;td&gt;4.2 GB&lt;/td&gt;
+&lt;td&gt;71 seconds&lt;/td&gt;
+&lt;td&gt;3.57&lt;/td&gt;
+&lt;td&gt;0.152&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
 &lt;p&gt;&lt;strong&gt;Table-1:&lt;/strong&gt; Compression ratio comparison between CPU and FPGA of a 15GB fastq DNA sequence file.&lt;/p&gt;</description></item></channel></rss>

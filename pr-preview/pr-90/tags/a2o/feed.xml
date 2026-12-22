@@ -10,7 +10,7 @@ Instruction Set Architecture and its usage in the industry.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/A2_BGQ.pdf"&gt;A2I core&lt;/a&gt; was created as a high-frequency
 four-threaded design, optimized for throughput and targeted for 3 GHz in 45nm technology. It was created to provide high
 streaming throughput, balancing performance and power.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt=""&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt="The A2I POWER processor core"&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;“With a strong foundation of the open POWER ISA and now the A2I core, the open source hardware movement is poised to
 accelerate faster than ever,” said James Kulina, Executive Director, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;A2I was developed as a processor for customization and embedded use in system-on-chip (SoC) devices, however, it&amp;rsquo;s not
@@ -26,13 +26,12 @@ working on A2I in multiple use cases. where there has been an increasing contrib
 announced the A2O POWER processor core, an out-of-order follow-up to the A2I core. The A2O processor core is now
 open-source as a POWER ISA core for embedded use in SoC designs. The A2O offers better single-threaded performance,
 supports PowerISA 2.07, and has a modular design.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt="The A2O POWER processor core"&gt;&lt;/p&gt;
 &lt;p&gt;Potential A2O POWER processor core applications include artificial intelligence, autonomous driving, and secure
 computing.&lt;/p&gt;
 &lt;p&gt;If you want to get started with A2O POWER processor core, watch this short
 &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The A2O reference manual is available &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;A2O reference manual&lt;/a&gt; is available.&lt;/p&gt;
 &lt;p&gt;Join the &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; to engage in exciting projects
 on A2I and A2O processor core.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Source: All the images were taken from the&lt;/em&gt; &lt;a href="https://github.com/openpower-cores/a2i/tree/master/rel/doc"&gt;&lt;em&gt;Github Repo&lt;/em&gt;&lt;/a&gt;
@@ -62,7 +61,7 @@ excited to announce the opening of the out-of-order A2O core design. A2O provide
 is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
 Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt="A2O POWER processor core design"&gt;&lt;/p&gt;
 &lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
 &lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
@@ -98,8 +97,7 @@ together with depth, at the lowest possible cost when compared directly with nat
 &lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
 116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
 OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt="The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency"&gt;&lt;/p&gt;
 &lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
 contributions, as well as other developments in the OpenPOWER ecosystem,

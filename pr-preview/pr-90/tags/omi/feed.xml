@@ -23,7 +23,7 @@ excited to announce the opening of the out-of-order A2O core design. A2O provide
 is a perfect companion to the highly scalable 4-way SMT commercialized A2I core. These, combined with the ease of entry
 Microwatt core, do an excellent job of showcasing the versatility of the Power ISA.”&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/a2o-power-processor-core.png" alt="A2O POWER Processor Core"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/a2o-power-processor-core-design.png" alt="A2O POWER processor core design"&gt;&lt;/p&gt;
 &lt;p&gt;The A2O core is available on GitHub at: &lt;a href="https://github.com/openpower-cores/a2o"&gt;https://github.com/openpower-cores/a20&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="ibm-powerai-open-sourced-as-open-cognitive-environment-open-ce"&gt;IBM PowerAI open sourced as Open Cognitive Environment (Open-CE)&lt;/h2&gt;
 &lt;p&gt;Open-CE, based on IBM&amp;rsquo;s PowerAI project, which was released as IBM Watson Machine Learning Community Edition, is
@@ -59,8 +59,7 @@ together with depth, at the lowest possible cost when compared directly with nat
 &lt;p&gt;OMI has a bandwidth advantage of 4x over DDR4 and 1.2x over HBM2 as well as a DRAM Depth advantage of 2.3x over DDR4 and
 116x over HBMs, while only adding &amp;lt;10ns latency over standard RDIMMs (below). The technical performance of OpenCAPI and
 OMI - in production today - make it a clear choice for the industry.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/The-OMI-Advantage-1-1024x576.png" alt="The OMI advantage: 4x the bandwidth of DDR4, 2.3x its DRAM depth, and under 10 ns added latency"&gt;&lt;/p&gt;
 &lt;p&gt;OpenPOWER Summit is the premier gathering for developers of silicon, systems and applications built on the POWER
 architecture, and is sponsored by Antmicro, IBM, OpenCAPI Consortium and Yadro. More information on the A2O and OpenCE
 contributions, as well as other developments in the OpenPOWER ecosystem,

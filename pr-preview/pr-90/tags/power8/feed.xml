@@ -4,7 +4,8 @@ including loading, booting and running a Fedora 20 BE (Big Endian) kernel image 
 The intent for this tool is to educate, enable new application development,
 and to facilitate porting of existing Linux applications to the POWER8 architecture.
 While the IBM POWER8 Functional Simulator serves as a full instruction set simulator for the POWER8 processor,
-it may not model all aspects of the IBM Power Systems POWER8 hardware and thus may not exactly reflect the behavior of the POWER8 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER8 Dellovo</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8dellovo/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8dellovo/</guid><description>&lt;p&gt;The POWER8 Dellovo is based on IBM® Power Architecture®, IBM® POWER8® with NVIDIA® NVLink™ Technology systems are designed
+it may not model all aspects of the IBM Power Systems POWER8 hardware and thus may not exactly reflect the behavior of
+the POWER8 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER8 Dellovo</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8dellovo/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8dellovo/</guid><description>&lt;p&gt;The POWER8 Dellovo is based on IBM® Power Architecture®, IBM® POWER8® with NVIDIA® NVLink™ Technology systems are designed
 for use in high-performance computing (HPC) and data analytics systems.
 They consist of superscalar multiprocessors that are massively multithreaded.
 The NVLink interconnect enables ultra-fast communication between the central processing unit (CPU) and
@@ -31,7 +32,8 @@ available to the application programmer.&lt;/li&gt;
 &lt;li&gt;Power ISA Operating Environment Architecture, defines the supervisor instructions and related facilities.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>IBM POWER8 Turismo</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8turismo/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8turismo/</guid><description>&lt;p&gt;The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big data, and analytics.
+&lt;/ul&gt;</description></item><item><title>IBM POWER8 Turismo</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8turismo/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmpower8turismo/</guid><description>&lt;p&gt;The IBM POWER8 Turismo CPU is based on IBM® Power Architecture®, IBM® POWER8® systems are optimized for the cloud, big
+data, and analytics.
 They consist of superscalar multiprocessors that are massively multithreaded.
 POWER8 systems incorporate the high-speed differential POWER8 memory buffer, which supports several DDR technologies.
 POWER8 systems use the Coherent Accelerator Processor Interface (CAPI) to attach specialized processors,
@@ -119,8 +121,10 @@ The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end
 This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
 execute the BWAKIT pipeline successfully.
 In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
-The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical
+and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-90/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in
+developing around POWER.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Users’ Manuals&lt;/li&gt;
 &lt;li&gt;Datasheets&lt;/li&gt;
@@ -259,7 +263,7 @@ serviceability features including remote presence, CIM profiles and advanced aut
 &lt;p&gt;MegaRAC SPX for POWER8 also features a high level of modularity, with the ability to easily configure and build firmware
 images by selecting features through an intuitive graphical development tool chain. These features are available in
 independently maintained packages for superior manageability of the firmware stack. You can learn more about MegaRAC SPX
-at our website dedicated to AMI remote management technology &lt;a href="http://www.megarac.com/live/embedded/megarac-spx/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+at &lt;a href="http://www.megarac.com/live/embedded/megarac-spx/"&gt;our website dedicated to AMI remote management technology&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img src="images/AMI-dashboard.png" alt="AMI dashboard"&gt;&lt;/p&gt;
 &lt;p&gt;Foundation founding member TYAN has been an early adopter of MegaRAC SPX for POWER8, adopting it for one of their recent
 platforms. According to Albert Mu, Vice President of MITAC Computing Technology Corporation’s TYAN Business Unit, “AMI
@@ -327,17 +331,17 @@ eliminating I/O overhead&lt;span id="_ftnref1"&gt;&lt;/span&gt;&lt;a href="https
 &lt;li&gt;&lt;em&gt;Lower deployment costs by 3X through massive infrastructure consolidation&lt;span id="_ftnref2"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;h2 id="get-started-with-data-engine-for-nosql"&gt;Get Started with Data Engine for NoSQL&lt;/h2&gt;
 &lt;p&gt;Getting started is easy, and our goal is to provide you with the resources you need to begin. This living list will
 continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
 can stay up to date.&lt;/p&gt;
-&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1KTPS44"&gt;Data Engine for NoSQL Solution Brief&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1izYfXN"&gt;Data Engine for NoSQL Whitepaper&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1FxOPq9"&gt;Contact IBM about Data Engine for NoSQL&lt;/a&gt; to build the Data Engine for NoSQL configuration for
 you&lt;/li&gt;
@@ -355,7 +359,6 @@ computing, networking and storage.&lt;/p&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/"&gt;CAPI Series 3: Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/BradBrech.jpg" alt="BradBrech"&gt;About Brad Brech&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Brad Brech is a Distinguished Engineer and the CTO of POWER Solutions in the IBM Systems Division. He is currently

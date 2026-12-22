@@ -36,8 +36,8 @@ solving two bottlenecks:&lt;/p&gt;
 width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/SlimSAS.jpg"&gt;&lt;img src="images/SlimSAS-1024x445.jpg" alt="SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card"&gt;&lt;/a&gt;
 SlimSAS – to – SXM2 Interposer for support Volta GPU and FPGA HBM2 Card[/caption]&lt;/p&gt;
 &lt;p&gt;Conference attendees also saw first-in-industry technology demos from Rackspace, including a demo of the world’s first
-production-ready PCIe Gen4 NVM Express System. You can read about that
-&lt;a href="https://openpowerfoundation.org/blogs/openpower-pcie/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+production-ready PCIe Gen4 NVM Express System. You can read about
+&lt;a href="https://openpowerfoundation.org/blogs/openpower-pcie/"&gt;that PCIe Gen4 NVM Express demo&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Rackspace expects to do limited access customer betas later this year, based on Barreleye G2 Accelerator servers.&lt;/p&gt;
 &lt;p&gt;Customers interested in participating, please reach out by emailing
 &lt;a href="mailto:hardware-engineering@lists.rackspace.com"&gt;hardware-engineering@lists.rackspace.com&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>How OpenPOWER Members Created the World’s First Production-ready PCIe Gen4 NVM Express System</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-pcie/</link><pubDate>Wed, 21 Mar 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-pcie/</guid><description>&lt;h2 id="what-is-nvm-express-nvme"&gt;What is NVM Express (NVMe)?&lt;/h2&gt;
@@ -66,7 +66,7 @@ via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Click here for more information on the
 &lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/Eideticom-1024x479.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Executive Director Has a History of Tinkering with Technology</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-foundation-executive-director-hugh-blemings/</link><pubDate>Tue, 14 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-foundation-executive-director-hugh-blemings/</guid><description>&lt;p&gt;Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/Eideticom-1024x479.png" alt="Rackspace Barreleye G2 server: IBM POWER9 linked over PCIe Gen4 NVMe to an Eideticom NoLoad card with a Xilinx UltraScale&amp;#43; FPGA"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Executive Director Has a History of Tinkering with Technology</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-foundation-executive-director-hugh-blemings/</link><pubDate>Tue, 14 Nov 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/openpower-foundation-executive-director-hugh-blemings/</guid><description>&lt;p&gt;Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5108&amp;rdquo; align=&amp;ldquo;alignright&amp;rdquo;
 width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/11/HughBlemings-20170424.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-90/images/HughBlemings-20170424-150x150.jpg" alt="Hugh Blemings, Executive Director, OpenPOWER Foundation"&gt;&lt;/a&gt;
 &amp;ldquo;It&amp;rsquo;s fair to say that POWER has been in my blood in one way or another for nearly 20 years.&amp;rdquo; - Hugh Blemings, Executive
@@ -133,7 +133,7 @@ Open Compute POWER9server platform designed by Google and Rackspace in collabora
 Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
 specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
 create a starting point for your own server design.&lt;/li&gt;
-&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. &lt;/li&gt;
+&lt;li&gt;Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification.&lt;/li&gt;
 &lt;li&gt;Mellanox will showcase &lt;a href="http://www.mellanox.com/ocp/"&gt;ConnectX-5&lt;/a&gt;, their next generation networking adaptor that
 features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
 and coherent connection to the POWER9 processor vs. PCIe Gen3.&lt;/li&gt;

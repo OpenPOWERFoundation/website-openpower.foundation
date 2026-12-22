@@ -14,9 +14,9 @@ our IBM Cognitive Systems Simulation team is now proud to present the
 &lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux
 applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the
-first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt="Close-up of the IBM POWER10 processor"&gt; &lt;em&gt;A close-up of the first
+commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
 &lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute.
 This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
 &lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10
@@ -49,7 +49,6 @@ behavior of the POWER10 hardware.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our
 Cognitive Systems Simulation team through the
 &lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt;
@@ -62,7 +61,8 @@ With it, you can develop accelerators with CAPI technology easily.&lt;/p&gt;
 and to support SNAP developing framework.
 If your PCIe FPGA card is not listed on today’s available “SNAP enabled cards” (On the homepage README of SNAP Github),
 this documentation will guide you on how to enable it.
-Since all of the project files are open-source, you can create a Github repository fork, and create a new board support package (BSP) and
+Since all of the project files are open-source, you can create a Github repository fork, and create a new board support
+package (BSP) and
 walk through the working flow to enable SNAP.&lt;/p&gt;</description></item><item><title>FSI Compliance Specification TS/TH</title><link>/website-openpower.foundation/pr-preview/pr-90/compliance/fsi/</link><pubDate>Thu, 15 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/compliance/fsi/</guid><description>&lt;p&gt;The purpose of the OpenPOWER FSI Compliance Test Harness and Test Suite (TH/TS) Specification is to provide the test
 suite requirements to be able to demonstrate OpenPOWER FSI compliance for POWER™ systems. The input to this
 specification is the following specification: Field Replaceable Unit (FRU) Service Interface (FSI) – OpenFSI
@@ -70,7 +70,7 @@ Specification which describes the FSI Protocol in detail, including the timing a
 &lt;p&gt;This document is a Standard Track, Work Group Specification work product owned by the Compliance Workgroup and handled
 in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document. Comments,
 questions, etc. can be submitted to the public mailing list for this document at
-&amp;lt;openpower-fsi–thts@mailinglist.openpowerfoundation.org&amp;gt;.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
+&amp;lt;openpower-fsi–&lt;a href="mailto:thts@mailinglist.openpowerfoundation.org"&gt;thts@mailinglist.openpowerfoundation.org&lt;/a&gt;&amp;gt;.&lt;/p&gt;</description></item><item><title>Meet the New Chair of the OpenPOWER Foundation Board of Directors</title><link>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</link><pubDate>Mon, 30 Oct 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/blog/meet-new-openpower-chair/</guid><description>&lt;p&gt;&lt;em&gt;By Robbie Williamson, Chair of the Board of Directors, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5056&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo;
 width=&amp;ldquo;150&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/10/03c6602.jpg"&gt;&lt;img src="images/03c6602-150x150.jpg" alt="Robbie Williamson, Chair, Board of Directors, OpenPOWER Foundation"&gt;&lt;/a&gt;
 &amp;ldquo;In the coming months, I plan to further open up access to OpenPOWER and lower the bar to entry.&amp;rdquo; - Robbie Williamson,
@@ -113,7 +113,8 @@ The BWAKIT provides pre-compiled binaries for x86_64 architecture and end-to-end
 This paper describes how to port various pre-built application binaries used in BWAKIT into OpenPOWER architecture and
 execute the BWAKIT pipeline successfully.
 In addition, it reports the validation of the output results on OpenPOWER to confirm the successful porting of BWAKIT.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Field Replaceable Unit Service Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/fsi/</link><pubDate>Thu, 13 Oct 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/fsi/</guid><description>&lt;p&gt;This document describes a Field Replaceable Unit (FRU) Support Interface (FSI) suited to service all chips in a computer
+&lt;p&gt;&lt;em&gt;Note: This paper is the result of collaboration within members of the Personalized Medicine Workgroup and Sidra medical
+and Research Center.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Field Replaceable Unit Service Interface Specification</title><link>/website-openpower.foundation/pr-preview/pr-90/specifications/fsi/</link><pubDate>Thu, 13 Oct 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-90/specifications/fsi/</guid><description>&lt;p&gt;This document describes a Field Replaceable Unit (FRU) Support Interface (FSI) suited to service all chips in a computer
 system via a common serial interface. Key features are ease of use, easy scalability, robustness, and support for
 virtualization and the tunneling of interrupts and DMA control signals across the interface. FSI is superior to similar
 industry standard interfaces in these and many other features including speed, distance, data protection, and address
