@@ -2,8 +2,6 @@
 title: "Instruction Set Architecture TWG"
 wgtype: twg
 image: thumb-5.jpg
-chair:
-  - bradfrey
 participation: Members
 git: https://github.com/OpenPOWERFoundation
 discussion: https://discuss.openpowerfoundation.org/c/twg/isa
