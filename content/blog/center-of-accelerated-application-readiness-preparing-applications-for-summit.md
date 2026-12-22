@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 The hybrid CPU-GPU architecture is one of the main tracks for dealing with the power limitations imposed on high
 performance computing systems. It is expected that large leadership computing facilities will, for the foreseeable
@@ -24,7 +24,7 @@ National Center for Computational Sciences Oak Ridge National Laboratory Oak Rid
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/04/20150318-GTC.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/04/20150318-GTC.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/04/20150318-GTC.pdf)
 

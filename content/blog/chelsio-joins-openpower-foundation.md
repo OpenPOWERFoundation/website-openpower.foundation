@@ -35,7 +35,7 @@ About Chelsio Communications, Inc. Chelsio Communications is leading the converg
 clustering interconnects and I/O virtualization with its robust, high-performance and proven Unified Wire technology.
 Featuring a highly scalable and programmable architecture, Chelsio is shipping multi-port 10 Gigabit Ethernet (10GbE)
 and 40GbE adapter cards, delivering the low latency and superior throughput required for high-performance compute and
-storage applications. For more information, visit the company online at www.chelsio.com.
+storage applications. For more information, visit the company online at [www.chelsio.com](https://www.chelsio.com).
 
 All product and company names herein are trademarks of their registered owners.
 

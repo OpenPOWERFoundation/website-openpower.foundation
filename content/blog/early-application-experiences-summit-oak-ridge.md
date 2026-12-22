@@ -43,9 +43,9 @@ we’re really excited about it.”
 
 View Dr. Joubert’s full session video and slides below.
 
-<iframe src="https://www.youtube.com/embed/NlMN9G04BxM" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="NlMN9G04BxM" >}}
 
-<iframe style="border: 1px solid #CCC; border-width: 1px; margin-bottom: 5px; max-width: 100%;" src="//www.slideshare.net/slideshow/embed_code/key/5lUFuM6qfGs01B" width="595" height="485" frameborder="0" marginwidth="0" marginheight="0" scrolling="no" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe slideshare="5lUFuM6qfGs01B" >}}
 
 **[Early Application experiences on Summit](//www.slideshare.net/ganesannarayanasamy/early-application-experiences-on-summit "Early Application experiences on Summit ")**
 from **[Ganesan Narayanasamy](https://www.slideshare.net/ganesannarayanasamy)**

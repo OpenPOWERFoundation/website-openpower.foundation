@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objective
+## Objective
 
 The objective is to position China POWER Technology Alliance (CPTA) as a mechanism to help global OpenPOWER Foundation
 members engage with China organizations on POWER-based implementations in China.

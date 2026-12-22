@@ -9,7 +9,7 @@ tags:
 
 Josiah Samuel, advisory software engineer, IBM
 
-[![](images/IIT-Delhi-1024x499.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IIT-Delhi.jpg)
+[![OpenPOWER and AI Workshop at IIT Delhi](images/IIT-Delhi-1024x499.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/11/IIT-Delhi.jpg)
 
 I recently attended the OpenPOWER and AI Workshop at the Indian Institute of Technology Delhi. This workshop gathered 30
 students to learn about IBM and its work with Artificial Intelligence.

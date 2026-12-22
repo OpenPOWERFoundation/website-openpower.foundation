@@ -7,7 +7,7 @@ categories:
   - "blogs"
 ---
 
-### Speaker
+## Speaker
 
 Mr. Zhu Ya Dong, Chairman of PowerCore, China, Platinum Member of OpenPOWER Foundation
 
@@ -29,7 +29,7 @@ members. It’ll also create a clarity between CPTA and OPF in China, for OPF me
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Zhu-Ya-Dong_OPFS2015_Powercore_011315.pdf)
 

@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Objectives
+## Objectives
 
 1. Provide Rackspace’s a point of view about what “the Cloud” needs from OpenPOWER, OCP, and developers in major
    software initiatives (Open Stack, Linux, Hypervisors, etc).
@@ -16,7 +16,7 @@ categories:
 
 ### Abstract
 
-Open hardware has the potential to disrupt the datacenter and the world of software development in very positive ways. 
+Open hardware has the potential to disrupt the datacenter and the world of software development in very positive ways.
 OpenPOWER takes that potential a few steps further, both in the core system, and with technologies like CAPI.  These
 innovations raise the possibility of performance and efficiency improvements to a magnitude not seen for a long time.
 
@@ -58,7 +58,7 @@ a little solitude.
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Sullivan-Aaron_OPFS2015_Rackspace_031315_final.pdf)
 

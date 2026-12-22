@@ -16,4 +16,4 @@ allowing an accelerator to operate as part of an application with a smaller prog
 The CAPI Developer Kit is now available through OpenPOWER member Nallatech.
 Nallatech provides the CAPI FPGA Card, documentation, software, and support required to implement a CAPI solution.
 
-** DEPRICATED LINK - UPDATE BEFORE PUBLISHING **
+\*\* DEPRICATED LINK - UPDATE BEFORE PUBLISHING \*\*

@@ -64,5 +64,5 @@ server-class intellectual property to serve the evolving needs of customers.
 
 For further details, a full membership roster, and getting involved in the OpenPOWER Foundation,
 visit [www.openpowerfoundation.org](https://openpowerfoundation.org/). Contact: Calista Redmond Director, Business
-Development OpenPOWER Foundation Email membership@open-power.org Phone 720-396-4384
+Development OpenPOWER Foundation Email <membership@open-power.org> Phone 720-396-4384
 [Download Press Release](https://openpowerfoundation.org/wp-content/uploads/2014/04/OpenPOWER-April-23-press-release-5-pm-4-22-14.pdf)

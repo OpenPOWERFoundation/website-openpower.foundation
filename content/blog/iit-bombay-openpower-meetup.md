@@ -14,6 +14,6 @@ Sanghvi Mumbai One group (working on embedded supercomputing and image processin
 The IITB groups presented their work on CAPI, Remote satellite image processing and HPC, Cryptography and HPC, Global
 Optimization and Robust control (HPC), Deep learning (using Caffe) for Jet engine modelling, etc.
 
-Visit http://www.oprfiitb.in/ to get access to the OpenPOWER research cluster for your research activities.
+Visit <http://www.oprfiitb.in/> to get access to the OpenPOWER research cluster for your research activities.
 
 [https://www.linkedin.com/pulse/iit-bombay-openpower-meetup-ganesan-narayanasamy](https://www.linkedin.com/pulse/iit-bombay-openpower-meetup-ganesan-narayanasamy)

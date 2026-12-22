@@ -58,5 +58,5 @@ NCI will be able to introduce Australia’s first fully heterogeneous open archi
 Australian researchers. The open architecture solution will include IBM Power Systems for HPC technology into its data
 center, providing increased flexibility, optimization, and efficiency.
 
-To learn more about NCI Australia, visit their website [here](http://nci.org.au/) or follow them on Twitter
-[here](https://twitter.com/NCInews).
+To learn more about NCI Australia, visit [their website](http://nci.org.au/) or follow them on Twitter at
+[@NCInews](https://twitter.com/NCInews).

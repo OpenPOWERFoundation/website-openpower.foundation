@@ -68,7 +68,7 @@ concluded
 ## This Dog Will Hunt
 
 Our little GPU-accelerated pet breed classification micro-service is running in a Docker container and can be accessed
-at this [link](http://129.33.248.88:31001/) from a mobile device or laptop. See for yourself!
+at the [pet breed classification demo](http://129.33.248.88:31001/) from a mobile device or laptop. See for yourself!
 
 For example, given this image link from a Google search for "dog
 images", [https://www.petpremium.com/pets-pics/dog/german-shepherd.jpg](https://www.petpremium.com/pets-pics/dog/german-shepherd.jpg),

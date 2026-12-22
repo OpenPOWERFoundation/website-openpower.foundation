@@ -5,7 +5,7 @@ categories:
   - "blogs"
 ---
 
-### Abstract
+## Abstract
 
 Photodynamic therapy (PDT) is a minimally-invasive cancer therapy which uses a light-activated
 drug (photosensitizer/PS). When the photosensitizer absorbs a photon, it excites tissue oxygen into a reactive state
@@ -38,7 +38,7 @@ Research Council, IBM, Altera, Bluespec, and the Southern Ontario Smart Computin
 
 ### Presentation
 
-<iframe src="https://openpowerfoundation.org/wp-content/uploads/2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf" width="100%" height="450" frameborder="0"></iframe>
+{{< iframe pdf="2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf" >}}
 
 [Download Presentation](https://openpowerfoundation.org/wp-content/uploads/2015/03/Cassidy-Jeff_OPFS22015_031015_final.pdf)
 

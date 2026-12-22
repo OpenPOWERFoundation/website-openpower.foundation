@@ -54,8 +54,6 @@ Mellanox high-performance interconnect and the processor, POWER-based systems ca
 bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
 CAPI-attached InfiniBand, Ethernet, or storage.
 
- 
-
 [![CAPI Interconnects with Mellanox Data Flow](/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg)](http://bit.ly/1Vz7KTC)
 
 CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher

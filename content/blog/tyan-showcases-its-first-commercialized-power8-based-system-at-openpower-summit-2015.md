@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-### **_More Cutting-Edge Platforms to Be Displayed at NVIDIA 2015 GPU Technology Conference_**
+## **_More Cutting-Edge Platforms to Be Displayed at NVIDIA 2015 GPU Technology Conference_**
 
 **_TYAN OpenPOWER Product Information:
 [http://www.tyan.com/solutions/tyan\_openpower\_system.html](http://www.tyan.com/solutions/tyan_openpower_system.html)

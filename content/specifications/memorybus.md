@@ -20,7 +20,11 @@ technology and function processing for data stored in the memory technology. An 
 function accelerator which attaches dense flash memory technology.
 
 This figure illustrates the concept.
-{{< image src="specifications/opmb-mbd.png" width="750" height="750" alt="Block diagram of the OpenPOWER memory buffering device between the host CPU and the memory media" >}}
+{{< image
+  src="specifications/opmb-mbd.png"
+  width="750"
+  height="750"
+  alt="Block diagram of the OpenPOWER memory buffering device between the host CPU and the memory media" >}}
 
 Comments regarding the specification content and suggestions for updates may be submitted to the following mailing list:
 <memwg-opmb@mailinglist.openpowerfoundation.org>

@@ -8,12 +8,12 @@ tags:
   - "featured"
 ---
 
-# 3.21.17
+## 3.21.17
 
-# Clarkson University Joins OpenPOWER Foundation
+## Clarkson University Joins OpenPOWER Foundation
 
 Clarkson University has joined the OpenPOWER Foundation, an open development community based on the POWER microprocessor
-architecture.   
+architecture.
 
 ![IBM POWER8 Processor](images/openpower-300.jpg)POWER CPU denotes a series of high-performance microprocessors designed
 by IBM.

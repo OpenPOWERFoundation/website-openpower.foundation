@@ -12,4 +12,4 @@ draft: true
 The CAPI Developers Community is intended to enable POWER8 CAPI Developer Kit users to collaborate with other users on
 usage, issues, questions & to innovate.
 
-** DEPRICATED - UPDATE BEFORE PUBLISHING **
+\*\* DEPRICATED - UPDATE BEFORE PUBLISHING \*\*

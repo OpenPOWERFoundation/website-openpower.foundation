@@ -14,7 +14,7 @@ tags:
 
 _By Jack Wells, PhD, Director of Science, Oak Ridge National Laboratory_
 
-https://www.youtube.com/watch?v=rn1t\_T2QbSY
+<https://www.youtube.com/watch?v=rn1t_T2QbSY>
 
 The mission of Oak Ridge National Laboratory (ORNL) is to deliver scientific discoveries and technical breakthroughs
 that will accelerate the development and deployment of solutions in clean energy and global security, and in doing so

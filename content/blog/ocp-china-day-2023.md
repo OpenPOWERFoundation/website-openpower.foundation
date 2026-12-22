@@ -16,7 +16,9 @@ This guest blog, from IPS, has been translated from the
 OCP China Day 2023 | Inspur Power Commercial Systems (IPS) joins hands with OPF to accelerate the implementation of
 POWER open source, open innovation
 
-{{< image src="blog/OCP_China_Blog_image1.jpeg" alt="The OCP China Day 2023 main stage under the banner “Open Momentum”, with the audience in front" >}}
+{{< image
+  src="blog/OCP_China_Blog_image1.jpeg"
+  alt="The OCP China Day 2023 main stage under the banner “Open Momentum”, with the audience in front" >}}
 
 On August 10, the 2023 Open Computing China Community Technology Summit (OCP China Day 2023) with the theme of "Open
 Momentum: Intelligent, Scalable, and Sustainable" was held in Beijing. In the age of wisdom, computing diversification,
@@ -75,14 +77,18 @@ capabilities. IPS has also designed and developed three generations of POWER pro
 high-performance computing, high-density computing, big data computing and other fields. The Inspur K1 Power FP series
 servers accelerate the implementation of Power architecture innovations.
 
-{{< image src="blog/OCP_China_Blog_image3.jpeg" caption="Yang Xu Deputy General Manager of Inspur Power Commercial Systems" >}}
+{{< image
+  src="blog/OCP_China_Blog_image3.jpeg"
+  caption="Yang Xu Deputy General Manager of Inspur Power Commercial Systems" >}}
 
 The new-generation Inspur K1 Power FP5280G3 server, which adopts industry-leading dual-chip module technology and many
 other innovative technologies, also appeared in the OCP China Day exhibition area, which can flexibly respond to
 application requirements such as "general computing, large-capacity storage, hierarchical storage, and IO-intensive" ,
 favored by the participants.
 
-{{< image src="blog/OCP_China_Blog_image4.jpeg" caption="The new generation of Inspur K1 Power FP5280G3 server attracts attention" >}}
+{{< image
+  src="blog/OCP_China_Blog_image4.jpeg"
+  caption="The new generation of Inspur K1 Power FP5280G3 server attracts attention" >}}
 
 As a member of the OpenPOWER Foundation, Hexin Technology Co., Ltd., has developed leading high-end server processor
 chips for both domestic and international markets, based on the fully open source POWER architecture, and integrating

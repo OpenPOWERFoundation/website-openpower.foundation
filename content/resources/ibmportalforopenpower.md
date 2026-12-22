@@ -12,7 +12,8 @@ draft: false
 ---
 
 The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
-The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in
+developing around POWER.
 
 - Users’ Manuals
 - Datasheets

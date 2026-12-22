@@ -82,5 +82,5 @@ Conclusion
 - A combination of the latest x8 PCIe Gen3 – dual 40GbE ExpEther and POWER8 server shows potential for intensive
   computing power.
 
-To learn more about the ExpEther Consortium, visit them at http://www.expether.org/index.html. To learn more about NECs
-ExpEther and OpenPOWER, go to https://openpowerfoundation.org/blogs/nec-acceleration-for-power/.
+To learn more about the ExpEther Consortium, visit them at <http://www.expether.org/index.html>. To learn more about
+NECs ExpEther and OpenPOWER, go to <https://openpowerfoundation.org/blogs/nec-acceleration-for-power/>.

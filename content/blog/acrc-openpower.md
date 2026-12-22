@@ -22,7 +22,7 @@ the HPC applications. It is also responsible for very rapidly growing data stor
 A\*CRC will work with IBM and the OpenPOWER Foundation to hasten its path to develop applications on OpenPOWER Systems
 leveraging the Foundation’s ecosystem of technology.
 
-https://youtu.be/F07fJHhQdu4
+<https://youtu.be/F07fJHhQdu4>
 
 Experts it A\*CRC will explore the range of scientific applications that leverage the Power architecture as well as
 NVIDIA’s GPU and Mellanox’s 100 GB/sec Infiniband switches. The switches are designed to work with IBM's Coherent

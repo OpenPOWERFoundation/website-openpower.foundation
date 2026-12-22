@@ -15,7 +15,7 @@ The input to this specification is the following specification which describes t
 provided by compilers targeting PowerISA 2.07 and 3.0B or later, as implemented on POWER8 and POWER9 systems.
 
 Power Vector Intrinsics Programming Reference (PVIPR) which is published on the resource catalog:
-https://openpowerfoundation.org/?resource_lib=power-vector-intrinsic-programming-reference
+<https://openpowerfoundation.org/?resource_lib=power-vector-intrinsic-programming-reference>
 
 The PVIPR document is organized into the following chapters:
 

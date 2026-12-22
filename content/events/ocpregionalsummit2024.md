@@ -14,7 +14,7 @@ tackle crucial issues related to data center sustainability, energy efficiency, 
 exploring how innovations from hyperscale data center operators can contribute to solving these challenges. The Summit
 also highlights deployments of specific OCP-recognized data center equipment in the EMEA region.
 
-```
+```text {linenos=false}
 OPF FTS Talk
 Time: 3:55pm – 4:15pm
 Location: Lisbon Congress Centre

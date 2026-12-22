@@ -7,7 +7,7 @@ tags:
   - "featured"
 ---
 
-### _Rapid Growth of the OpenPOWER Foundation Reflects the Need for IT Collaboration and Innovation that Extends Down to the Chip_
+## _Rapid Growth of the OpenPOWER Foundation Reflects the Need for IT Collaboration and Innovation that Extends Down to the Chip_
 
 By Calista Redmond, Director, OpenPOWER Global Alliances, IBM
 

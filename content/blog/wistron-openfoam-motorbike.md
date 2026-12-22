@@ -24,7 +24,7 @@ In this demonstration, we used MotorBike with 2M elements. The benchmark showed 
 iterations. The configuration of the test environment is seen in Table 1 below.
 
 \[caption id="attachment\_5760" align="aligncenter"
-width="623"\][![](images/Table-1-MotorBike-1.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/09/Table-1-MotorBike-1.jpg)
+width="623"\][![Test configuration for the OpenFOAM MotorBike benchmark on MiHawk](images/Table-1-MotorBike-1.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/09/Table-1-MotorBike-1.jpg)
 Table 1. Test configuration with MotorBike\[/caption\]
 
 ## Results
@@ -33,7 +33,7 @@ We compared our results to benchmarks achieved by other processors
 [found here](http://openfoamwiki.net/index.php/Benchmarks). The summary is seen below in Figure 1.
 
 \[caption id="attachment\_5762" align="aligncenter"
-width="658"\][![](images/Figure-1-MotorBike-1.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/09/Figure-1-MotorBike-1.png)
+width="658"\][![OpenFOAM MotorBike benchmark times on MiHawk compared with other processors](images/Figure-1-MotorBike-1.png)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/09/Figure-1-MotorBike-1.png)
 Figure 1. OpenFOAM Benchmarks summary results\[/caption\]
 
 ## Conclusion

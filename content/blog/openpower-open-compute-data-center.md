@@ -66,7 +66,7 @@ see the latest demonstrations:
   Technology Inc., will be in the booth to see first-hand. In addition, Google and Rackspace published  the Zaius
   specification to Open Compute  in October 2016. Talk with engineers to learn about the specification process or to
   create a starting point for your own server design.
-- Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification. 
+- Inventec will show a POWER9 OpenPOWER server based on the Zaius server specification.
 - Mellanox will showcase [ConnectX-5](http://www.mellanox.com/ocp/), their next generation networking adaptor that
   features 100Gb/s Infiniband and Ethernet. This adaptor supports PCIe Gen4 and CAPI2.0, providing a higher performance
   and coherent connection to the POWER9 processor vs. PCIe Gen3.

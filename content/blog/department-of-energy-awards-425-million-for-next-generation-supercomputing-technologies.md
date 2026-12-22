@@ -45,5 +45,5 @@ economic security while driving down the energy and costs of computing. The over
 is to establish the foundation for the development of exascale computing systems that would be 20-40 times faster than
 today’s leading supercomputers.
 
-For more information on CORAL, please click on the following fact
-sheet [HERE](http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral).
+For more information on CORAL, please read the
+[CORAL collaboration fact sheet](http://www.energy.gov/downloads/fact-sheet-collaboration-oak-ridge-argonne-and-livermore-coral).

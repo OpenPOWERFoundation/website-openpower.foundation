@@ -29,4 +29,4 @@ new level of open.
 While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to
 reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below!
 
-![](/images/9034_IBMPower_OpenPOWERInfographic_080519.png)
+![OpenPOWER Foundation infographic: 350+ members in 35 countries, 150+ OpenPOWER Ready products, and POWER systems behind Summit and Sierra, the two fastest supercomputers](/images/9034_IBMPower_OpenPOWERInfographic_080519.png)

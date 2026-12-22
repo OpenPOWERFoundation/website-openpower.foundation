@@ -23,7 +23,10 @@ First, we needed to have an add-in card which supports both PCIe Gen4 and Gen3. 
 x86 and OpenPOWER platform, we selected the Mellanox ConnectX-5 (Figure 1) for the test. The theoretical bandwidth is
 shown below in Table 1:
 
-<table width="552"><tbody><tr><td width="107">&nbsp;</td><td width="140">PCIe Gen4 x16</td><td width="171">ConnectX-5 100G dual-port</td><td width="135">PCIe Gen3 x16</td></tr><tr><td width="107">Formula</td><td width="140">16Gb/s * 16</td><td width="171">100Gb/s * 2</td><td width="135">8Gb/s * 16</td></tr><tr><td width="107">Bandwidth</td><td width="140">256 Gb/s</td><td width="171">200Gb/s</td><td width="135">128 Gb/s</td></tr></tbody></table>
+| &nbsp;    | PCIe Gen4 x16 | ConnectX-5 100G dual-port | PCIe Gen3 x16 |
+| --------- | ------------- | ------------------------- | ------------- |
+| Formula   | 16Gb/s * 16   | 100Gb/s * 2               | 8Gb/s * 16    |
+| Bandwidth | 256 Gb/s      | 200Gb/s                   | 128 Gb/s      |
 
 Table 1. Theoretical bandwidth
 
@@ -37,7 +40,13 @@ We have OpenPOWER P9 and x86 systems, and we mounted a ConnectX-5 card on the ta
 connected the EDR ports with Mellanox 100G cables individually. The detail configuration of our test is shown below in
 Table 2.
 
-<table width="564"><tbody><tr><td width="72">System</td><td width="239">Wistron P91D2-2P-48 * 2</td><td width="245">Sugon I620-G30</td></tr><tr><td width="72">CPU</td><td width="239">P9 Sforza 20core (160W) * 2</td><td width="245">Intel 8153 16core (125W) * 2</td></tr><tr><td width="72">Memory</td><td width="239">256GB</td><td width="245">256GB</td></tr><tr><td width="72">IB adaptor</td><td width="239">Mellanox ConnectX-5</td><td width="245">Mellanox ConnectX-5</td></tr><tr><td width="72">OS</td><td width="239">RHEL 7.5</td><td width="245">RHEL 7.5</td></tr><tr><td width="72">OFED</td><td width="239">MLNX_OFED_LINUX-4.3-3.0.2.1</td><td width="245">MLNX_OFED_LINUX-4.3-3.0.2.1</td></tr></tbody></table>
+| System     | Wistron P91D2-2P-48 * 2     | Sugon I620-G30               |
+| ---------- | --------------------------- | ---------------------------- |
+| CPU        | P9 Sforza 20core (160W) * 2 | Intel 8153 16core (125W) * 2 |
+| Memory     | 256GB                       | 256GB                        |
+| IB adaptor | Mellanox ConnectX-5         | Mellanox ConnectX-5          |
+| OS         | RHEL 7.5                    | RHEL 7.5                     |
+| OFED       | MLNX_OFED_LINUX-4.3-3.0.2.1 | MLNX_OFED_LINUX-4.3-3.0.2.1  |
 
 Table 2. Configuration between OpenPOWER P9 and x86 systems
 

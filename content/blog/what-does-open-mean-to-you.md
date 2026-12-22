@@ -16,7 +16,7 @@ networking with other revolutionaries who are embracing open hardware to revolut
 meet with some OpenPOWER members and ask them a simple question: "What does 'open' mean to you?" These are their
 answers.
 
-https://www.youtube.com/watch?v=mZYWTg5-qfg&feature=youtu.be
+<https://www.youtube.com/watch?v=mZYWTg5-qfg&feature=youtu.be>
 
 ## Read more about how the OpenPOWER Foundation is leading the open hardware revolution
 

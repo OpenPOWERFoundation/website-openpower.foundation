@@ -130,7 +130,7 @@ litigation or proceeding is initiated.
 1.7 Without limiting any other rights or remedies of OPF, if Recipient materially breaches the terms of this Agreement,
 OPF may terminate this Agreement at its discretion.
 
-2. **Modifications to the Power ISA**
+2\. **Modifications to the Power ISA**
 
 2.1 Recipient shall have the right to submit Contributions to the Power ISA through a prospectively authorized process
 by OPF, but shall not implement such Contributions until fully approved through the prospectively authorized OPF
@@ -140,7 +140,7 @@ process.
 required, to bring their Custom Extensions through the authorized OPF process for contributions. For clarity, Custom
 Extensions cannot be guaranteed to be compatible with another third party’s Custom Extensions.
 
-3. **Ownership**
+3\. **Ownership**
 
 3.1 Nothing in this Agreement shall be deemed to transfer to Recipient any ownership interest in any intellectual
 property of OPF or of any contributor to the Power ISA, including but not limited to any copyrights, trade secrets,
@@ -153,7 +153,7 @@ deemed to transfer to OPF any ownership interest in any intellectual property of
 any copyrights, trade secrets, know-how, trademarks, patents, registrations or applications for protection of such
 intellectual property.
 
-4. **Limitation of Liability**
+4\. **Limitation of Liability**
 
 4.1 THE POWER ISA AND ANY OTHER INFORMATION CONTAINED IN OR PROVIDED UNDER THIS DOCUMENT ARE PROVIDED ON AN “AS IS”
 BASIS. OPF makes no representations or warranties, either express or implied, including but not limited to, warranties
@@ -163,7 +163,7 @@ rights. In no event will OPF or any other person or entity submitting any Contri
 arising directly or indirectly from any use of the Power ISA or any other information contained in or provided under
 this document.
 
-5. **Compliance with Law**
+5\. **Compliance with Law**
 
 5.1 Recipient shall be responsible for compliance with all applicable laws, regulations and ordinances, and will obtain
 all necessary permits and authorizations applicable to the future conduct of its business involving the Power ISA.
@@ -175,12 +175,12 @@ including but not limited to, the U.S. International Traffic in Arms Regulations
 Administration Regulations (“EAR”), and the regulations of the Office of Foreign Assets Control (“OFAC”), U.S.
 Department of Treasury.
 
-6. **Choice of Law**
+6\. **Choice of Law**
 
 6.1 This Agreement is governed by the laws of the State of New York, without regard to the conflict of law provisions
 thereof.
 
-7. **Publicity**
+7\. **Publicity**
 
 7.1 Nothing contained in these terms shall be construed as conferring any right to use in advertising, publicity or
 other promotional activities any name, trade name, trademark or other designation of any Party hereto (including any

@@ -9,7 +9,7 @@ The OpenPOWER Foundation is a **member-supported** organization. [Our members](/
 support for our activities. This enables us to host technical workshops and other events to drive innovation around the
 POWER architecture.
 
-### First steps for new members
+## First steps for new members
 
 After becoming a new [member](/members/).
 

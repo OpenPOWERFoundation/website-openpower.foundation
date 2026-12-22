@@ -18,7 +18,7 @@ challenges, opportunities and future developments.
 Separate sessions featured the perspectives of clinical users, technology providers, and HPC researchers, followed by a
 panel discussion on overall industry challenges and trends.
 
-# **Session 1: Clinical Users Perspective**
+## **Session 1: Clinical Users Perspective**
 
 [Dr. John Zhang (MD Anderson)](http://www.mdanderson.org/education-and-research/departments-programs-and-labs/programs-centers-institutes/institute-for-applied-cancer-science/meet-the-team/leadership-team/jianhua-zhang.html)
 described the state-of-the-art computational infrastructure at the MD Anderson Cancer Center used for the analysis of
@@ -33,7 +33,7 @@ individual and population variation well beyond current genome-wide association 
 
 ![2015-11-14 10.15.22_2](/images/2015-11-14-10.15.22_2-1024x576.jpg)
 
-# **Session 2: Technology Providers Perspective**
+## **Session 2: Technology Providers Perspective**
 
 [Dr. Zaid Al-Ars (Bluebee)](http://nl.linkedin.com/pub/zaid-al-ars/1/183/95b) presented Bluebee’s platform to address
 the genome analysis challenge – an accelerated HPC-based private cloud solution to speedup processing of mass volumes of
@@ -57,7 +57,7 @@ including:
 
 ![IMG_3741](/images/IMG_3741-1024x768.jpg)
 
-# **Session 3: HPC Researchers Perspective**
+## **Session 3: HPC Researchers Perspective**
 
 [Dr. Ravishankar Iyer (University of Illinois Urbana-Champaign)](https://www.ece.illinois.edu/directory/profile/rkiyer)
 presented research projects focused on improving the performance of cancer diagnostics pipelines, including a
@@ -76,7 +76,7 @@ of RNA diagnostics pipelines used to identify cancer. To address large sizes of 
 accelerated compression algorithms to speedup effective storage and management of DNA information. His continuing
 efforts are focused on optimization and speedup of transMART downstream DNA data analysis on IBM Power platforms.
 
-# **Challenges and Trends Panel Discussion**
+## **Challenges and Trends Panel Discussion**
 
 Four experts representing various users of genomics information and pipelines participated in a panel moderated by
 [Dr. Peter Hofstee (IBM)](https://www.linkedin.com/pub/peter-hofstee/b/886/6b4):

@@ -35,7 +35,7 @@ To register to attend the OpenPOWER Summit or find more information, please visi
 [LinkedIn](https://www.linkedin.com/groups/OpenPOWER-Foundation-7460635), [Facebook](https://www.facebook.com/openpower)
 or [Twitter](https://twitter.com/openpowerorg) with the #OpenPOWERSummit hashtag.
 
-### About OpenPOWER Foundation
+## About OpenPOWER Foundation
 
 The OpenPOWER Foundation is an open technical community based on the POWER Architecture, enabling collaborative
 development and opportunity for member differentiation and industry growth. The goal of the Foundation is to create an

@@ -45,4 +45,4 @@ do so, you just need to pop by booth #914 and our team will talk you through the
 We see ISC as a perfect venue to launch this technology with the opportunity to talk to the people who may  benefit from
 it, to find out from them theapplications and codes that are most needed.
 
-## To learn more, visit us at [www.e4company.com](http://www.e4company.com).
+## To learn more, visit us at [www.e4company.com](http://www.e4company.com)

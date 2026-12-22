@@ -69,7 +69,7 @@ I/O-attached flash. End-users can:
 - _Lower deployment costs by 3X through massive infrastructure consolidation<span id="_ftnref2"></span>[2](#_ftn2)_
 - _Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1[2](#_ftn2)_
 
-<iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe>
+{{< iframe youtube="cCmFc_0xsvA?rel=0&showinfo=0" >}}
 
 ## Get Started with Data Engine for NoSQL
 
@@ -77,12 +77,12 @@ Getting started is easy, and our goal is to provide you with the resources you n
 continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
 can stay up to date.
 
-### Learn more about the Data Engine for NoSQL:
+### Learn more about the Data Engine for NoSQL
 
 - [Data Engine for NoSQL Solution Brief](http://ibm.co/1KTPS44)
 - [Data Engine for NoSQL Whitepaper](http://ibm.co/1izYfXN)
 
-### Deploy Data Engine for NoSQL:
+### Deploy Data Engine for NoSQL
 
 - [Contact IBM about Data Engine for NoSQL](http://ibm.co/1FxOPq9) to build the Data Engine for NoSQL configuration for
   you
@@ -99,8 +99,6 @@ computing, networking and storage.
 - [CAPI Series 1: Accelerating Business Applications in the Data-Driven Enterprise with CAPI](https://openpowerfoundation.org/blogs/capi-drives-business-performance/)
 - [CAPI Series 3: Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI](https://openpowerfoundation.org/blogs/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/)
 - [CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER](https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/)
-
- 
 
 ---
 

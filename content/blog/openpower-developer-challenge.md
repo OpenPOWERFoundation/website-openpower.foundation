@@ -42,4 +42,4 @@ now!
 To get started, let's take a tour of the Supervessel virtual environment that you will be using to build your
 application.
 
-https://www.youtube.com/watch?v=C08bfOHt3kw
+<https://www.youtube.com/watch?v=C08bfOHt3kw>

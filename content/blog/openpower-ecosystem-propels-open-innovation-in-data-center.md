@@ -8,7 +8,7 @@ tags:
   - "featured"
 ---
 
-#### Google and Rackspace Develop OpenPOWER System for the Open Compute Project; IBM Announces Intent to Expand Line of POWER-based Scale-out Linux Servers
+## Google and Rackspace Develop OpenPOWER System for the Open Compute Project; IBM Announces Intent to Expand Line of POWER-based Scale-out Linux Servers
 
 OPENPOWER SUMMIT, San Jose, Calif. – April 6, 2016: The [OpenPOWER Foundation](https://openpowerfoundation.org/), a
 consortium of more than 200 leading technology companies, organizations and individuals innovating around the POWER

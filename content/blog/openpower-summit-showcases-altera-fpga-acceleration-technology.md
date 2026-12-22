@@ -67,8 +67,6 @@ at [www.altera.com/legal](https://www.altera.com/about/legal.html).
 
 Logo - [http://photos.prnewswire.com/prnh/20101012/SF78952LOGO](http://photos.prnewswire.com/prnh/20101012/SF78952LOGO)
 
- 
-
 SOURCE Altera Corporation
 
 RELATED LINKS [http://www.altera.com](http://www.altera.com/ "Link to http://www.altera.com")

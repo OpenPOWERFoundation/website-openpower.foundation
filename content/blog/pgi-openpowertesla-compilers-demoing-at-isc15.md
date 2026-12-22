@@ -45,7 +45,7 @@ execution. Any C++ compiler that doesn’t implement OpenACC extensions ignores 
 compiler like the one from PGI, they enable parallelization and offloading of compute intensive loops for execution on
 the NVIDIA K40 GPU. Here's what a section of the Lulush code with OpenACC pragmas looks like:
 
-```
+```text {linenos=false}
 
 3267 Real_t *pHalfStep = Allocate<Real_t>(length) ;
 3268
@@ -93,7 +93,7 @@ The PGI compilers have a nice feature where they report back to the user whether
 give advice on how source code might be modified to enable more or better parallelization or optimization. When the
 above loops are compiled, the corresponding messages emitted by the compiler look as follows:
 
-```
+```text {linenos=false}
 
 3267, Accelerator kernel generated
 3270, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */
@@ -104,7 +104,7 @@ Generating copyin(delvc\[:length\],p\_old\[:length\],q\_old\[:length\],e\_old\[:
 
 Generating Tesla code
 
-```
+```text {linenos=false}
 
 3279, Accelerator kernel generated
 3283, #pragma acc loop gang, vector(128) /* blockIdx.x threadIdx.x */

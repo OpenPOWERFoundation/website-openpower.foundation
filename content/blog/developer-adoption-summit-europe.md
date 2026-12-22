@@ -7,7 +7,7 @@ tags:
   - "featured"
 ---
 
-[![](images/Summit-Europe-Banner-e1538569223974.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/10/Summit-Europe-Banner-e1538569223974-1.jpg)More
+[![OpenPOWER Summit Europe 2018 banner](images/Summit-Europe-Banner-e1538569223974.jpg)](http://opf.tjn.chef2.causewaynow.com/wp-content/uploads/2018/10/Summit-Europe-Banner-e1538569223974-1.jpg)More
 than 250 industry leaders and OpenPOWER Foundation members registered and are convening today at the OpenPOWER Summit
 Europe 2018 in Amsterdam. The two-day, developer-centric event themed “Open the Future” includes sessions on
 technologies like PCIe Gen4, CAPI, OpenCAPI, Linux, FPGA, Power Architecture and more.
