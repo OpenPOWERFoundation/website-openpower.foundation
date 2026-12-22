@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Center-for-Genome-Research-and-Biocomputing on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-101/tags/center-for-genome-research-and-biocomputing/</link><description>Recent content in Center-for-Genome-Research-and-Biocomputing on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Thu, 12 Dec 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/tags/center-for-genome-research-and-biocomputing/feed.xml" rel="self" type="application/rss+xml"/><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -65,5 +64,38 @@ highly compressible.&lt;/p&gt;
 processor. Our observations indicate that the gzip card yields approximately 80% of the compression obtained using
 standard methods. This was within an acceptable range for our users since the speed of both compression and
 decompression is so much greater than those achieved by the standard methods.&lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;15 GB .fastq sequence file&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression&lt;/strong&gt;&lt;strong&gt;?&lt;/strong&gt;&lt;strong&gt; rate (GB/s)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip&lt;/td&gt;&lt;td&gt;3.1 GB&lt;/td&gt;&lt;td&gt;28m 53s&lt;/td&gt;&lt;td&gt;5.16&lt;/td&gt;&lt;td&gt;0.006&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip -9&lt;/td&gt;&lt;td&gt;2.9 GB&lt;/td&gt;&lt;td&gt;133M 36s&lt;/td&gt;&lt;td&gt;5.17&lt;/td&gt;&lt;td&gt;0.001&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;&lt;td&gt;4.2 GB&lt;/td&gt;&lt;td&gt;71 seconds&lt;/td&gt;&lt;td&gt;3.57&lt;/td&gt;&lt;td&gt;0.152&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;15 GB .fastq sequence file&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression? rate (GB/s)&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip&lt;/td&gt;
+&lt;td&gt;3.1 GB&lt;/td&gt;
+&lt;td&gt;28m 53s&lt;/td&gt;
+&lt;td&gt;5.16&lt;/td&gt;
+&lt;td&gt;0.006&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip -9&lt;/td&gt;
+&lt;td&gt;2.9 GB&lt;/td&gt;
+&lt;td&gt;133M 36s&lt;/td&gt;
+&lt;td&gt;5.17&lt;/td&gt;
+&lt;td&gt;0.001&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;
+&lt;td&gt;4.2 GB&lt;/td&gt;
+&lt;td&gt;71 seconds&lt;/td&gt;
+&lt;td&gt;3.57&lt;/td&gt;
+&lt;td&gt;0.152&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
 &lt;p&gt;&lt;strong&gt;Table-1:&lt;/strong&gt; Compression ratio comparison between CPU and FPGA of a 15GB fastq DNA sequence file.&lt;/p&gt;</description></item></channel></rss>

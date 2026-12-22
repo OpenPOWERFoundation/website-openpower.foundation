@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Nimbix on OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-101/tags/nimbix/</link><description>Recent content in Nimbix on OpenPOWER Foundation</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>noreply@openpowerfoundation.org (OpenPOWER Foundation)</managingEditor><webMaster>noreply@openpowerfoundation.org (OpenPOWER Foundation)</webMaster><lastBuildDate>Fri, 04 Oct 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/tags/nimbix/feed.xml" rel="self" type="application/rss+xml"/><item><title>OpenPOWER Summit North America 2019: FPGAs in the Datacenter</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/openpower-summit-north-america-2019-fpgas-in-the-datacenter/</link><pubDate>Fri, 04 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/openpower-summit-north-america-2019-fpgas-in-the-datacenter/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/images/Nimbix.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/images/Nimbix.png" alt="OpenPOWER Summit NA 2019 title slide: FPGAs in the Datacentre, Steve Hebert, Nimbix"&gt;&lt;/p&gt;
 &lt;p&gt;FPGAs have been in the data center for a long time - so when we talk about them today, what we’re really discussing is
 the new way that FPGAs are being applied in computing.&lt;/p&gt;
 &lt;p&gt;At OpenPOWER Summit North America in August, Nimbix CEO Steve Hebert dove deeper into the history of FPGAs, starting in
@@ -8,11 +8,21 @@ workloads - at hyperscale - allows us to process information even faster with th
 FPGAs provide. This is key as the computing ecosystem leans even heavier into cloud and workloads such as machine
 learning and big data processing.&lt;/p&gt;
 &lt;p&gt;Watch the entire session below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/_7vq1sY_K_s" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/_7vq1sY_K_s" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Interested in hearing more from Steve? Check out our interview with him on the impact of the open sourcing of the POWER
 ISA on the community and Nimbix specifically.&lt;/p&gt;
-&lt;blockquote class="twitter-tweet"&gt;&lt;p dir="ltr" lang="en"&gt;Hear &lt;a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw"&gt;@Nimbix&lt;/a&gt; CEO &lt;a href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw"&gt;@stevemhebert&lt;/a&gt;'s thoughts on &lt;a href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw"&gt;@IBMPowerSystems&lt;/a&gt;' latest contributions to the &lt;a href="https://twitter.com/hashtag/opensource?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#opensource&lt;/a&gt; community and how they're set to transform the industry. &lt;a href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#OpenPOWERSummit&lt;/a&gt;&lt;/p&gt;— OpenPOWER Foundation (@OpenPOWERorg) &lt;a href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw"&gt;August 27, 2019&lt;/a&gt;&lt;/blockquote&gt;
-&lt;script async src="https://platform.twitter.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;</description></item><item><title>We’re Attending the OpenPOWER Developer Congress — Here’s Why You Should, Too. Insights from Nimbix, Mellanox, and Xilinx</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/attending-openpower-developer-congress/</link><pubDate>Fri, 12 May 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/attending-openpower-developer-congress/</guid><description>&lt;p&gt;Prominent OpenPOWER Foundation members have provided the reasons they’re taking time out of their busy days to support
+&lt;blockquote class="twitter-tweet"&gt;
+&lt;p dir="ltr" lang="en"&gt;Hear &lt;a href="https://twitter.com/Nimbix?ref_src=twsrc%5Etfw"&gt;@Nimbix&lt;/a&gt; CEO &lt;a
+href="https://twitter.com/stevemhebert?ref_src=twsrc%5Etfw"&gt;@stevemhebert&lt;/a&gt;'s thoughts on &lt;a
+href="https://twitter.com/IBMPowerSystems?ref_src=twsrc%5Etfw"&gt;@IBMPowerSystems&lt;/a&gt;' latest contributions to the &lt;a
+href="https://twitter.com/hashtag/opensource?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#opensource&lt;/a&gt; community and how
+they're set to transform the industry. &lt;a
+href="https://twitter.com/hashtag/OpenPOWERSummit?src=hash&amp;amp;ref_src=twsrc%5Etfw"&gt;#OpenPOWERSummit&lt;/a&gt;&lt;/p&gt;—
+OpenPOWER Foundation (@OpenPOWERorg) &lt;a
+href="https://twitter.com/OpenPOWERorg/status/1166486268999397377?ref_src=twsrc%5Etfw"&gt;August 27, 2019&lt;/a&gt;
+&lt;/blockquote&gt;
+&lt;script async src="https://platform.twitter.com/widgets.js" charset="utf-8"&gt;&lt;/script&gt;</description></item><item><title>We’re Attending the OpenPOWER Developer Congress — Here’s Why You Should, Too. Insights from Nimbix, Mellanox, and Xilinx</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/attending-openpower-developer-congress/</link><pubDate>Fri, 12 May 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/attending-openpower-developer-congress/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;Prominent OpenPOWER Foundation members have provided the reasons they’re taking time out of their busy days to support
 the &lt;a href="https://openpowerfoundation.org/openpower-developer-congress/"&gt;OpenPOWER Developer Congress&lt;/a&gt; and send their experts
 and team members.&lt;/p&gt;
 &lt;p&gt;This is why YOU should attend too!&lt;/p&gt;

@@ -101,8 +101,8 @@ control over the tools (including the optimized ML/DL workflows) needed to accom
 research like this. We plan to start looking at how to bring this processing closer to the edge like phones and portable
 devices where the data is collected. Having Open-CE to be accessible on these edge devices can help maintain continuity
 and increase usage.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Picture1.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Arghya Kusum Das&lt;/a&gt;, Ph.D., Asst. Professor, UW-Platteville&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Picture1.png" alt="Figure 1, from the paper: the workflow monitoring several species"&gt;&lt;/p&gt;</description></item><item><title>Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</link><pubDate>Thu, 13 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/big-data-and-ai-collaborative-research-and-teaching-initiatives-with-openpower/</guid><description>&lt;p&gt;&lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Arghya Kusum Das&lt;/a&gt;, Ph.D., Asst. Professor, UW-Platteville&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Blog-Post_2.19.20.png" alt="Title graphic: Big Data and AI: Collaborative Research and Teaching Initiatives with OpenPOWER"&gt;&lt;/p&gt;
 &lt;p&gt;In the Department of Computer Science and Software Engineering (CSSE) at the University of Wisconsin at Platteville, I
 work closely with hardware system designers to improve the quality of the institute’s research and teaching.&lt;/p&gt;
 &lt;p&gt;Recently, I have engaged with the OpenPOWER community to improve research efforts and also to help build collaborative
@@ -137,11 +137,10 @@ engage in practical discussion about big data and AI-based technologies.&lt;/p&g
 &lt;p&gt;The first of these planned events is the OpenPOWER Big Data and AI workshop taking place on April 7th, 2020. Attendees
 will hear about IBM and OpenPOWER partnerships, cutting-edge research on big data, AI, and HPC, including outreach,
 industry research, and other initiatives.&lt;/p&gt;
-&lt;p&gt;You can register for the workshop &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;here&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;You can &lt;a href="https://www.uwplatt.edu/big-data-ai"&gt;&lt;strong&gt;register for the workshop&lt;/strong&gt;&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Can’t wait to see you there!&lt;/p&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -162,7 +161,8 @@ provided different information about how the systems are performing like GPU loa
 There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
 a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
 &lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -222,7 +222,7 @@ expertise to make the world a better place.&lt;/p&gt;</description></item><item>
 &lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
 advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
 build and deploy neural networks at a large scale.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
 AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
 monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the

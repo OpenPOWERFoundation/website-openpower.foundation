@@ -53,7 +53,7 @@ understanding ligand-specific GPCR activity.
 &lt;p&gt;&lt;strong&gt;Which of these five projects do you believe contains the most significant potential to impact the world? I would love
 to hear your perspective in the comments section below!&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;**Note: Post updated to include final project, which was completed in February 2020.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Partners and Experts Host an Introduction to POWER at IEM, Kolkata</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt="OpenPOWER workshop at the Institute of Engineering and Management, Kolkata"&gt;&lt;/p&gt;
 &lt;p&gt;Earlier this month, the &lt;a href="http://iem.edu.in/"&gt;Institute of Engineering &amp;amp; Management&lt;/a&gt; in Kolkata, India welcomed OpenPOWER
 experts and novices to a full day workshop to discuss how to use IBM POWER systems for big data analysis and artificial
 intelligence applications.&lt;/p&gt;
@@ -63,8 +63,9 @@ universities, but also professionals from the state’s Ministry of Higher Educa
 using IBM POWER to support genomics programs, image analytics and more.
 &lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Professor Arghya Kusum Das&lt;/a&gt; from the University of Wisconsin at
 Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see
-the white paper &lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;here&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt=""&gt;&lt;/p&gt;
+the
+&lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;LSU-IBM POWER8 genome benchmark white paper&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt="A session at the IEM Kolkata OpenPOWER workshop"&gt;&lt;/p&gt;
 &lt;p&gt;Another crowd-favorite session was the Introduction to Watson Machine Learning Acceleration (WML-A). Participants got
 hands-on experience with WML-A through &lt;a href="https://jupyter.org/"&gt;JupyterLab Notebook&lt;/a&gt; .&lt;/p&gt;
 &lt;p&gt;Please see the full workshop on &lt;a href="https://m.youtube.com/watch?v=GYH69Yr75h4"&gt;YouTube&lt;/a&gt;.&lt;/p&gt;
@@ -76,7 +77,7 @@ month (October 31-November 1) in Lyons, France!&lt;/p&gt;</description></item><i
 &lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
 advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
 build and deploy neural networks at a large scale.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
 AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
 monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the
@@ -178,9 +179,10 @@ family pictures to train the model. The current agenda includes:&lt;/p&gt;
 necessary to utilize multiple technologies, for example: PowerAI, TensorFlow, Chainer, Anaconda, GPU, FPGA, CAPI, POWER,
 and OpenBMC. So bring your laptop and preferred development tools and prepare to get your hands dirty!&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;About the author&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png"&gt;&lt;img src="images/IBM.png" alt=""&gt;&lt;/a&gt;Sumit Gupta is Vice President,
-IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and Analytics. Sumit joined IBM two
-years ago from NVIDIA, where he led the GPU accelerator business.&lt;/p&gt;</description></item><item><title>Deep Learning Options on OpenPOWER Expand with New Distributions</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/deep-learning-options-on-openpower/</link><pubDate>Wed, 14 Sep 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/deep-learning-options-on-openpower/</guid><description>&lt;p&gt;&lt;em&gt;By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png"&gt;&lt;img src="images/IBM.png" alt="Sumit Gupta, Vice President, IBM Cognitive Systems"&gt;&lt;/a&gt;Sumit
+Gupta is Vice President, IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and
+Analytics. Sumit joined IBM two years ago from NVIDIA, where he led the GPU accelerator business.&lt;/p&gt;</description></item><item><title>Deep Learning Options on OpenPOWER Expand with New Distributions</title><link>/website-openpower.foundation/pr-preview/pr-101/blog/deep-learning-options-on-openpower/</link><pubDate>Wed, 14 Sep 2016 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-101/blog/deep-learning-options-on-openpower/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;By Michael Gschwind, Chief Engineer, Machine Learning and Deep Learning, IBM Systems&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/images/open-key-new-5.jpg" alt="open key new 5"&gt;&lt;/p&gt;
 &lt;p&gt;I am pleased to announce a major update to the deep learning frameworks available for OpenPOWER as software “distros”
 (distributions) that are as easily installable as ever using the Ubuntu system installer.&lt;/p&gt;
@@ -216,4 +218,4 @@ particular the
 &lt;li&gt;&lt;strong&gt;cuDNN&lt;/strong&gt; v5.1 enables Linux on Power cognitive applications to take full advantage of the latest GPU processing
 features and the newest GPU accelerators.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="to-get-started-with-or-upgrade-to-the-latest-version-of-the-mldl-frameworks-download-the-installation-instructions"&gt;&lt;a href="http://ibm.co/1YpWn5h"&gt;To get started with or upgrade to the latest version of the MLDL frameworks, download the installation instructions&lt;/a&gt;.&lt;/h2&gt;</description></item></channel></rss>
+&lt;h2 id="to-get-started-with-or-upgrade-to-the-latest-version-of-the-mldl-frameworks-download-the-installation-instructions"&gt;&lt;a href="http://ibm.co/1YpWn5h"&gt;To get started with or upgrade to the latest version of the MLDL frameworks, download the installation instructions&lt;/a&gt;&lt;/h2&gt;</description></item></channel></rss>

@@ -25,7 +25,6 @@ CAPI provides an optimized platform for moving enormous volumes of data. With mu
 Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
 bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
 CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
 performance and increased scalability. Because CAPI provides a level of integration that removes additional latency
@@ -107,17 +106,17 @@ eliminating I/O overhead&lt;span id="_ftnref1"&gt;&lt;/span&gt;&lt;a href="https
 &lt;li&gt;&lt;em&gt;Lower deployment costs by 3X through massive infrastructure consolidation&lt;span id="_ftnref2"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;h2 id="get-started-with-data-engine-for-nosql"&gt;Get Started with Data Engine for NoSQL&lt;/h2&gt;
 &lt;p&gt;Getting started is easy, and our goal is to provide you with the resources you need to begin. This living list will
 continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
 can stay up to date.&lt;/p&gt;
-&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1KTPS44"&gt;Data Engine for NoSQL Solution Brief&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1izYfXN"&gt;Data Engine for NoSQL Whitepaper&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1FxOPq9"&gt;Contact IBM about Data Engine for NoSQL&lt;/a&gt; to build the Data Engine for NoSQL configuration for
 you&lt;/li&gt;
@@ -135,7 +134,6 @@ computing, networking and storage.&lt;/p&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/"&gt;CAPI Series 3: Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-101/images/BradBrech.jpg" alt="BradBrech"&gt;About Brad Brech&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Brad Brech is a Distinguished Engineer and the CTO of POWER Solutions in the IBM Systems Division. He is currently
@@ -196,7 +194,7 @@ analytics.&lt;/li&gt;
 &lt;p&gt;The intelligent and close integration enabled by CAPI with IBM POWER CPUs removes much of the latency associated with
 the I/O bus on other platforms (PCI-E). It also makes the accelerator a peer to the POWER CPU cores, allowing it to
 access the accelerator natively.  Consequently, a very small investment can help your system perform better than ever.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48"&gt;https://www.youtube.com/watch?v=h1SE48&lt;/a&gt;_aHRo&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48_aHRo"&gt;https://www.youtube.com/watch?v=h1SE48_aHRo&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="supported-by-the-openpower-foundation-community"&gt;&lt;strong&gt;Supported by the OpenPOWER Foundation Community&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We often see breakthroughs when businesses open their products to developers, inviting them to innovate. To this end IBM
 helped create the OpenPOWER Foundation, now with 150 members, dedicated to innovating around the POWER CPU architecture.&lt;/p&gt;
