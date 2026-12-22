@@ -1,0 +1,6 @@
+dn: cn=troyanderson,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: troyanderson
+description: Troy Anderson
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

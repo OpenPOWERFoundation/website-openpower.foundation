@@ -1,0 +1,6 @@
+dn: cn=beijinginnovationopensourcetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: beijinginnovationopensourcetechnology
+description: Beijing Innovation Open Source Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

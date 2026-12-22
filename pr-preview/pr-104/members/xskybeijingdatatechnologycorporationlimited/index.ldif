@@ -1,0 +1,6 @@
+dn: cn=xskybeijingdatatechnologycorporationlimited,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xskybeijingdatatechnologycorporationlimited
+description: XSKY Beijing Data Technology Corporation Limited
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

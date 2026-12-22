@@ -1,0 +1,6 @@
+dn: cn=williamrowe,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: williamrowe
+description: William Rowe
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

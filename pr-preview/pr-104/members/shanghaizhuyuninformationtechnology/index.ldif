@@ -1,0 +1,6 @@
+dn: cn=shanghaizhuyuninformationtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: shanghaizhuyuninformationtechnology
+description: Shanghai Zhuyun Information Technology
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=jasonrotella,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: jasonrotella
+description: Jason Rotella
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

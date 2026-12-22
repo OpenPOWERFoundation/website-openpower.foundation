@@ -1,0 +1,6 @@
+dn: cn=texasamengineeringexperimentstation,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: texasamengineeringexperimentstation
+description: Texas A&amp;M Engineering Experiment Station
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

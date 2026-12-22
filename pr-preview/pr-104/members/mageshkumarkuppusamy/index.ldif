@@ -1,0 +1,6 @@
+dn: cn=mageshkumarkuppusamy,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mageshkumarkuppusamy
+description: Mageshkumar Kuppusamy
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

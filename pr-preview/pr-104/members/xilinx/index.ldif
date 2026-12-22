@@ -1,0 +1,6 @@
+dn: cn=xilinx,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xilinx
+description: Xilinx
+level: Silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

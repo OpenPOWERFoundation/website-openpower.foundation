@@ -1,0 +1,6 @@
+dn: cn=institutefordevelopmentandresearchinbankingtechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: institutefordevelopmentandresearchinbankingtechnology
+description: Institute for Development and Research in Banking Technology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
