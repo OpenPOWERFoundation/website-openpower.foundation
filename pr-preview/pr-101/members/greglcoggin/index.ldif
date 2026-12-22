@@ -1,0 +1,6 @@
+dn: cn=greglcoggin,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: greglcoggin
+description: Greg L. Coggin
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

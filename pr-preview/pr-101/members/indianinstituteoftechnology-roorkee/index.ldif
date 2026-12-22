@@ -1,0 +1,6 @@
+dn: cn=indianinstituteoftechnology-roorkee,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: indianinstituteoftechnology-roorkee
+description: Indian Institute of Technology - Roorkee
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

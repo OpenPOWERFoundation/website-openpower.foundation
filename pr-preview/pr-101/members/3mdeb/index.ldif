@@ -1,0 +1,6 @@
+dn: cn=3mdeb,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: 3mdeb
+description: 3MDEB
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=redsemiconductor,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: redsemiconductor
+description: RED Semiconductor
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

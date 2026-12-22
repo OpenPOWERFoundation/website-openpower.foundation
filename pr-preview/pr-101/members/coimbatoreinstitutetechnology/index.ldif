@@ -1,0 +1,6 @@
+dn: cn=coimbatoreinstitutetechnology,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: coimbatoreinstitutetechnology
+description: Coimbatore Institute Technology
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=qbotica,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: qbotica
+description: qBotica
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

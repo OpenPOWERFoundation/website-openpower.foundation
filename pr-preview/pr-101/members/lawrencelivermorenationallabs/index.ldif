@@ -1,0 +1,6 @@
+dn: cn=lawrencelivermorenationallabs,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: lawrencelivermorenationallabs
+description: Lawrence Livermore National Labs
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

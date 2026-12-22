@@ -1,0 +1,6 @@
+dn: cn=forrestwarthman,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: forrestwarthman
+description: Forrest Warthman
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

@@ -1,0 +1,6 @@
+dn: cn=instituteofphysicsoftheczech-academyofsciences,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: instituteofphysicsoftheczech-academyofsciences
+description: Institute of Physics of the Czech Academy of Sciences
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

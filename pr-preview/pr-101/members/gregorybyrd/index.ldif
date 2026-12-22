@@ -1,0 +1,6 @@
+dn: cn=gregorybyrd,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: gregorybyrd
+description: Gregory Byrd
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

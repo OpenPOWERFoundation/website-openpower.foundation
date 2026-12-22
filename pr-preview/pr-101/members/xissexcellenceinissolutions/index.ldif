@@ -1,0 +1,6 @@
+dn: cn=xissexcellenceinissolutions,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: xissexcellenceinissolutions
+description: X-ISS eXcellence in IS Solutions
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

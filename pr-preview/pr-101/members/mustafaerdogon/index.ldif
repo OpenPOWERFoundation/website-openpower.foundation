@@ -1,0 +1,6 @@
+dn: cn=mustafaerdogon,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: mustafaerdogon
+description: Mustafa Erdogon
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

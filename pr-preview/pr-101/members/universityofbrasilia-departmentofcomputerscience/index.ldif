@@ -1,0 +1,6 @@
+dn: cn=universityofbrasilia-departmentofcomputerscience,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: universityofbrasilia-departmentofcomputerscience
+description: University of Brasilia (UnB) - Departement of Computer Science
+level: academic
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

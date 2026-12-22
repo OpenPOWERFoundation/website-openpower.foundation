@@ -1,0 +1,6 @@
+dn: cn=vectorcamp,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: vectorcamp
+description: VectorCamp
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

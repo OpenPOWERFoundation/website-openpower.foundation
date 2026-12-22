@@ -1,0 +1,6 @@
+dn: cn=lilyyang,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: lilyyang
+description: Lily Yang
+level: individual
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

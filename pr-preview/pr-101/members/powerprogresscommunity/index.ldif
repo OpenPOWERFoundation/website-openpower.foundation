@@ -1,0 +1,6 @@
+dn: cn=powerprogresscommunity,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: powerprogresscommunity
+description: POWER Progress Community
+level: associate
+member: uid=everyone,ou=people,dc=openpower,dc=foundation

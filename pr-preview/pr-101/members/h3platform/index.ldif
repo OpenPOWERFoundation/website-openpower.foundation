@@ -1,0 +1,6 @@
+dn: cn=h3platform,ou=members,dc=openpower,dc=foundation
+objectClass: groupOfNames
+cn: h3platform
+description: H3 Platform Inc.
+level: silver
+member: uid=everyone,ou=people,dc=openpower,dc=foundation
