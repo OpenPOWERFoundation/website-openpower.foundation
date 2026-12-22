@@ -9,66 +9,101 @@ computers and embedded systems.</p></blockquote><img src=/website-openpower.foun
 payload. In case of Talos II, that payload is Skiboot, with
 <a href=https://github.com/Dasharo/skiboot/tree/raptor-cs_talos-2>few changes on top</a> to make it play along with Heads.</p><p>Speaking of <a href=https://github.com/linuxboot/heads>Heads</a>, it is:</p><blockquote><p>a minimal Linux that (&mldr;) provides a secure, flexible boot environment for laptops, workstations and servers.</p></blockquote><p>Heads provides a bootloader menu that starts final operating system through kexec call. This is very similar to what
 Petitboot does, but Heads puts security above everything else.</p><p>It is possible to use coreboot without Heads, but not the other way around. Heads depends on structures created by
-coreboot, which just aren&rsquo;t present when booting with Hostboot.</p><h2 id=building-and-flashing-coreboot>Building and flashing coreboot</h2><p>To build coreboot image, follow the steps below:</p><ol><li><p>Clone the coreboot repository:</p><pre tabindex=0><code>git clone https://github.com/Dasharo/coreboot.git \
-   --depth=1 -b raptor-cs_talos-2/rel_v0.7.0
-</code></pre></li><li><p>Start docker container:</p><pre tabindex=0><code>cd coreboot
-docker run --rm -it \
-   -v $PWD:/home/coreboot/coreboot \
-   -w /home/coreboot/coreboot \
-   -u &#34;$(id -u):$(id -g)&#34; \
-   coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
-</code></pre></li><li><p>Configure and start the build process inside of the container:</p><pre tabindex=0><code>(docker) cp configs/config.raptor-cs-talos-2 .config
-(docker) make olddefconfig
-(docker) make
-</code></pre></li></ol><p>After image is built you can exit the container, either with <code>exit</code> or Ctrl+D. To flash it to your platform:</p><ol start=0><li><p>Make sure you&rsquo;re running System Package v2.00, if not, get it from
-<a href=https://wiki.raptorcs.com/wiki/Talos_II/Firmware>here</a> and
+coreboot, which just aren&rsquo;t present when booting with Hostboot.</p><h2 id=building-and-flashing-coreboot>Building and flashing coreboot</h2><p>To build coreboot image, follow the steps below:</p><ol><li><p>Clone the coreboot repository:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>git clone https://github.com/Dasharo/coreboot.git <span class=se>\
+</span></span></span><span class=line><span class=cl>   --depth<span class=o>=</span><span class=m>1</span> -b raptor-cs_talos-2/rel_v0.7.0
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Start docker container:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl><span class=nb>cd</span> coreboot
+</span></span><span class=line><span class=cl>docker run --rm -it <span class=se>\
+</span></span></span><span class=line><span class=cl>   -v <span class=nv>$PWD</span>:/home/coreboot/coreboot <span class=se>\
+</span></span></span><span class=line><span class=cl>   -w /home/coreboot/coreboot <span class=se>\
+</span></span></span><span class=line><span class=cl>   -u <span class=s2>&#34;</span><span class=k>$(</span>id -u<span class=k>)</span><span class=s2>:</span><span class=k>$(</span>id -g<span class=k>)</span><span class=s2>&#34;</span> <span class=se>\
+</span></span></span><span class=line><span class=cl>   coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Configure and start the build process inside of the container:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl><span class=o>(</span>docker<span class=o>)</span> cp configs/config.raptor-cs-talos-2 .config
+</span></span><span class=line><span class=cl><span class=o>(</span>docker<span class=o>)</span> make olddefconfig
+</span></span><span class=line><span class=cl><span class=o>(</span>docker<span class=o>)</span> make
+</span></span></code></pre></td></tr></table></div></div></li></ol><p>After image is built you can exit the container, either with <code>exit</code> or Ctrl+D. To flash it to your platform:</p><ol start=0><li><p>Make sure you&rsquo;re running System Package v2.00, if not, get it from the
+<a href=https://wiki.raptorcs.com/wiki/Talos_II/Firmware>Talos II firmware page</a> and
 <a href=https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware>update/downgrade</a>. Start the
-platform once so SEEPROM is also updated, then power off.</p></li><li><p>Copy images to BMC:</p><pre tabindex=0><code>scp -O build/bootblock.signed.ecc root@&lt;BMC_IP&gt;:/tmp/bootblock.signed.ecc
-scp -O build/coreboot.rom.signed.ecc root@&lt;BMC_IP&gt;:/tmp/coreboot.rom.signed.ecc
-</code></pre></li><li><p>Log in to BMC through SSH:</p><pre tabindex=0><code>ssh root@&lt;BMC_IP&gt;
-</code></pre></li><li><p>Flash both partitions:</p><pre tabindex=0><code>pflash -e -P HBB -p /tmp/bootblock.signed.ecc
-pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
-</code></pre></li><li><p>Boot the platform as usual and enjoy coreboot running on Talos II:</p></li></ol><p>[<img src=https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg alt=asciicast>]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5</p><h2 id=building-and-flashing-heads>Building and flashing Heads</h2><p>Reminder: Heads requires coreboot. Instructions above <strong>must</strong> be performed before flashing Heads. It also requires a
+platform once so SEEPROM is also updated, then power off.</p></li><li><p>Copy images to BMC:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>scp -O build/bootblock.signed.ecc root@&lt;BMC_IP&gt;:/tmp/bootblock.signed.ecc
+</span></span><span class=line><span class=cl>scp -O build/coreboot.rom.signed.ecc root@&lt;BMC_IP&gt;:/tmp/coreboot.rom.signed.ecc
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Log in to BMC through SSH:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ssh root@&lt;BMC_IP&gt;
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Flash both partitions:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+</span></span><span class=line><span class=cl>pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Boot the platform as usual and enjoy coreboot running on Talos II:</p></li></ol><p><a href=https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5><img src=https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg alt=asciicast></a></p><h2 id=building-and-flashing-heads>Building and flashing Heads</h2><p>Reminder: Heads requires coreboot. Instructions above <strong>must</strong> be performed before flashing Heads. It also requires a
 <a href=https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard>compatible USB security dongle</a>
 and TPM (more about it later).</p><blockquote><p>Technically, TPM isn&rsquo;t a hard requirement of Heads, however its usefulness without it is very limited, up to a point
-where it doesn&rsquo;t have any advantages over Petitboot.</p></blockquote><ol><li><p>Just as earlier, start with cloning the repository:</p><pre tabindex=0><code>git clone https://github.com/Dasharo/heads.git \
-   --depth=1 -b raptor-cs_talos-2/release
-</code></pre></li><li><p>Start docker container:</p><pre tabindex=0><code>cd heads
-docker run --rm -it \
-   -v $PWD:/home/heads/heads \
-   -w /home/heads/heads \
-   -u &#34;$(id -u):$(id -g)&#34; \
-   3mdeb/heads-docker:2.4.0 /bin/bash
-</code></pre></li><li><p>Build:</p><pre tabindex=0><code>(docker) make BOARD=talos-2
-</code></pre></li></ol><p>This will take a while, wait for it to finish and then exit the container. In the process, a coreboot image will also be
+where it doesn&rsquo;t have any advantages over Petitboot.</p></blockquote><ol><li><p>Just as earlier, start with cloning the repository:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>git clone https://github.com/Dasharo/heads.git <span class=se>\
+</span></span></span><span class=line><span class=cl>   --depth<span class=o>=</span><span class=m>1</span> -b raptor-cs_talos-2/release
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Start docker container:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span><span class=lnt>3
+</span><span class=lnt>4
+</span><span class=lnt>5
+</span><span class=lnt>6
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl><span class=nb>cd</span> heads
+</span></span><span class=line><span class=cl>docker run --rm -it <span class=se>\
+</span></span></span><span class=line><span class=cl>   -v <span class=nv>$PWD</span>:/home/heads/heads <span class=se>\
+</span></span></span><span class=line><span class=cl>   -w /home/heads/heads <span class=se>\
+</span></span></span><span class=line><span class=cl>   -u <span class=s2>&#34;</span><span class=k>$(</span>id -u<span class=k>)</span><span class=s2>:</span><span class=k>$(</span>id -g<span class=k>)</span><span class=s2>&#34;</span> <span class=se>\
+</span></span></span><span class=line><span class=cl>   3mdeb/heads-docker:2.4.0 /bin/bash
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Build:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl><span class=o>(</span>docker<span class=o>)</span> make <span class=nv>BOARD</span><span class=o>=</span>talos-2
+</span></span></code></pre></td></tr></table></div></div></li></ol><p>This will take a while, wait for it to finish and then exit the container. In the process, a coreboot image will also be
 built, but with slightly different configuration. For security and reproducible images, <code>BUILD_TIMELESS</code> is always
 enabled. While it actually strips file paths, it also removes file names and line numbers from asserts in the code. It
 makes reporting and debugging potential issues harder, so we suggest using coreboot built manually, at least for the
-time being.</p><p>Steps for flashing Heads are similar to those done for coreboot.</p><ol><li><p>Copy the Heads binary to the BMC (assuming in the Heads root directory):</p><pre tabindex=0><code>scp -O build/zImage.bundled root@&lt;BMC_IP&gt;:/tmp/zImage.bundled
-</code></pre></li><li><p>Log in to the BMC:</p><pre tabindex=0><code>ssh root@&lt;BMC_IP&gt;
-</code></pre></li><li><p>Flash the BOOTKERNEL partition with Heads:</p><pre tabindex=0><code>pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
-</code></pre></li></ol><p>Answer yes to the prompt and wait for the process to finish. After that, start the platform and begin
+time being.</p><p>Steps for flashing Heads are similar to those done for coreboot.</p><ol><li><p>Copy the Heads binary to the BMC (assuming in the Heads root directory):</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>scp -O build/zImage.bundled root@&lt;BMC_IP&gt;:/tmp/zImage.bundled
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Log in to the BMC:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>ssh root@&lt;BMC_IP&gt;
+</span></span></code></pre></td></tr></table></div></div></li><li><p>Flash the BOOTKERNEL partition with Heads:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+</span></span></code></pre></td></tr></table></div></div></li></ol><p>Answer yes to the prompt and wait for the process to finish. After that, start the platform and begin
 <a href=https://osresearch.net/Configuring-Keys/>configuring Heads</a>.</p><h2 id=pnor-emulation>PNOR emulation</h2><p>Flash device can be emulated by BMC, which is something we were often using for development and testing. This saves a
 lot of time which would be spent flashing, as well as reduces the wear of flash device.</p><p>However, this still requires System Package v2.00, and if this is different than what real flash holds, SEEPROM will
 have to be updated when switching between physical and emulated image. Also, this approach doesn&rsquo;t survive BMC reboots
 and power losses. BMC doesn&rsquo;t have enough space to keep full PNOR image in non-volatile memory, so <code>tmpfs</code> must be used
 for emulation. Don&rsquo;t try to put more than one image in <code>tmpfs</code> or BMC <strong>will</strong> run out of RAM, which most likely will
 require manual power cycle.</p><p>To start, obtain full flash image, either by downloading it from
-<a href=https://wiki.raptorcs.com/wiki/Talos_II/Firmware>RaptorCS release page</a> or reading from existing image on BMC with:</p><pre tabindex=0><code>pflash -r /tmp/talos.pnor
-</code></pre><p>After that, you can &ldquo;flash&rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
-physical flash:</p><pre tabindex=0><code>pflash -f -P &lt;partition&gt; -p &lt;image_file&gt; -F /tmp/talos.pnor
-</code></pre><p>Change <code>&lt;partition></code> to one of <code>HBB</code>, <code>HBI</code>, <code>BOOTKERNEL</code> and <code>&lt;image_file></code> to <code>/tmp/bootblock.signed.ecc</code>,
-<code>/tmp/coreboot.rom.signed.ecc</code> or <code>/tmp/zImage.bundled</code>, respectively.</p><p>To tell BMC to present the contents of this file as flash, run:</p><pre tabindex=0><code>mboxctl --backend file:/tmp/talos.pnor
-</code></pre><p>Sometimes this command fails with a timeout, in that case run it again until it succeeds.</p><blockquote><p>We&rsquo;ve noticed that sometimes, despite no error message printed, physical flash was used anyway. It is easy to spot
+<a href=https://wiki.raptorcs.com/wiki/Talos_II/Firmware>RaptorCS release page</a> or reading from existing image on BMC with:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>pflash -r /tmp/talos.pnor
+</span></span></code></pre></td></tr></table></div></div><p>After that, you can &ldquo;flash&rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
+physical flash:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>pflash -f -P &lt;partition&gt; -p &lt;image_file&gt; -F /tmp/talos.pnor
+</span></span></code></pre></td></tr></table></div></div><p>Change <code>&lt;partition></code> to one of <code>HBB</code>, <code>HBI</code>, <code>BOOTKERNEL</code> and <code>&lt;image_file></code> to <code>/tmp/bootblock.signed.ecc</code>,
+<code>/tmp/coreboot.rom.signed.ecc</code> or <code>/tmp/zImage.bundled</code>, respectively.</p><p>To tell BMC to present the contents of this file as flash, run:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>mboxctl --backend file:/tmp/talos.pnor
+</span></span></code></pre></td></tr></table></div></div><p>Sometimes this command fails with a timeout, in that case run it again until it succeeds.</p><blockquote><p>We&rsquo;ve noticed that sometimes, despite no error message printed, physical flash was used anyway. It is easy to spot
 when one copy has Hostboot and the other has coreboot, but it can be missed when both images have different versions
 of coreboot. It caused us few hours of unnecessary debugging of issues that were already fixed&mldr;</p></blockquote><p>With the file now mounted, platform can be started. Host firmware and OS shouldn&rsquo;t be able to tell the difference,
-except for different reported erase block size and maybe different access times.</p><p>To get back to original flash, run:</p><pre tabindex=0><code>mboxctl --backend vpnor
-</code></pre><p>It will report an error (<code>Failed to post message: Connection timed out</code>), but will revert to physical device
-nonetheless. This can be confirmed by checking the output of <code>mboxctl --lpc-state</code>:</p><pre tabindex=0><code>root@talos:~# mboxctl --lpc-state
-LPC Bus Maps: Flash Device
-</code></pre><p>Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
-choose to accept it:</p><pre tabindex=0><code>pflash -E -p /tmp/talos.pnor
-</code></pre><h2 id=noticeable-differences-between-hostboot-and-coreboot>Noticeable differences between Hostboot and coreboot</h2><p>For those wondering why we even started this project, here are some of the differences between Hostboot and coreboot.</p><p>First of all, coreboot uses C, while Hostboot was written in C++. The latter can be viewed as a complete operating
+except for different reported erase block size and maybe different access times.</p><p>To get back to original flash, run:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>mboxctl --backend vpnor
+</span></span></code></pre></td></tr></table></div></div><p>It will report an error (<code>Failed to post message: Connection timed out</code>), but will revert to physical device
+nonetheless. This can be confirmed by checking the output of <code>mboxctl --lpc-state</code>:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span><span class=lnt>2
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>root@talos:~# mboxctl --lpc-state
+</span></span><span class=line><span class=cl>LPC Bus Maps: Flash Device
+</span></span></code></pre></td></tr></table></div></div><p>Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
+choose to accept it:</p><div class=highlight><div class=chroma><table class=lntable><tr><td class=lntd><pre tabindex=0 class=chroma><code><span class=lnt>1
+</span></code></pre></td><td class=lntd><pre tabindex=0 class=chroma><code class=language-bash data-lang=bash><span class=line><span class=cl>pflash -E -p /tmp/talos.pnor
+</span></span></code></pre></td></tr></table></div></div><h2 id=noticeable-differences-between-hostboot-and-coreboot>Noticeable differences between Hostboot and coreboot</h2><p>For those wondering why we even started this project, here are some of the differences between Hostboot and coreboot.</p><p>First of all, coreboot uses C, while Hostboot was written in C++. The latter can be viewed as a complete operating
 system - it can use multiple threads simultaneously, manages virtual memory and uses memory swapping (even before RAM is
 trained). Each major <a href=https://wiki.raptorcs.com/w/images/b/bd/IPL-Flow-POWER9.pdf>istep</a> (IPL Step, which in turn
 stands for Initial Program Load) is a separate application, with some common dynamically loaded libraries. coreboot, on
@@ -78,13 +113,13 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn&rsquo;t support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-<a href=https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md>here</a>.</p><p>Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
+preliminary results can be found in
+<a href=https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md>3mdeb&rsquo;s user perspective notes</a>.</p><p>Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(<a href=https://github.com/Dasharo/dasharo-issues/issues/446>https://github.com/Dasharo/dasharo-issues/issues/446</a>, <a href=https://github.com/Dasharo/dasharo-issues/issues/32>https://github.com/Dasharo/dasharo-issues/issues/32</a>), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.</p><h2 id=tpm>TPM</h2><p>TPM is an integral part of security mechanisms added by Heads. As existing I2C TPMs were
+(<a href=https://github.com/Dasharo/dasharo-issues/issues/446>https://github.com/Dasharo/dasharo-issues/issues/446</a>, <a href=https://github.com/Dasharo/dasharo-issues/issues/32>https://github.com/Dasharo/dasharo-issues/issues/32</a>), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.</p><h2 id=tpm>TPM</h2><p>TPM is an integral part of security mechanisms added by Heads. As existing I2C TPMs were
 <a href=https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md>hard to obtain</a> at the time we
 were working on this part of the project, and LPC TPMs couldn&rsquo;t be used
 <a href=https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_lpc.md#tpm-over-lpc-interface>due to the way POWER9 processor exposed access to LPC bus</a>,
@@ -105,4 +140,4 @@ IP Rights Policy</a></li><li><a href=https://files.openpowerfoundation.org/s/k5H
 Anti Trust Guidelines</a></li></ul></div></div></div><div class=col-md-3><h3 class=footer_info-title>Stay in touch, follow us</h3><div class=social__list><ul><li>Social Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://twitter.com/OpenPOWERorg aria-label=Twitter><i class="fab fa-twitter" aria-hidden=true></i></a><div class=tooltip-text>Twitter</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://www.facebook.com/openpower aria-label=Facebook><i class="fab fa-facebook" aria-hidden=true></i></a><div class=tooltip-text>Facebook</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href="https://www.linkedin.com/company/openpower-foundation/?viewAsMember=true" aria-label=LinkedIN><i class="fab fa-linkedin-in" aria-hidden=true></i></a><div class=tooltip-text>LinkedIN</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://www.youtube.com/channel/UCNVcHm09eXVbvUzZkQs0_Sg aria-label=YouTube><i class="fab fa-youtube" aria-hidden=true></i></a><div class=tooltip-text>YouTube</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=http://weixin.qq.com/r/2DrD20PEWx4krQe492-K aria-label=WeChat><i class="fab fa-weixin" aria-hidden=true></i></a><div class=tooltip-text>WeChat</div></div></li></ul></li><li>Discussion Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://discuss.openpowerfoundation.org/categories aria-label=Discuss><i class="fas fa-comments" aria-hidden=true></i></a><div class=tooltip-text>Discuss</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A aria-label=Slack><i class="fab fa-slack" aria-hidden=true></i></a><div class=tooltip-text>Slack</div></div></li></ul></li><li>Code Links<ul><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://github.com/OpenPOWERFoundation aria-label=GitHub><i class="fab fa-github" aria-hidden=true></i></a><div class=tooltip-text>GitHub</div></div></li><li><div class=tooltip-wrapper><a target=_blank class=social__item href=https://gitlab.com/OpenPOWERFoundation aria-label=GitLab><i class="fab fa-gitlab" aria-hidden=true></i></a><div class=tooltip-text>GitLab</div></div></li></ul></li></ul></div></div></div><div class=row><div class="col-md-12 text-center"><span class=copyright-footer>Copyright © 2026 OpenPOWER Foundation.
 All rights reserved.
 The OpenPOWER Foundation has registered trademarks and uses trademarks.
-For a list of trademarks of the OpenPOWER Foundation, please see our Trademark and Logo Usage Guidelines.</span></div></div><div class=row><div class="col-md-12 text-center"><span class=poweredby-footer>Powered by OpenPOWER Systems using Open Source Technologies - hosted by <a href=https://osuosl.org/>Oregon State University Open Source Lab</a></span></div></div><div class=row><div class="col-lg-12 text-lg-center"><div class=version-footer><git>2ef970d9d</git></div></div></div></div></footer><script src=/website-openpower.foundation/pr-preview/pr-102/lib/jquery/jquery.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/jquery/jquery-migrate.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/bootstrap/js/bootstrap.bundle.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/easing/easing.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/wow/wow.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/superfish/hoverIntent.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/superfish/superfish.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/magnific-popup/magnific-popup.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/slick/slick.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/js/preload.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/js/scripts.min.js></script><script>$(document).ready(function(){$(".single-item").slick({lazyLoad:"ondemand",slidesToShow:1,slidesToScroll:1,autoplay:!0,autoplaySpeed:2e3,accessibility:!0,infinite:!0,dots:!0,fade:!0})})</script></body></html>
+For a list of trademarks of the OpenPOWER Foundation, please see our Trademark and Logo Usage Guidelines.</span></div></div><div class=row><div class="col-md-12 text-center"><span class=poweredby-footer>Powered by OpenPOWER Systems using Open Source Technologies - hosted by <a href=https://osuosl.org/>Oregon State University Open Source Lab</a></span></div></div><div class=row><div class="col-lg-12 text-lg-center"><div class=version-footer><git>a7b3a95c5</git></div></div></div></div></footer><script src=/website-openpower.foundation/pr-preview/pr-102/lib/jquery/jquery.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/jquery/jquery-migrate.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/bootstrap/js/bootstrap.bundle.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/easing/easing.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/wow/wow.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/superfish/hoverIntent.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/superfish/superfish.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/magnific-popup/magnific-popup.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/lib/slick/slick.min.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/js/preload.js></script><script src=/website-openpower.foundation/pr-preview/pr-102/js/scripts.min.js></script><script>$(document).ready(function(){$(".single-item").slick({lazyLoad:"ondemand",slidesToShow:1,slidesToScroll:1,autoplay:!0,autoplaySpeed:2e3,accessibility:!0,infinite:!0,dots:!0,fade:!0})})</script></body></html>

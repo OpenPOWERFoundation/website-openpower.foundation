@@ -27,52 +27,104 @@ coreboot, which just aren&amp;rsquo;t present when booting with Hostboot.&lt;/p&
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Clone the coreboot repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/coreboot.git \
---depth=1 -b raptor-cs_talos-2/rel_v0.7.0
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/coreboot.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/rel_v0.7.0
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd coreboot
-docker run --rm -it \
--v $PWD:/home/coreboot/coreboot \
--w /home/coreboot/coreboot \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; coreboot
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Configure and start the build process inside of the container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) cp configs/config.raptor-cs-talos-2 .config
-(docker) make olddefconfig
-(docker) make
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; cp configs/config.raptor-cs-talos-2 .config
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make olddefconfig
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;After image is built you can exit the container, either with &lt;code&gt;exit&lt;/code&gt; or Ctrl+D. To flash it to your platform:&lt;/p&gt;
 &lt;ol start="0"&gt;
 &lt;li&gt;
-&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from
-&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;here&lt;/a&gt; and
+&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from the
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;Talos II firmware page&lt;/a&gt; and
 &lt;a href="https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware"&gt;update/downgrade&lt;/a&gt;. Start the
 platform once so SEEPROM is also updated, then power off.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Copy images to BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
-scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to BMC through SSH:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash both partitions:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
-pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Boot the platform as usual and enjoy coreboot running on Talos II:&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;[&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5"&gt;&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="building-and-flashing-heads"&gt;Building and flashing Heads&lt;/h2&gt;
 &lt;p&gt;Reminder: Heads requires coreboot. Instructions above &lt;strong&gt;must&lt;/strong&gt; be performed before flashing Heads. It also requires a
 &lt;a href="https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard"&gt;compatible USB security dongle&lt;/a&gt;
@@ -84,22 +136,49 @@ where it doesn&amp;rsquo;t have any advantages over Petitboot.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Just as earlier, start with cloning the repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/heads.git \
---depth=1 -b raptor-cs_talos-2/release
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/heads.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd heads
-docker run --rm -it \
--v $PWD:/home/heads/heads \
--w /home/heads/heads \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-3mdeb/heads-docker:2.4.0 /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; heads
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 3mdeb/heads-docker:2.4.0 /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Build:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) make BOARD=talos-2
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make &lt;span class="nv"&gt;BOARD&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;talos-2
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;This will take a while, wait for it to finish and then exit the container. In the process, a coreboot image will also be
 built, but with slightly different configuration. For security and reproducible images, &lt;code&gt;BUILD_TIMELESS&lt;/code&gt; is always
@@ -110,16 +189,37 @@ time being.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Copy the Heads binary to the BMC (assuming in the Heads root directory):&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to the BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash the BOOTKERNEL partition with Heads:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Answer yes to the prompt and wait for the process to finish. After that, start the platform and begin
 &lt;a href="https://osresearch.net/Configuring-Keys/"&gt;configuring Heads&lt;/a&gt;.&lt;/p&gt;
@@ -133,15 +233,36 @@ for emulation. Don&amp;rsquo;t try to put more than one image in &lt;code&gt;tmp
 require manual power cycle.&lt;/p&gt;
 &lt;p&gt;To start, obtain full flash image, either by downloading it from
 &lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;RaptorCS release page&lt;/a&gt; or reading from existing image on BMC with:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -r /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -r /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
 physical flash:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
 &lt;code&gt;/tmp/coreboot.rom.signed.ecc&lt;/code&gt; or &lt;code&gt;/tmp/zImage.bundled&lt;/code&gt;, respectively.&lt;/p&gt;
 &lt;p&gt;To tell BMC to present the contents of this file as flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend file:/tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend file:/tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;We&amp;rsquo;ve noticed that sometimes, despite no error message printed, physical flash was used anyway. It is easy to spot
 when one copy has Hostboot and the other has coreboot, but it can be missed when both images have different versions
@@ -150,15 +271,37 @@ of coreboot. It caused us few hours of unnecessary debugging of issues that were
 &lt;p&gt;With the file now mounted, platform can be started. Host firmware and OS shouldn&amp;rsquo;t be able to tell the difference,
 except for different reported erase block size and maybe different access times.&lt;/p&gt;
 &lt;p&gt;To get back to original flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend vpnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend vpnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
 nonetheless. This can be confirmed by checking the output of &lt;code&gt;mboxctl --lpc-state&lt;/code&gt;:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;root@talos:~# mboxctl --lpc-state
-LPC Bus Maps: Flash Device
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;root@talos:~# mboxctl --lpc-state
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;LPC Bus Maps: Flash Device
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
 choose to accept it:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -E -p /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -E -p /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
 &lt;p&gt;For those wondering why we even started this project, here are some of the differences between Hostboot and coreboot.&lt;/p&gt;
 &lt;p&gt;First of all, coreboot uses C, while Hostboot was written in C++. The latter can be viewed as a complete operating
 system - it can use multiple threads simultaneously, manages virtual memory and uses memory swapping (even before RAM is
@@ -171,14 +314,14 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn&amp;rsquo;t support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;here&lt;/a&gt;.&lt;/p&gt;
+preliminary results can be found in
+&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;3mdeb&amp;rsquo;s user perspective notes&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.&lt;/p&gt;
+(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.&lt;/p&gt;
 &lt;h2 id="tpm"&gt;TPM&lt;/h2&gt;
 &lt;p&gt;TPM is an integral part of security mechanisms added by Heads. As existing I2C TPMs were
 &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md"&gt;hard to obtain&lt;/a&gt; at the time we

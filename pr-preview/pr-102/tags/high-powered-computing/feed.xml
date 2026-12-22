@@ -24,7 +24,7 @@ via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Click here for more information on the
 &lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scaling-up Apache Spark</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/scaling-apache-spark/</link><pubDate>Wed, 06 Dec 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/scaling-apache-spark/</guid><description>&lt;p&gt;&lt;strong&gt;By Ahsan Javed Awan, Research Associate, Imperial College London&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt="Rackspace Barreleye G2 server: IBM POWER9 linked over PCIe Gen4 NVMe to an Eideticom NoLoad card with a Xilinx UltraScale&amp;#43; FPGA"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Scaling-up Apache Spark</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/scaling-apache-spark/</link><pubDate>Wed, 06 Dec 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/scaling-apache-spark/</guid><description>&lt;p&gt;&lt;strong&gt;By Ahsan Javed Awan, Research Associate, Imperial College London&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;I recently completed my doctoral thesis, in which I characterize the performance of in-memory data analytics with Apache
 Spark on scale-up servers.&lt;/p&gt;
 &lt;p&gt;The sheer increase in the volume of data over the last decade has triggered research in cluster computing frameworks
@@ -103,7 +103,7 @@ use NUMA local memory.&lt;/li&gt;
 of GPUs, FPGAs and CPUs in a single scale-up server clearly sets the stage of scale-in clusters (fewer powerful nodes
 connected over high-speed network) and we will explore the mapping of iterative MapReduce workloads like Apache Spark
 MLlib on such systems.&lt;/p&gt;
-&lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;:&lt;/h2&gt;
+&lt;h2 id="further-reading"&gt;&lt;strong&gt;Further Reading&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Awan, A. J. (2017). &lt;em&gt;Performance Characterization and Optimization of In-Memory Data Analytics on a Scale-up Server&lt;/em&gt;
 (Doctoral dissertation, KTH Royal Institute of Technology, Sweden and Universitat Politecnica de Catalunya, Spain)&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Server"&gt;https://www.academia.edu/35196109/Performance_Characterization_and_Optimization_of_In-Memory_Data_Analytics_on_a_Scale-up_Serv&lt;/a&gt;&lt;/p&gt;
@@ -139,5 +139,5 @@ to clients a single package of HPC and AI capabilities.&lt;/p&gt;
 &lt;p&gt;NCI will be able to introduce Australia’s first fully heterogeneous open architecture solution to support the needs of
 Australian researchers. The open architecture solution will include IBM Power Systems for HPC technology into its data
 center, providing increased flexibility, optimization, and efficiency.&lt;/p&gt;
-&lt;p&gt;To learn more about NCI Australia, visit their website &lt;a href="http://nci.org.au/"&gt;here&lt;/a&gt; or follow them on Twitter
-&lt;a href="https://twitter.com/NCInews"&gt;here&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;To learn more about NCI Australia, visit &lt;a href="http://nci.org.au/"&gt;their website&lt;/a&gt; or follow them on Twitter at
+&lt;a href="https://twitter.com/NCInews"&gt;@NCInews&lt;/a&gt;.&lt;/p&gt;</description></item></channel></rss>

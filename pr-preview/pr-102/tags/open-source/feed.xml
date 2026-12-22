@@ -162,7 +162,7 @@ platform adheres to the &lt;a href="https://www.opencompute.org/"&gt;Open Comput
 open-source tooling and with open source peripheral IP such as &lt;a href="https://github.com/enjoy-digital/litex"&gt;LiteX&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/groups/librebmc/"&gt;LibreBMC&lt;/a&gt; is an open-source community project guided by the OPF
 Special Integration Group of the same name. The project details, including links to all source code and documentation,
-can be found &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;here&lt;/a&gt;. It also has inspired
+can be found in the &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;LibreBMC GitHub repository&lt;/a&gt;. It also has inspired
 &lt;a href="https://axiado.com/"&gt;Axiado Corporation&lt;/a&gt;, an AI-enhanced hardware security company, and
 &lt;a href="https://openpowerfoundation.org/blog/axiado-joins-openpower/"&gt;new OpenPOWER Foundation Silver member&lt;/a&gt;, to develop their
 own datacenter-ready secure control module (DC-SCM), Smart SCM solution, utilizing both the POWER ISA and OpenBMC
@@ -283,7 +283,7 @@ Instruction Set Architecture and its usage in the industry.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/A2_BGQ.pdf"&gt;A2I core&lt;/a&gt; was created as a high-frequency
 four-threaded design, optimized for throughput and targeted for 3 GHz in 45nm technology. It was created to provide high
 streaming throughput, balancing performance and power.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt=""&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt="The A2I POWER processor core"&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;“With a strong foundation of the open POWER ISA and now the A2I core, the open source hardware movement is poised to
 accelerate faster than ever,” said James Kulina, Executive Director, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;A2I was developed as a processor for customization and embedded use in system-on-chip (SoC) devices, however, it&amp;rsquo;s not
@@ -299,13 +299,12 @@ working on A2I in multiple use cases. where there has been an increasing contrib
 announced the A2O POWER processor core, an out-of-order follow-up to the A2I core. The A2O processor core is now
 open-source as a POWER ISA core for embedded use in SoC designs. The A2O offers better single-threaded performance,
 supports PowerISA 2.07, and has a modular design.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt="The A2O POWER processor core"&gt;&lt;/p&gt;
 &lt;p&gt;Potential A2O POWER processor core applications include artificial intelligence, autonomous driving, and secure
 computing.&lt;/p&gt;
 &lt;p&gt;If you want to get started with A2O POWER processor core, watch this short
 &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The A2O reference manual is available &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;A2O reference manual&lt;/a&gt; is available.&lt;/p&gt;
 &lt;p&gt;Join the &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; to engage in exciting projects
 on A2I and A2O processor core.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Source: All the images were taken from the&lt;/em&gt; &lt;a href="https://github.com/openpower-cores/a2i/tree/master/rel/doc"&gt;&lt;em&gt;Github Repo&lt;/em&gt;&lt;/a&gt;
@@ -355,7 +354,7 @@ clever about passing the virtual microphone around. :)&lt;/p&gt;
 &lt;p&gt;You&amp;rsquo;re welcome to call in when you can and stay for as long as you like, but we do ask that you are respectful of your
 fellow attendees. If you’re interested in joining ways to do so are detailed below.&lt;/p&gt;
 &lt;p&gt;Look forward to staying in touch!&lt;/p&gt;
-&lt;h1 id="call-in-details-etc"&gt;&lt;strong&gt;Call-in Details etc.&lt;/strong&gt;&lt;/h1&gt;
+&lt;h2 id="call-in-details-etc"&gt;&lt;strong&gt;Call-in Details etc.&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;The calls will occur every week on Tuesdays 2200h UTC and will last 30-45 minutes. The first call will be &lt;strong&gt;Thursday 26
 March&lt;/strong&gt; and will continue until further notice, there is a public calendar you can follow for updates
 - &lt;a href="https://calendar.google.com/calendar/embed?src=j7ncevllkdf5ov4rfdpo561n7g%40group.calendar.google.com&amp;amp;ctz=Australia%2FMelbourne"&gt;web page&lt;/a&gt;
@@ -424,4 +423,4 @@ only way for the industry to succeed is through open collaboration - a rising ti
 We’re proud to be part of the movement that is enabling the ecosystem to innovate more quickly with our IP and making
 great strides in computing. Thank you for being a part of the movement with us!&lt;/p&gt;
 &lt;p&gt;Please view my full session from OpenPOWER Summit Europe 2019 below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item></channel></rss>
+&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item></channel></rss>

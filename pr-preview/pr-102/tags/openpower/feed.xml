@@ -91,52 +91,104 @@ coreboot, which just aren&amp;rsquo;t present when booting with Hostboot.&lt;/p&
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Clone the coreboot repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/coreboot.git \
---depth=1 -b raptor-cs_talos-2/rel_v0.7.0
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/coreboot.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/rel_v0.7.0
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd coreboot
-docker run --rm -it \
--v $PWD:/home/coreboot/coreboot \
--w /home/coreboot/coreboot \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; coreboot
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Configure and start the build process inside of the container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) cp configs/config.raptor-cs-talos-2 .config
-(docker) make olddefconfig
-(docker) make
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; cp configs/config.raptor-cs-talos-2 .config
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make olddefconfig
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;After image is built you can exit the container, either with &lt;code&gt;exit&lt;/code&gt; or Ctrl+D. To flash it to your platform:&lt;/p&gt;
 &lt;ol start="0"&gt;
 &lt;li&gt;
-&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from
-&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;here&lt;/a&gt; and
+&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from the
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;Talos II firmware page&lt;/a&gt; and
 &lt;a href="https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware"&gt;update/downgrade&lt;/a&gt;. Start the
 platform once so SEEPROM is also updated, then power off.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Copy images to BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
-scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to BMC through SSH:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash both partitions:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
-pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Boot the platform as usual and enjoy coreboot running on Talos II:&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;[&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5"&gt;&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="building-and-flashing-heads"&gt;Building and flashing Heads&lt;/h2&gt;
 &lt;p&gt;Reminder: Heads requires coreboot. Instructions above &lt;strong&gt;must&lt;/strong&gt; be performed before flashing Heads. It also requires a
 &lt;a href="https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard"&gt;compatible USB security dongle&lt;/a&gt;
@@ -148,22 +200,49 @@ where it doesn&amp;rsquo;t have any advantages over Petitboot.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Just as earlier, start with cloning the repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/heads.git \
---depth=1 -b raptor-cs_talos-2/release
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/heads.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd heads
-docker run --rm -it \
--v $PWD:/home/heads/heads \
--w /home/heads/heads \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-3mdeb/heads-docker:2.4.0 /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; heads
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 3mdeb/heads-docker:2.4.0 /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Build:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) make BOARD=talos-2
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make &lt;span class="nv"&gt;BOARD&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;talos-2
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;This will take a while, wait for it to finish and then exit the container. In the process, a coreboot image will also be
 built, but with slightly different configuration. For security and reproducible images, &lt;code&gt;BUILD_TIMELESS&lt;/code&gt; is always
@@ -174,16 +253,37 @@ time being.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Copy the Heads binary to the BMC (assuming in the Heads root directory):&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to the BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash the BOOTKERNEL partition with Heads:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Answer yes to the prompt and wait for the process to finish. After that, start the platform and begin
 &lt;a href="https://osresearch.net/Configuring-Keys/"&gt;configuring Heads&lt;/a&gt;.&lt;/p&gt;
@@ -197,15 +297,36 @@ for emulation. Don&amp;rsquo;t try to put more than one image in &lt;code&gt;tmp
 require manual power cycle.&lt;/p&gt;
 &lt;p&gt;To start, obtain full flash image, either by downloading it from
 &lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;RaptorCS release page&lt;/a&gt; or reading from existing image on BMC with:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -r /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -r /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
 physical flash:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
 &lt;code&gt;/tmp/coreboot.rom.signed.ecc&lt;/code&gt; or &lt;code&gt;/tmp/zImage.bundled&lt;/code&gt;, respectively.&lt;/p&gt;
 &lt;p&gt;To tell BMC to present the contents of this file as flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend file:/tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend file:/tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;We&amp;rsquo;ve noticed that sometimes, despite no error message printed, physical flash was used anyway. It is easy to spot
 when one copy has Hostboot and the other has coreboot, but it can be missed when both images have different versions
@@ -214,15 +335,37 @@ of coreboot. It caused us few hours of unnecessary debugging of issues that were
 &lt;p&gt;With the file now mounted, platform can be started. Host firmware and OS shouldn&amp;rsquo;t be able to tell the difference,
 except for different reported erase block size and maybe different access times.&lt;/p&gt;
 &lt;p&gt;To get back to original flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend vpnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend vpnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
 nonetheless. This can be confirmed by checking the output of &lt;code&gt;mboxctl --lpc-state&lt;/code&gt;:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;root@talos:~# mboxctl --lpc-state
-LPC Bus Maps: Flash Device
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;root@talos:~# mboxctl --lpc-state
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;LPC Bus Maps: Flash Device
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
 choose to accept it:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -E -p /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -E -p /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
 &lt;p&gt;For those wondering why we even started this project, here are some of the differences between Hostboot and coreboot.&lt;/p&gt;
 &lt;p&gt;First of all, coreboot uses C, while Hostboot was written in C++. The latter can be viewed as a complete operating
 system - it can use multiple threads simultaneously, manages virtual memory and uses memory swapping (even before RAM is
@@ -235,14 +378,14 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn&amp;rsquo;t support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;here&lt;/a&gt;.&lt;/p&gt;
+preliminary results can be found in
+&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;3mdeb&amp;rsquo;s user perspective notes&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.&lt;/p&gt;
+(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.&lt;/p&gt;
 &lt;h2 id="tpm"&gt;TPM&lt;/h2&gt;
 &lt;p&gt;TPM is an integral part of security mechanisms added by Heads. As existing I2C TPMs were
 &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md"&gt;hard to obtain&lt;/a&gt; at the time we
@@ -269,13 +412,14 @@ issue remember to add proper tag&lt;/li&gt;
 &lt;p&gt;We invite you to test for yourselves and share the results, both good and bad, either on channels listed above or in
 issue.&lt;/p&gt;
 &lt;p&gt;The OpenPOWER Talos II running coreboot and heads was presented on Open Source Firmware Conference 2024 in Bochum,
-Germany. Video from the presentaion is availabel at &lt;a href="https://vimeo.com/1007701325"&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenROAD and OpenPOWER Microwatt core for low-power ASIC applications</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openroad-microwatt-for-low-power-applications/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openroad-microwatt-for-low-power-applications/</guid><description>&lt;h1 id="openroad-and-openpower---microwatt-core-for-low-power-asic-applications"&gt;OpenROAD and OpenPOWER - Microwatt core for low-power ASIC applications&lt;/h1&gt;
-&lt;h2 id="openpower-for-energy-efficient-applications"&gt;OpenPOWER for Energy-efficient applications&lt;/h2&gt;
+Germany. Video from the presentaion is availabel at &lt;a href="https://vimeo.com/1007701325"&gt;Vimeo&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenROAD and OpenPOWER Microwatt core for low-power ASIC applications</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openroad-microwatt-for-low-power-applications/</link><pubDate>Thu, 25 Jan 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openroad-microwatt-for-low-power-applications/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;h2 id="openroad-and-openpower---microwatt-core-for-low-power-asic-applications"&gt;OpenROAD and OpenPOWER - Microwatt core for low-power ASIC applications&lt;/h2&gt;
+&lt;h3 id="openpower-for-energy-efficient-applications"&gt;OpenPOWER for Energy-efficient applications&lt;/h3&gt;
 &lt;p&gt;The &lt;a href="https://openpowerfoundation.org"&gt;OpenPOWER&lt;/a&gt; microwatt processor is an open-source soft process core implementation
 of the IBM &lt;a href="https://openpowerfoundation.org/specifications/isa/"&gt;POWER ISA&lt;/a&gt; architecture that is designed to be highly
 energy-efficient. This processor is an example of the growing trend of designing low-power processors that can be used
 in a variety of applications, including mobile devices, Internet of Things (IoT) devices, and more.&lt;/p&gt;
-&lt;h3 id="microwatt"&gt;Microwatt&lt;/h3&gt;
+&lt;h4 id="microwatt"&gt;Microwatt&lt;/h4&gt;
 &lt;p&gt;Microwatt is a multi-core processor capable of running at up to 2.3 GHz and using the Power ISA v3.0 specification. It
 can run on lower cost FPGAs. It has a memory management unit, privilege modes, interrupts, a floating-point unit, an
 interrupt controller and a level-2 cache, so that it can boot Linux.&lt;/p&gt;
@@ -284,25 +428,25 @@ interrupt controller and a level-2 cache, so that it can boot Linux.&lt;/p&gt;
 EDA cloud native solution in OpenPOWER. OpenROAD delivers an autonomous, No-Human-In-Loop, fully-integrated RTL-GDSII
 flow for the design of digital integrated circuits across a range of technologies. OpenROAD includes specific features
 for low power design that enabled the design to specification for Microwatt.&lt;/p&gt;
-&lt;h2 id="microwatt-design-flow-using-openroad"&gt;Microwatt Design Flow using OpenROAD&lt;/h2&gt;
+&lt;h3 id="microwatt-design-flow-using-openroad"&gt;Microwatt Design Flow using OpenROAD&lt;/h3&gt;
 &lt;p&gt;The figures below show the OpenROAD flow using
 &lt;a href="https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts"&gt;OpenROAD-flow-scripts&lt;/a&gt;&lt;/p&gt;
-&lt;h3 id="openroad-high-level-flow"&gt;OpenROAD High-level Flow&lt;/h3&gt;
+&lt;h4 id="openroad-high-level-flow"&gt;OpenROAD High-level Flow&lt;/h4&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image1_hu_1d91b7996fac4154.webp" alt="Flowchart of the OpenROAD flow: Verilog, libraries and constraints go through logic synthesis, floorplanning, placement and optimization, CTS and optimization, global and detail routing and layout finishing to produce the GDSII final layout"&gt;
-&lt;h3 id="openroad-flow-scripts---a-detailed-physical-implementation-flow"&gt;OpenROAD Flow Scripts - A detailed Physical Implementation Flow&lt;/h3&gt;
+&lt;h4 id="openroad-flow-scripts---a-detailed-physical-implementation-flow"&gt;OpenROAD Flow Scripts - A detailed Physical Implementation Flow&lt;/h4&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image2_hu_cd061001da0c35d1.webp" alt="Detailed diagram of the OpenROAD flow scripts steps from RTL to GDSII, grouped into synthesis, floorplan, placement, CTS, routing and finish"&gt;
-&lt;h2 id="design-methodology"&gt;Design Methodology&lt;/h2&gt;
+&lt;h3 id="design-methodology"&gt;Design Methodology&lt;/h3&gt;
 &lt;p&gt;Microwatt was implemented using Skywater130nm (What production versions are supported- Is there a link to share about
 it? It consists of 6 macros and over 800K standard cells.&lt;/p&gt;
 &lt;p&gt;The hardware description for Microwatt was defined using Verilog in OpenPOWER. The RTL was synthesized in OpenROAD using
 Yosys to obtain a power-efficient mapping. &lt;a href="https://github.com/The-OpenROAD-Project/OpenSTA"&gt;OpenSTA&lt;/a&gt; is an integrated
 and incremental timing and power analysis engine built into OpenROAD.&lt;/p&gt;
-&lt;h3 id="synthesis"&gt;Synthesis&lt;/h3&gt;
+&lt;h4 id="synthesis"&gt;Synthesis&lt;/h4&gt;
 &lt;p&gt;The OpenROAD flow uses a synthesized netlist from Yosys to transform the RTL into an elaborated design with
 corresponding technology mapped primitives to generate an optimized netlist based on the input on specified timing
 constraints. This netlist was used to create the floorplan for detailed physical implementation.&lt;/p&gt;
-&lt;h3 id="placement-and-routing"&gt;Placement and Routing&lt;/h3&gt;
-&lt;h4 id="floorplan-import-design"&gt;Floorplan Import design&lt;/h4&gt;
+&lt;h4 id="placement-and-routing"&gt;Placement and Routing&lt;/h4&gt;
+&lt;h5 id="floorplan-import-design"&gt;Floorplan Import design&lt;/h5&gt;
 &lt;p&gt;Microwatt has 6 macros that were placed using the automatic macro placement in ORFS.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;RAM512 1 392.925&lt;/li&gt;
@@ -314,7 +458,7 @@ constraints. This netlist was used to create the floorplan for detailed physical
 &lt;/ul&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image3_hu_a75e5fe679d9f92c.webp" alt="Floorplan of the Microwatt design with the macro cells placed in the die"&gt;
 &lt;p&gt;macro placement&lt;/p&gt;
-&lt;h3 id="power-distribution"&gt;Power Distribution&lt;/h3&gt;
+&lt;h4 id="power-distribution"&gt;Power Distribution&lt;/h4&gt;
 &lt;p&gt;There are 5 metal layers in total in Microwatt. Metal 1 is horizontal and M2 is vertical followed by M3, M4 and M5 in
 horizontal direction. Power distribution is using M1, M4 and M5. The M1 layer is horizontal on the standard cell rails
 to enable power for the standard cells. VIA2 and VIA3 power vias are dropped. M4 power stripes and M5 power stripes are
@@ -322,7 +466,7 @@ drawn. An alternate pattern of VSS and VDD pattern is followed&lt;/p&gt;
 &lt;p&gt;The figure below shows the PDN grid generated.&lt;/p&gt;
 &lt;p&gt;This is the complete PDN of the floor plan.&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image4_hu_8ef613edaf0dc89a.webp" alt="Power distribution network (PDN) of the floorplan"&gt;
-&lt;h3 id="placement"&gt;Placement&lt;/h3&gt;
+&lt;h4 id="placement"&gt;Placement&lt;/h4&gt;
 &lt;p&gt;Global Placement places standard cells to minimize wire length and avoid congestion during routing. Detailed placement
 further legalizes standard cell placement to remove overlaps and fix orientation for optimal routing. This step also
 includes the use of the resizer to optimize timing using techniques like buffer insertion, sizing, pin swapping etc.&lt;/p&gt;
@@ -331,7 +475,7 @@ includes the use of the resizer to optimize timing using techniques like buffer 
 Figure: Placement Density View&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image6_hu_2d4487ae7fd59a0e.webp" alt="Placed design after placement optimization by the resizer"&gt;
 &lt;p&gt;Figure: Placement Optimization by Resizer&lt;/p&gt;
-&lt;h3 id="clock-tree-synthesis"&gt;Clock Tree Synthesis&lt;/h3&gt;
+&lt;h4 id="clock-tree-synthesis"&gt;Clock Tree Synthesis&lt;/h4&gt;
 &lt;p&gt;ORFS automatically synthesizes clock trees to meet timing constraints and inserts buffers as needed to balance skew on
 high fanout nets. Filler cells are also added to meet manufacturing density requirements.&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image7_hu_c571f531bdd241e2.webp" alt="Layout view of the design with clock buffers and routing in red and green"&gt;
@@ -340,30 +484,30 @@ high fanout nets. Filler cells are also added to meet manufacturing density requ
 Figure: ext_clk Clock Tree Viewer&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image9_hu_57c5c504348b53b9.webp" alt="Timing plot with arrival times from 0 to 2 ns"&gt;
 &lt;p&gt;Figure: jtag_tck Clock Tree Viewer&lt;/p&gt;
-&lt;h3 id="timing-analysis"&gt;Timing Analysis&lt;/h3&gt;
+&lt;h4 id="timing-analysis"&gt;Timing Analysis&lt;/h4&gt;
 &lt;p&gt;OpenROAD includes a built-in STA engine that is used to incrementally analyze timing at various flow stages. The GUI
 enables easy visualization of timing paths and setup/hold checks.&lt;/p&gt;
 &lt;p&gt;Shown below are post-CTS timing views for setup and hold times.&lt;/p&gt;
-&lt;h4 id="setup-timing-path"&gt;Setup Timing Path&lt;/h4&gt;
+&lt;h5 id="setup-timing-path"&gt;Setup Timing Path&lt;/h5&gt;
 &lt;p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image10_hu_a32e6776c705a769.webp" alt="Layout with the setup timing path highlighted"&gt;
 Figure: Setup Timing Path&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image11_hu_f271e97de8269701.webp" alt="Layout with the hold timing path highlighted"&gt;
 &lt;p&gt;Figure: Hold Timing Path&lt;/p&gt;
-&lt;h4 id="routing"&gt;Routing&lt;/h4&gt;
+&lt;h5 id="routing"&gt;Routing&lt;/h5&gt;
 &lt;p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image12_hu_9dfdd8f92f0eba03.webp" alt="Routing congestion heat map of the design, from low (green) to high (red)"&gt;
 Figure: Routing Congestion View&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image13_hu_bec70dcedc99a486.webp" alt="Layout after detail routing"&gt;
 &lt;p&gt;Figure: Detail Routing&lt;/p&gt;
-&lt;h4 id="show-cts-after-detailed-placement"&gt;Show CTS after detailed placement.&lt;/h4&gt;
+&lt;h5 id="show-cts-after-detailed-placement"&gt;Show CTS after detailed placement&lt;/h5&gt;
 &lt;p&gt;CTS is shown below by highlighting the clock nets before and after CTS&lt;/p&gt;
 &lt;p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image14_hu_91d619ccb8eb7581.webp" alt="Layout with the ext_clk clock nets highlighted after CTS"&gt;
 Figure: ext_clk source CTS&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image15_hu_11a507e65fa5a7e5.webp" alt="Layout with the jtag tck clock nets highlighted after CTS"&gt;
 &lt;p&gt;Figure: jtag tck source CTS&lt;/p&gt;
-&lt;h4 id="how-was-timing-optimization-done-using-the-resizer-repair-commands"&gt;How was timing optimization done using the resizer repair commands?&lt;/h4&gt;
+&lt;h5 id="how-was-timing-optimization-done-using-the-resizer-repair-commands"&gt;How was timing optimization done using the resizer repair commands?&lt;/h5&gt;
 &lt;p&gt;Using resizer commands the following is done at the placement step. The details are available in 3_4_resizer.log&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;51 input buffers are added&lt;/li&gt;
@@ -371,16 +515,16 @@ Figure: ext_clk source CTS&lt;/p&gt;
 &lt;li&gt;7237 buffers are added in 9711 nets&lt;/li&gt;
 &lt;li&gt;23377 instances are resized&lt;/li&gt;
 &lt;/ol&gt;
-&lt;h4 id="what-tradeoffs-were-made-for-timing-vs-power"&gt;What tradeoffs were made for timing vs power?&lt;/h4&gt;
+&lt;h5 id="what-tradeoffs-were-made-for-timing-vs-power"&gt;What tradeoffs were made for timing vs power?&lt;/h5&gt;
 &lt;p&gt;We optimize for timing and less so for power. We do have some power recovery features in development that should be
 available soon.&lt;/p&gt;
-&lt;h4 id="where-is-the-static-ir-estimation-report"&gt;Where is the static IR estimation report?&lt;/h4&gt;
+&lt;h5 id="where-is-the-static-ir-estimation-report"&gt;Where is the static IR estimation report?&lt;/h5&gt;
 &lt;p&gt;In 6_report.log when using ORFS&lt;/p&gt;
-&lt;h4 id="did-you-run-a-simulation-for-power-analysis"&gt;Did you run a simulation for power analysis?&lt;/h4&gt;
+&lt;h5 id="did-you-run-a-simulation-for-power-analysis"&gt;Did you run a simulation for power analysis?&lt;/h5&gt;
 &lt;p&gt;We can provide a VCD (toggle counts) from simulation for improved accuracy. OR doesn&amp;rsquo;t do simulation itself.&lt;/p&gt;
-&lt;h4 id="what-kind-of-signoff-was-used-to-verify-final-timing-and-power-primetime-calibre-etc"&gt;What kind of signoff was used to verify final timing and power (PrimeTime, Calibre etc.)&lt;/h4&gt;
+&lt;h5 id="what-kind-of-signoff-was-used-to-verify-final-timing-and-power-primetime-calibre-etc"&gt;What kind of signoff was used to verify final timing and power (PrimeTime, Calibre etc.)&lt;/h5&gt;
 &lt;p&gt;We have not done any signoff for final timing and power using Prime Time &amp;amp; Calibre.Only OpenROAD flow is being executed.&lt;/p&gt;
-&lt;h3 id="physical-verification"&gt;Physical Verification&lt;/h3&gt;
+&lt;h4 id="physical-verification"&gt;Physical Verification&lt;/h4&gt;
 &lt;p&gt;Once the physical layout (i.e., the GDS file) is complete, the design is ready for final verification and sign-off. This
 involves running a series of tests to ensure that the design meets all of the necessary requirements and specifications.
 Any issues that are found can be addressed, and the design can be re-synthesized and re-implemented until it meets all
@@ -390,7 +534,7 @@ manufactured. Once the chip is fabricated, it can be assembled into a larger sys
 IoT device.&lt;/p&gt;
 &lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/blog/openroad_image16_hu_108c02dfd3edb867.webp" alt="Final layout of the Microwatt design ready for fabrication"&gt;
 &lt;p&gt;Figure: Microwatt Layout generated through OpenROAD&lt;/p&gt;
-&lt;h2 id="results"&gt;Results&lt;/h2&gt;
+&lt;h3 id="results"&gt;Results&lt;/h3&gt;
 &lt;p&gt;Showcase results here. Final GDSII. Power and Timing achieved, run times and state the potential for such application
 development for the future.&lt;/p&gt;
 &lt;p&gt;Worstcase voltage:1.80e+00 V Average IR Drop : 4.62e-04 V Worstcase IR Drop: 1.95e-03 V&lt;/p&gt;
@@ -491,16 +635,43 @@ industry experts, and more than a thousand IT engineers and data center practiti
 &lt;tbody&gt;
 &lt;tr&gt;
 &lt;td&gt;
-&lt;img src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-L.png" class="media-object tinymce-editor-img img-responsive" alt="OSU Logo (horizontal)" title="OSU_horizontal_2C_O_over_B" data-title="OSU_horizontal_2C_O_over_B" width="272" data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B.png" data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B.png" data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-T.png" data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-M.png" data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-L.png" height="87" style="display: block; margin-left: auto; margin-right: auto;"&gt;
+&lt;img
+src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-L.png"
+class="media-object tinymce-editor-img img-responsive" alt="OSU Logo (horizontal)"
+title="OSU_horizontal_2C_O_over_B" data-title="OSU_horizontal_2C_O_over_B" width="272"
+data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B.png"
+data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B.png"
+data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-T.png"
+data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-M.png"
+data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/jXNgEXbSTsuvBolFRQGb_OSU_horizontal_2C_O_over_B-L.png"
+height="87" style="display: block; margin-left: auto; margin-right: auto;"&gt;
 &lt;h3 style="padding-left: 40px; text-align: center;"&gt;
-&lt;strong&gt;&lt;span style="font-family: 'times new roman', times;"&gt;Center for Quantitative Life Sciences&lt;/span&gt;&lt;/strong&gt;
+&lt;strong&gt;Center for Quantitative Life Sciences&lt;/strong&gt;
 &lt;/h3&gt;
 &lt;/td&gt;
 &lt;td&gt;
-&lt;img src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-L.png" class="media-object tinymce-editor-img img-responsive" alt="OpenPOWER Foundation logo" title="OpenPOWER_Foundation_logo" data-title="OpenPOWER_Foundation_logo" width="400" data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo.png" data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo.png" data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-T.png" data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-M.png" data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-L.png" style="display: block; margin-left: auto; margin-right: auto;"&gt;
+&lt;img
+src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-L.png"
+class="media-object tinymce-editor-img img-responsive" alt="OpenPOWER Foundation logo"
+title="OpenPOWER_Foundation_logo" data-title="OpenPOWER_Foundation_logo" width="400"
+data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo.png"
+data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo.png"
+data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-T.png"
+data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-M.png"
+data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/qodLkZWQ0ejuYmOdWMCE_OpenPOWER_logo-L.png"
+style="display: block; margin-left: auto; margin-right: auto;"&gt;
 &lt;/td&gt;
 &lt;td&gt;
-&lt;img src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-L.png" class="media-object tinymce-editor-img img-responsive" alt="OSU Open Source Lab logo" title="OSU_Open_Source_Lab-logo" data-title="OSU_Open_Source_Lab-logo" width="205" data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit.png" data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit.png" data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-T.png" data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-M.png" data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-L.png" height="77" style="display: block; margin-left: auto; margin-right: auto;"&gt;
+&lt;img
+src="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-L.png"
+class="media-object tinymce-editor-img img-responsive" alt="OSU Open Source Lab logo"
+title="OSU_Open_Source_Lab-logo" data-title="OSU_Open_Source_Lab-logo" width="205"
+data-modalsrc="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit.png"
+data-imgbase="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit.png"
+data-imgthumbnail="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-T.png"
+data-imgmedium="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-M.png"
+data-imglarge="https://higherlogicdownload.s3.amazonaws.com/IMWUC/UploadedImages/RVJxlZU9ReawO0IgCN29_OSL logo_fit-L.png"
+height="77" style="display: block; margin-left: auto; margin-right: auto;"&gt;
 &lt;/td&gt;
 &lt;/tr&gt;
 &lt;/tbody&gt;
@@ -672,7 +843,7 @@ platform adheres to the &lt;a href="https://www.opencompute.org/"&gt;Open Comput
 open-source tooling and with open source peripheral IP such as &lt;a href="https://github.com/enjoy-digital/litex"&gt;LiteX&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/groups/librebmc/"&gt;LibreBMC&lt;/a&gt; is an open-source community project guided by the OPF
 Special Integration Group of the same name. The project details, including links to all source code and documentation,
-can be found &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;here&lt;/a&gt;. It also has inspired
+can be found in the &lt;a href="https://github.com/OpenPOWERFoundation/librebmc"&gt;LibreBMC GitHub repository&lt;/a&gt;. It also has inspired
 &lt;a href="https://axiado.com/"&gt;Axiado Corporation&lt;/a&gt;, an AI-enhanced hardware security company, and
 &lt;a href="https://openpowerfoundation.org/blog/axiado-joins-openpower/"&gt;new OpenPOWER Foundation Silver member&lt;/a&gt;, to develop their
 own datacenter-ready secure control module (DC-SCM), Smart SCM solution, utilizing both the POWER ISA and OpenBMC
@@ -818,8 +989,8 @@ project. “We’re glad to see it used to enable the development of new open-ha
 &lt;p&gt;Once complete, LibreBMC will run software from &lt;a href="https://www.openbmc.org/"&gt;OpenBMC&lt;/a&gt;, a Linux Foundation project for open
 source BMC firmware. Representatives from OpenBMC said, “it’s great to see our open source software running on open
 source hardware.”&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/technical/working-groups/"&gt;Click here&lt;/a&gt; to learn more about LibreBMC. If you have any
-questions or feedback, you can also
+&lt;p&gt;Visit the &lt;a href="https://openpowerfoundation.org/technical/working-groups/"&gt;OpenPOWER working groups page&lt;/a&gt; to learn more about
+LibreBMC. If you have any questions or feedback, you can also
 &lt;a href="https://join.slack.com/t/openpowerfoundation/shared_invite/zt-3xqxcgl44-LWbZ8kPP7hdPDPH2AR0K6A"&gt;join our Slack workspace&lt;/a&gt;,
 or find us on &lt;a href="https://twitter.com/openpowerorg"&gt;Twitter at @openpowerorg&lt;/a&gt;!&lt;/p&gt;</description></item><item><title>Open Cognitive Environment (Open-CE) - A valuable tool for AI researchers</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/open-cognitive-environment-open-ce-a-valuable-tool-for-ai-researchers/</link><pubDate>Tue, 13 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/open-cognitive-environment-open-ce-a-valuable-tool-for-ai-researchers/</guid><description>&lt;p&gt;&lt;em&gt;&lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;,  Assistant director for
 biocomputing, Oregon State University - Center for Genome Research and Biocomputing&lt;/em&gt;&lt;/p&gt;
@@ -860,7 +1031,7 @@ control over the tools (including the optimized ML/DL workflows) needed to accom
 research like this. We plan to start looking at how to bring this processing closer to the edge like phones and portable
 devices where the data is collected. Having Open-CE to be accessible on these edge devices can help maintain continuity
 and increase usage.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Picture1.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Members Bring Research and Insight to NVIDIA GTC 2021</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</link><pubDate>Fri, 09 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</guid><description>&lt;p&gt;&lt;em&gt;By&lt;/em&gt; &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;&lt;em&gt;Ganesan Narayanasamy&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Leader, OpenPOWER Academic Discussion
+&lt;p&gt;&lt;img src="images/Picture1.png" alt="Figure 1, from the paper: the workflow monitoring several species"&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Members Bring Research and Insight to NVIDIA GTC 2021</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</link><pubDate>Fri, 09 Apr 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-members-bring-research-and-insight-to-nvidia-gtc-2021/</guid><description>&lt;p&gt;&lt;em&gt;By&lt;/em&gt; &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;&lt;em&gt;Ganesan Narayanasamy&lt;/em&gt;&lt;/a&gt;&lt;em&gt;, Leader, OpenPOWER Academic Discussion
 Group and IBM POWER enablement&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Academic and research organizations have always been leaders in pushing the boundaries of science and technology, and
 work closely with companies to solve some of the world’s biggest challenges. As the leader of the OpenPOWER Academic
@@ -1005,7 +1176,6 @@ need a high-performance, accelerated, scalable information architecture which wi
 NVIDIA and IBM Storage have been working together for many years to develop reference architectures, to deliver
 accelerated, high-performing, scalable and secure end to end AI infrastructure for ADAS/AV.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.nvidia.com/en-us/gtc/"&gt;Click here to learn more and register for GTC 2021!&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER Foundation Provides Microwatt for Fabrication on Skywater Open PDK Shuttle</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-provides-microwatt-for-fabrication-on-skywater-open-pdk-shuttle/</link><pubDate>Mon, 22 Mar 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-foundation-provides-microwatt-for-fabrication-on-skywater-open-pdk-shuttle/</guid><description>&lt;p&gt;The OpenPOWER based Microwatt CPU core has been selected to be included in the
 &lt;a href="https://www.efabless.com/open_shuttle_program"&gt;Efabless Open MPW Shuttle Program&lt;/a&gt;. Microwatt’s inclusion in the program
 represents a lower barrier to entry for chip manufacturing. It also demonstrates the ability to create fully designed,
@@ -1151,7 +1321,7 @@ Instruction Set Architecture and its usage in the industry.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/openpower-cores/a2i/blob/master/rel/doc/A2_BGQ.pdf"&gt;A2I core&lt;/a&gt; was created as a high-frequency
 four-threaded design, optimized for throughput and targeted for 3 GHz in 45nm technology. It was created to provide high
 streaming throughput, balancing performance and power.&lt;/p&gt;
-&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt=""&gt;&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;&lt;img src="images/IB1-1024x680.png" alt="The A2I POWER processor core"&gt;&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;“With a strong foundation of the open POWER ISA and now the A2I core, the open source hardware movement is poised to
 accelerate faster than ever,” said James Kulina, Executive Director, OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;A2I was developed as a processor for customization and embedded use in system-on-chip (SoC) devices, however, it&amp;rsquo;s not
@@ -1167,13 +1337,12 @@ working on A2I in multiple use cases. where there has been an increasing contrib
 announced the A2O POWER processor core, an out-of-order follow-up to the A2I core. The A2O processor core is now
 open-source as a POWER ISA core for embedded use in SoC designs. The A2O offers better single-threaded performance,
 supports PowerISA 2.07, and has a modular design.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/IMB2-1024x575.png" alt="The A2O POWER processor core"&gt;&lt;/p&gt;
 &lt;p&gt;Potential A2O POWER processor core applications include artificial intelligence, autonomous driving, and secure
 computing.&lt;/p&gt;
 &lt;p&gt;If you want to get started with A2O POWER processor core, watch this short
 &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/a2_build_video.md"&gt;tutorial&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The A2O reference manual is available &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;The &lt;a href="https://github.com/openpower-cores/a2o/blob/master/rel/doc/A2O_UM.pdf"&gt;A2O reference manual&lt;/a&gt; is available.&lt;/p&gt;
 &lt;p&gt;Join the &lt;a href="https://www.linkedin.com/groups/12431698/"&gt;Open Hardware Developer Community&lt;/a&gt; to engage in exciting projects
 on A2I and A2O processor core.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Source: All the images were taken from the&lt;/em&gt; &lt;a href="https://github.com/openpower-cores/a2i/tree/master/rel/doc"&gt;&lt;em&gt;Github Repo&lt;/em&gt;&lt;/a&gt;
@@ -1250,9 +1419,9 @@ our IBM Cognitive Systems Simulation team is now proud to present the
 &lt;a href="https://www14.software.ibm.com/webapp/set2/sas/f/pwrfs/pwr10/home.html"&gt;IBM POWER10 Functional Simulator&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;This publicly available simulation environment is designed to educate developers, facilitate porting of existing Linux
 applications to the POWER10 architecture, and enable new ones to be created.&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo; width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt=""&gt; &lt;em&gt;A close-up of the
-first commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7638&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
+width=&amp;ldquo;1024&amp;rdquo;]&lt;img src="images/POWER10-1024x683.jpeg" alt="Close-up of the IBM POWER10 processor"&gt; &lt;em&gt;A close-up of the first
+commercialized 7nm processor, the IBM POWER10. Photo credit: Connie Zhou for IBM&lt;/em&gt;[/caption]&lt;/p&gt;
 &lt;p&gt;This simulator provides enough POWER10 processor complex functionality to allow the entire software stack to execute.
 This includes loading, booting and running a little endian Linux environment.&lt;/p&gt;
 &lt;p&gt;Note that while the IBM POWER10 Functional Simulator serves as a full instruction set simulator for the POWER10
@@ -1285,7 +1454,6 @@ behavior of the POWER10 hardware.&lt;/p&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Our team is very open to feedback and questions. For all technical inquiries and suggestions, please reach out to our
 Cognitive Systems Simulation team through the
 &lt;a href="https://login.ibm.com/oidc/sps/auth?Target=https%3A%2F%2Flogin.ibm.com%2Foidc%2Fendpoint%2Fdefault%2Fauthorize%3FqsId%3D2d9cf726-59b4-4d0e-b4f0-f04c029876d7%26client_id%3DMzUxMDEwNzQtZTU2Ny00&amp;amp;client_id=MzUxMDEwNzQtZTU2Ny00"&gt;Customer Connect Support Channel&lt;/a&gt;
@@ -1394,7 +1562,7 @@ The input to the compliance specification is the
 which describes the chip architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER9™
 systems. This specification defines the PHB hardware and firmware requirements for the functions shown in the following
 diagram.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/OpenPOWER-IO-Design-Architecture-v3-Specification.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/OpenPOWER-IO-Design-Architecture-v3-Specification.png" alt="IODA3 PHB functions: MMIO and DMA/MSI endpoint number determination, endpoint state and EEH, error injection, DMA modes and TCE tables, MSI, PCI configuration space and the PEST"&gt;&lt;/p&gt;
 &lt;p&gt;The purpose of the OpenPOWER IODA3 Compliance TH/TS Specification is to provide the test suite requirements to be able
 to demonstrate OpenPOWER IODA3 compliance for POWER9™ systems. It describes the required and optional tests needed in
 the test suite to ensure compliance and compatibility for each of the functions in the previous diagram.&lt;/p&gt;
@@ -1403,8 +1571,9 @@ IODA3 specification can be submitted to the public mailing list at
 &lt;a href="mailto:hwarch-ioda@mailinglist.openpowerfoundation.org"&gt;hwarch-ioda@mailinglist.openpowerfoundation.org&lt;/a&gt;. If you have
 comments you would like to make on the OpenPOWER IODA3 Compliance TH/TS Specification, you can submit them to the
 Compliance Work Group public mailing list at
-&lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>New Executive Director Selected to Lead OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/new-executive-director-selected-to-lead-openpower-foundation/</link><pubDate>Thu, 30 Apr 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/new-executive-director-selected-to-lead-openpower-foundation/</guid><description>&lt;p&gt;[caption id=&amp;ldquo;attachment_5638&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Hugh-1-150x150.jpg" alt=""&gt; &amp;ldquo;It’s been an honour and
-joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation.&amp;rdquo; - Hugh Blemings[/caption]&lt;/p&gt;
+&lt;a href="mailto:openpower-ioda-thts@mailinglist.openpowerfoundation.org"&gt;openpower-ioda-thts@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>New Executive Director Selected to Lead OpenPOWER Foundation</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/new-executive-director-selected-to-lead-openpower-foundation/</link><pubDate>Thu, 30 Apr 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/new-executive-director-selected-to-lead-openpower-foundation/</guid><description>&lt;p&gt;[caption id=&amp;ldquo;attachment_5638&amp;rdquo; align=&amp;ldquo;alignleft&amp;rdquo; width=&amp;ldquo;150&amp;rdquo;]&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Hugh-1-150x150.jpg" alt="Hugh Blemings"&gt; &amp;ldquo;It’s been
+an honour and joy to have been part of the OpenPOWER ecosystem as Executive Director of the Foundation.&amp;rdquo; - Hugh
+Blemings[/caption]&lt;/p&gt;
 &lt;p&gt;I had the good fortune to join the OpenPOWER Foundation as Executive Director in late 2017. Over the ensuing 2.5 years
 I’ve worked with some fantastic people both within our Membership and of course the broader OpenPOWER Ecosystem. Some of
 these folk are new to me, others ones I’ve known through the broader open technical commons for over 20 years.&lt;/p&gt;
@@ -1456,8 +1625,9 @@ Comments during this review period will help us complete version 1.0.0.&lt;/p&gt
 document to be as useful as possible to the OpenPOWER community, we need your input! Thank you in advance for your
 support.&lt;/p&gt;</description></item><item><title>Linux.conf.au 2020: OpenISA miniconf explored OpenPOWER and RISC-V Possibilities</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/linux-conf-au-2020-openisa-miniconf-explored-openpower-and-risc-v-possibilities/</link><pubDate>Mon, 03 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/linux-conf-au-2020-openisa-miniconf-explored-openpower-and-risc-v-possibilities/</guid><description>&lt;p&gt;By: &lt;a href="https://www.linkedin.com/in/hugh-blemings/detail/recent-activity/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER
 Foundation&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_7341&amp;rdquo; align=&amp;ldquo;alignnone&amp;rdquo; width=&amp;ldquo;700&amp;rdquo;]&lt;img src="images/OpenISA-1024x576.jpg" alt=""&gt; Hugh Blemings and
-Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7341&amp;rdquo; align=&amp;ldquo;alignnone&amp;rdquo;
+width=&amp;ldquo;700&amp;rdquo;]&lt;img src="images/OpenISA-1024x576.jpg" alt="Hugh Blemings and Alistair Francis at the OpenISA miniconf, linux.conf.au 2020"&gt;
+Hugh Blemings and Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.[/caption]&lt;/p&gt;
 &lt;p&gt;In mid-January, I made what has become an annual pilgrimage to &lt;a href="https://linux.conf.au/"&gt;linux.conf.au&lt;/a&gt; - the Linux/Open
 Source conference of choice for antipodeans, not to mention a sizeable contingent of presenters and attendees from
 places further afield.&lt;/p&gt;
@@ -1496,8 +1666,60 @@ audience.&lt;/p&gt;
 the linux.conf.au &lt;a href="https://www.youtube.com/channel/UCciKHCG06rnq31toLTfAiyw"&gt;YouTube channel&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;PS - Make sure to follow along for more updates from industry events. For example, Anton Blanchard had a great session
 at the Chisel Community Conference last week - keep an eye out for an upcoming blog post on it!&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Session Name&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Speaker(s)&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=1NM_ZNlFMKQ&amp;amp;feature=youtu.be"&gt;&lt;span style="font-weight: 400;"&gt;OpenISA Miniconf Intro&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Alistair Francis &amp;amp; Hugh Blemings&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=qwkab2Z44pk&amp;amp;t=6s"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V software ecosystem in 2020&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Atish Patra&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=GydyykyNjxs"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V FDPIC/NOMMU toolchain/runtime support&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Maciej W. Rozycki&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=wNM1VqEqvyE"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V 32-bit glibc port&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Alistair Francis&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=4GoikHB5Qcw"&gt;&lt;span style="font-weight: 400;"&gt;Co-developing RISC-V Hypervisor Support&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Anup Patel&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=RU6RPYAqFzE"&gt;&lt;span style="font-weight: 400;"&gt;POWER OpenISA and Microwatt introduction&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Mikey Neuling (Anton Blanchard presenting)&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=g3slH03MCmo"&gt;&lt;span style="font-weight: 400;"&gt;Build your own Open Hardware CPU in 25 minutes or less&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Anton Blanchard&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=JkDx_y0onSk"&gt;&lt;span style="font-weight: 400;"&gt;Microwatt Microarchitecture&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Paul Mackerras&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=LumvbPLtgxw"&gt;&lt;span style="font-weight: 400;"&gt;Paying it Forward: Documenting your Open Hardware Module&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Sean “xobs” Cross&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=SC6aBezNFFQ"&gt;&lt;span style="font-weight: 400;"&gt;picolibc: a C library for smaller systems&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Keith Packard&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=gDP315b6_Bs"&gt;&lt;span style="font-weight: 400;"&gt;Universal Tools for Acceleration, Timing, Integration &amp;amp; Machine Enhancement&amp;nbsp;&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Hasjim Williams&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</description></item><item><title>IBM Announces New Open Source Contributions at OpenPOWER Summit Europe 2019</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</link><pubDate>Wed, 22 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</guid><description>&lt;p&gt;By: Mendy Furmanek, Director, OpenPOWER Processor Enablement, IBM and President, OpenPOWER Foundation&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;strong&gt;Session Name&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Speaker(s)&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=1NM_ZNlFMKQ&amp;amp;feature=youtu.be"&gt;OpenISA Miniconf Intro&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Alistair Francis &amp;amp; Hugh Blemings&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=qwkab2Z44pk&amp;amp;t=6s"&gt;RISC-V software ecosystem in 2020&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Atish Patra&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=GydyykyNjxs"&gt;RISC-V FDPIC/NOMMU toolchain/runtime support&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Maciej W. Rozycki&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=wNM1VqEqvyE"&gt;RISC-V 32-bit glibc port&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Alistair Francis&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=4GoikHB5Qcw"&gt;Co-developing RISC-V Hypervisor Support&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Anup Patel&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=RU6RPYAqFzE"&gt;POWER OpenISA and Microwatt introduction&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Mikey Neuling (Anton Blanchard presenting)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=g3slH03MCmo"&gt;Build your own Open Hardware CPU in 25 minutes or less&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Anton Blanchard&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=JkDx_y0onSk"&gt;Microwatt Microarchitecture&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Paul Mackerras&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=LumvbPLtgxw"&gt;Paying it Forward: Documenting your Open Hardware Module&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Sean “xobs” Cross&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=SC6aBezNFFQ"&gt;picolibc: a C library for smaller systems&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Keith Packard&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=gDP315b6_Bs"&gt;Universal Tools for Acceleration, Timing, Integration &amp;amp; Machine Enhancement &lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Hasjim Williams&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;</description></item><item><title>IBM Announces New Open Source Contributions at OpenPOWER Summit Europe 2019</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</link><pubDate>Wed, 22 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-announces-new-open-source-contributions-at-openpower-summit-europe-2019/</guid><description>&lt;p&gt;By: Mendy Furmanek, Director, OpenPOWER Processor Enablement, IBM and President, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;2019 was an important year for the OpenPOWER Foundation - especially the second half of the year. In the course of a few
 months, our ecosystem became even more open and the POWER architecture became more accessible to all.&lt;/p&gt;
 &lt;p&gt;In August, IBM made a major announcement at OpenPOWER Summit North America by
@@ -1548,10 +1770,9 @@ only way for the industry to succeed is through open collaboration - a rising ti
 We’re proud to be part of the movement that is enabling the ecosystem to innovate more quickly with our IP and making
 great strides in computing. Thank you for being a part of the movement with us!&lt;/p&gt;
 &lt;p&gt;Please view my full session from OpenPOWER Summit Europe 2019 below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
+&lt;iframe src="https://www.youtube.com/embed/ufBtrGJVF6g" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>New AI demos allow you to test how GPGPU technologies interact across different platforms</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</link><pubDate>Thu, 12 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/</guid><description>&lt;p&gt;&lt;em&gt;This article was originally published by
 &lt;a href="https://developer.ibm.com/linuxonpower/2019/12/06/new-ai-demos-allow-you-to-test-how-gpgpu-technologies-interact-across-different-platforms/"&gt;IBM on its Power Developer Portal&lt;/a&gt;.&lt;/em&gt;
 &lt;em&gt;Oregon State University is a member of the OpenPOWER Foundation.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cgrb.oregonstate.edu/"&gt;Center for Genome Research and Biocomputing&lt;/a&gt; (CGRB) at Oregon State University works
 closely with hardware vendors to test different configurations. Many of these configurations push the limits of
 processing hardware because they are used for cutting-edge research across a gamut of disciplines. Through the process
@@ -1572,7 +1793,8 @@ provided different information about how the systems are performing like GPU loa
 There are several different demos each showing different types of interactions with GPGPU technologies. Because this is
 a resource that runs in real time on real systems, we ask users to sign up for a time slot to access the demo.&lt;/p&gt;
 &lt;p&gt;Go to the demo portal page to get started:&lt;/p&gt;
-&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;&lt;a href="http://aidemo.cgrb.oregonstate.edu/"&gt;http://aidemo.cgrb.oregonstate.edu/&lt;/a&gt;&lt;/p&gt;</description></item><item><title>OpenPOWER - The Best Combination of Open and High Performance</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-the-best-combination-of-open-and-high-performance/</link><pubDate>Thu, 07 Nov 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-the-best-combination-of-open-and-high-performance/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/hugh-blemings/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER Foundation&lt;/p&gt;
 &lt;p&gt;At the OpenPOWER Foundation, creating a level of open hardware has always been one of our core values. In fact, the
 Foundation was created back in 2013 to encourage open innovation at a system level around POWER technologies. As of
 mid-2019, we have seen that innovation realised in our ecosystem in the form of hundreds of products spanning systems,
@@ -1639,7 +1861,7 @@ implement.&lt;/p&gt;
 &lt;code&gt;CFLAGS = -Os -g -Wall -std=c99 -msoft-float -mno-string -mno-multiple -mno-vsx -mno-altivec -mlittle-endian -fno-stack-protector -mstrict-align -ffreestanding -fdata-sections -ffunction-sections&lt;/code&gt;&lt;/p&gt;
 &lt;p&gt;[2] There is even &lt;a href="https://www.talospace.com/2019/09/a-beginners-guide-to-hacking-microwatt.html"&gt;a tutorial&lt;/a&gt;,
 contributed by an open source community member, on how to add a simple instruction already available&lt;/p&gt;</description></item><item><title>OpenPOWER Summit North America 2019: OpenPOWER Solution Builder Community</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-openpower-solution-builder-community/</link><pubDate>Thu, 17 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-openpower-solution-builder-community/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Solution-Builder.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Solution-Builder.png" alt="OpenPOWER Summit NA 2019 title slide: OpenPower Solution Builder Community, John Pace, Mark III, and Christopher Sullivan, Oregon State University"&gt;&lt;/p&gt;
 &lt;p&gt;Do you design on and maintain POWER and OpenPOWER solution stacks? Are you looking for a community of POWER builders to
 exchange ideas with? The OpenPOWER Solution Builder Community might be just what you’re looking for.&lt;/p&gt;
 &lt;p&gt;Two members of the Community, &lt;a href="https://www.linkedin.com/in/christopher-m-sullivan-446904/"&gt;Christopher Sullivan&lt;/a&gt;, an
@@ -1657,8 +1879,8 @@ functions:&lt;/p&gt;
 &lt;p&gt;Right now, the Community is focused on solution stacks around the IBM POWER9 AC922 integrated GPU server, but they have
 plans to expand to additional systems and workloads!&lt;/p&gt;
 &lt;p&gt;Watch the entire session below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/HR6dRhmLh60" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Introducing the Microwatt FPGA Soft CPU Core</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</link><pubDate>Wed, 09 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Microwatt.png" alt=""&gt;&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/HR6dRhmLh60" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Introducing the Microwatt FPGA Soft CPU Core</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</link><pubDate>Wed, 09 Oct 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-introducing-the-microwatt-fpga-soft-cpu-core/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Microwatt.png" alt="OpenPOWER Summit NA 2019 title slide, August 19-20, San Diego: Keynote &amp;amp; Technology Demonstration, Anton Blanchard, IBM, and Joe DeLaere, Xilinx"&gt;&lt;/p&gt;
 &lt;p&gt;The success of open source software has made the march toward open hardware that extends down to the chip level
 inevitable. With the
 &lt;a href="https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/"&gt;release of the IBM POWER ISA&lt;/a&gt; at
@@ -1668,8 +1890,8 @@ the Microwatt FPGA Soft CPU Core written in VHDL that was developed by
 &lt;a href="https://www.linkedin.com/in/antonblanchard/?originalSubdomain=au"&gt;Anton Blanchard&lt;/a&gt; and his colleagues at IBM has all
 but stolen the show.&lt;/p&gt;
 &lt;p&gt;While originally intended as a proof of concept, the core has garnered global interest from the open community - with
-intrepid early adopters contributing code to extend and improve it (check out some of the code on Github,
-&lt;a href="https://github.com/antonblanchard/microwatt"&gt;here&lt;/a&gt;).&lt;/p&gt;
+intrepid early adopters contributing code to extend and improve it (check out some of the code on Github, in the
+&lt;a href="https://github.com/antonblanchard/microwatt"&gt;microwatt repository&lt;/a&gt;).&lt;/p&gt;
 &lt;p&gt;So why the excitement? On the lowest level of the stack, Microwatt gives interested parties a way to play with custom
 instructions and changes to the CPU itself. As one open source developer put it to me “It’s just a &lt;em&gt;make&lt;/em&gt; away”&lt;/p&gt;
 &lt;p&gt;Microwatt also gives developers the opportunity to try out a basic 64-bit POWER core on low cost FPGA hardware or even
@@ -1685,8 +1907,8 @@ encourage you to stay an extra day or two to check out our upcoming
 additional open hardware sessions, and I have a &lt;em&gt;hunch&lt;/em&gt; that there may be a pretty special announcement about Microwatt
 and other things on the open ISA too.&lt;/p&gt;
 &lt;p&gt;Watch Anton’s entire session on Microwatt at the OpenPOWER Summit North America below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/JdMTLs7EMM0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Unleash the Power of Customized Accelerators</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</link><pubDate>Wed, 25 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/OpenCAPI.png" alt=""&gt;&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/JdMTLs7EMM0" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>OpenPOWER Summit North America 2019: Unleash the Power of Customized Accelerators</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</link><pubDate>Wed, 25 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-summit-north-america-2019-opencapi-acceleration-framework-unleash-the-power-of-customized-accelerators/</guid><description>&lt;p&gt;By: Hugh Blemings, Executive Director, OpenPOWER Foundation&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/OpenCAPI.png" alt="OpenPOWER Summit NA 2019 title slide: OpenCAPI Acceleration Framework, Yong Lu, IBM"&gt;&lt;/p&gt;
 &lt;p&gt;Porting functions to FPGA has never been so easy!&lt;/p&gt;
 &lt;p&gt;At this year’s
 &lt;a href="https://events.linuxfoundation.org/events/openpower-summit-north-america-2019/"&gt;OpenPOWER Summit North America&lt;/a&gt;, IBM’s
@@ -1696,11 +1918,11 @@ enables programmers and computer engineers to quickly create FPGA-based accelera
 easy developing, improved latency and increased throughput. (In fact, OC-Accel actually enables the best throughput
 performance in the world!)&lt;/p&gt;
 &lt;p&gt;To learn more about the benefits of OC-Accel, watch the full session below.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/AkzNsinaEs0" width="840" height="472" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>2019 OpenPOWER + OpenCAPI Heterogeneous Computing Design Contest</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</guid><description>&lt;p&gt;After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest, we&amp;rsquo;re excited to see
+&lt;iframe src="https://www.youtube.com/embed/AkzNsinaEs0" title="YouTube video" width="840" height="472" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>2019 OpenPOWER + OpenCAPI Heterogeneous Computing Design Contest</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/2019-openpower-opencapi-heterogeneous-computing-design-contest/</guid><description>&lt;p&gt;After the success of the 2018 OpenPOWER/CAPI and OpenCAPI Heterogeneous Computing Design Contest, we&amp;rsquo;re excited to see
 its return in 2019! Groups from research institutions or universities in China are welcome to apply. You can find more
 information on the contest from our OpenPOWER ecosystem friends in China below. Good luck to all of the participants!&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/KV-English-1024x556.jpg" alt=""&gt;&lt;/p&gt;
-&lt;h1 id="2019-openpower--opencapi异构计算大赛"&gt;2019 OpenPOWER + OpenCAPI异构计算大赛&lt;/h1&gt;
+&lt;p&gt;&lt;img src="images/KV-English-1024x556.jpg" alt="Banner for the 2019 OpenPOWER and OpenCAPI Heterogeneous Computing Design Contest"&gt;&lt;/p&gt;
+&lt;h2 id="2019-openpower--opencapi异构计算大赛"&gt;2019 OpenPOWER + OpenCAPI异构计算大赛&lt;/h2&gt;
 &lt;p&gt;人工智能、物联网、深度学习、人脸识别、无人驾驶……&lt;/p&gt;
 &lt;p&gt;耳熟能详的词汇背后，隐藏着怎样的技术？&lt;/p&gt;
 &lt;p&gt;丰富的应用、便捷的生活&lt;/p&gt;
@@ -1717,18 +1939,14 @@ information on the contest from our OpenPOWER ecosystem friends in China below. 
 &lt;p&gt;而今年，&lt;/p&gt;
 &lt;p&gt;打破藩篱，引领加速，&lt;/p&gt;
 &lt;p&gt;你准备好了吗？&lt;/p&gt;
-&lt;h2 id="大赛介绍"&gt;大赛介绍&lt;/h2&gt;
+&lt;h3 id="大赛介绍"&gt;大赛介绍&lt;/h3&gt;
 &lt;p&gt;2019 OpenPOWER +
 OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中国承办，浪潮商用机器有限公司协办，多家OpenPOWER基金会成员支持，旨在鼓励大学和科研机构了解和实践异构计算，利用OpenPOWER系统上FPGA异构计算的先进技术，开拓视野、积极创新、加速推动科技创新实际应用。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;参赛者将有机会与OpenPOWER基金会多家会员合作，在先进的OpenPOWER系统平台上实践开发，感受专业领域的开发环境和方法学，并获得企业导师一对一技术指导。获奖学生除了获取奖金之外，还有机会成为IBM的实习生以及工作优先录取的机会！&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;另外OpenPOWER基金会也欢迎高校加入成为学术/协会成员（无入会费用，详见：&lt;a href="https://openpowerfoundation.org/membership/levels/"&gt;https://openpowerfoundation.org/membership/levels/&lt;/a&gt;）。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;长按扫码报名及提交您的初赛方案&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;（报名及方案提交开放时间：2019.9.24-2019.10.25）&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;h2 id="大赛主体单位"&gt;大赛主体单位&lt;/h2&gt;
+&lt;h3 id="大赛主体单位"&gt;大赛主体单位&lt;/h3&gt;
 &lt;p&gt;【主办单位】&lt;/p&gt;
 &lt;p&gt;OpenPOWER基金会&lt;/p&gt;
 &lt;p&gt;OpenCAPI联盟&lt;/p&gt;
@@ -1741,12 +1959,12 @@ OpenCAPI异构计算大赛由OpenPOWER基金会、OpenCAPI联盟主办，IBM中�
 &lt;p&gt;联捷科技（CT-Accel）&lt;/p&gt;
 &lt;p&gt;北京迈络思科技有限公司（Mellanox）&lt;/p&gt;
 &lt;p&gt;赛灵思电子科技（上海）有限公司（Xilinx）&lt;/p&gt;
-&lt;h2 id="竞赛背景"&gt;竞赛背景&lt;/h2&gt;
+&lt;h3 id="竞赛背景"&gt;竞赛背景&lt;/h3&gt;
 &lt;p&gt;异构计算（Heterogeneous
 Computing）是指使用一种以上处理器的系统。这种多核心的系统不仅通过增加处理器内核提升性能，还纳入专门的处理能力，例如GPU或FPGA来应对特定的任务。&lt;/p&gt;
 &lt;p&gt;近年来，随着硅芯片逼近物理和经济成本上的极限，摩尔定律已趋近失效。但与之相对的却是，互联网的蓬勃发展、信息量爆炸式增长以及AI技术研究和应用普及，都对计算能力的要求变的更高。而异构计算，将关注点不仅局限在CPU性能的提升，而是打破CPU和外围设备间数据传输的瓶颈，让更多的硬件设备参与计算，如用专用硬件完成密集计算或者外设管理等，从而显著提高系统性能。毫无疑问，异构计算是提高计算力的主流方向。&lt;/p&gt;
 &lt;p&gt;参加OpenCAPI异构计算设计大赛，不仅可以了解当今处理器和系统硬件上最领先的技术，更可以成为把您的聪明才智孵化成某项突破性研究或应用的起点。&lt;/p&gt;
-&lt;h2 id="竞赛对象"&gt;竞赛对象&lt;/h2&gt;
+&lt;h3 id="竞赛对象"&gt;竞赛对象&lt;/h3&gt;
 &lt;p&gt;参赛对象为国内任何对大赛有兴趣的大学或研究机构。大赛以学校为单位组织报名，比赛形式为团体赛。具体要求如下：&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;每支队伍由一名以上学生及一位指导老师组成。指导老师是参赛队所属高校的正式教师，一位老师可以指导多支参赛队&lt;/li&gt;
@@ -1754,18 +1972,40 @@ Computing）是指使用一种以上处理器的系统。这种多核心的系�
 &lt;li&gt;报名时应具备在校学籍&lt;/li&gt;
 &lt;li&gt;参赛队员应保证报名信息准确有效&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h2 id="竞赛奖励"&gt;竞赛奖励&lt;/h2&gt;
+&lt;h3 id="竞赛奖励"&gt;竞赛奖励&lt;/h3&gt;
 &lt;p&gt;初赛入围的10支参赛队将进入复赛。复赛设立一、二、三等奖及鼓励奖。奖金如下（税前金额）：&lt;/p&gt;
 &lt;p&gt;一等奖   1支团队  奖金人民币2.5万元&lt;/p&gt;
 &lt;p&gt;二等奖   1支团队  奖金人民币2万元&lt;/p&gt;
 &lt;p&gt;三等奖   1支团队  奖金人民币 1.5万元&lt;/p&gt;
 &lt;p&gt;鼓励奖   进入复赛的其他7支队伍 奖金人民币5千元&lt;/p&gt;
-&lt;h2 id="赛程和赛制"&gt;赛程和赛制&lt;/h2&gt;
+&lt;h3 id="赛程和赛制"&gt;赛程和赛制&lt;/h3&gt;
 &lt;p&gt;本次竞赛分初赛和复赛两个阶段。初赛采用网上评审方式，复赛采用公开项目答辩的评审方式。 赛程安排如下：&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td width="88"&gt;赛程&lt;/td&gt;&lt;td width="205"&gt;时间&lt;/td&gt;&lt;td width="293"&gt;内容&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td rowspan="3" width="88"&gt;初赛&lt;/td&gt;&lt;td width="205"&gt;9/24-10/25&lt;/td&gt;&lt;td width="293"&gt;初赛方案设计及提交&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;10/26-11/06&lt;/td&gt;&lt;td width="293"&gt;初赛专家评审&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;11/07&lt;/td&gt;&lt;td width="293"&gt;公布复赛入围的10支团队的名单&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td rowspan="3" width="88"&gt;复赛&lt;/td&gt;&lt;td width="205"&gt;11/08-03/06/2020&lt;/td&gt;&lt;td width="293"&gt;复赛作品开发及提交&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;03/07/2020-03/14/2020&lt;/td&gt;&lt;td width="293"&gt;复赛专家评审&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td width="205"&gt;03/18/2020&lt;/td&gt;&lt;td width="293"&gt;复赛答辩及颁奖典礼&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;table&gt;&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td width="88"&gt;赛程&lt;/td&gt;
+&lt;td width="205"&gt;时间&lt;/td&gt;
+&lt;td width="293"&gt;内容&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td rowspan="3" width="88"&gt;初赛&lt;/td&gt;
+&lt;td width="205"&gt;9/24-10/25&lt;/td&gt;
+&lt;td width="293"&gt;初赛方案设计及提交&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width="205"&gt;10/26-11/06&lt;/td&gt;
+&lt;td width="293"&gt;初赛专家评审&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width="205"&gt;11/07&lt;/td&gt;
+&lt;td width="293"&gt;公布复赛入围的10支团队的名单&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td rowspan="3" width="88"&gt;复赛&lt;/td&gt;
+&lt;td width="205"&gt;11/08-03/06/2020&lt;/td&gt;
+&lt;td width="293"&gt;复赛作品开发及提交&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width="205"&gt;03/07/2020-03/14/2020&lt;/td&gt;
+&lt;td width="293"&gt;复赛专家评审&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width="205"&gt;03/18/2020&lt;/td&gt;
+&lt;td width="293"&gt;复赛答辩及颁奖典礼&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
 &lt;p&gt;**初赛：**参赛队选择可被加速的应用场景，构思系统设计。提出具有创新想法的设计方案。&lt;/p&gt;
 &lt;p&gt;以下几类供参考，并无限制：&lt;/p&gt;
 &lt;ul&gt;
@@ -1774,14 +2014,12 @@ Computing）是指使用一种以上处理器的系统。这种多核心的系�
 &lt;/ul&gt;
 &lt;p&gt;IBM资深专家指导参赛团队结合研究领域，选择应用场景。各团队构思系统设计，进行可行性分析，划分算法流程，软硬件分配，估算带宽，计算密度和效率。在这一阶段，只需以书面报告形式提交方案构想，即提交架构设计和性能预测分析报告。&lt;/p&gt;
 &lt;p&gt;**复赛：**参赛队和IBM资深专家一起审阅系统设计，并进入具体开发阶段。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;开发环境为主办单位和合作单位提供，包括OpenPOWER服务器和支持CAPI接口的FPGA板卡搭建的远程环境。主要工作包括软件/硬件开发、调试、记录和分析测试结果。&lt;/li&gt;
 &lt;li&gt;具体开发过程中，企业导师一对一辅导，协助参赛者把设计实现成原型。复赛作品要求以论文形式提交原型开发报告和分析测试结果。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;详细的提交内容以及方式，将在后续的竞赛过程中发布，以大赛主办方发布的最新内容为准。&lt;/p&gt;
-&lt;h2 id="更多详情"&gt;更多详情&lt;/h2&gt;
+&lt;h3 id="更多详情"&gt;更多详情&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;CAPI和OpenCAPI&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;CAPI的全称是Coherent Acceleration Processor Interface，它是允许外部设备（I/O
 Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现场可编程门阵列硬件，它有令人惊叹的并行处理能力并完全可以自由定制，但它连在系统中时，仍然是个外部设备。它要参与到异构计算中，和CPU协同工作，不能共享内存怎么行呢？从技术上看，用CAPI接口连接FPGA作为异构计算平台有以下好处：&lt;/p&gt;
@@ -1794,19 +2032,15 @@ Device）和处理器CPU共享内存的接口技术。以FPGA为例，作为现�
 &lt;li&gt;OpenCAPI还支持I/O通道的内存扩展，由此探索存储级内存（SCM）对大数据应用的加速。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;OpenCAPI是独立的标准化组织（&lt;a href="http://www.opencapi.org"&gt;www.opencapi.org&lt;/a&gt;），它将新一代CAPI技术规范开放出来，致力于推动高速硬件接口设计全面进入带内存一致性的时代，顺应异构计算的潮流，并为之提供了坚实的技术支撑。OpenCAPI首先在Power9发布，搭载Power9和OpenPOWER9服务器，但它的设计特性并没有绑定在Power架构上，完全可以嵌入其它种类的处理器架构。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Power Systems和OpenPOWER&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;在全球众多最大型的集群中，都能看到 Power Systems 高性能计算服务器的身影。Power
 Enterprise 服务器专为数据设计，可为企业实现终极的弹性、可用性、安全性等性能，被广泛应用于银行、政府、航空、能源等企业的核心业务中，为要求苛刻的工作负载（例如，基因、金融、计算化学、石油和天然气勘探以及高性能数据分析）提供极致。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;2013年IBM开放Power服务器架构，成立OpenPOWER基金会(&lt;a href="https://openpowerfoundation.org/"&gt;https://openpowerfoundation.org/&lt;/a&gt;)，目前已经有来自34个国家和地区的340多家公司加入，核心会员有IBM、Google、Nvidia、Redhat、Canonical（Ubuntu）、Hitachi、浪潮、Wistron等，共同建设开放的OpenPOWER生态。对比传统Power系统，基于
 Linux 的OpenPOWER系统主要由联盟成员设计生产，价格优势明显，同时也能够实现出色的性能和投资回报率，适用于计算密集型和数据密集型应用。这些服务器提供您所需的灵活性，能够快速集成创新技术解决方案，避免被供应商的专有技术所“套牢”，并加速实现业务结果。&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;2018年初，IBM 宣布推出POWER9处理器。全新POWER9芯片为计算密集型人工智能工作负载而设计，是首批嵌入PCI-Express
 4.0、新一代NVIDIA
 NVLink及OpenCAPI的处理器，基于该处理器的系统可以大幅提升Chainer、TensorFlow及Caffe等各大人工智能框架的性能，并加速Kinetica等数据库。提供超越过往所有设计的高速信号总线带宽。如此一来，数据科学家能够实现以更快的速度构建包括科研范畴的深度学习洞察、实时欺诈检测和信用风险分析等范围的应用。POWER9是美国能源部Summit及Sierra超级计算机的核心，这两台超级计算机是当今世界上性能最强的数据密集型超级计算机。&lt;/p&gt;</description></item><item><title>OpenPOWER Partners and Experts Host an Introduction to POWER at IEM, Kolkata</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</link><pubDate>Tue, 24 Sep 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-partners-and-experts-host-an-introduction-to-power-at-iem-kolkata/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-1.jpg" alt="OpenPOWER workshop at the Institute of Engineering and Management, Kolkata"&gt;&lt;/p&gt;
 &lt;p&gt;Earlier this month, the &lt;a href="http://iem.edu.in/"&gt;Institute of Engineering &amp;amp; Management&lt;/a&gt; in Kolkata, India welcomed OpenPOWER
 experts and novices to a full day workshop to discuss how to use IBM POWER systems for big data analysis and artificial
 intelligence applications.&lt;/p&gt;
@@ -1816,8 +2050,9 @@ universities, but also professionals from the state’s Ministry of Higher Educa
 using IBM POWER to support genomics programs, image analytics and more.
 &lt;a href="https://www.linkedin.com/in/arghya-kusum-das-567a4761/"&gt;Professor Arghya Kusum Das&lt;/a&gt; from the University of Wisconsin at
 Platteville, for example, walked attendees through how he utilizes POWER to handle terabytes of metagenomic data (see
-the white paper &lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;here&lt;/a&gt;).&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt=""&gt;&lt;/p&gt;
+the
+&lt;a href="https://www.lsu.edu/mediacenter/docs/LSU-IBM_POWER8_GenomeBenchmark.pdf"&gt;LSU-IBM POWER8 genome benchmark white paper&lt;/a&gt;).&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Kolkata-2-1024x576.jpg" alt="A session at the IEM Kolkata OpenPOWER workshop"&gt;&lt;/p&gt;
 &lt;p&gt;Another crowd-favorite session was the Introduction to Watson Machine Learning Acceleration (WML-A). Participants got
 hands-on experience with WML-A through &lt;a href="https://jupyter.org/"&gt;JupyterLab Notebook&lt;/a&gt; .&lt;/p&gt;
 &lt;p&gt;Please see the full workshop on &lt;a href="https://m.youtube.com/watch?v=GYH69Yr75h4"&gt;YouTube&lt;/a&gt;.&lt;/p&gt;
@@ -1844,7 +2079,6 @@ making it available to the growing open technical commons, we’ll enable innova
 space to grow at an accelerated pace. The possibilities for what organizations and individuals will be able to develop
 on POWER through its mature ISA and software ecosystem will be nearly limitless.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=v95CNTCCim0"&gt;https://www.youtube.com/watch?v=v95CNTCCim0&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;h2 id="the-impact-of-an-open-power-isa-and-open-source-designs"&gt;&lt;strong&gt;The Impact of an Open POWER ISA and Open Source Designs&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve heard in the past that developing a full featured core like POWER can be complicated – but that’s not necessarily
 the case. In fact, we believe the open source community can leverage the contributions made by IBM rather quickly.&lt;/p&gt;
@@ -1864,80 +2098,73 @@ Foundation partners including IBM and Google share their perspectives on the new
 &lt;h2 id="excitement-from-the-openpower-ecosystem"&gt;&lt;strong&gt;Excitement From the OpenPOWER Ecosystem&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We’ve already heard incredibly positive feedback on today&amp;rsquo;s announcements from a number of our partners:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
+&lt;li&gt;
+&lt;p&gt;As the Chairman of the OpenPOWER Foundation Board of Directors, it’s an honor to share in such a tremendous moment
 with our community. The opening of the POWER ISA and alignment of the OpenPOWER Foundation with the Linux Foundation
 is a reflection of our mature, sustainable and growing ecosystem. These changes will result in more consortia-driven
 initiatives and allow more diverse, innovative products and solutions to be brought to market. – Artem Ikoev, Chairman
-of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
+of the OpenPOWER Foundation Board of Directors, Co-founder and CTO, &lt;a href="https://yadro.com/"&gt;Yadro&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Inspur Power Systems has a rich portfolio based on both Power and OpenPOWER that is realizing growth in the China
 market. Recently, Inspur Power Systems has developed and announced industry-leading OpenPOWER products in storage,
 datacenter, AI and big data. We receive positive feedback from our customers citing TCO and performance advantages as
 well as value in the openness of OpenPOWER technology and software stack. Inspur Power Systems is very excited about
 the possibilities today’s announcements offer to the OpenPOWER ecosystem, our company and of course our clients. We
 congratulate IBM and the OpenPOWER Foundation for showing leadership in taking these steps.&amp;rdquo; - John Hu, General
-Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
+Manager, &lt;a href="https://www.inspursystems.com/"&gt;Inspur Power Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;At Raptor Computing Systems our top priority has always been owner controlled, auditable systems. The release of the
 POWER ISA is key to making POWER the definitive go-to architecture not only for security-sensitive applications, but
 for any application that is intended to last. With this single, vital step, Raptor Computing Systems can now offer
 truly high performance systems with absolutely no compromises on user freedom. Make no mistake, this is a milestone
 for the industry &amp;ndash; computing as it should have been, and can be again, thanks to IBM&amp;rsquo;s willingness to embrace open
 systems and Raptor Computing Systems&amp;rsquo; commitment to owner control.” - Timothy Pearson, CTO,
-&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
+&lt;a href="https://www.raptorcs.com/"&gt;Raptor Computing Systems&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“At the University of Oregon, we are committed to supporting the OpenPOWER platform and developing tools that help
 improve the quality and efficiency of the software developed on this platform. The tools developed at the University
 of Oregon include the TAU Performance System(R), in use at supercomputing sites around the world, for evaluating the
 performance of HPC and AI workloads. The release of the POWER ISA is an important milestone in developing the software
 ecosystem on the OpenPOWER platform.” Sameer Shende, Director, Performance Research Laboratory,
-&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
+&lt;a href="https://www.uoregon.edu/"&gt;University of Oregon&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“Wistron Enterprise Business Group has enjoyed a long and productive relationship with the OpenPOWER Ecosystem and was
 one of the first members of the OpenPOWER Foundation when we joined in 2014. We understand the many benefits of
 Open—solutions built on our POWER9  &amp;ldquo;MiHawk&amp;rdquo; server has a great combination of high performance and ability to run an
 entirely open software stack, from firmware to applications. By leveraging POWER9s impressive memory capability, PCIe
 Gen4, and OpenCAPI technologies this server excels in AI, cloud, and BigData. We&amp;rsquo;re excited to see IBM and the
 OpenPOWER Foundation take the ecosystem to the next level of openness with the announcements today and are already
 considering how we can best leverage this for the benefit of our customers. ” - William Lin, President, Enterprise
-Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
+Business Group, &lt;a href="https://www.wistron.com/CMS/ChangeLanguage/3"&gt;Wistron&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;Rambus joined the OpenPOWER Foundation in November of 2016 and has been actively developing a research platform for
 &lt;a href="https://www.rambus.com/rambus-to-develop-hybrid-memory-system-architectures/"&gt;hybrid memory systems&lt;/a&gt;. As advocates
 for open hardware standards we&amp;rsquo;re pleased to see the POWER ISA opened up, a positive step for the overall ecosystem
-and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
+and industry.&amp;rdquo; - Gary Bronner, Senior Vice President of &lt;a href="https://www.rambus.com/"&gt;Rambus Labs&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SUSE has been part of the POWER/OpenPOWER story from the start, with SUSE Linux Enterprise Server being one of the
 first commercially supported distributions on the architecture. As a long-time participant in open technical
 communities, software and more recently hardware, it&amp;rsquo;s great to see IBM and the OpenPOWER Foundation continuing their
 drive toward a truly open hardware and software stack that&amp;rsquo;s enterprise-ready. We look forward to the next generation
 of systems resulting from these ongoing efforts.” - Alan Clark, Director of Industry Initiatives, Emerging Standards
-and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
+and Open Source, &lt;a href="https://www.suse.com/index-b/"&gt;SUSE&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“We are delighted to see that OpenPOWER is continuing to forge ahead with opening up every aspect of its computing
 architecture. This is allowing true innovation from experts across the entire ecosystem toward a rapid product
 development cycle that our industry desperately needs as we shift to Heterogeneous Distributed Computing
 architectures. In particular Molex &amp;amp; BittWare are looking forward to potentially leveraging the new OMI, Open Memory
 Interface, IP and DDIMMs in our future FPGA accelerators.” - Allan Cantle, CTO,
-&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
+&lt;a href="https://www.molex.com/molex/home"&gt;Molex ISI Group&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“SmartDV™ Technologies, the proven and trusted choice for Verification Intellectual Property (IP), is extremely
 excited to see OpenCAPI moving to an open source IP model. OpenCAPI is an important new development that enables data
 to move through the system more efficiently in the areas of accelerators, networking and storage, as well as general
 compute off-load. We at SmartDV believe that having an ecosystem where industry leaders can drive innovation through
@@ -1946,18 +2173,17 @@ available OpenCAPI Bus Functional Model that supports OpenCAPI 3.0 as well as 3.
 includes an extensive test suite that performs random or directed protocol tests to create a range of scenarios to
 effectively verify the design under test. SmartDV is also offering a synthesizable OpenCAPI transactor for emulation
 and/or FPGA prototyping as well as a System C version of the OpenCAPI Bus Functional Model.” - Barry Lazow, Vice
-President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
+President, Worldwide Sales and Marketing, &lt;a href="http://www.smart-dv.com/"&gt;SmartDV Technologies&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&amp;ldquo;T&amp;amp;VS are a leading global provider of test and verification services that help companies deliver world-class hardware
 and software products that are reliable, safe and secure. To meet the challenges of today&amp;rsquo;s complex systems, the
 industry needs to continue to evolve. We are excited about the new open hardware technologies announced today, and the
 opportunities it brings to us and to the overall ecosystem. As a services company built on a deep understanding of the
 latest methodologies, we are ready to support the emerging open hardware development landscape.&amp;rdquo; - Dr. Mike Bartley,
-Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/li&gt;
+Founder and CEO of &lt;a href="https://www.testandverification.com/"&gt;T&amp;amp;VS&lt;/a&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;Thank you to all of our OpenPOWER Foundation members and the open source community for your support at this significant
 juncture for our Foundation. I’d love to hear any feedback you have. Please leave a comment below, send me an email, or
 consider joining us at our upcoming
@@ -1968,7 +2194,7 @@ members from all around the world and from all layers of the hardware/software s
 new level of open.&lt;/p&gt;
 &lt;p&gt;While we kick off OpenPOWER Summit North America today and look ahead to the next frontier, it’s also important to
 reflect on all that we’ve accomplished to date. Explore some of the milestones in the infographic below!&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/9034_IBMPower_OpenPOWERInfographic_080519.png" alt=""&gt;&lt;/p&gt;</description></item><item><title>Turbulence Simulations and Fine Grained Asynchronism for Pseudo-Spectral Codes</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</link><pubDate>Mon, 01 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, senior technical computing solution and
+&lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/9034_IBMPower_OpenPOWERInfographic_080519.png" alt="OpenPOWER Foundation infographic: 350&amp;#43; members in 35 countries, 150&amp;#43; OpenPOWER Ready products, and POWER systems behind Summit and Sierra, the two fastest supercomputers"&gt;&lt;/p&gt;</description></item><item><title>Turbulence Simulations and Fine Grained Asynchronism for Pseudo-Spectral Codes</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</link><pubDate>Mon, 01 Apr 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/turbulence-simulations-and-fine-grained-asynchronism-for-pseudo-spectral-codes/</guid><description>&lt;p&gt;By &lt;a href="https://www.linkedin.com/in/ganesannarayanasamy/"&gt;Ganesan Narayanasamy&lt;/a&gt;, senior technical computing solution and
 client care manager, IBM&lt;/p&gt;
 &lt;p&gt;Continuing our series of posts coming out of the
 &lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;3&lt;/a&gt;&lt;a href="https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;rd&lt;/a&gt;
@@ -1990,7 +2216,8 @@ four at smaller problem sizes, with belief that it will hold up to larger proble
 &lt;p&gt;Ravikumar and his team are excited by the potential for performing turbulence simulations at unprecdented resolution on
 Summit.&lt;/p&gt;
 &lt;p&gt;View Ravikumar’s full session &lt;a href="https://www.youtube.com/watch?v=_TlyHtqwc_4"&gt;video&lt;/a&gt; and
-&lt;a href="https://www.slideshare.net/ganesannarayanasamy/fine-grained-asynchronism-for-pseudospectral-codes-with-application-to-turbulence?ref=https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;slides&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</guid><description>&lt;p&gt;&lt;em&gt;This blog post was originally
+&lt;a href="https://www.slideshare.net/ganesannarayanasamy/fine-grained-asynchronism-for-pseudospectral-codes-with-application-to-turbulence?ref=https://www.linkedin.com/pulse/openpower-3rd-academia-workshop-updates-ganesan-narayanasamy/"&gt;slides&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;This blog post was originally
 &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en"&gt;published by IBM here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The March 2018 OpenPOWER Summit in Las Vegas featured
 &amp;ldquo;&lt;a href="https://openpowerfoundation.org/summit-2018-03-us-agenda/"&gt;15 porting and tuning tools in 30 minutes&lt;/a&gt;&amp;rdquo;, where IBM&amp;rsquo;s
@@ -2014,13 +2241,13 @@ it &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d
 At the other side of the conference hall, we had one booth in the exhibition area where we demonstrated the capability
 of the new POWER compilers with videos and flyers.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5430&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Migrating-to-POWER9-1024x546.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Migrating-to-POWER9-1024x546.png" alt="Migrating to POWER9: start with POWER8 options, then add POWER9 options, libraries and built-in functions"&gt;&lt;/a&gt;
 Figure 1. Suggestion on how to migrate your application to POWER9[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5431&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-1024x614.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-1024x614.png" alt="Word cloud of POWER9 scalar, vector and BCD built-in functions"&gt;&lt;/a&gt;
 Figure 2. Exploit POWER9 technology using XL&amp;rsquo;s POWER9 exploited scalar &amp;amp; vector built-in functions (BIFs)[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5432&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-2-1024x536.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-2-1024x536.png" alt="Word cloud of MASS math library functions tuned for POWER9"&gt;&lt;/a&gt;
 Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math library tuned for POWER9 (MASS)[/caption]&lt;/p&gt;
 &lt;p&gt;Read more about our POWER9 exploitation here:&lt;/p&gt;
 &lt;ul&gt;
@@ -2043,7 +2270,7 @@ Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math l
 &lt;/ul&gt;
 &lt;p&gt;With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5433&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Compilers-1024x576.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Compilers-1024x576.png" alt="IBM XL compilers on POWER9: up to 1.66x faster on the tonto benchmark than GCC 7"&gt;&lt;/a&gt;
 Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7[/caption]&lt;/p&gt;
 &lt;p&gt;During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from
 GCG, OpenPOWER Foundation, customers, and partners:&lt;/p&gt;
@@ -2061,7 +2288,7 @@ diversified infrastructure and will offer a range of OpenPOWER platforms around 
 artificial intelligence, and big data. In September, Inspur and IBM announced that they would set up a joint venture
 to develop open Power server products that fit into the Chinese market.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects:&lt;/h3&gt;
+&lt;h2 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Inspur showed an upcoming dual OpenPOWER9 server prototype machine&lt;/strong&gt;. This product can support all NVMe SSD and has
 four P100 GPU cards to meet the requirements of smart computing. Inspur also announced that they would fully support
@@ -2142,7 +2369,7 @@ via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Click here for more information on the
 &lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>A Better Way to Compress Big Data</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/a-better-way-to-compress-big-data/</link><pubDate>Thu, 08 Mar 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/a-better-way-to-compress-big-data/</guid><description>&lt;h2 id="wasting-cpu-hours-on-compression"&gt;&lt;strong&gt;Wasting CPU hours on compression&lt;/strong&gt;&lt;/h2&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt="Rackspace Barreleye G2 server: IBM POWER9 linked over PCIe Gen4 NVMe to an Eideticom NoLoad card with a Xilinx UltraScale&amp;#43; FPGA"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>A Better Way to Compress Big Data</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/a-better-way-to-compress-big-data/</link><pubDate>Thu, 08 Mar 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/a-better-way-to-compress-big-data/</guid><description>&lt;h2 id="wasting-cpu-hours-on-compression"&gt;&lt;strong&gt;Wasting CPU hours on compression&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;The Center for Genome Research and Biocomputing (CGRB) has a large computing resource that supports researchers at
 Oregon State University by providing processing power, file storage service and more. This computational resource is
 also used to capture all data generated from the CGRB Core Laboratory facility that processes biological samples used in
@@ -2185,7 +2412,40 @@ highly compressible.&lt;/p&gt;
 processor. Our observations indicate that the gzip card yields approximately 80% of the compression obtained using
 standard methods. This was within an acceptable range for our users since the speed of both compression and
 decompression is so much greater than those achieved by the standard methods.&lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;15 GB .fastq sequence file&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/td&gt;&lt;td&gt;&lt;strong&gt;Compression&lt;/strong&gt;&lt;strong&gt;?&lt;/strong&gt;&lt;strong&gt; rate (GB/s)&lt;/strong&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip&lt;/td&gt;&lt;td&gt;3.1 GB&lt;/td&gt;&lt;td&gt;28m 53s&lt;/td&gt;&lt;td&gt;5.16&lt;/td&gt;&lt;td&gt;0.006&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;CPU gzip -9&lt;/td&gt;&lt;td&gt;2.9 GB&lt;/td&gt;&lt;td&gt;133M 36s&lt;/td&gt;&lt;td&gt;5.17&lt;/td&gt;&lt;td&gt;0.001&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;&lt;td&gt;4.2 GB&lt;/td&gt;&lt;td&gt;71 seconds&lt;/td&gt;&lt;td&gt;3.57&lt;/td&gt;&lt;td&gt;0.152&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;15 GB .fastq sequence file&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compressed&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Runtime&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression ratio&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Compression? rate (GB/s)&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip&lt;/td&gt;
+&lt;td&gt;3.1 GB&lt;/td&gt;
+&lt;td&gt;28m 53s&lt;/td&gt;
+&lt;td&gt;5.16&lt;/td&gt;
+&lt;td&gt;0.006&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;CPU gzip -9&lt;/td&gt;
+&lt;td&gt;2.9 GB&lt;/td&gt;
+&lt;td&gt;133M 36s&lt;/td&gt;
+&lt;td&gt;5.17&lt;/td&gt;
+&lt;td&gt;0.001&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Power/CAPI Genwqe_gzip&lt;/td&gt;
+&lt;td&gt;4.2 GB&lt;/td&gt;
+&lt;td&gt;71 seconds&lt;/td&gt;
+&lt;td&gt;3.57&lt;/td&gt;
+&lt;td&gt;0.152&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
 &lt;p&gt;&lt;strong&gt;Table-1:&lt;/strong&gt; Compression ratio comparison between CPU and FPGA of a 15GB fastq DNA sequence file.&lt;/p&gt;</description></item><item><title>The Ohio State University Announces Enhanced Support of Power Systems for High-Performance Computing</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/ohio-state-enhanced-power-support/</link><pubDate>Thu, 22 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/ohio-state-enhanced-power-support/</guid><description>&lt;p&gt;By &lt;a href="http://web.cse.ohio-state.edu/~panda.2/"&gt;Dhabaleswar&lt;/a&gt; K (DK) Panda, Professor and University Distinguished Scholar
 of Computer Science and Engineering, The Ohio State University&lt;/p&gt;
 &lt;p&gt;The &lt;a href="https://cse.osu.edu/"&gt;Department of Computer Science and Engineering&lt;/a&gt; at The Ohio State University has made major
@@ -2235,15 +2495,15 @@ high-performance computing leveraging Power Systems.&lt;/p&gt;</description></it
 &lt;p&gt;The conversation will kick off at 3 PM ET, so please drop in and answer as many or as few questions as you can.&lt;/p&gt;
 &lt;p&gt;Our chat will focus on the upcoming &lt;a href="https://openpowerfoundation.org/summit-2018-03-us/"&gt;OpenPOWER Summit&lt;/a&gt; and the
 innovations and collaboration that OpenPOWER members have developed for the conference.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0"&gt;Click here&lt;/a&gt; to add this event to your calendar.
-We look forward to chatting with you on Twitter on March 1!&lt;/p&gt;</description></item><item><title>User Feedback on the IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</link><pubDate>Wed, 14 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.dropbox.com/s/puaeycvq94d7hos/%23OpenPOWERChat%20.ics?dl=0"&gt;Add this event to your calendar&lt;/a&gt;. We look
+forward to chatting with you on Twitter on March 1!&lt;/p&gt;</description></item><item><title>User Feedback on the IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</link><pubDate>Wed, 14 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
 &lt;p&gt;Earlier this week, we introduced the availability of the POWER9 Functional Simulator. Our team is proud to offer the
 simulation environment, which can be
 &lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;downloaded from our website&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;The POWER9 Functional Simulator has already been put to the test for a variety of use cases. Two early users shared
 their feedback with us on how the tool helped solve a problem they were facing.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;User Testimony 1:&lt;/strong&gt;&lt;/p&gt;
-&lt;h3 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h3&gt;
+&lt;h2 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Problem: LZ4 compression in the pipeline driven by the improper instruction sequence neg-and-cntlzd-subfic on POWER8.
 Dependency on the previous instruction in the sequence resulted in many ISU rejections due to sources not readily
 available resulted in reduced performance.&lt;/p&gt;
@@ -2300,7 +2560,7 @@ reviewed and may take a few days to process. We are looking forward helping you 
 &lt;p&gt;At Skymind, our mission is to make deep learning simple and accessible to enterprises. We’re tackling some of the most
 advanced problems in data analysis and machine intelligence and building AI systems for enterprises allowing them to
 build and deploy neural networks at a large scale.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/12/skymind.png"&gt;&lt;img src="images/skymind-1024x403.png" alt="Skymind Intelligence Layer (SKIL)"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;We’ve built the &lt;a href="https://skymind.ai/platform"&gt;Skymind Intelligence Layer (SKIL)&lt;/a&gt;, a software distribution for powering
 AI clusters. We provide the ability to bridge data science workflows to production deployments with production grade
 monitoring, scheduling and integrations needed to connect to enterprises’ different data workflows. This allows for the
@@ -2486,8 +2746,9 @@ to clients a single package of HPC and AI capabilities.&lt;/p&gt;
 &lt;p&gt;NCI will be able to introduce Australia’s first fully heterogeneous open architecture solution to support the needs of
 Australian researchers. The open architecture solution will include IBM Power Systems for HPC technology into its data
 center, providing increased flexibility, optimization, and efficiency.&lt;/p&gt;
-&lt;p&gt;To learn more about NCI Australia, visit their website &lt;a href="http://nci.org.au/"&gt;here&lt;/a&gt; or follow them on Twitter
-&lt;a href="https://twitter.com/NCInews"&gt;here&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>My Generation: Open Standards Help Members Push Next PCIe Milestone Forward</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-xilinx-collaborating-pcie-openpower/</link><pubDate>Fri, 19 May 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-xilinx-collaborating-pcie-openpower/</guid><description>&lt;p&gt;&lt;em&gt;By Jeff A. Stuecheli, Power Systems Architect, IBM Cognitive Systems&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;To learn more about NCI Australia, visit &lt;a href="http://nci.org.au/"&gt;their website&lt;/a&gt; or follow them on Twitter at
+&lt;a href="https://twitter.com/NCInews"&gt;@NCInews&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>My Generation: Open Standards Help Members Push Next PCIe Milestone Forward</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-xilinx-collaborating-pcie-openpower/</link><pubDate>Fri, 19 May 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/ibm-xilinx-collaborating-pcie-openpower/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;By Jeff A. Stuecheli, Power Systems Architect, IBM Cognitive Systems&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Earlier this week, another validation of the OpenPOWER Foundation’s model of collaborative innovation was announced when
 members
 &lt;a href="https://www.xilinx.com/news/press/2017/xilinx-and-ibm-first-to-double-interconnect-performance-for-accelerated-cloud-computing-with-new-pci-express-standard.html"&gt;Xilinx and IBM revealed that they are working together to maximize the potential of the next generation of the PCIe interface, Gen4&lt;/a&gt;,
@@ -2499,7 +2760,8 @@ the bandwidth between CPUs and accelerators to 16 Gbps per lane, thereby acceler
 center applications such as artificial intelligence and data analytics.”&lt;/em&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_4795&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM-_-XILINX.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/IBM-_-XILINX-1024x477.png" alt="OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the PCIe interface, Gen4, on OpenPOWER."&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM-_-XILINX.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/IBM-_-XILINX-1024x477.png" alt="OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the
+PCIe interface, Gen4, on OpenPOWER."&gt;&lt;/a&gt;
 OpenPOWER Foundation members IBM and Xilinx are working together to maximize the next generation of the PCIe interface,
 Gen4, on OpenPOWER.[/caption]&lt;/p&gt;
 &lt;p&gt;Former OpenPOWER Foundation President and IBM VP and Fellow Brad McCredie added, “This leadership in PCI Express is
@@ -2589,11 +2851,11 @@ family pictures to train the model. The current agenda includes:&lt;/p&gt;
 necessary to utilize multiple technologies, for example: PowerAI, TensorFlow, Chainer, Anaconda, GPU, FPGA, CAPI, POWER,
 and OpenBMC. So bring your laptop and preferred development tools and prepare to get your hands dirty!&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;About the author&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png"&gt;&lt;img src="images/IBM.png" alt=""&gt;&lt;/a&gt;Sumit Gupta is Vice President,
-IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and Analytics. Sumit joined IBM two
-years ago from NVIDIA, where he led the GPU accelerator business.&lt;/p&gt;</description></item><item><title>OpenPOWER: The Rebel Alliance of the Industry</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-rebel-alliance/</link><pubDate>Tue, 22 Dec 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-rebel-alliance/</guid><description>&lt;p&gt;&lt;em&gt;By Sam Ponedal, Social Strategist for OpenPOWER&lt;/em&gt;&lt;/p&gt;
-&lt;h1 id="social-tiles-rebel-alliance_draft03_02"&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/12/Social-Tiles-Rebel-Alliance_Draft03_02.jpg"&gt;&lt;img src="images/Social-Tiles-Rebel-Alliance_Draft03_02.jpg" alt="Social-Tiles-Rebel-Alliance_Draft03_02"&gt;&lt;/a&gt;&lt;/h1&gt;
-&lt;h1 id="episode-8-openpower"&gt;Episode 8: OpenPOWER&lt;/h1&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2017/05/IBM.png"&gt;&lt;img src="images/IBM.png" alt="Sumit Gupta, Vice President, IBM Cognitive Systems"&gt;&lt;/a&gt;Sumit
+Gupta is Vice President, IBM Cognitive Systems, where he leads the product and business strategy for HPC, AI, and
+Analytics. Sumit joined IBM two years ago from NVIDIA, where he led the GPU accelerator business.&lt;/p&gt;</description></item><item><title>OpenPOWER: The Rebel Alliance of the Industry</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-rebel-alliance/</link><pubDate>Tue, 22 Dec 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/openpower-rebel-alliance/</guid><description>&lt;p&gt;&lt;em&gt;By Sam Ponedal, Social Strategist for OpenPOWER&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id="social-tiles-rebel-alliance_draft03_02"&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/12/Social-Tiles-Rebel-Alliance_Draft03_02.jpg"&gt;&lt;img src="images/Social-Tiles-Rebel-Alliance_Draft03_02.jpg" alt="Social-Tiles-Rebel-Alliance_Draft03_02"&gt;&lt;/a&gt;&lt;/h2&gt;
+&lt;h2 id="episode-8-openpower"&gt;Episode 8: OpenPOWER&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;OpenPOWER&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;A dark empire has spread across the Compute Galaxy. Driven by a zealous belief in an antiquated law, the empire seeks
 to place the universe&amp;rsquo;s IT practitioners under their repressive rule.&lt;/em&gt;&lt;/p&gt;
@@ -2666,7 +2928,7 @@ answers.&lt;/p&gt;
 &lt;h3 id="rackspace-openpower--open-compute-full-speed-ahead-with-barreleye"&gt;&lt;a href="https://openpowerfoundation.org/blogs/openpower-open-compute-rackspace-barreleye/"&gt;Rackspace, OpenPOWER &amp;amp; Open Compute: Full Speed Ahead with Barreleye&lt;/a&gt;&lt;/h3&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>Video: IBM and OpenPOWER Partner with Oak Ridge National Labs to Solve World's Toughest Challenges</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/video-ibm-and-openpower-partner-with-oak-ridge-national-labs-to-solve-worlds-toughest-challenges/</link><pubDate>Tue, 15 Dec 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/video-ibm-and-openpower-partner-with-oak-ridge-national-labs-to-solve-worlds-toughest-challenges/</guid><description>&lt;p&gt;&lt;em&gt;By Jack Wells, PhD, Director of Science, Oak Ridge National Laboratory&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=rn1t"&gt;https://www.youtube.com/watch?v=rn1t&lt;/a&gt;_T2QbSY&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=rn1t_T2QbSY"&gt;https://www.youtube.com/watch?v=rn1t_T2QbSY&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;The mission of Oak Ridge National Laboratory (ORNL) is to deliver scientific discoveries and technical breakthroughs
 that will accelerate the development and deployment of solutions in clean energy and global security, and in doing so
 create economic opportunity for the nation. By partnering with OpenPOWER, we are using the next generation POWER and GPU
@@ -2870,7 +3132,6 @@ CAPI provides an optimized platform for moving enormous volumes of data. With mu
 Mellanox high-performance interconnect and the processor, POWER-based systems can rip through high volumes of data and
 bring compute and data closer together to derive greater insights. Mellanox ConnectX-4 can be leveraged for 100Gb
 CAPI-attached InfiniBand, Ethernet, or storage.&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;&lt;a href="http://bit.ly/1Vz7KTC"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/CAPI-Mellanox-Interconnect-Data-Flow-1024x607.jpg" alt="CAPI Interconnects with Mellanox Data Flow"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;CAPI also simplifies the memory management between interconnect and CPU – which results in reduced overhead, higher
 performance and increased scalability. Because CAPI provides a level of integration that removes additional latency
@@ -2952,17 +3213,17 @@ eliminating I/O overhead&lt;span id="_ftnref1"&gt;&lt;/span&gt;&lt;a href="https
 &lt;li&gt;&lt;em&gt;Lower deployment costs by 3X through massive infrastructure consolidation&lt;span id="_ftnref2"&gt;&lt;/span&gt;&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Cut TCO with infrastructure consolidation by shrinking the number of nodes needed from 24 to 1&lt;a href="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/blog/capi-and-flash-for-larger-faster-nosql-and-analytics/#_ftn2"&gt;2&lt;/a&gt;&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/cCmFc_0xsvA?rel=0&amp;amp;showinfo=0" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;h2 id="get-started-with-data-engine-for-nosql"&gt;Get Started with Data Engine for NoSQL&lt;/h2&gt;
 &lt;p&gt;Getting started is easy, and our goal is to provide you with the resources you need to begin. This living list will
 continue to evolve as we provide you with more guidance, information, and use cases, so keep coming back to be sure you
 can stay up to date.&lt;/p&gt;
-&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="learn-more-about-the-data-engine-for-nosql"&gt;Learn more about the Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1KTPS44"&gt;Data Engine for NoSQL Solution Brief&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1izYfXN"&gt;Data Engine for NoSQL Whitepaper&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL:&lt;/h3&gt;
+&lt;h3 id="deploy-data-engine-for-nosql"&gt;Deploy Data Engine for NoSQL&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="http://ibm.co/1FxOPq9"&gt;Contact IBM about Data Engine for NoSQL&lt;/a&gt; to build the Data Engine for NoSQL configuration for
 you&lt;/li&gt;
@@ -2980,7 +3241,6 @@ computing, networking and storage.&lt;/p&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/interconnect-your-future-mellanox-100gb-edr-capi-infiniband-and-interconnects/"&gt;CAPI Series 3: Interconnect Your Future with Mellanox 100Gb EDR Interconnects and CAPI&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://openpowerfoundation.org/blogs/accelerating-key-value-stores-kvs-with-fpgas-and-openpower/"&gt;CAPI Series 4: Accelerating Key-value Stores (KVS) with FPGAs and OpenPOWER&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;&lt;strong&gt;&lt;em&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/BradBrech.jpg" alt="BradBrech"&gt;About Brad Brech&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Brad Brech is a Distinguished Engineer and the CTO of POWER Solutions in the IBM Systems Division. He is currently
@@ -3041,7 +3301,7 @@ analytics.&lt;/li&gt;
 &lt;p&gt;The intelligent and close integration enabled by CAPI with IBM POWER CPUs removes much of the latency associated with
 the I/O bus on other platforms (PCI-E). It also makes the accelerator a peer to the POWER CPU cores, allowing it to
 access the accelerator natively.  Consequently, a very small investment can help your system perform better than ever.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48"&gt;https://www.youtube.com/watch?v=h1SE48&lt;/a&gt;_aHRo&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=h1SE48_aHRo"&gt;https://www.youtube.com/watch?v=h1SE48_aHRo&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="supported-by-the-openpower-foundation-community"&gt;&lt;strong&gt;Supported by the OpenPOWER Foundation Community&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;We often see breakthroughs when businesses open their products to developers, inviting them to innovate. To this end IBM
 helped create the OpenPOWER Foundation, now with 150 members, dedicated to innovating around the POWER CPU architecture.&lt;/p&gt;
@@ -3079,7 +3339,8 @@ Sumit Gupta&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;Sumit Gupta is Vice President, High Performance Computing (HPC) Business Line Executive and OpenPOWER Operations. With
 more than 20 years of experience, Sumit is a recognized industry expert in the fields of HPC and enterprise data center
 computing. He is responsible for business management of IBM&amp;rsquo;s HPC business and for operations of IBM&amp;rsquo;s OpenPOWER
-initiative.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Liquid Cooling for OpenPOWER: Asetek Accelerates the Performance of OpenPOWER Platforms</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/liquid-cooling-for-openpower-asetek-accelerates-the-performance-of-openpower-platforms/</link><pubDate>Mon, 24 Aug 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/liquid-cooling-for-openpower-asetek-accelerates-the-performance-of-openpower-platforms/</guid><description>&lt;p&gt;&lt;em&gt;By Larry Vertal, Data Center Marketing, Asetek&lt;/em&gt;&lt;/p&gt;
+initiative.&lt;/em&gt;&lt;/p&gt;</description></item><item><title>Liquid Cooling for OpenPOWER: Asetek Accelerates the Performance of OpenPOWER Platforms</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/liquid-cooling-for-openpower-asetek-accelerates-the-performance-of-openpower-platforms/</link><pubDate>Mon, 24 Aug 2015 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/liquid-cooling-for-openpower-asetek-accelerates-the-performance-of-openpower-platforms/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;By Larry Vertal, Data Center Marketing, Asetek&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2015/08/APLC.jpg"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/APLC-150x150.jpg" alt="Asetek Liquid Cooler for POWER8"&gt;&lt;/a&gt;&lt;a href="http://asetek.com/" title="Asetek Liquid Cooling"&gt;Asetek&lt;/a&gt;®
 joined the OpenPOWER™ Foundation in July of this year with great enthusiasm. As the world’s leading provider of liquid
 cooling systems for CPU and GPUs, with over 2 million units sold, Asetek knows it can bring a lot to OpenPOWER designs
@@ -3090,7 +3351,7 @@ At the 2015 International Supercomputing Conference (ISC15) in Frankfurt, German
 the first public showing of a liquid cooling system for POWER8 processors. Particularly interesting about this design is
 that it enables POWER8 server nodes to utilize the highest performing overclocked Power processors without concerns for
 throttling.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/tTSqgggGn3Q?start=143" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/tTSqgggGn3Q?start=143" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Given Asetek’s history in enabling &lt;a href="http://asetek.com/data-center/data-center-installations/"&gt;Top500 HPC sites&lt;/a&gt;, the
 current cutting edge performance and expected enhancements to POWER processors will likely demonstrate a need for liquid
 cooling to provide non-throttling clusters with extreme rack densities.&lt;/p&gt;
@@ -3108,7 +3369,7 @@ fans. RackCDU D2C uses a distributed pumping model. The cooling plate/pump repla
 GPUs in the server. Each pump/cold plate has sufficient pumping power to cool the whole server, providing redundancy in
 a two or more CPU server node. Unlike centralized pumping systems which require high pressures, the pressure needed to
 operate the system is very low, making it an inherently more reliable system for OpenPOWER.&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/lBEP35H32NE" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;
+&lt;iframe src="https://www.youtube.com/embed/lBEP35H32NE" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;
 &lt;p&gt;Asetek looks forward to continuing its involvement in the OpenPOWER Foundation, and working with fellow members to
 provide sustained throughput and the best performance for high-density overclocked systems.&lt;/p&gt;
 &lt;p&gt;Follow Asetek on Twitter: &lt;a href="https://twitter.com/asetek"&gt;https://twitter.com/asetek&lt;/a&gt; Like Asetek on Facebook:
@@ -3195,7 +3456,7 @@ by open collaboration, customization and innovation.&amp;rdquo;&lt;/p&gt;
 &lt;a href="http://www.openpowerfoundation.org/2015-summit"&gt;www.openpowerfoundation.org/2015-summit&lt;/a&gt; or follow the Foundation on
 &lt;a href="https://www.linkedin.com/groups/OpenPOWER-Foundation-7460635"&gt;LinkedIn&lt;/a&gt;, &lt;a href="https://www.facebook.com/openpower"&gt;Facebook&lt;/a&gt;
 or &lt;a href="https://twitter.com/openpowerorg"&gt;Twitter&lt;/a&gt; with the #OpenPOWERSummit hashtag.&lt;/p&gt;
-&lt;h3 id="about-openpower-foundation"&gt;About OpenPOWER Foundation&lt;/h3&gt;
+&lt;h2 id="about-openpower-foundation"&gt;About OpenPOWER Foundation&lt;/h2&gt;
 &lt;p&gt;The OpenPOWER Foundation is an open technical community based on the POWER Architecture, enabling collaborative
 development and opportunity for member differentiation and industry growth. The goal of the Foundation is to create an
 open ecosystem, using the POWER Architecture to share expertise, investment, and server class intellectual property to

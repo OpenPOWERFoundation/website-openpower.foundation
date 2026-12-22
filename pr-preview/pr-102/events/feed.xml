@@ -28,10 +28,10 @@ transforms concepts into impactful advancements.&lt;/p&gt;</description></item><
 tackle crucial issues related to data center sustainability, energy efficiency, and heat reuse. The focus is on
 exploring how innovations from hyperscale data center operators can contribute to solving these challenges. The Summit
 also highlights deployments of specific OCP-recognized data center equipment in the EMEA region.&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;OPF FTS Talk
-Time: 3:55pm – 4:15pm
-Location: Lisbon Congress Centre
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;The OpenPOWER Foundation will be sharing a talk with Jabil in the Future Technologies Symposium.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;OPF FTS Talk
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Time: 3:55pm – 4:15pm
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Location: Lisbon Congress Centre
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;The OpenPOWER Foundation will be sharing a talk with Jabil in the Future Technologies Symposium.&lt;/p&gt;
 &lt;p&gt;&amp;ldquo;Large Memory Server Design Overview&amp;rdquo; Abstract: With the advancement of AI workloads and their increasingly large data
 set requirements, the need for high memory capacity and density is becoming paramount for the industry. There have been
 advances in memory connectivity that promise to deliver solutions that will meet these needs. This specification shows a
@@ -44,10 +44,10 @@ specification to the OCP community.&lt;/p&gt;
 &lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;"&gt;
 &lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/3UOMUHFFYvQ?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"&gt;&lt;/iframe&gt;
 &lt;/div&gt;
-&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=3UOMUHFFYvQ"&gt;Video Recording&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Open Hardware and Software Mini Summit at the Open Source Summit North America</title><link>/website-openpower.foundation/pr-preview/pr-102/events/oss24naminisummit/</link><pubDate>Wed, 06 Mar 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/events/oss24naminisummit/</guid><description>&lt;pre tabindex="0"&gt;&lt;code&gt;Time: 1:00pm – 5:45pm
-Location: Seattle Convention Center | Summit
-Registration Cost: $15
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;This half day program will Introduce the audience to the many aspects of open source hardware and software development,
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=3UOMUHFFYvQ"&gt;Video Recording&lt;/a&gt;&lt;/p&gt;</description></item><item><title>Open Hardware and Software Mini Summit at the Open Source Summit North America</title><link>/website-openpower.foundation/pr-preview/pr-102/events/oss24naminisummit/</link><pubDate>Wed, 06 Mar 2024 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/events/oss24naminisummit/</guid><description>&lt;div class="highlight"&gt;&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-text" data-lang="text"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Time: 1:00pm – 5:45pm
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Location: Seattle Convention Center | Summit
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;Registration Cost: $15
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;This half day program will Introduce the audience to the many aspects of open source hardware and software development,
 and how it is helping the industry to accelerate beyond what Moore’s law has predicted.&lt;/p&gt;
 &lt;p&gt;Talks will cover numerous aspects of hardware / software development and provide motivation to learn more about the
 challenges of open hardware and software design together.&lt;/p&gt;

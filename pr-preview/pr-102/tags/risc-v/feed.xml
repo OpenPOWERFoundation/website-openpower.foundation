@@ -9,7 +9,7 @@ architecture on which to go from an idea to a silicon chip.&lt;/p&gt;
 &lt;p&gt;I recently caught up with &lt;a href="https://www.linkedin.com/in/mgielda/?originalSubdomain=pl"&gt;Michael Gielda&lt;/a&gt;, VP of business
 development, to discuss Antmicro, its role in the OpenPOWER Foundation ecosystem and its beliefs on open source hardware
 in general.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Renode-OpenPOWER-1024x675.png" alt="Renode simulating an OpenPOWER system"&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Can you tell us more about &lt;a href="https://antmicro.com/"&gt;Antmicro&lt;/a&gt; and what your company does?&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Of course! Antmicro is a software-driven tech company developing modern computing solutions for our customers based on
 open source platforms and paradigms. We provide engineering services and strategic guidance across a broad range of open
@@ -84,8 +84,9 @@ hardware, to the benefit of the latter.&lt;/p&gt;
 apart into components. This model will help to solve issues more effectively by tackling them independently and
 collaboratively.&lt;/p&gt;</description></item><item><title>Linux.conf.au 2020: OpenISA miniconf explored OpenPOWER and RISC-V Possibilities</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/linux-conf-au-2020-openisa-miniconf-explored-openpower-and-risc-v-possibilities/</link><pubDate>Mon, 03 Feb 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/linux-conf-au-2020-openisa-miniconf-explored-openpower-and-risc-v-possibilities/</guid><description>&lt;p&gt;By: &lt;a href="https://www.linkedin.com/in/hugh-blemings/detail/recent-activity/"&gt;Hugh Blemings&lt;/a&gt;, Executive Director, OpenPOWER
 Foundation&lt;/p&gt;
-&lt;p&gt;[caption id=&amp;ldquo;attachment_7341&amp;rdquo; align=&amp;ldquo;alignnone&amp;rdquo; width=&amp;ldquo;700&amp;rdquo;]&lt;img src="images/OpenISA-1024x576.jpg" alt=""&gt; Hugh Blemings and
-Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.[/caption]&lt;/p&gt;
+&lt;p&gt;[caption id=&amp;ldquo;attachment_7341&amp;rdquo; align=&amp;ldquo;alignnone&amp;rdquo;
+width=&amp;ldquo;700&amp;rdquo;]&lt;img src="images/OpenISA-1024x576.jpg" alt="Hugh Blemings and Alistair Francis at the OpenISA miniconf, linux.conf.au 2020"&gt;
+Hugh Blemings and Allstair Francis at the OpenISA miniconf, held at linux.conf.au in January, 2020.[/caption]&lt;/p&gt;
 &lt;p&gt;In mid-January, I made what has become an annual pilgrimage to &lt;a href="https://linux.conf.au/"&gt;linux.conf.au&lt;/a&gt; - the Linux/Open
 Source conference of choice for antipodeans, not to mention a sizeable contingent of presenters and attendees from
 places further afield.&lt;/p&gt;
@@ -124,5 +125,57 @@ audience.&lt;/p&gt;
 the linux.conf.au &lt;a href="https://www.youtube.com/channel/UCciKHCG06rnq31toLTfAiyw"&gt;YouTube channel&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;em&gt;PS - Make sure to follow along for more updates from industry events. For example, Anton Blanchard had a great session
 at the Chisel Community Conference last week - keep an eye out for an upcoming blog post on it!&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;table&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td&gt;&lt;b&gt;Session Name&lt;/b&gt;&lt;/td&gt;&lt;td&gt;&lt;b&gt;Speaker(s)&lt;/b&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=1NM_ZNlFMKQ&amp;amp;feature=youtu.be"&gt;&lt;span style="font-weight: 400;"&gt;OpenISA Miniconf Intro&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Alistair Francis &amp;amp; Hugh Blemings&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=qwkab2Z44pk&amp;amp;t=6s"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V software ecosystem in 2020&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Atish Patra&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=GydyykyNjxs"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V FDPIC/NOMMU toolchain/runtime support&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Maciej W. Rozycki&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=wNM1VqEqvyE"&gt;&lt;span style="font-weight: 400;"&gt;RISC-V 32-bit glibc port&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Alistair Francis&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=4GoikHB5Qcw"&gt;&lt;span style="font-weight: 400;"&gt;Co-developing RISC-V Hypervisor Support&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Anup Patel&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=RU6RPYAqFzE"&gt;&lt;span style="font-weight: 400;"&gt;POWER OpenISA and Microwatt introduction&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Mikey Neuling (Anton Blanchard presenting)&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=g3slH03MCmo"&gt;&lt;span style="font-weight: 400;"&gt;Build your own Open Hardware CPU in 25 minutes or less&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Anton Blanchard&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=JkDx_y0onSk"&gt;&lt;span style="font-weight: 400;"&gt;Microwatt Microarchitecture&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Paul Mackerras&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=LumvbPLtgxw"&gt;&lt;span style="font-weight: 400;"&gt;Paying it Forward: Documenting your Open Hardware Module&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Sean “xobs” Cross&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=SC6aBezNFFQ"&gt;&lt;span style="font-weight: 400;"&gt;picolibc: a C library for smaller systems&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Keith Packard&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=gDP315b6_Bs"&gt;&lt;span style="font-weight: 400;"&gt;Universal Tools for Acceleration, Timing, Integration &amp;amp; Machine Enhancement&amp;nbsp;&lt;/span&gt;&lt;/a&gt;&lt;/td&gt;&lt;td&gt;&lt;span style="font-weight: 400;"&gt;Hasjim Williams&lt;/span&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;</description></item></channel></rss>
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;strong&gt;Session Name&lt;/strong&gt;&lt;/th&gt;
+&lt;th&gt;&lt;strong&gt;Speaker(s)&lt;/strong&gt;&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=1NM_ZNlFMKQ&amp;amp;feature=youtu.be"&gt;OpenISA Miniconf Intro&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Alistair Francis &amp;amp; Hugh Blemings&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=qwkab2Z44pk&amp;amp;t=6s"&gt;RISC-V software ecosystem in 2020&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Atish Patra&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=GydyykyNjxs"&gt;RISC-V FDPIC/NOMMU toolchain/runtime support&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Maciej W. Rozycki&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=wNM1VqEqvyE"&gt;RISC-V 32-bit glibc port&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Alistair Francis&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=4GoikHB5Qcw"&gt;Co-developing RISC-V Hypervisor Support&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Anup Patel&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=RU6RPYAqFzE"&gt;POWER OpenISA and Microwatt introduction&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Mikey Neuling (Anton Blanchard presenting)&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=g3slH03MCmo"&gt;Build your own Open Hardware CPU in 25 minutes or less&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Anton Blanchard&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=JkDx_y0onSk"&gt;Microwatt Microarchitecture&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Paul Mackerras&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=LumvbPLtgxw"&gt;Paying it Forward: Documenting your Open Hardware Module&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Sean “xobs” Cross&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=SC6aBezNFFQ"&gt;picolibc: a C library for smaller systems&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Keith Packard&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href="https://www.youtube.com/watch?v=gDP315b6_Bs"&gt;Universal Tools for Acceleration, Timing, Integration &amp;amp; Machine Enhancement &lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;Hasjim Williams&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;</description></item></channel></rss>

@@ -5,7 +5,7 @@ simulation environment, which can be
 &lt;p&gt;The POWER9 Functional Simulator has already been put to the test for a variety of use cases. Two early users shared
 their feedback with us on how the tool helped solve a problem they were facing.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;User Testimony 1:&lt;/strong&gt;&lt;/p&gt;
-&lt;h3 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h3&gt;
+&lt;h2 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Problem: LZ4 compression in the pipeline driven by the improper instruction sequence neg-and-cntlzd-subfic on POWER8.
 Dependency on the previous instruction in the sequence resulted in many ISU rejections due to sources not readily
 available resulted in reduced performance.&lt;/p&gt;
@@ -31,8 +31,8 @@ technical inquiries or suggestions, please reach out to our Cognitive Systems Si
 &lt;a href="https://www.ibm.com/technologyconnect/issuemgmt/home.xhtml"&gt;Customer Connect Support Channel&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Introducing IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/introducing-ibm-power9-functional-simulator/</link><pubDate>Fri, 09 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/introducing-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
 &lt;p&gt;As we launch POWER9, our IBM Cognitive Systems Simulation team is proud to introduce the POWER9 Functional Simulator as
 a new publicly available simulation environment.
-&lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Click here&lt;/a&gt; to download the POWER9 Functional Simulator
-from our website.&lt;/p&gt;
+&lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Download the POWER9 Functional Simulator&lt;/a&gt; from our
+website.&lt;/p&gt;
 &lt;p&gt;By implementing the functional behavior of all core units, as well as the generalized simulation of the memory, disk,
 network, and system console, our simulator enables execution of the entire software stack including loading, booting and
 running a little-endian Linux environment on a local x86 host. Using the TCL command-line interface then allows users to

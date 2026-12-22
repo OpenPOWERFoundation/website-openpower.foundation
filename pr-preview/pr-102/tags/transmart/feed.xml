@@ -4,7 +4,7 @@ workshop gathered leading experts to address computational technology in the fie
 challenges, opportunities and future developments.&lt;/p&gt;
 &lt;p&gt;Separate sessions featured the perspectives of clinical users, technology providers, and HPC researchers, followed by a
 panel discussion on overall industry challenges and trends.&lt;/p&gt;
-&lt;h1 id="session-1-clinical-users-perspective"&gt;&lt;strong&gt;Session 1: Clinical Users Perspective&lt;/strong&gt;&lt;/h1&gt;
+&lt;h2 id="session-1-clinical-users-perspective"&gt;&lt;strong&gt;Session 1: Clinical Users Perspective&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href="http://www.mdanderson.org/education-and-research/departments-programs-and-labs/programs-centers-institutes/institute-for-applied-cancer-science/meet-the-team/leadership-team/jianhua-zhang.html"&gt;Dr. John Zhang (MD Anderson)&lt;/a&gt;
 described the state-of-the-art computational infrastructure at the MD Anderson Cancer Center used for the analysis of
 the center&amp;rsquo;s genomics pipelines, followed by a discussion of future challenges in genomics data storage, clinical
@@ -15,7 +15,7 @@ physiological aspects of an organism, charting the associated computational and 
 personalized medicine approaches to succeed, we must increase our understanding of the causes and consequences of
 individual and population variation well beyond current genome-wide association and genotype variation studies.&lt;/p&gt;
 &lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/2015-11-14-10.15.22_2-1024x576.jpg" alt="2015-11-14 10.15.22_2"&gt;&lt;/p&gt;
-&lt;h1 id="session-2-technology-providers-perspective"&gt;&lt;strong&gt;Session 2: Technology Providers Perspective&lt;/strong&gt;&lt;/h1&gt;
+&lt;h2 id="session-2-technology-providers-perspective"&gt;&lt;strong&gt;Session 2: Technology Providers Perspective&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href="http://nl.linkedin.com/pub/zaid-al-ars/1/183/95b"&gt;Dr. Zaid Al-Ars (Bluebee)&lt;/a&gt; presented Bluebee’s platform to address
 the genome analysis challenge – an accelerated HPC-based private cloud solution to speedup processing of mass volumes of
 genomics data. The platform provides unrestricted scale-up and on-the-fly provisioning of computational and data storage
@@ -36,7 +36,7 @@ components of the pipeline - a collaborative effort among IBM, Xilinx and Bluebe
 &lt;a href="https://forums.xilinx.com/t5/Xcell-Daily-Blog/FPGA-based-Edico-Genome-Dragen-Accelerator-Card-for-IBM/ba-p/665850"&gt;Edico Genome solution on Power&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/IMG_3741-1024x768.jpg" alt="IMG_3741"&gt;&lt;/p&gt;
-&lt;h1 id="session-3-hpc-researchers-perspective"&gt;&lt;strong&gt;Session 3: HPC Researchers Perspective&lt;/strong&gt;&lt;/h1&gt;
+&lt;h2 id="session-3-hpc-researchers-perspective"&gt;&lt;strong&gt;Session 3: HPC Researchers Perspective&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;a href="https://www.ece.illinois.edu/directory/profile/rkiyer"&gt;Dr. Ravishankar Iyer (University of Illinois Urbana-Champaign)&lt;/a&gt;
 presented research projects focused on improving the performance of cancer diagnostics pipelines, including a
 computational pipeline coded from scratch that executes significantly faster than current state-of-the-art pipelines. He
@@ -51,7 +51,7 @@ reconfigurable acceleration of genomics data processing and compression, demonst
 of RNA diagnostics pipelines used to identify cancer. To address large sizes of genomics datasets, his group implemented
 accelerated compression algorithms to speedup effective storage and management of DNA information. His continuing
 efforts are focused on optimization and speedup of transMART downstream DNA data analysis on IBM Power platforms.&lt;/p&gt;
-&lt;h1 id="challenges-and-trends-panel-discussion"&gt;&lt;strong&gt;Challenges and Trends Panel Discussion&lt;/strong&gt;&lt;/h1&gt;
+&lt;h2 id="challenges-and-trends-panel-discussion"&gt;&lt;strong&gt;Challenges and Trends Panel Discussion&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Four experts representing various users of genomics information and pipelines participated in a panel moderated by
 &lt;a href="https://www.linkedin.com/pub/peter-hofstee/b/886/6b4"&gt;Dr. Peter Hofstee (IBM)&lt;/a&gt;:&lt;/p&gt;
 &lt;ul&gt;

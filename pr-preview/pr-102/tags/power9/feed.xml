@@ -27,52 +27,104 @@ coreboot, which just aren&amp;rsquo;t present when booting with Hostboot.&lt;/p&
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Clone the coreboot repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/coreboot.git \
---depth=1 -b raptor-cs_talos-2/rel_v0.7.0
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/coreboot.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/rel_v0.7.0
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd coreboot
-docker run --rm -it \
--v $PWD:/home/coreboot/coreboot \
--w /home/coreboot/coreboot \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; coreboot
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/coreboot/coreboot &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; coreboot/coreboot-sdk:0ad5fbd48d /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Configure and start the build process inside of the container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) cp configs/config.raptor-cs-talos-2 .config
-(docker) make olddefconfig
-(docker) make
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; cp configs/config.raptor-cs-talos-2 .config
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make olddefconfig
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;After image is built you can exit the container, either with &lt;code&gt;exit&lt;/code&gt; or Ctrl+D. To flash it to your platform:&lt;/p&gt;
 &lt;ol start="0"&gt;
 &lt;li&gt;
-&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from
-&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;here&lt;/a&gt; and
+&lt;p&gt;Make sure you&amp;rsquo;re running System Package v2.00, if not, get it from the
+&lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;Talos II firmware page&lt;/a&gt; and
 &lt;a href="https://wiki.raptorcs.com/wiki/Updating_Firmware#Updating_the_OpenPOWER_firmware"&gt;update/downgrade&lt;/a&gt;. Start the
 platform once so SEEPROM is also updated, then power off.&lt;/p&gt;
 &lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Copy images to BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
-scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/bootblock.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/coreboot.rom.signed.ecc root@&amp;lt;BMC_IP&amp;gt;:/tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to BMC through SSH:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash both partitions:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
-pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBB -p /tmp/bootblock.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P HBI -p /tmp/coreboot.rom.signed.ecc
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Boot the platform as usual and enjoy coreboot running on Talos II:&lt;/p&gt;
 &lt;/li&gt;
 &lt;/ol&gt;
-&lt;p&gt;[&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;]https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5"&gt;&lt;img src="https://asciinema.org/a/zkQV1KhxY4n6IrlzssuvFHHS5.svg" alt="asciicast"&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;h2 id="building-and-flashing-heads"&gt;Building and flashing Heads&lt;/h2&gt;
 &lt;p&gt;Reminder: Heads requires coreboot. Instructions above &lt;strong&gt;must&lt;/strong&gt; be performed before flashing Heads. It also requires a
 &lt;a href="https://osresearch.net/Prerequisites#usb-security-dongles-aka-security-token-aka-smartcard"&gt;compatible USB security dongle&lt;/a&gt;
@@ -84,22 +136,49 @@ where it doesn&amp;rsquo;t have any advantages over Petitboot.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Just as earlier, start with cloning the repository:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;git clone https://github.com/Dasharo/heads.git \
---depth=1 -b raptor-cs_talos-2/release
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;git clone https://github.com/Dasharo/heads.git &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; --depth&lt;span class="o"&gt;=&lt;/span&gt;&lt;span class="m"&gt;1&lt;/span&gt; -b raptor-cs_talos-2/release
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Start docker container:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;cd heads
-docker run --rm -it \
--v $PWD:/home/heads/heads \
--w /home/heads/heads \
--u &amp;#34;$(id -u):$(id -g)&amp;#34; \
-3mdeb/heads-docker:2.4.0 /bin/bash
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;span class="lnt"&gt;3
+&lt;/span&gt;&lt;span class="lnt"&gt;4
+&lt;/span&gt;&lt;span class="lnt"&gt;5
+&lt;/span&gt;&lt;span class="lnt"&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="nb"&gt;cd&lt;/span&gt; heads
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;docker run --rm -it &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -v &lt;span class="nv"&gt;$PWD&lt;/span&gt;:/home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -w /home/heads/heads &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; -u &lt;span class="s2"&gt;&amp;#34;&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -u&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;:&lt;/span&gt;&lt;span class="k"&gt;$(&lt;/span&gt;id -g&lt;span class="k"&gt;)&lt;/span&gt;&lt;span class="s2"&gt;&amp;#34;&lt;/span&gt; &lt;span class="se"&gt;\
+&lt;/span&gt;&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt; 3mdeb/heads-docker:2.4.0 /bin/bash
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Build:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;(docker) make BOARD=talos-2
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;&lt;span class="o"&gt;(&lt;/span&gt;docker&lt;span class="o"&gt;)&lt;/span&gt; make &lt;span class="nv"&gt;BOARD&lt;/span&gt;&lt;span class="o"&gt;=&lt;/span&gt;talos-2
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;This will take a while, wait for it to finish and then exit the container. In the process, a coreboot image will also be
 built, but with slightly different configuration. For security and reproducible images, &lt;code&gt;BUILD_TIMELESS&lt;/code&gt; is always
@@ -110,16 +189,37 @@ time being.&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;
 &lt;p&gt;Copy the Heads binary to the BMC (assuming in the Heads root directory):&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;scp -O build/zImage.bundled root@&amp;lt;BMC_IP&amp;gt;:/tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Log in to the BMC:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;ssh root@&amp;lt;BMC_IP&amp;gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;Flash the BOOTKERNEL partition with Heads:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
-&lt;/code&gt;&lt;/pre&gt;&lt;/li&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -e -P BOOTKERNEL -p /tmp/zImage.bundled
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
 &lt;/ol&gt;
 &lt;p&gt;Answer yes to the prompt and wait for the process to finish. After that, start the platform and begin
 &lt;a href="https://osresearch.net/Configuring-Keys/"&gt;configuring Heads&lt;/a&gt;.&lt;/p&gt;
@@ -133,15 +233,36 @@ for emulation. Don&amp;rsquo;t try to put more than one image in &lt;code&gt;tmp
 require manual power cycle.&lt;/p&gt;
 &lt;p&gt;To start, obtain full flash image, either by downloading it from
 &lt;a href="https://wiki.raptorcs.com/wiki/Talos_II/Firmware"&gt;RaptorCS release page&lt;/a&gt; or reading from existing image on BMC with:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -r /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -r /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;After that, you can &amp;ldquo;flash&amp;rdquo; the partitions mentioned earlier by adding additional parameters to use the file instead of
 physical flash:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -f -P &amp;lt;partition&amp;gt; -p &amp;lt;image_file&amp;gt; -F /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Change &lt;code&gt;&amp;lt;partition&amp;gt;&lt;/code&gt; to one of &lt;code&gt;HBB&lt;/code&gt;, &lt;code&gt;HBI&lt;/code&gt;, &lt;code&gt;BOOTKERNEL&lt;/code&gt; and &lt;code&gt;&amp;lt;image_file&amp;gt;&lt;/code&gt; to &lt;code&gt;/tmp/bootblock.signed.ecc&lt;/code&gt;,
 &lt;code&gt;/tmp/coreboot.rom.signed.ecc&lt;/code&gt; or &lt;code&gt;/tmp/zImage.bundled&lt;/code&gt;, respectively.&lt;/p&gt;
 &lt;p&gt;To tell BMC to present the contents of this file as flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend file:/tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend file:/tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Sometimes this command fails with a timeout, in that case run it again until it succeeds.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;We&amp;rsquo;ve noticed that sometimes, despite no error message printed, physical flash was used anyway. It is easy to spot
 when one copy has Hostboot and the other has coreboot, but it can be missed when both images have different versions
@@ -150,15 +271,37 @@ of coreboot. It caused us few hours of unnecessary debugging of issues that were
 &lt;p&gt;With the file now mounted, platform can be started. Host firmware and OS shouldn&amp;rsquo;t be able to tell the difference,
 except for different reported erase block size and maybe different access times.&lt;/p&gt;
 &lt;p&gt;To get back to original flash, run:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;mboxctl --backend vpnor
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;mboxctl --backend vpnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;It will report an error (&lt;code&gt;Failed to post message: Connection timed out&lt;/code&gt;), but will revert to physical device
 nonetheless. This can be confirmed by checking the output of &lt;code&gt;mboxctl --lpc-state&lt;/code&gt;:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;root@talos:~# mboxctl --lpc-state
-LPC Bus Maps: Flash Device
-&lt;/code&gt;&lt;/pre&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;span class="lnt"&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;root@talos:~# mboxctl --lpc-state
+&lt;/span&gt;&lt;/span&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;LPC Bus Maps: Flash Device
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;p&gt;Since the file is now the full image with coreboot (and optionally Heads), it can be simply written to flash, should you
 choose to accept it:&lt;/p&gt;
-&lt;pre tabindex="0"&gt;&lt;code&gt;pflash -E -p /tmp/talos.pnor
-&lt;/code&gt;&lt;/pre&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
+&lt;div class="highlight"&gt;&lt;div class="chroma"&gt;
+&lt;table class="lntable"&gt;&lt;tr&gt;&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code&gt;&lt;span class="lnt"&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td class="lntd"&gt;
+&lt;pre tabindex="0" class="chroma"&gt;&lt;code class="language-bash" data-lang="bash"&gt;&lt;span class="line"&gt;&lt;span class="cl"&gt;pflash -E -p /tmp/talos.pnor
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id="noticeable-differences-between-hostboot-and-coreboot"&gt;Noticeable differences between Hostboot and coreboot&lt;/h2&gt;
 &lt;p&gt;For those wondering why we even started this project, here are some of the differences between Hostboot and coreboot.&lt;/p&gt;
 &lt;p&gt;First of all, coreboot uses C, while Hostboot was written in C++. The latter can be viewed as a complete operating
 system - it can use multiple threads simultaneously, manages virtual memory and uses memory swapping (even before RAM is
@@ -171,14 +314,14 @@ coreboot. Talos II is often used as a workstation, and while RAS has its uses in
 partially working hardware than not starting at all), for home users booting fast is usually more important. Because of
 that coreboot doesn&amp;rsquo;t support bad DQ masking for DRAM, it can also optionally skip initial RAM scrubbing. Because of
 these reasons, as well as smaller size of code in general, booting coreboot is significantly faster than Hostboot - some
-preliminary results can be found
-&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;here&lt;/a&gt;.&lt;/p&gt;
+preliminary results can be found in
+&lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/user_perspective.md"&gt;3mdeb&amp;rsquo;s user perspective notes&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Another technical difference is the way data is passed to Skiboot. Hostboot uses HDAT - a format specific to this
 particular firmware. For coreboot, a device tree conforming to a well-defined specification is used. In fact, Skiboot
 internally converts HDAT to device tree anyway. At the moment, some information is not presented by coreboot
-(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but those
-seem to be rather cosmetic than anything else - if you know about something that requires those pieces of information to
-be present, let us know.&lt;/p&gt;
+(&lt;a href="https://github.com/Dasharo/dasharo-issues/issues/446"&gt;https://github.com/Dasharo/dasharo-issues/issues/446&lt;/a&gt;, &lt;a href="https://github.com/Dasharo/dasharo-issues/issues/32"&gt;https://github.com/Dasharo/dasharo-issues/issues/32&lt;/a&gt;), but
+those seem to be rather cosmetic than anything else - if you know about something that requires those pieces of
+information to be present, let us know.&lt;/p&gt;
 &lt;h2 id="tpm"&gt;TPM&lt;/h2&gt;
 &lt;p&gt;TPM is an integral part of security mechanisms added by Heads. As existing I2C TPMs were
 &lt;a href="https://github.com/3mdeb/openpower-coreboot-docs/blob/main/devnotes/tpm_over_i2c.md"&gt;hard to obtain&lt;/a&gt; at the time we
@@ -211,15 +354,21 @@ including loading, booting and running a little endian Linux environment.
 The intent for this tool is to educate, enable new application development,
 and to facilitate porting of existing Linux applications to the POWER9 architecture.
 While the IBM POWER9 Functional Simulator serves as a full instruction set simulator for the POWER9 processor,
-it may not model all aspects of the IBM Power Systems POWER9 hardware and thus may not exactly reflect the behavior of the POWER9 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER9 LaGrange</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9lagrange/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9lagrange/</guid><description>&lt;p&gt;The IBM POWER9 LaGrange is based on IBM® Power Architecture®, IBM POWER9 systems target technical computing segments
+it may not model all aspects of the IBM Power Systems POWER9 hardware and thus may not exactly reflect the behavior of
+the POWER9 hardware.&lt;/p&gt;</description></item><item><title>IBM POWER9 LaGrange</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9lagrange/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9lagrange/</guid><description>&lt;p&gt;The IBM POWER9 LaGrange is based on IBM® Power Architecture®, IBM POWER9 systems target technical computing segments
 by providing superior floating-point performance and off-chip floating-point acceleration.
 POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
-With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
-&lt;p&gt;The POWER9 LaGrange module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 42 PCIe Lanes and 2 XBus 4B&lt;/p&gt;</description></item><item><title>IBM POWER9 Sforza</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9sforza/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9sforza/</guid><description>&lt;p&gt;The IBM POWER9 Sforza is based on IBM® Power Architecture®,
-IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics
+and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 LaGrange module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 42 PCIe Lanes and
+2 XBus 4B&lt;/p&gt;</description></item><item><title>IBM POWER9 Sforza</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9sforza/</link><pubDate>Fri, 07 Jan 2022 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9sforza/</guid><description>&lt;p&gt;The IBM POWER9 Sforza is based on IBM® Power Architecture®,
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip
+floating-point acceleration.
 POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
-With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
-&lt;p&gt;The POWER9 Sforza module has the following key characteristics: 50 mm x 50 mm, FC-PLGA, 4 DDR4, 48 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-102/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics
+and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Sforza module has the following key characteristics: 50 mm x 50 mm, FC-PLGA, 4 DDR4, 48 PCIe Lanes and 1 XBus
+4B&lt;/p&gt;</description></item><item><title>Instruction Set Architecture</title><link>/website-openpower.foundation/pr-preview/pr-102/specifications/isa/</link><pubDate>Mon, 30 Aug 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/specifications/isa/</guid><description>&lt;p&gt;The Power Instruction Set Architecture (ISA) Version is a specification that describes the architecture used by POWER
 processors.&lt;br /&gt;
 It defines the instructions the processor executes.&lt;/p&gt;
 &lt;p&gt;It is comprised of three books and a set of appendices.&lt;/p&gt;
@@ -242,10 +391,13 @@ available to the application programmer.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;</description></item><item><title>IBM POWER9 Monza</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9monza/</link><pubDate>Thu, 07 Jan 2021 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmpower9monza/</guid><description>&lt;p&gt;The IBM POWER9 Monza is based on IBM® Power Architecture®,
-IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip floating-point acceleration.
+IBM POWER9 systems target technical computing segments by providing superior floating-point performance and off-chip
+floating-point acceleration.
 POWER9 systems, which consist of superscalar multiprocessors that are massively multithreaded, support Cloud operating environments.
-With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics and big data applications.&lt;/p&gt;
-&lt;p&gt;The POWER9 Monza module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 34 PCIe Lanes and 1 XBus 4B&lt;/p&gt;</description></item><item><title>I/O Design Architecture Compliance Test Harness and Test Suite</title><link>/website-openpower.foundation/pr-preview/pr-102/compliance/ioda/</link><pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/compliance/ioda/</guid><description>&lt;p&gt;This is the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification.&lt;/p&gt;
+With the Coherent Accelerator Processor Interface (CAPI) attached, POWER9 systems offer a robust platform for analytics
+and big data applications.&lt;/p&gt;
+&lt;p&gt;The POWER9 Monza module has the following key characteristics: 68.5 mm x 68.5 mm, FC-PLGA, 8 DDR4, 34 PCIe Lanes and 1
+XBus 4B&lt;/p&gt;</description></item><item><title>I/O Design Architecture Compliance Test Harness and Test Suite</title><link>/website-openpower.foundation/pr-preview/pr-102/compliance/ioda/</link><pubDate>Tue, 10 Nov 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/compliance/ioda/</guid><description>&lt;p&gt;This is the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification.&lt;/p&gt;
 &lt;p&gt;The purpose of the OpenPOWER I/O Design Architecture (IODA) Compliance Test Harness and Test Suite (TH/TS) specification
 is to provide the test suite requirements to be able to demonstrate OpenPOWER I/O Design Architecture, compliance for
 POWER(TM) systems. It describes the tests required in the test suite and a test harness needed to execute the test
@@ -278,7 +430,7 @@ The input to the compliance specification is the
 which describes the chip architecture for key aspects of PCI Express® (PCIe)-based host bridge (PHB) designs for POWER9™
 systems. This specification defines the PHB hardware and firmware requirements for the functions shown in the following
 diagram.&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/OpenPOWER-IO-Design-Architecture-v3-Specification.png" alt=""&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src="images/OpenPOWER-IO-Design-Architecture-v3-Specification.png" alt="IODA3 PHB functions: MMIO and DMA/MSI endpoint number determination, endpoint state and EEH, error injection, DMA modes and TCE tables, MSI, PCI configuration space and the PEST"&gt;&lt;/p&gt;
 &lt;p&gt;The purpose of the OpenPOWER IODA3 Compliance TH/TS Specification is to provide the test suite requirements to be able
 to demonstrate OpenPOWER IODA3 compliance for POWER9™ systems. It describes the required and optional tests needed in
 the test suite to ensure compliance and compatibility for each of the functions in the previous diagram.&lt;/p&gt;
@@ -330,7 +482,7 @@ manipulation in a fake image or video, and therefore reveal the deepfake.&lt;/p&
 using the computational power of the IBM AC922 server, containing 4 NVIDIA Tesla V1000 GPUs, the students found a 30%
 performance boost over other similar setups. This allowed them to train their model more efficiently and quickly.&lt;/p&gt;
 &lt;p&gt;Learn more about the students’ work and demonstration here:&lt;/p&gt;
-&lt;iframe src="https://www.youtube.com/embed/vl-57zMG014" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"&gt;&lt;/iframe&gt;</description></item><item><title>Inspur Power Systems FP5468G2</title><link>/website-openpower.foundation/pr-preview/pr-102/ready/inspurfp5468g2/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/ready/inspurfp5468g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
+&lt;iframe src="https://www.youtube.com/embed/vl-57zMG014" title="YouTube video" width="560" height="315" frameborder="0" allowfullscreen&gt;&lt;/iframe&gt;</description></item><item><title>Inspur Power Systems FP5468G2</title><link>/website-openpower.foundation/pr-preview/pr-102/ready/inspurfp5468g2/</link><pubDate>Mon, 13 Jan 2020 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/ready/inspurfp5468g2/</guid><description>&lt;p&gt;The Inpur FP5468G2 is a 4U Dual-socket POWER9 Rack Server.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Superior system computing power
 &lt;ul&gt;
@@ -360,7 +512,8 @@ TCO over 10 million dollars&lt;/li&gt;
 &lt;li&gt;Support 4 standard PCIe x16 slots, providing 100Gb RDMA high speed network&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
+&lt;/ul&gt;</description></item><item><title>How My Daughter Trained an Artificial Intelligence Model</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/how-my-daughter-trained-an-artificial-intelligence-model/</link><pubDate>Wed, 11 Dec 2019 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/how-my-daughter-trained-an-artificial-intelligence-model/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;*This article was originally published by David Spurway on LinkedIn.*&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;David Spurway, IBM Power Systems CTO, UK &amp;amp; Ireland, IBM&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;OpenPOWER Foundation and PowerAI make AI accessible to all&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;AI is the most buzz-worthy technology today,
@@ -459,18 +612,7 @@ and PowerAI. Students and faculty from the University were joined by experts fro
 &lt;a href="https://www.ibm.com/it-infrastructure/power"&gt;IBM POWER Systems&lt;/a&gt;,
 &lt;a href="https://www.avnet.com/wps/portal/ebv/"&gt;EBV Elektronik&lt;/a&gt; and the &lt;a href="https://www.bsc.es/"&gt;Barcelona Supercomputing Center&lt;/a&gt;
 for a great session!&lt;/p&gt;
-&lt;p&gt;&lt;img src="images/Reims.png" alt=""&gt;&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
+&lt;p&gt;&lt;img src="images/Reims.png" alt="OpenPOWER, POWER9 and PowerAI workshop at the University of Reims"&gt;&lt;/p&gt;
 &lt;p&gt;Multiple topics relating to POWER9, deep learning and PowerAI were discussed.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
@@ -481,9 +623,6 @@ developed with AI workloads in mind. He also showcased PowerAI, the software sid
 ease of use and straightforward installation that reduces time to market for implementors.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://fr.linkedin.com/in/franck-maul-76bba74"&gt;Franck Maul&lt;/a&gt;, EBV Elektronik: &lt;strong&gt;On Xilinx Offerings&lt;/strong&gt;: Maul
@@ -492,9 +631,6 @@ offering is the best fit for customers in the current market. He also showed of
 perfect fit with IBM AC922 servers.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://www.linkedin.com/in/guillaume-houzeaux-0079b02/?originalSubdomain=es"&gt;Dr. Guillaume Houzeauk&lt;/a&gt;, The
@@ -503,9 +639,6 @@ the day’s more technical sessions, BSC examined how a major Spanish car manufa
 in a cluster of AC922 servers to improve automotive design and to reduce product cost and cycle time.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
-&lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
 &lt;li&gt;Ander Ochoa Gilo, IBM: &lt;strong&gt;Distributed Deep Learning and Large Model Support&lt;/strong&gt;: Ochoa Gilo dove into the benefits of
@@ -515,13 +648,11 @@ servers, allowing users to select images with up to 10x more resolution vs x86 a
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;He also demonstrated another useful feature of PowerAI, distributed deep learning, which allows a model to be trained on
 two servers using RDMA connectivity between the memory of the AC922 servers, reducing training time. Finally, Ochoa Gilo
 showcased the SnapML framework, which allows non-deep learning models to be accelerated by the GPUs, reducing the
 training time by 4X. He ran live examples that demonstrated its effectiveness right out of the box – some researchers in
 the room were so impressed by the framework that they implemented it in their clusters before the demonstration ended!&lt;/p&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;
 &lt;ul&gt;
@@ -533,7 +664,6 @@ minutes, offering the usefulness of the model to any software that can make an A
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt; &lt;/p&gt;
 &lt;p&gt;To wrap up, Besson explained the usefulness of being an open architecture, diving into CAPI and OpenCAPI and the
 benefits of using it in I/O intensive workloads.&lt;/p&gt;
 &lt;p&gt;AI is a key topic of interest for the University of Reims and its partners as further projects out of the University
@@ -638,7 +768,8 @@ The POWER9 processor supports direct-attach memory.
 It supports a maximum symmetric multiprocessing (SMP) size of two sockets and is targeted for scale-out workloads.
 This user’s manual describes the POWER9 processor and provides information about the registers, facilities, initialization,
 and use of the POWER9 processor.
-This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</guid><description>&lt;p&gt;&lt;em&gt;This blog post was originally
+This document focuses primarily on the microprocessor core and the storage subsystem.&lt;/p&gt;</description></item><item><title>OpenPOWER Summit: XL compilers support the latest POWER9 hardware</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</link><pubDate>Fri, 11 May 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/xl-compilers-power9/</guid><description>&lt;!-- markdownlint-disable MD013 --&gt;
+&lt;p&gt;&lt;em&gt;This blog post was originally
 &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d-4788-8bbb-c4529577ba7d/entry/March_6_2018_at_10_54_54_AM?lang=en"&gt;published by IBM here&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;The March 2018 OpenPOWER Summit in Las Vegas featured
 &amp;ldquo;&lt;a href="https://openpowerfoundation.org/summit-2018-03-us-agenda/"&gt;15 porting and tuning tools in 30 minutes&lt;/a&gt;&amp;rdquo;, where IBM&amp;rsquo;s
@@ -662,13 +793,13 @@ it &lt;a href="https://www.ibm.com/developerworks/community/blogs/572f1638-121d
 At the other side of the conference hall, we had one booth in the exhibition area where we demonstrated the capability
 of the new POWER compilers with videos and flyers.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5430&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Migrating-to-POWER9-1024x546.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Migrating-to-POWER9.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Migrating-to-POWER9-1024x546.png" alt="Migrating to POWER9: start with POWER8 options, then add POWER9 options, libraries and built-in functions"&gt;&lt;/a&gt;
 Figure 1. Suggestion on how to migrate your application to POWER9[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5431&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-1024x614.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-1024x614.png" alt="Word cloud of POWER9 scalar, vector and BCD built-in functions"&gt;&lt;/a&gt;
 Figure 2. Exploit POWER9 technology using XL&amp;rsquo;s POWER9 exploited scalar &amp;amp; vector built-in functions (BIFs)[/caption]&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5432&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-2-1024x536.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/POWER9-technology-exploitation-2.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/POWER9-technology-exploitation-2-1024x536.png" alt="Word cloud of MASS math library functions tuned for POWER9"&gt;&lt;/a&gt;
 Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math library tuned for POWER9 (MASS)[/caption]&lt;/p&gt;
 &lt;p&gt;Read more about our POWER9 exploitation here:&lt;/p&gt;
 &lt;ul&gt;
@@ -691,7 +822,7 @@ Figure 3. Exploit POWER9 technology using XL&amp;rsquo;s high-performance math l
 &lt;/ul&gt;
 &lt;p&gt;With POWER9 technology exploitation, XL compilers can help you achieve the maximum return on your POWER investment.&lt;/p&gt;
 &lt;p&gt;[caption id=&amp;ldquo;attachment_5433&amp;rdquo; align=&amp;ldquo;aligncenter&amp;rdquo;
-width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Compilers-1024x576.png" alt=""&gt;&lt;/a&gt;
+width=&amp;ldquo;625&amp;rdquo;]&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/05/Compilers.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Compilers-1024x576.png" alt="IBM XL compilers on POWER9: up to 1.66x faster on the tonto benchmark than GCC 7"&gt;&lt;/a&gt;
 Figure 4. Why IBM XL Compilers on POWER9? Up to 1.66x faster tonto benchmark vs GCC7[/caption]&lt;/p&gt;
 &lt;p&gt;During the morning keynotes session, many impressive points were made in the speeches delivered by representatives from
 GCG, OpenPOWER Foundation, customers, and partners:&lt;/p&gt;
@@ -709,7 +840,7 @@ diversified infrastructure and will offer a range of OpenPOWER platforms around 
 artificial intelligence, and big data. In September, Inspur and IBM announced that they would set up a joint venture
 to develop open Power server products that fit into the Chinese market.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects:&lt;/h3&gt;
+&lt;h2 id="we-also-attended-some-sessions-in-those-three-sub-forums-and-would-like-to-share-some-exciting-openpower-projects"&gt;We also attended some sessions in those three sub-forums and would like to share some exciting OpenPOWER projects&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Inspur showed an upcoming dual OpenPOWER9 server prototype machine&lt;/strong&gt;. This product can support all NVMe SSD and has
 four P100 GPU cards to meet the requirements of smart computing. Inspur also announced that they would fully support
@@ -766,14 +897,14 @@ via NVMe over that PCIe Gen4 ecosystem.”&lt;/em&gt;&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;p&gt;Click here for more information on the
 &lt;a href="http://www.eideticom.com/blog/27-nvm-express-over-pcie-gen4-baby.html"&gt;world’s first PCI Gen4 NVM Express production ready system&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt=""&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>User Feedback on the IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</link><pubDate>Wed, 14 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://openpowerfoundation.org/wp-content/uploads/2018/03/Eideticom.png"&gt;&lt;img src="https://openpowerfoundation.github.io/website-openpower.foundation/pr-preview/pr-102/images/Eideticom-1024x479.png" alt="Rackspace Barreleye G2 server: IBM POWER9 linked over PCIe Gen4 NVMe to an Eideticom NoLoad card with a Xilinx UltraScale&amp;#43; FPGA"&gt;&lt;/a&gt;&lt;/p&gt;</description></item><item><title>User Feedback on the IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</link><pubDate>Wed, 14 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/user-feedback-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
 &lt;p&gt;Earlier this week, we introduced the availability of the POWER9 Functional Simulator. Our team is proud to offer the
 simulation environment, which can be
 &lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;downloaded from our website&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;The POWER9 Functional Simulator has already been put to the test for a variety of use cases. Two early users shared
 their feedback with us on how the tool helped solve a problem they were facing.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;User Testimony 1:&lt;/strong&gt;&lt;/p&gt;
-&lt;h3 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h3&gt;
+&lt;h2 id="compiler-optimization-of-gcc-on-power9"&gt;&lt;strong&gt;Compiler optimization of GCC on POWER9&lt;/strong&gt;&lt;/h2&gt;
 &lt;p&gt;Problem: LZ4 compression in the pipeline driven by the improper instruction sequence neg-and-cntlzd-subfic on POWER8.
 Dependency on the previous instruction in the sequence resulted in many ISU rejections due to sources not readily
 available resulted in reduced performance.&lt;/p&gt;
@@ -799,8 +930,8 @@ technical inquiries or suggestions, please reach out to our Cognitive Systems Si
 &lt;a href="https://www.ibm.com/technologyconnect/issuemgmt/home.xhtml"&gt;Customer Connect Support Channel&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>Introducing IBM® POWER9 Functional Simulator</title><link>/website-openpower.foundation/pr-preview/pr-102/blog/introducing-ibm-power9-functional-simulator/</link><pubDate>Fri, 09 Feb 2018 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/blog/introducing-ibm-power9-functional-simulator/</guid><description>&lt;p&gt;By Leif Reinert, Bradford Thomasson and Saif Abrar&lt;/p&gt;
 &lt;p&gt;As we launch POWER9, our IBM Cognitive Systems Simulation team is proud to introduce the POWER9 Functional Simulator as
 a new publicly available simulation environment.
-&lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Click here&lt;/a&gt; to download the POWER9 Functional Simulator
-from our website.&lt;/p&gt;
+&lt;a href="https://www-304.ibm.com/webapp/set2/sas/f/pwrfs/pwr9/home.html"&gt;Download the POWER9 Functional Simulator&lt;/a&gt; from our
+website.&lt;/p&gt;
 &lt;p&gt;By implementing the functional behavior of all core units, as well as the generalized simulation of the memory, disk,
 network, and system console, our simulator enables execution of the entire software stack including loading, booting and
 running a little-endian Linux environment on a local x86 host. Using the TCL command-line interface then allows users to
@@ -859,7 +990,8 @@ not defined in this specification Part II : Cabled Interface Extension assumes a
 and handled in compliance with the requirements outlined in the OpenPOWER Foundation Work Group (WG) Process document.
 It was created using the Document Development Guide version 1.1.0. Comments, questions, etc. can be submitted to the
 public mailing list for this document at &lt;a href="mailto:25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org"&gt;25giomode-p9_25gbps_phy@mailinglist.openpowerfoundation.org&lt;/a&gt;.&lt;/p&gt;</description></item><item><title>IBM Portal for OpenPOWER</title><link>/website-openpower.foundation/pr-preview/pr-102/resources/ibmportalforopenpower/</link><pubDate>Wed, 19 Apr 2017 00:00:00 +0000</pubDate><author>noreply@openpowerfoundation.org (OpenPOWER Foundation)</author><guid>/website-openpower.foundation/pr-preview/pr-102/resources/ibmportalforopenpower/</guid><description>&lt;p&gt;The IBM Portal for OpenPOWER was developed to provide a central location for documentation on Power Systems servers.
-The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in developing around POWER.&lt;/p&gt;
+The IBM Portal for OpenPOWER gives users the ability to quickly find material of interest to foster innovation in
+developing around POWER.&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;Users’ Manuals&lt;/li&gt;
 &lt;li&gt;Datasheets&lt;/li&gt;
